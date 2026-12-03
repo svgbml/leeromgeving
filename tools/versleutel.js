@@ -48,7 +48,11 @@ const bestandenIn = map => (existsSync(map) ? readdirSync(map, { withFileTypes: 
   .filter(pad => { try { return statSync(pad).isFile(); } catch { return false; } }) : []);
 
 export function bouw(wachtwoord) {
-  const zout = randomBytes(16);
+  // Het zout blijft gelijk: browsers onthouden de afgeleide sleutel, en met een nieuw zout past die
+  // na elke keer versleutelen niet meer. De IV's zijn wel elke keer nieuw.
+  const oud = `${DOEL}/manifest.json`;
+  const zout = existsSync(oud)
+    ? Buffer.from(JSON.parse(readFileSync(oud, "utf8")).afleiding.zout, "base64") : randomBytes(16);
   const sleutel = sleutelUit(wachtwoord, zout);
 
   // Eerst alles verzamelen, en pas daarna de oude kluis weggooien. Een map die bestaat maar niets
