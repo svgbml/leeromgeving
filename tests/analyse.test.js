@@ -44,3 +44,9 @@ test("lege invoer valt niet om", () => {
   assert.deepEqual(herkenTechnieken(undefined, undefined), []);
   assert.equal(typeof sessieTekst(null), "string");
 });
+
+test("afbeeldingen in het protocol tellen niet mee als tekst", () => {
+  const tekst = sessieTekst({}, "Tabel ![Figuur 1](data:image/png;base64,AApcrAA=) eind");
+  assert.ok(!/pcr/i.test(tekst));
+  assert.match(tekst, /Figuur 1.* eind/);
+});

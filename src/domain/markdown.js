@@ -1,7 +1,8 @@
 // Kleine, veilige Markdown-omzetter voor de verslagen (geen externe bibliotheek, werkt offline).
 // Alles wordt eerst ge-escaped; daarna komen alleen bekende opmaakelementen terug.
 // Ondersteunt: koppen #–####, alinea's, vet/cursief/code, links (alleen http/https), lijsten
-// (genummerd en opsomming, ook ingesprongen), tabellen, citaten en horizontale lijnen.
+// (genummerd en opsomming, ook ingesprongen), tabellen, citaten, horizontale lijnen en ingesloten
+// afbeeldingen (alleen data-URI's van png en jpeg, nooit een adres van buiten).
 import { esc } from "./text.js";
 
 // Zelfde id voor dezelfde koptekst, ook vanuit andere schermen ("Les 3 – PCR en primer design").
@@ -13,14 +14,17 @@ const ontsnap = s => s.replace(/\\([\\`*_{}\[\]()#+\-.!|>~])/g, "$1");
 const kopTekst = s => ontsnap(s.replace(/^\*\*(.*)\*\*$/, "$1").replace(/\*\*/g, "")).trim();
 
 function inline(s) {
-  // Codefragmenten eerst apart zetten, zodat er binnenin geen opmaak gebeurt.
-  const code = [];
-  let t = s.replace(/`([^`]+)`/g, (_, c) => `\u0000${code.push(c) - 1}\u0000`);
+  // Codefragmenten en afbeeldingen eerst apart zetten, zodat er binnenin geen opmaak gebeurt.
+  const apart = [];
+  const opzij = html => `\u0000${apart.push(html) - 1}\u0000`;
+  let t = s.replace(/!\[([^\]]*)\]\((data:image\/(?:png|jpeg);base64,[A-Za-z0-9+/=]+)\)/g,
+    (_, alt, src) => opzij(`<img src="${src}" alt="${esc(alt)}">`));
+  t = t.replace(/`([^`]+)`/g, (_, c) => opzij(`<code>${esc(c)}</code>`));
   t = esc(ontsnap(t));
   t = t.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, (_, tekst, url) => `<a href="${url}" target="_blank" rel="noopener">${tekst}</a>`);
   t = t.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/__(.+?)__/g, "<strong>$1</strong>");
   t = t.replace(/(^|[^*\w])\*(?!\s)([^*]+?)\*(?!\w)/g, "$1<em>$2</em>");
-  return t.replace(/\u0000(\d+)\u0000/g, (_, i) => `<code>${esc(code[i])}</code>`);
+  return t.replace(/\u0000(\d+)\u0000/g, (_, i) => apart[i]);
 }
 
 const isTabelRij = l => /^\s*\|.*\|\s*$/.test(l);

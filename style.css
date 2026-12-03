@@ -834,6 +834,7 @@ main:focus{outline:none}
 .verslag-tekst blockquote{margin:.8rem 0;padding:.6rem 1rem;border-radius:10px;background:var(--extra-soft)}
 .verslag-tekst .tabelwrap{max-width:100%;margin:.8rem 0}
 .verslag-tekst table{font-size:.92rem}
+.verslag-tekst img{display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#fff}
 .verslag-tekst h3[id^="toets-jezelf"]+ol{background:var(--accent-soft);border-radius:12px;padding:.8rem 1rem .8rem 2.2rem}
 .verslag-les-knoppen{margin:.2rem 0 1rem;gap:.4rem}
 :root[data-beweging="aan"] .verslag-tekst{animation:in var(--traag) var(--zacht) both}

@@ -46,3 +46,10 @@ test("tabel uit Google Docs: lege kop, :-: scheiding, kop in eerste rij", () => 
 });
 
 test("slug is stabiel", () => assert.equal(slug("Les 14 – Van SNP naar functioneel proteïnedomein"), "les-14-van-snp-naar-functioneel-proteinedomein"));
+
+test("alleen ingesloten png en jpeg worden een afbeelding", () => {
+  assert.equal(markdown('![Figuur "1"](data:image/png;base64,iVBORw0+/A==)').html,
+    '<p><img src="data:image/png;base64,iVBORw0+/A==" alt="Figuur &quot;1&quot;"></p>');
+  for (const src of ["https://elders.nl/pixel.png", "data:image/svg+xml;base64,PHN2Zz4=", 'data:image/png;base64,AA" onerror="x'])
+    assert.ok(!markdown(`![x](${src})`).html.includes("<img"), src);
+});

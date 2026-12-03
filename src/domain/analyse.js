@@ -18,7 +18,8 @@ export function sessieTekst(sessie, protocoltekst = "") {
     ...exps.map(e => e.naam || ""),
     ...apparatuurVan(sessie),
     ...exps.flatMap(e => e.apparatuur || []),
-    protocoltekst
+    // Zonder de ingesloten afbeeldingen: in base64 staat altijd wel ergens "pcr" of "gel".
+    protocoltekst.replace(/\(data:image[^)]*\)/g, "")
   ].join("\n");
 }
 
