@@ -14,7 +14,7 @@
 // wachtwoord met een zout dat één keer wordt vastgelegd. Node schrijft, de browser leest
 // (WebCrypto); tests/kluis.test.js controleert dat die twee kanten op elkaar passen.
 import { createHash, pbkdf2Sync, randomBytes, randomInt, createCipheriv } from "node:crypto";
-import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 export const ITERATIES = 310000;      // OWASP-richtlijn voor PBKDF2-SHA256
@@ -22,7 +22,7 @@ export const CONTROLEZIN = "leeromgeving-bml";
 
 // Wat achter het slot gaat. De rest van data/ is eigen tekst (verslagen, doelen, recepten) of
 // staat al openbaar, en blijft dus gewoon leesbaar.
-export const BEVEILIGD = ["data/protocollen", "data/rubrics", "data/opdrachtwijzer"];
+export const BEVEILIGD = ["data/protocollen", "data/rubrics", "data/opdrachtwijzer", "data/oefentoetsen"];
 export const DOEL = "data/beveiligd";
 
 export const sleutelUit = (wachtwoord, zout) =>
@@ -40,20 +40,30 @@ export function versleutel(sleutel, data) {
 // De bestandsnaam verraadt anders de titel van elke handleiding; een hash van het pad niet.
 const naamVan = pad => createHash("sha256").update(pad).digest("hex").slice(0, 20) + ".enc";
 
+// statSync en niet Dirent.isFile(): het lesmateriaal staat op de ene machine als gewoon bestand en
+// op de andere als symlink naar een map buiten de repo. Een symlink is geen "file" volgens Dirent,
+// en die werd hier eerder stilletjes overgeslagen — met een lege kluis tot gevolg.
 const bestandenIn = map => (existsSync(map) ? readdirSync(map, { withFileTypes: true })
-  .filter(d => d.isFile())
-  .map(d => `${map}/${d.name}`) : []);
+  .map(d => `${map}/${d.name}`)
+  .filter(pad => { try { return statSync(pad).isFile(); } catch { return false; } }) : []);
 
 export function bouw(wachtwoord) {
   const zout = randomBytes(16);
   const sleutel = sleutelUit(wachtwoord, zout);
 
+  // Eerst alles verzamelen, en pas daarna de oude kluis weggooien. Een map die bestaat maar niets
+  // oplevert is een kapotte symlink of een verkeerde werkmap: dan stoppen, want anders gooit de
+  // volgende regel het enige weg wat er nog van dat materiaal in de repo stond.
+  const gevonden = BEVEILIGD.filter(existsSync).map(map => [map, bestandenIn(map)]);
+  const leeg = gevonden.filter(([, b]) => !b.length).map(([m]) => m);
+  if (leeg.length) throw new Error(`geen bestanden in ${leeg.join(", ")} — de kluis is niet aangeraakt`);
+
   rmSync(DOEL, { recursive: true, force: true });
   mkdirSync(DOEL, { recursive: true });
 
   const bestanden = {};
-  for (const map of BEVEILIGD) {
-    for (const pad of bestandenIn(map)) {
+  for (const [, paden] of gevonden) {
+    for (const pad of paden) {
       const naam = naamVan(pad);
       writeFileSync(join(DOEL, naam), versleutel(sleutel, readFileSync(pad)));
       bestanden[pad] = `${DOEL}/${naam}`;
