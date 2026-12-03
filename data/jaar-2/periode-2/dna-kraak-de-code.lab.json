@@ -24,7 +24,7 @@
     {
      "naam": "PCR clean up GeneJet en ligatie ABL",
      "apparatuur": [],
-     "aantal_stappen": 57,
+     "aantal_stappen": 48,
      "heeft_opruimen": false
     }
    ],
@@ -86,13 +86,13 @@
     {
      "naam": "Oriëntatiebepaling insert met restrictie analyse ABL",
      "apparatuur": [],
-     "aantal_stappen": 19,
+     "aantal_stappen": 18,
      "heeft_opruimen": false
     },
     {
      "naam": "Oriëntatie bepaling van de insert met PCR ABL",
      "apparatuur": [],
-     "aantal_stappen": 9,
+     "aantal_stappen": 0,
      "heeft_opruimen": false
     },
     {
@@ -112,12 +112,12 @@
     {
      "naam": "Gel electroforese + sequence reactie",
      "apparatuur": [],
-     "aantal_stappen": 27,
+     "aantal_stappen": 14,
      "heeft_opruimen": false
     }
    ],
-   "bron": "Brightspace (inhoudspagina)",
-   "_bron_pagina": "Overgenomen uit de pagina in Brightspace; dit lab staat daar niet als bestand."
+   "bron": "Brightspace, Week 4 - Lab 7 Gel electroforese + sequence reactie",
+   "_bron_pagina": "Overgenomen uit de pagina in Brightspace."
   },
   {
    "nr": 8,
@@ -127,12 +127,12 @@
     {
      "naam": "Sequencing clean up + run",
      "apparatuur": [],
-     "aantal_stappen": 18,
+     "aantal_stappen": 14,
      "heeft_opruimen": false
     }
    ],
-   "bron": "Brightspace (inhoudspagina)",
-   "_bron_pagina": "Overgenomen uit de pagina in Brightspace; dit lab staat daar niet als bestand."
+   "bron": "Brightspace, Week 4 - Lab 8 Sequencing clean up + run",
+   "_bron_pagina": "Overgenomen uit de pagina in Brightspace."
   },
   {
    "nr": 9,
@@ -146,14 +146,53 @@
      "heeft_opruimen": false
     }
    ],
-   "bron": "Brightspace, Week 5 - Lab 9 Sanger sequencing analyse"
+   "bron": "Brightspace, Week 5 - Lab 9 Sanger sequencing analyse",
+   "_bron_pagina": "Overgenomen uit de pagina in Brightspace."
   },
   {
    "nr": 10,
    "week": 6,
    "titel": "Lab 10: RNA extractie -Tape Station",
-   "experimenten": [],
-   "bron": "Brightspace, Week 6 - Lab 10 RNA extractie -Tape Station"
+   "experimenten": [
+    {
+     "naam": "RNA extractie -Tape Station",
+     "apparatuur": [],
+     "aantal_stappen": 15,
+     "heeft_opruimen": false
+    }
+   ],
+   "bron": "Brightspace, Week 6 - Lab 10 RNA extractie -Tape Station",
+   "_bron_pagina": "Overgenomen uit de pagina in Brightspace."
+  },
+  {
+   "nr": 11,
+   "week": 9,
+   "titel": "Lab 11: PRAKTIJKTOETS + cDNA synthese + PCR",
+   "experimenten": [
+    {
+     "naam": "PRAKTIJKTOETS + cDNA synthese + PCR",
+     "apparatuur": [],
+     "aantal_stappen": 4,
+     "heeft_opruimen": false
+    }
+   ],
+   "bron": "Brightspace, Week 9 - Lab 11 PRAKTIJKTOETS + cDNA synthese + PCR",
+   "_bron_pagina": "Overgenomen uit de pagina in Brightspace."
+  },
+  {
+   "nr": 12,
+   "week": 9,
+   "titel": "Lab 12: Gel electroforese",
+   "experimenten": [
+    {
+     "naam": "Gel electroforese",
+     "apparatuur": [],
+     "aantal_stappen": 2,
+     "heeft_opruimen": false
+    }
+   ],
+   "bron": "Brightspace, Week 9 - Lab 12 Gel electroforese",
+   "_bron_pagina": "Overgenomen uit de pagina in Brightspace."
   }
  ],
  "_bron": "Practicumhandleidingen uit Brightspace (cursus DNA toolbox), via tools/brightspace-lab.py. Alleen de structuur staat hier, niet de tekst.",
@@ -203,6 +242,21 @@
    "sessie": 8,
    "titel": "Lab 9: Sanger sequencing analyse",
    "bestand": "data/protocollen/dna-kraak-de-code-08.md"
+  },
+  {
+   "sessie": 9,
+   "titel": "Lab 10: RNA extractie -Tape Station",
+   "bestand": "data/protocollen/dna-kraak-de-code-09.md"
+  },
+  {
+   "sessie": 10,
+   "titel": "Lab 11: PRAKTIJKTOETS + cDNA synthese + PCR",
+   "bestand": "data/protocollen/dna-kraak-de-code-10.md"
+  },
+  {
+   "sessie": 11,
+   "titel": "Lab 12: Gel electroforese",
+   "bestand": "data/protocollen/dna-kraak-de-code-11.md"
   }
  ]
 }

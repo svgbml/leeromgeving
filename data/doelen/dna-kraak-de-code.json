@@ -62,6 +62,18 @@
    "doel": "RNA extraheren en de kwaliteit ervan beoordelen op de TapeStation.",
    "hypothese": "Het geëxtraheerde RNA is intact: de TapeStation laat twee duidelijke ribosomale pieken zien en geeft een RIN-waarde die hoog genoeg is voor de vervolgstappen.",
    "onderbouwing": "RNases zitten overal, ook op je handen, en breken RNA in minuten af. Daarom werk je koud, met RNase-vrij materiaal en met handschoenen die je niet aan de buitenkant van buisjes houdt. De TapeStation meet niet alleen hoeveel RNA er is, maar ook hoe heel het is: de verhouding tussen de twee ribosomale pieken is een maat voor afbraak. Een hoge concentratie zegt dus niets zolang de RIN laag is — gedegradeerd RNA is net zo goed te meten als intact RNA, maar niet te gebruiken."
+  },
+  {
+   "sessie": 10,
+   "doel": "Het geïsoleerde RNA met reverse transcriptase omzetten in cDNA, en daarop een PCR voor het ABL-gen inzetten. Die PCR is ook de praktijktoets.",
+   "hypothese": "Op cDNA geeft de ABL-PCR een product van 296 bp en op genomisch DNA een product van 859 bp; het water geeft geen product.",
+   "onderbouwing": "De primers liggen aan weerszijden van een intron van 504 bp. In cDNA is dat intron weg, dus daar is het product korter dan op genomisch DNA. De lengte vertelt je daardoor waar het product vandaan komt. Een PCR op het RNA zelf hoort niets te geven, omdat Taq geen RNA kopieert; zie je daar toch 859 bp, dan zit er genomisch DNA in je RNA-monster."
+  },
+  {
+   "sessie": 11,
+   "doel": "De PCR's op cDNA, RNA en genomisch DNA op een agarosegel beoordelen en vaststellen of ABL in de cellen tot expressie komt.",
+   "hypothese": "De laan met cDNA heeft een band van 296 bp, de laan met genomisch DNA een band van 859 bp, en de lanen met RNA en water zijn leeg.",
+   "onderbouwing": "Een band van 296 bp kan alleen uit cDNA komen en laat dus zien dat het gen is afgelezen. Een band van 859 bp in de laan met cDNA of RNA wijst op genomisch DNA in je RNA-extractie. De positieve controle en het water heb je nodig om een lege laan of een extra band te kunnen verklaren: zonder die twee weet je niet of de PCR mislukt is of je monster niets bevatte."
   }
  ],
  "projecten": [

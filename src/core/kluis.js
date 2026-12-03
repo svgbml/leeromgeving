@@ -44,10 +44,13 @@ async function uitSessie() {
   } catch { return null; }
 }
 
-// Is de kluis open? Kijkt ook in de opslag, zodat een herlaadbeurt niet opnieuw vraagt.
+// Is de kluis open? Kijkt ook in de opslag, zodat een herlaadbeurt niet opnieuw vraagt. Een
+// onthouden sleutel van vóór een nieuw wachtwoord telt niet: dan moet het slot weer verschijnen.
 export async function open() {
   if (sleutel) return true;
-  sleutel = await uitSessie();
+  const oud = await uitSessie();
+  const m = oud && await laadManifest();
+  if (oud && (!m || await past(oud, m))) sleutel = oud;
   return Boolean(sleutel);
 }
 
@@ -67,6 +70,8 @@ async function ontsleutel(key, blob) {
   return new TextDecoder().decode(plat);
 }
 
+const past = (key, manifest) => ontsleutel(key, manifest.controle).then(t => t === CONTROLEZIN, () => false);
+
 // Het wachtwoord omzetten naar een sleutel en meteen controleren of hij klopt: de controlezin in
 // het manifest is met dezelfde sleutel versleuteld. Fout wachtwoord geeft false, geen uitzondering.
 export async function ontgrendel(wachtwoord, manifest) {
@@ -77,9 +82,7 @@ export async function ontgrendel(wachtwoord, manifest) {
   const key = await crypto.subtle.deriveKey(
     { name: "PBKDF2", salt: b64(m.afleiding.zout), iterations: m.afleiding.iteraties, hash: "SHA-256" },
     basis, { name: "AES-GCM", length: 256 }, true, ["decrypt"]);
-  try {
-    if (await ontsleutel(key, m.controle) !== CONTROLEZIN) return false;
-  } catch { return false; }
+  if (!await past(key, m)) return false;
   sleutel = key;
   await bewaar(key);
   return true;
