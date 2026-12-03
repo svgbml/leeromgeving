@@ -12,8 +12,13 @@ een protocol dat ik "mooier" maak is een protocol waarop je niet meer kunt varen
 Tabellen (pipetteerschema's, PCR-programma's) komen uit de docx-lezer met tabs ertussen. Die
 worden hier een Markdown-tabel, want als platte regels zijn ze onleesbaar.
 
-Gebruik: python tools/protocol-markdown.py
+Modules met hun practicum in Brightspace (DNA kraak de code) gaan een andere weg: daar komt de
+opmaak rechtstreeks uit de Word-bestanden (tools/docxmd.py), met de afbeeldingen erbij, en de
+tekst van de labpagina zelf gaat mee.
+
+Gebruik: python tools/protocol-markdown.py [module-id]
 """
+import importlib
 import json
 import pathlib
 import re
@@ -21,11 +26,9 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from paden import BRONNEN
+import docxmd
 
-import importlib.util
-_spec = importlib.util.spec_from_file_location("prot", pathlib.Path(__file__).parent / "protocollen.py")
-prot = importlib.util.module_from_spec(_spec)
-_spec.loader.exec_module(prot)
+bslab = importlib.import_module("brightspace-lab")
 
 DOEL = pathlib.Path("data/protocollen")
 BESTANDEN = BRONNEN / "bestanden"
@@ -42,15 +45,13 @@ GENUMMERD = re.compile(r"^\s*(\d+[\].\)]|\d+\s)")
 # weghalen als er direct een hoofdletter op volgt, zodat "10 ml" of "25 °C" niets overkomt.
 ANKER = re.compile(r"^(?:right|left|centre|center)?\d{2,}(?=[A-Z])")
 
-# Bestandsnamen en experimentnamen verschillen in leestekens ("+" wordt "_", "Clean-up" wordt
-# "clean up"). Vergelijken gebeurt daarom op alleen letters en cijfers.
-norm = lambda s: re.sub(r"[^a-z0-9]+", "", str(s).lower())
-
-# Waar de naam in het protocol niets gemeen heeft met de bestandsnaam, wijst dit het bestand aan.
-# Eén regel per sessie is eerlijker dan een slimmere zoekregel die ergens anders mis gaat.
-HANDMATIG = {
-    ("dna-kraak-de-code", 1): "dna-toolbox-2627__W1.2_ Clean-up van PCR en ligatie.pdf.txt",
-}
+# Wat in de bron zelf stuk is, omdat het document ooit uit een pdf kwam: een woord met een spatie
+# erin en een formule waarvan teller en noemer over drie regels uit elkaar vielen.
+HERSTEL = [
+    (r"\bVolu me\b|\bVolum e\b", "Volume"),
+    (r"3 X Ng \( vector \)\s+Bp \( vector \) X 660 .*\s+Bp \( vector \) =Ng\(insert\)?",
+     "Ng(insert) = 3 x Ng(vector) x Bp(insert) / Bp(vector)"),
+]
 
 
 def tabelrij(regel, in_tabel=False):
@@ -118,13 +119,33 @@ def naar_markdown(titel, regels, bron):
             uit += ["", kaal]
     sluit_tabel()
 
-    # Dubbele lege regels opruimen; Markdown heeft er maar één nodig.
-    schoon = []
-    for r in uit:
-        if r == "" and schoon and schoon[-1] == "":
-            continue
-        schoon.append(r)
-    return "\n".join(schoon).strip() + "\n"
+    return netjes(uit)
+
+
+def netjes(regels):
+    """Dubbele lege regels opruimen; Markdown heeft er maar één nodig."""
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(regels)).strip() + "\n"
+
+
+def uit_brightspace(titel, lab, bron):
+    """Eén lab uit Brightspace: de paginatekst, de Word-bestanden uit de map en de links erbij."""
+    uit = [f"## {titel}", "", f"*Uit de practicumhandleiding `{bron}` van de opleiding.*", ""]
+    if lab.get("losse_tekst"):
+        tekst = lab["losse_tekst"].read_text(encoding="utf-8")
+        uit += [re.sub(r"!\[([^\]]*)\]\(([^)]+)\)", lambda m: docxmd.afbeelding(
+            m[1], m[2], (BESTANDEN / m[2]).read_bytes()), tekst), ""]
+    for i in lab["items"]:
+        txt = bslab.tekstbestand(i) if i["soort"] == "docx" else None
+        if txt:
+            md = docxmd.naar_markdown(txt.with_suffix(".docx"))
+            # Zonder eigen kop loopt het document over in wat erboven staat.
+            uit += ["", *([] if any(r.startswith("### ") for r in md[:3]) else [f"### {i['titel']}", ""]), *md]
+    links = [f"- [{i['titel']}]({i['url']})" for i in lab["items"] if i["soort"] == "externe-link"]
+    uit += ["", "### Handleidingen bij dit lab", "", *links] if links else []
+    md = netjes(uit)
+    for fout, goed in HERSTEL:
+        md = re.sub(fout, goed, md)
+    return md if len(uit) > 4 else ""
 
 
 def main():
@@ -132,6 +153,9 @@ def main():
     DOEL.mkdir(parents=True, exist_ok=True)
     totaal = 0
     for m in mods:
+        if sys.argv[1:] and m["id"] not in sys.argv[1:]:
+            continue
+        brightspace = bslab.labs(m["id"]) if m["id"] in bslab.MODULES else {}
         labpad = pathlib.Path(m["bestand"].replace(".json", ".lab.json"))
         if not labpad.exists():
             continue
@@ -140,25 +164,16 @@ def main():
         for i, sessie in enumerate(lab.get("sessies", [])):
             # De bestandsnaam van de handleiding staat in "bron"; die zoeken we terug in bronnen/.
             bron = sessie.get("bron") or ""
-            kandidaten = list(BRONNEN.rglob(pathlib.Path(bron).stem + ".txt")) if bron else []
-            # Waar "bron" een mapnaam is in plaats van een bestandsnaam (DNA toolbox haalt zijn
-            # handleidingen uit Brightspace), zijn de experimentnamen de documenttitels. Een sessie
-            # kan dan uit meer dan één document bestaan; die komen onder elkaar in hetzelfde bestand.
-            handmatig = HANDMATIG.get((m["id"], i))
-            if handmatig:
-                kandidaten = [BESTANDEN / handmatig]
-            if not kandidaten:
-                for exp in sessie.get("experimenten", []):
-                    stam = norm(exp.get("naam", ""))[:40]
-                    if not stam:
-                        continue
-                    kandidaten += [p for p in BESTANDEN.glob("*.txt") if stam in norm(p.name)]
-            if not kandidaten:
+            if brightspace:
+                md = uit_brightspace(sessie["titel"], brightspace[sessie["nr"]], bron)
+            else:
+                kandidaten = list(BRONNEN.rglob(pathlib.Path(bron).stem + ".txt")) if bron else []
+                delen = []
+                for k in kandidaten:
+                    delen += k.read_text(encoding="utf-8").replace(chr(65279), "").splitlines() + [""]
+                md = naar_markdown(sessie.get("titel") or f"Sessie {i + 1}", delen, bron) if delen else ""
+            if not md:
                 continue
-            delen = []
-            for k in dict.fromkeys(kandidaten):      # volgorde houden, dubbels eruit
-                delen += k.read_text(encoding="utf-8").replace(chr(65279), "").splitlines() + [""]
-            md = naar_markdown(sessie.get("titel") or f"Sessie {i + 1}", delen, bron)
             naam = f"{m['id']}-{i:02d}.md"
             (DOEL / naam).write_text(md, encoding="utf-8")
             index.append({"sessie": i, "titel": sessie.get("titel"), "bestand": f"data/protocollen/{naam}"})
