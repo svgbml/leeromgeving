@@ -11,6 +11,9 @@ import { maakToets } from "../core/toetsmaker.js";
 import { telOp, meters, confetti } from "../ui/motion.js";
 import { laadExtra, sterKnop, wisselSter, kaartVoet, linkTermen, videoKnop, toonVideos, slideLink, bron, meldVraagLink } from "../ui/kaart-extra.js";
 import { SEP, lijst, keuzeVeld, leesKeuze, toonKeuze, wisKeuze } from "../ui/keuzeveld.js";
+import { bouwExamenToets, bankTelling } from "../domain/examentoets.js";
+import { haalJson, laadManifest, open as kluisOpen } from "../core/kluis.js";
+import { slotKaart, slotActies } from "../ui/slot.js";
 
 const isVraag = () => app.data.kaarttype === "vraag";
 const lesLabel = l => `Les ${l.nr} – ${l.titel}`;
@@ -27,6 +30,11 @@ const HELP = {
 
 let timerId = null;
 const stopTimer = () => { clearInterval(timerId); timerId = null; };
+
+// De examenbank staat versleuteld in de repo, want het is lesmateriaal van de opleiding. Hij hoort
+// maar bij één module tegelijk; is er geen bestand voor deze module, dan blijft het kopje weg.
+const EXAMENPAD = id => `data/oefentoetsen/${id}-toets-1.json`;
+const MENGSELS = [[0.5, "Half officieel, half nieuw"], [1, "Alleen de officiële vragen"], [0, "Alleen nieuwe vragen"]];
 
 export default {
   async mount({ main, params, signal }) {
@@ -67,7 +75,9 @@ function startScherm(main, signal, params) {
       <div class="row"><button type="button" class="btn" data-actie="toetsFouten">Toets alleen het foutenboek</button>
       <button type="button" class="btn" data-actie="foutenNaarFlash">Zet ze in de flashcards van vandaag</button>
       <details class="menu"><summary class="btn btn-klein">Bekijk</summary><ul class="menu-lijst fouten-lijst">${fouten.slice(0, 40).map(id => `<li><a href="${link("begrippen", { id })}">${esc(kort(app.gen.byId(id).begrip, 70))}</a></li>`).join("")}</ul></details></div></div>` : ""}
+    <section id="examenbank" hidden aria-busy="true"></section>
     <form id="qs" class="card">
+      <h2>Oefentoets uit de begrippen</h2>
       <div class="row">
         <label class="field">Aantal vragen<select id="qn">${[10, 20, 30, 40, 60].map(n => `<option ${n === instel.n ? "selected" : ""}>${n}</option>`).join("")}</select></label>
         ${lessen.length ? keuzeVeld("ql", "Lessen", lessen.map(lesLabel), instel.les, "Alle lessen", "lessen") : ""}
@@ -144,13 +154,74 @@ function startScherm(main, signal, params) {
     const gewichten = s.seed ? {} : Object.fromEntries(pool.map(id => [id, weightOf(id)]));
     const { items, aanpassing } = await maakToets({ moduleId: app.mod.id, data: app.data, ids: pool, n: Math.min(s.n, 200), mix: s.mix, seed: s.seed, gewichten });
     if (!items.length) { knop.disabled = false; knop.textContent = "Start toets"; toast("Geen vragen beschikbaar voor deze selectie."); return; }
+    if (s.seed) zetParams({});
+    begin(items, aanpassing, s);
+  }
+
+  function begin(items, aanpassing, s) {
     app.quiz = { items, i: 0, limit: s.tijd ? s.tijd * items.length : 0, verstreken: 0, tStart: 0, klaar: false, aanpassing,
       examen: s.examen, seed: s.seed || null, instel: { ...s, ids: undefined }, fase: "vragen", begin: new Date().toISOString() };
-    if (s.seed) zetParams({});
     opslaan();
     vraagScherm(main, signal);
     main.focus({ preventScroll: true });
   }
+
+  examenSectie(main, signal, begin);
+}
+
+// ---------- kopje "Gebaseerd op de officiële oefentoets" ----------
+// Vult de lege <section id="examenbank"> als er voor deze module een examenbank in de kluis zit.
+// Drie standen: geen bank (het kopje blijft weg), kluis dicht (slot), kluis open (de keuzes).
+async function examenSectie(main, signal, begin) {
+  const vak = $("#examenbank", main);
+  if (!vak) return;
+  const pad = EXAMENPAD(app.mod.id);
+  const manifest = await laadManifest();
+  if (signal.aborted) return;
+  if (!manifest?.bestanden?.[pad]) { vak.remove(); return; }
+
+  const teken = async () => {
+    if (!await kluisOpen()) {
+      vak.hidden = false; vak.removeAttribute("aria-busy");
+      vak.innerHTML = `<h2>Gebaseerd op de officiële oefentoets</h2>${slotKaart("de vragen uit de officiële oefentoets")}`;
+      slotActies(vak, { signal, klaar: teken });
+      return;
+    }
+    let bank = null;
+    try { bank = await haalJson(pad); } catch { bank = null; }
+    if (signal.aborted) return;
+    vak.hidden = false; vak.removeAttribute("aria-busy");
+    if (!bank) { vak.innerHTML = `<div class="card"><p class="m0" role="alert">De examenbank kon niet geladen worden.</p></div>`; return; }
+
+    const telling = bankTelling(bank);
+    vak.innerHTML = `<div class="card examenbank">
+      <h2>Gebaseerd op de officiële oefentoets</h2>
+      <p class="m0">${esc(bank.toets || "")} — ${telling.officieel} vragen uit de officiële oefentoets en
+        ${telling.varianten} nieuwe vragen op hetzelfde patroon. Je krijgt er een mengsel van: de officiële vragen
+        laten zien hóe er gevraagd wordt, de nieuwe voorkomen dat je de antwoorden uit je hoofd leert.</p>
+      <div class="row">
+        <label class="field">Aantal opgaven<select id="xn">${[10, 15, 20, 30].map(n => `<option ${n === 15 ? "selected" : ""}>${n}</option>`).join("")}</select></label>
+        <label class="field">Mengsel<select id="xmix">${MENGSELS.map(([v, l]) => `<option value="${v}">${esc(l)}</option>`).join("")}</select></label>
+        <label class="field">Tijd<select id="xtime">${[[0, "Geen tijdslimiet"], [90, "90 s per vraag"], [120, "2 min per vraag"]].map(([v, l]) => `<option value="${v}">${esc(l)}</option>`).join("")}</select></label>
+      </div>
+      <label class="check"><input type="checkbox" id="xexam"> <span><strong>Examensimulatie</strong>: geen feedback tot je inlevert.</span></label>
+      <p class="src">Open vragen kijk je zelf na met het puntenmodel, net als bij de gewone oefentoets.
+        Een matrixvraag staat hier als losse meerkeuzevragen, één per rij — zo wordt hij op de echte toets ook nagekeken. Daardoor telt de toets meer vragen dan het aantal opgaven dat je hier kiest.</p>
+      <div class="row"><button type="button" class="btn btn-primary" data-actie="examenStart">Start examenvragen</button></div>
+    </div>`;
+
+    acties(vak, {
+      examenStart: knop => {
+        const s = { n: +$("#xn", vak).value, tijd: +$("#xtime", vak).value, examen: $("#xexam", vak).checked,
+          mix: {}, les: [], t: [], aandeel: +$("#xmix", vak).value, examenbank: true };
+        knop.disabled = true; knop.textContent = "Toets maken…";
+        const { items, aanpassing } = bouwExamenToets(bank, { n: s.n, aandeel: s.aandeel });
+        if (!items.length) { knop.disabled = false; knop.textContent = "Start examenvragen"; toast("Geen vragen in de bank."); return; }
+        begin(items, aanpassing, s);
+      }
+    }, signal);
+  };
+  await teken();
 }
 
 // ---------- vraagscherm ----------
@@ -271,14 +342,21 @@ function vraagScherm(main, signal) {
       ${it.kind === "open" ? "" : `<p class="m0"><strong>${rich(plain(k.begrip))}</strong></p>`}<div class="tekst">${rich(k.uitleg)}</div>
       ${k.aanvulling ? `<p class="extra"><span class="tag tag-extra">aanvulling</span> ${rich(k.aanvulling)}</p>` : ""}
       <div class="row kaart-acties">${videoKnop(k)}</div>${kaartVoet(k)}</div>`;
+    // Vragen uit de examenbank horen bij geen kaart; hun antwoordmodel staat in het item zelf.
+    else if (!k && it.model) uit += model(it);
     return uit;
   }
+
+  // Het antwoordmodel van een vraag uit de examenbank, met de valkuil eronder als die er is.
+  const model = it => `<div class="a mt"><p class="modelkop">${it.kind === "open" ? "Antwoordmodel" : "Uitleg"}</p>
+    <div class="tekst">${rich(it.model)}</div>
+    ${it.valkuil ? `<p class="extra"><span class="tag tag-extra">valkuil</span> ${rich(it.valkuil)}</p>` : ""}</div>`;
 
   function rubriek(it) {
     const hints = kernHints(it.kern, it.tekst || "");
     const n = it.punten, k = kaartVan(it);
     return `${it.tekst ? `<div class="jouw"><p class="modelkop">Jouw antwoord</p><p class="tekst0 pre">${esc(it.tekst)}</p></div>` : `<p class="src">Je liet deze vraag leeg.</p>`}
-      <div class="a mt"><p class="modelkop">Antwoordmodel</p><div class="tekst">${rich(k.uitleg)}</div>${k.aanvulling ? `<p class="extra"><span class="tag tag-extra">aanvulling</span> ${rich(k.aanvulling)}</p>` : ""}${kaartVoet(k)}</div>
+      ${k ? `<div class="a mt"><p class="modelkop">Antwoordmodel</p><div class="tekst">${rich(k.uitleg)}</div>${k.aanvulling ? `<p class="extra"><span class="tag tag-extra">aanvulling</span> ${rich(k.aanvulling)}</p>` : ""}${kaartVoet(k)}</div>` : model(it)}
       <fieldset class="rubriek"><legend>Puntenmodel — vink aan wat in jouw antwoord staat</legend>
         ${it.tekst ? `<p class="src mt0">Vooraf aangevinkt: kernpunten waarvan minstens de helft van de sleutelwoorden in je antwoord staat. Controleer zelf of het klopt.</p>` : ""}
         <ul class="kernlijst">${it.kern.map((x, i) => `<li><label><input type="checkbox" data-wijzig="kern" data-k="${i}" ${hints[i].voorstel ? "checked" : ""}> <span>${rich(x)}${hints[i].gevonden.length ? `<span class="hint">gevonden: ${hints[i].gevonden.map(esc).join(", ")}</span>` : ""}</span></label><span class="kernpt">1 punt</span></li>`).join("")}</ul>
