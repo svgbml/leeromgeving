@@ -6,7 +6,7 @@
   "iteraties": 310000,
   "zout": "Ice4JlKdKKjMUSW6QPMqLg=="
  },
- "controle": "C4D7BafiRLkgtOEG+MPmiSnkvAc8uSHf51KEHplWYFSO8f83l9dyvLwfA08=",
+ "controle": "9NWnSLpzYfV2+A1DiPVYh6+ctt88htqubJjUQ2QYkBUi1umscaBjP21UqQc=",
  "bestanden": {
   "data/protocollen/biomoleculen-labveiligheid-00.md": "data/beveiligd/5d3af757801b8ed587e4.enc",
   "data/protocollen/biomoleculen-labveiligheid-01.md": "data/beveiligd/69c5905f914fbeee0aea.enc",
@@ -33,6 +33,9 @@
   "data/protocollen/dna-kraak-de-code-06.md": "data/beveiligd/ce46fb3a55cc72dbcfcc.enc",
   "data/protocollen/dna-kraak-de-code-07.md": "data/beveiligd/c4eb3bf830c19de194fa.enc",
   "data/protocollen/dna-kraak-de-code-08.md": "data/beveiligd/f74f26e5ff681183d10d.enc",
+  "data/protocollen/dna-kraak-de-code-09.md": "data/beveiligd/2021c836f157118783ea.enc",
+  "data/protocollen/dna-kraak-de-code-10.md": "data/beveiligd/09212a30d91b1f91da41.enc",
+  "data/protocollen/dna-kraak-de-code-11.md": "data/beveiligd/5645f38e7789a4b6a0df.enc",
   "data/protocollen/dna-ontrafeld-00.md": "data/beveiligd/345491eb4e1086575a6b.enc",
   "data/protocollen/dna-ontrafeld-01.md": "data/beveiligd/d28001bc4a72d9b60882.enc",
   "data/protocollen/dna-ontrafeld-02.md": "data/beveiligd/a0ad76d3164b22a774c1.enc",
