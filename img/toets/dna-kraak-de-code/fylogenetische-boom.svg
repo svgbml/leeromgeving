@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 340" width="560" height="340" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="560" height="340" fill="#f7fbfc"/>
+<line x1="430" y1="80" x2="470" y2="80" stroke="#1b2b34" stroke-width="2"/>
+<text x="478" y="84" font-size="12" text-anchor="start" fill="#1b2b34" font-weight="normal">isolaat A (Haiti 2010)</text>
+<line x1="430" y1="120" x2="470" y2="120" stroke="#1b2b34" stroke-width="2"/>
+<text x="478" y="124" font-size="12" text-anchor="start" fill="#1b2b34" font-weight="normal">isolaat B (Haiti 2010)</text>
+<line x1="430" y1="170" x2="470" y2="170" stroke="#1b2b34" stroke-width="2"/>
+<text x="478" y="174" font-size="12" text-anchor="start" fill="#1b2b34" font-weight="normal">isolaat C (Nepal 2009)</text>
+<line x1="430" y1="215" x2="470" y2="215" stroke="#1b2b34" stroke-width="2"/>
+<text x="478" y="219" font-size="12" text-anchor="start" fill="#1b2b34" font-weight="normal">isolaat D (Bangladesh 2002)</text>
+<line x1="430" y1="265" x2="470" y2="265" stroke="#1b2b34" stroke-width="2"/>
+<text x="478" y="269" font-size="12" text-anchor="start" fill="#1b2b34" font-weight="normal">isolaat E (omgevingsstam)</text>
+<line x1="380" y1="80" x2="380" y2="120" stroke="#1b2b34" stroke-width="2"/>
+<line x1="380" y1="80" x2="430" y2="80" stroke="#1b2b34" stroke-width="2"/>
+<line x1="380" y1="120" x2="430" y2="120" stroke="#1b2b34" stroke-width="2"/>
+<line x1="300" y1="100" x2="300" y2="170" stroke="#1b2b34" stroke-width="2"/>
+<line x1="300" y1="100" x2="380" y2="100" stroke="#1b2b34" stroke-width="2"/>
+<line x1="300" y1="170" x2="430" y2="170" stroke="#1b2b34" stroke-width="2"/>
+<line x1="220" y1="135" x2="220" y2="215" stroke="#1b2b34" stroke-width="2"/>
+<line x1="220" y1="135" x2="300" y2="135" stroke="#1b2b34" stroke-width="2"/>
+<line x1="220" y1="215" x2="430" y2="215" stroke="#1b2b34" stroke-width="2"/>
+<line x1="140" y1="175" x2="140" y2="265" stroke="#1b2b34" stroke-width="2"/>
+<line x1="140" y1="175" x2="220" y2="175" stroke="#1b2b34" stroke-width="2"/>
+<line x1="140" y1="265" x2="430" y2="265" stroke="#1b2b34" stroke-width="2"/>
+<line x1="100" y1="220" x2="140" y2="220" stroke="#1b2b34" stroke-width="2"/>
+<text x="374" y="74" font-size="11" text-anchor="end" fill="#1f6fb4" font-weight="bold">99</text>
+<text x="294" y="94" font-size="11" text-anchor="end" fill="#1f6fb4" font-weight="bold">96</text>
+<text x="214" y="129" font-size="11" text-anchor="end" fill="#1f6fb4" font-weight="bold">72</text>
+<text x="134" y="169" font-size="11" text-anchor="end" fill="#1f6fb4" font-weight="bold">100</text>
+<text x="20" y="30" font-size="13" text-anchor="start" fill="#1b2b34" font-weight="bold">Fylogenetische boom met bootstrapwaarden (1000 replicaten)</text>
+<text x="20" y="326" font-size="11" text-anchor="start" fill="#1b2b34" font-weight="normal">Getallen bij de knopen zijn bootstrappercentages. De tak naar isolaat E is de outgroup.</text>
+</svg>

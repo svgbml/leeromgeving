@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" width="760" height="220" font-family="Arial, Helvetica, sans-serif" font-size="12">
+<rect width="760" height="220" fill="#f7fbfc"/>
+<text x="20" y="28" font-size="13" font-weight="bold" fill="#1b2b34">Expressiecassette van pBAD-EBFP2 voor de klonering</text>
+<line x1="20" y1="120" x2="740" y2="120" stroke="#4a6572" stroke-width="2"/>
+<text x="395" y="70" font-size="11" text-anchor="middle" fill="#1b2b34">unieke XhoI-site</text>
+<line x1="395" y1="76" x2="395" y2="93" stroke="#4a6572"/>
+<rect x="30" y="95" width="110" height="50" fill="#dfe9ee" stroke="#4a6572"/>
+<text x="85" y="124" text-anchor="middle" fill="#1b2b34">araBAD</text>
+<rect x="140" y="95" width="55" height="50" fill="#eaf7ff" stroke="#4a6572"/>
+<text x="167" y="124" text-anchor="middle" font-size="11" fill="#1b2b34">RBS</text>
+<rect x="195" y="95" width="95" height="50" fill="#cfe3ec" stroke="#4a6572"/>
+<text x="242" y="118" text-anchor="middle" font-size="11" fill="#1b2b34">His6</text>
+<text x="242" y="134" text-anchor="middle" font-size="10" fill="#1b2b34">met ATG</text>
+<rect x="290" y="95" width="80" height="50" fill="#dfe9ee" stroke="#4a6572"/>
+<text x="330" y="124" text-anchor="middle" font-size="11" fill="#1b2b34">TEV</text>
+<rect x="370" y="95" width="50" height="50" fill="#ffffff" stroke="#4a6572"/>
+<rect x="420" y="95" width="180" height="50" fill="#cfe3ec" stroke="#4a6572"/>
+<text x="510" y="124" text-anchor="middle" fill="#1b2b34">EBFP2</text>
+<rect x="600" y="95" width="100" height="50" fill="#eaf7ff" stroke="#4a6572"/>
+<text x="650" y="124" text-anchor="middle" font-size="11" fill="#1b2b34">terminator</text>
+<text x="20" y="188" font-size="11" fill="#1b2b34">Transcriptie staat onder de araBAD-promotor; ampR en ori liggen buiten dit schema.</text>
+<text x="20" y="204" font-size="11" fill="#1b2b34">Eigen schets.</text>
+</svg>

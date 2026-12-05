@@ -284,6 +284,17 @@ export function laadDeadlines(mod) {
   return vleugelCache.get(pad);
 }
 
+// De eigen oefenvragen van een module, uit <module>.toetsbank.json (zie src/domain/examentoets.js).
+// Een module zonder bestand heeft nog geen oefenvragen; dat geeft null, geen fout.
+export function laadToetsbank(mod) {
+  const pad = (mod?.bestand || "").replace(".json", ".toetsbank.json");
+  if (!pad) return Promise.resolve(null);
+  if (!vleugelCache.has(pad)) {
+    vleugelCache.set(pad, fetch(pad).then(r => (r.ok ? r.json() : null)).catch(() => null));
+  }
+  return vleugelCache.get(pad);
+}
+
 // ---------- PPO: de eisen en het bewijs dat je eraan hangt (B4) ----------
 // PPO is modulevrij, dus dit scherm heeft de projectdata van álle modules nodig om te weten
 // welk werk er is. laadVleugelData cachet per bestand, dus dit kost één ronde fetches.

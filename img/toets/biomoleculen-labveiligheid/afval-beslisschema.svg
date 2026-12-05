@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 400" width="570" height="400" font-family="Arial, Helvetica, sans-serif" font-size="13" role="img" aria-label="Beslisschema: eerst waterig of organisch, daarna zuur of basisch, of halogeenrijk of halogeenarm">
+<rect width="570" height="400" fill="#f7fbfc"/>
+<rect x="200" y="50" width="200" height="40" rx="8" fill="#e4eef2" stroke="#4a6572" stroke-width="1.4"/>
+<text x="300.0" y="74.0" font-size="12" text-anchor="middle" fill="#1b2b34" font-weight="bold">Wat is het oplosmiddel?</text>
+<line x1="260.0" y1="90.0" x2="140.0" y2="140.0" stroke="#4a6572" stroke-width="1.6"/>
+<path d="M140.0,140.0 l-5,-9 l10,0 z" fill="#4a6572"/>
+<text x="160.0" y="112.0" font-size="11" text-anchor="end" fill="#1f6f8b" font-weight="bold">water</text>
+<line x1="340.0" y1="90.0" x2="450.0" y2="140.0" stroke="#4a6572" stroke-width="1.6"/>
+<path d="M450.0,140.0 l-5,-9 l10,0 z" fill="#4a6572"/>
+<text x="410.0" y="112.0" font-size="11" text-anchor="start" fill="#1f6f8b" font-weight="bold">organisch</text>
+<rect x="50" y="140" width="180" height="44" rx="8" fill="#fff" stroke="#4a6572" stroke-width="1.4"/>
+<text x="140.0" y="166.0" font-size="12" text-anchor="middle" fill="#1b2b34">pH van de oplossing?</text>
+<rect x="360" y="140" width="180" height="44" rx="8" fill="#fff" stroke="#4a6572" stroke-width="1.4"/>
+<text x="450.0" y="158.5" font-size="12" text-anchor="middle" fill="#1b2b34">Is het oplosmiddel zelf</text>
+<text x="450.0" y="173.5" font-size="12" text-anchor="middle" fill="#1b2b34">een zuur (bv. ijsazijn)?</text>
+<line x1="100.0" y1="184.0" x2="80.0" y2="250.0" stroke="#4a6572" stroke-width="1.6"/>
+<path d="M80.0,250.0 l-5,-9 l10,0 z" fill="#4a6572"/>
+<text x="84.0" y="222.0" font-size="11" text-anchor="end" fill="#1f6f8b" font-weight="bold">pH &lt; 7</text>
+<line x1="180.0" y1="184.0" x2="200.0" y2="250.0" stroke="#4a6572" stroke-width="1.6"/>
+<path d="M200.0,250.0 l-5,-9 l10,0 z" fill="#4a6572"/>
+<text x="196.0" y="222.0" font-size="11" text-anchor="start" fill="#1f6f8b" font-weight="bold">pH ≥ 7</text>
+<rect x="20" y="250" width="120" height="44" rx="8" fill="#f6e3dc" stroke="#4a6572" stroke-width="1.4"/>
+<text x="80.0" y="268.5" font-size="12" text-anchor="middle" fill="#1b2b34" font-weight="bold">vat: zuur</text>
+<text x="80.0" y="283.5" font-size="12" text-anchor="middle" fill="#1b2b34" font-weight="bold">waterig</text>
+<rect x="150" y="250" width="120" height="44" rx="8" fill="#f6e3dc" stroke="#4a6572" stroke-width="1.4"/>
+<text x="210.0" y="268.5" font-size="12" text-anchor="middle" fill="#1b2b34" font-weight="bold">vat: basisch</text>
+<text x="210.0" y="283.5" font-size="12" text-anchor="middle" fill="#1b2b34" font-weight="bold">waterig</text>
+<line x1="400.0" y1="184.0" x2="330.0" y2="250.0" stroke="#4a6572" stroke-width="1.6"/>
+<path d="M330.0,250.0 l-5,-9 l10,0 z" fill="#4a6572"/>
+<text x="356.0" y="222.0" font-size="11" text-anchor="end" fill="#1f6f8b" font-weight="bold">ja</text>
+<line x1="480.0" y1="184.0" x2="480.0" y2="250.0" stroke="#4a6572" stroke-width="1.6"/>
+<path d="M480.0,250.0 l-5,-9 l10,0 z" fill="#4a6572"/>
+<text x="486.0" y="222.0" font-size="11" text-anchor="start" fill="#1f6f8b" font-weight="bold">nee</text>
+<rect x="280" y="250" width="110" height="44" rx="8" fill="#f6e3dc" stroke="#4a6572" stroke-width="1.4"/>
+<text x="335.0" y="276.0" font-size="12" text-anchor="middle" fill="#1b2b34" font-weight="bold">vat: zuur</text>
+<rect x="400" y="250" width="150" height="44" rx="8" fill="#fff" stroke="#4a6572" stroke-width="1.4"/>
+<text x="475.0" y="268.5" font-size="12" text-anchor="middle" fill="#1b2b34">Bevat oplosmiddel of</text>
+<text x="475.0" y="283.5" font-size="12" text-anchor="middle" fill="#1b2b34">opgeloste stof halogeen?</text>
+<line x1="440.0" y1="294.0" x2="420.0" y2="340.0" stroke="#4a6572" stroke-width="1.6"/>
+<path d="M420.0,340.0 l-5,-9 l10,0 z" fill="#4a6572"/>
+<text x="424.0" y="322.0" font-size="11" text-anchor="end" fill="#1f6f8b" font-weight="bold">ja</text>
+<line x1="510.0" y1="294.0" x2="520.0" y2="340.0" stroke="#4a6572" stroke-width="1.6"/>
+<path d="M520.0,340.0 l-5,-9 l10,0 z" fill="#4a6572"/>
+<text x="520.0" y="322.0" font-size="11" text-anchor="start" fill="#1f6f8b" font-weight="bold">nee</text>
+<rect x="350" y="340" width="110" height="44" rx="8" fill="#f6e3dc" stroke="#4a6572" stroke-width="1.4"/>
+<text x="405.0" y="358.5" font-size="12" text-anchor="middle" fill="#1b2b34" font-weight="bold">vat: organisch</text>
+<text x="405.0" y="373.5" font-size="12" text-anchor="middle" fill="#1b2b34" font-weight="bold">halogeenrijk</text>
+<rect x="470" y="340" width="85" height="44" rx="8" fill="#f6e3dc" stroke="#4a6572" stroke-width="1.4"/>
+<text x="512.5" y="358.5" font-size="12" text-anchor="middle" fill="#1b2b34" font-weight="bold">vat: organisch</text>
+<text x="512.5" y="373.5" font-size="12" text-anchor="middle" fill="#1b2b34" font-weight="bold">halogeenarm</text>
+<text x="20.0" y="30.0" font-size="14" text-anchor="start" fill="#1b2b34" font-weight="bold">Beslisschema chemisch afval (vereenvoudigd)</text>
+</svg>

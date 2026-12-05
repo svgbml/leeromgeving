@@ -3,6 +3,7 @@
 import { readFileSync, existsSync } from "node:fs";
 import { metOverrides, overridesPad } from "./lib.js";
 import { VLEUGELS, STANDAARD_VLEUGEL, vleugelBestand } from "../src/domain/vleugels.js";
+import { controleerToetsbank } from "../src/domain/examentoets.js";
 
 const fouten = [], waarschuwingen = [];
 const fout = (waar, msg) => fouten.push(`${waar}: ${msg}`);
@@ -126,6 +127,20 @@ for (const m of lijst) {
     if (d.vleugel !== v) fout(pad, `"vleugel" moet "${v}" zijn (is ${JSON.stringify(d.vleugel)})`);
     if (!Array.isArray(d[def.lijst])) fout(pad, `"${def.lijst}" moet een lijst zijn`);
   }
+}
+
+// ---------- toetsbank: de eigen oefenvragen per module (zie src/domain/examentoets.js) ----------
+for (const m of lijst) {
+  const pad = m.bestand.replace(".json", ".toetsbank.json");
+  if (!existsSync(pad)) continue;
+  let bank;
+  try { bank = lees(pad); } catch (e) { fout(pad, `geen geldige JSON (${e.message})`); continue; }
+  let lessen = [];
+  try { lessen = (lees(m.bestand).lessen || []).map(l => l.nr); } catch {}
+  const r = controleerToetsbank(bank, { module: m.id, bestaat: existsSync, lessen });
+  for (const x of r.fouten) fout(pad, x);
+  for (const x of r.waarschuwingen) let_op(pad, x);
+  if (!r.fouten.length) console.log(`✓ ${m.id}: toetsbank met ${bank.vragen.length} vragen en ${(bank.casussen || []).length} casussen`);
 }
 
 // ---------- gedeelde bestanden ----------

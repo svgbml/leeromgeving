@@ -168,6 +168,7 @@ export default {
       const tagTekst = isVraag() ? b.onderwerp : (b.les ? b.les.replace(/\s*[–-].*$/, "") : "");
       return `<tr class="begrip bg-rij" id="k-${esc(b.id)}" data-id="${esc(b.id)}">
         <td class="bg-vq"><h3 class="bg-term" id="t-${esc(b.id)}">${rich(b.begrip)}</h3>
+          ${f.w === "compact" ? `<button type="button" class="bg-uitklap" data-actie="uitklap" aria-expanded="false" aria-controls="k-${esc(b.id)}">Volledig tonen</button>` : ""}
           <div class="bg-meta">${engels(b)}${toetsbaar(b) ? "" : `<span class="tag tag-info">lesinfo</span>`}</div></td>
         <td class="bg-va">${antwoordCel(b)}</td>
         <td class="bg-mid">${tagTekst ? `<span class="bg-tag">${esc(tagTekst)}</span>` : ""}</td>
@@ -316,6 +317,12 @@ export default {
         say(aan ? "Alle lessen" : `${t.naam} gekozen: les ${t.nrs}`);
       },
       verberg: () => { f.verberg = !f.verberg; open.clear(); draw(); naarUrl(); say(f.verberg ? "Antwoorden verborgen" : "Antwoorden zichtbaar"); },
+      // Compacte weergave: één rij uitklappen naar de volledige vraag en het volledige antwoord.
+      uitklap: el => {
+        const rij = el.closest("tr"), open = rij.classList.toggle("bg-uit");
+        el.setAttribute("aria-expanded", String(open));
+        el.textContent = open ? "Inklappen" : "Volledig tonen";
+      },
       toonAntw: el => {
         const id = el.dataset.id;
         if (open.has(id)) open.delete(id); else open.add(id);

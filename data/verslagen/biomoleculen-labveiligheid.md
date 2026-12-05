@@ -1,16 +1,173 @@
 # Biomoleculen en labveiligheid
 
-Jaar 1 · Periode 1 · 422 onderwerpen uit de collegeslides.
+Jaar 1 · Periode 1 · Biomoleculen in de praktijk en Labveiligheid
 
-*Dit verslag is samengesteld uit de kaarten van deze module, zodat je de stof achter elkaar kunt doorlezen. De bron staat bij elk onderdeel. Kaarten over de organisatie van de module (lesinfo) staan er niet in.*
+*Laatst bijgewerkt: 5 december 2026 — alle 18 lessen herschreven per onderwerp, met uitleg, tabellen, rekenvoorbeelden, veelgemaakte fouten en controlevragen; daaronder per les het materiaal uit de collegeslides.*
+
+Dit verslag volgt de theorielessen van de module. Elke les begint met de onderwerpen in eigen woorden: eerst de kern, dan de uitleg met tabellen en uitgewerkte voorbeelden, de valkuilen en een paar controlevragen. Onder **Uit de collegeslides** staat per les wat er op de slides stond, met de bron erbij.
+
+## Lesoverzicht
+
+| Les | Onderwerp | Toetsonderdeel |
+|---|---|---|
+| 1 | Labregels, GHS en SDS, brandpreventie, chemisch afval, labjournaal | Veiligheidstoets |
+| 2 | Functionele groepen en IUPAC-naamgeving | Kennistoets en praktijktoets |
+| 3 | Waarneming en resultaat, atoombouw, Lewisstructuren, pH en pOH | Kennistoets en praktijktoets |
+| 4 | Beschrijvende statistiek, meetniveaus, precisie en juistheid, VSEPR | Kennistoets en praktijktoets |
+| 5 | Chemisch rekenen, molbalansschema, spectrofotometrie, Lambert-Beer | Kennistoets en praktijktoets |
+| 6 | Kalibratielijn en R², significante cijfers, resultaten, polariteit | Kennistoets en praktijktoets |
+| 7 | Formele lading, skeletformules, Benedicts reagens, doel en hypothese | Kennistoets en praktijktoets |
+| 8 | Labjournaal en verslag, materiaal en methoden, isomerie | Kennistoets en praktijktoets |
+| 9 | Titratie en titerstellen, DNA uit aardbei, discussie, AI | Kennistoets en praktijktoets |
+| 10 | Dimensieanalyse, buffers, bicarbonaat in bloed, feedback | Kennistoets en praktijktoets |
+| 11 | DNA-concentratie en zuiverheid, intermoleculaire krachten | Kennistoets en praktijktoets |
+| 12 | Massa- en volumepercentage, DNA-zuiverheid bespreken | Kennistoets en praktijktoets |
+| 13 | Biomoleculen, experimenten 8.1 en 8.2, normale verdeling en z-scores | Kennistoets en praktijktoets |
+| 14 | Standaardfout, centrale limietstelling, t-verdeling, BI | Kennistoets en praktijktoets |
+| 15 | Het 95%-betrouwbaarheidsinterval in Excel | Kennistoets en praktijktoets |
+| 16 | Oefenvragen eiwitten, koolhydraten, lipiden, DNA | Kennistoets en praktijktoets |
+| 17 | Themales oncologie: kanker, H&E, celcyclus, WST-1 | Werkbespreking / themales |
+| 18 | Themales biotechnologie: restrictie-analyse, X-gal, GFP, ethiek | Werkbespreking / themales |
+
+### Toetsing en praktische zaken (2026-2027)
+
+- **Veiligheidstoets** in week 4 (Remindo). Oefen met de Brightspace-quizzes *Chemisch afval*, *Veilig werken met chemicaliën* en *(Brand)preventie, EHBO, BHV*; de vragen zijn gelijk aan die in Knowingo. De Knowingo-certificaten zijn dit jaar geen voorwaarde meer, maar de vier labvoorbereidingsquizzes moeten wel op 100% staan.
+- **Labjournaal**: je levert elk experiment afzonderlijk in met de functie *Handed-in* in het digitale labjournaal (een pdf-export is niet nodig).
+- **Praktijkverslag**: deadline in week 8.
+- **Praktijktoets** in week 9, met herkansing in week 10. Neem je laptop met Excel mee, plus labjas en labbril, en wees op tijd: wie te laat komt, mag niet meer meedoen. Je maakt onder meer een kalibratielijn in Excel.
+- **Werkbespreking** (introductie werkveld) in week 9: je licht het laatst uitgevoerde themaexperiment toe aan de hand van je labjournaal en stelt vragen aan medestudenten.
+- **Formatieve toets** in week 10, onder de officiële toetsregels: op tijd binnen, geldig ID en inloggegevens bij de hand, een niet-programmeerbare rekenmachine mag mee. Er zitten vragen met Excel in (via de VATA-omgeving; lees de opstartinstructie vooraf). Daarna kijk je de open vragen zelf na in Remindo en zie je per onderdeel je score.
+- De cijfers van de eerste en tweede kans zijn op 24 november 2026 in Osiris gezet.
 
 ## Les 1 – Labveiligheid
 
+In deze les leer je veilig werken op het lab: de labregels, gevaren van stoffen lezen in het veiligheidsinformatieblad (SDS), brandpreventie, chemisch afval scheiden en een labjournaal bijhouden. Deze stof wordt getoetst in de veiligheidstoets (week 4), die ook vragen bevat uit de oefenquizzen *chemisch afval*, *veilig werken met chemicaliën* en *(brand)preventie, EHBO, BHV*.
+
+### Labregels en persoonlijke bescherming
+
+**Kern.** De labregels voorkomen dat stoffen op je huid, in je ogen of in je mond komen, en dat besmetting het lab uit gaat.
+
+Op het lab draag je altijd een dichte labjas met je naam en een labbril. Je draagt een lange broek zonder gaten, dichte schoenen met een platte zool en geen blote enkels; lang haar zit in een staart. Tassen en jassen gaan in een kluisje buiten het lab. Eten, drinken en roken zijn verboden, je laat een lopende opstelling niet alleen en je wast na afloop je handen. De labjas blijft op het lab, behalve als je chemicaliën verplaatst. Meld bijzondere omstandigheden (zwangerschap, allergie, een chronische ziekte) vooraf aan docent, TOA en je labpartner.
+
+| Regel | Waarom |
+|---|---|
+| Labbril altijd op | Een spat in het oog geeft blijvende schade; een bril is de enige bescherming |
+| Dichte labjas | Beschermt kleding en huid tegen spatten en is snel uit te trekken |
+| Geen tassen op het lab | Voorkomt struikelen en besmetting van spullen die je mee naar huis neemt |
+| Handschoenen goed uittrekken | Binnenstebuiten, zodat de besmette buitenkant je huid niet raakt |
+| Niets aanraken met handschoenen buiten je werk | Deurklinken, telefoon en laptop worden anders besmet |
+
+**Veelgemaakte fouten.**
+- Je bril op je hoofd zetten "omdat je even niets doet": je buurman kan wel spatten.
+- Met handschoenen je telefoon of het toetsenbord aanraken.
+- De labjas aanhouden in de kantine.
+
+**Controlevragen.**
+1. Waarom mag een tas niet onder de labtafel staan?
+2. Beschrijf hoe je handschoenen uittrekt zonder je huid te besmetten.
+
+### Gevaren lezen: GHS-pictogrammen, H- en P-zinnen en het SDS
+
+**Kern.** Rubriek 2 van het veiligheidsinformatieblad (SDS) vertelt welke gevaren een stof heeft; daaruit leid je af of je een veiligheidsanalyse moet schrijven.
+
+Elk gevaarlijk product draagt een of meer GHS-pictogrammen: een rode ruit met een zwart symbool. Daarnaast staat er een signaalwoord (*Gevaar* voor ernstig, *Waarschuwing* voor minder ernstig) en staan er H-zinnen (wat is het gevaar) en P-zinnen (wat moet je doen).
+
+| Pictogram | Betekenis | Voorbeeld van een maatregel |
+|---|---|---|
+| Vlam | Ontvlambaar | Geen open vuur in de buurt, kleine hoeveelheden |
+| Bijtende druppels op hand en plaatje | Corrosief voor huid, ogen en metaal | Bril, handschoenen, zuur bij water gieten |
+| Doodshoofd | Acuut giftig | Zuurkast, niet inademen of inslikken |
+| Uitroepteken | Schadelijk of irriterend | Contact vermijden, handschoenen |
+| Silhouet met ster | Ernstig gezondheidsgevaar (o.a. kankerverwekkend, CMR) | Zuurkast, minimale hoeveelheid, melden bij zwangerschap |
+| Dode vis en boom | Gevaarlijk voor het milieu | Nooit door de gootsteen |
+
+Je schrijft niet voor elke stof een veiligheidsanalyse. Het stappenplan:
+1. Lees het experiment: welke stoffen en welke omstandigheden (verwarmen, druk, reactie met andere stoffen)?
+2. Ga na of er gevaarlijke producten ontstaan.
+3. Zoek de Nederlandstalige SDS’en op (die zijn aangepast aan de Nederlandse wet).
+4. Lees rubriek 2. Staat er dat het geen gevaarlijke stof is (zoals bij D-glucose), dan is geen analyse nodig.
+5. Leg maatregelen en afvoer van het afval vast in je labjournaal en upload het SDS.
+
+Het SDS gaat mee in het labjournaal omdat de Arbowet eist dat je de nieuwste veiligheidsinformatie kent, en omdat je het bij een ongeval meegeeft aan de arts.
+
+**Voorbeeld.** Voor het verdunnen van geconcentreerd zwavelzuur noemt rubriek 2 H314 (ernstige brandwonden en oogletsel), het pictogram bijtend en het signaalwoord *Gevaar*. Je schrijft dus een veiligheidsanalyse. Belangrijkste maatregel: altijd het zuur langzaam bij het water gieten, omdat het oplossen sterk exotherm is.
+
+**Veelgemaakte fouten.**
+- H-zinnen en P-zinnen omdraaien: H = hazard (gevaar), P = precaution (voorzorg).
+- Een Engelstalig SDS gebruiken terwijl het Nederlandse beschikbaar is.
+
+**Controlevragen.**
+1. Wat is het verschil tussen het signaalwoord *Gevaar* en *Waarschuwing*?
+2. Waarom hoeft er voor glucose geen veiligheidsanalyse te komen?
+3. Waarom giet je zuur bij water en niet andersom?
+
+### Brandpreventie, EHBO en BHV
+
+**Kern.** Ken de blusmiddelen per brandklasse en de eerste handelingen bij een ongeval: eerst de persoon veilig, dan alarmeren, dan de bron aanpakken.
+
+| Brandklasse | Brandstof | Geschikt blusmiddel |
+|---|---|---|
+| A | Vaste stoffen (papier, hout, textiel) | Water, schuim, poeder |
+| B | Vloeistoffen (ethanol, aceton) | CO₂, schuim, poeder, blusdeken (klein) |
+| C | Gassen | Gastoevoer dicht; poeder |
+| D | Metalen | Speciaal poeder, droog zand |
+| F | Frituurvet en olie | Speciale F-blusser of blusdeken; nooit water |
+
+Een CO₂-blusser verdringt de zuurstof, geleidt geen stroom en laat geen residu achter; daarom is hij geschikt in het lab en bij elektrische apparatuur. Spat er iets in je oog, dan spoel je minstens 15 minuten bij de oogdouche met het oog wijd open. Brandt je kleding, gebruik dan de nooddouche of een blusdeken.
+
+**Veelgemaakte fouten.**
+- Water op brandende olie: dat geeft een steekvlam.
+- Na een spat in het oog maar kort spoelen; 15 minuten is het minimum.
+
+**Controlevragen.**
+1. Welk blusmiddel gebruik je voor een bekerglas brandende ethanol?
+2. Wat doe je als eerste als je labpartner zuur in het oog krijgt?
+
+### Chemisch afval scheiden
+
+**Kern.** Afval wordt eerst gescheiden op oplosmiddel (waterig of organisch) en daarna op zuur/basisch of halogeenarm/halogeenrijk.
+
+Afvalverwerkers scheiden metalen en opgeloste stoffen uit waterige stromen en verbranden organisch afval. Halogeenrijk afval wordt bij een hogere temperatuur verbrand; de vrijkomende halogenen worden met een filter afgevangen. Elk bedrijf heeft eigen afvalregels, maar de scheiding in zuur, basisch, halogeenarm en halogeenrijk is overal hetzelfde.
+
+Werkwijze:
+1. Wat is het oplosmiddel: water of een organisch oplosmiddel?
+2. Waterig: bepaal de pH; zuur gaat in het zure vat, neutraal en basisch in het basische vat (halogeengroepen zijn stabieler in basisch milieu).
+3. Organisch: is het oplosmiddel zelf een zuur (bijvoorbeeld ijsazijn)? Dan altijd in het zure vat, want zuren reageren met andere organische stoffen.
+4. Organisch en niet zuur: bevat het oplosmiddel of de opgeloste stof een halogeen (F, Cl, Br, I)? Dan halogeenrijk, anders halogeenarm.
+
+**Voorbeeld.** Jood opgelost in ethanol: ethanol is halogeenarm, maar jood is een halogeen. Het geheel gaat dus in het vat halogeenrijk.
+
+**Veelgemaakte fouten.**
+- Alleen naar het oplosmiddel kijken en de opgeloste stof vergeten.
+- Organische zuren bij het organische afval gieten.
+
+**Controlevragen.**
+1. In welk vat gaat een oplossing in dichloormethaan? En een waterige NaOH-oplossing?
+2. Waarom wordt halogeenrijk afval apart ingezameld?
+
+### Het labjournaal
+
+**Kern.** Het labjournaal maakt je werk reproduceerbaar en controleerbaar; je schrijft het vóór, tijdens en direct na het experiment.
+
+Vooraf zet je doel, methode, berekeningen, materialen en veiligheidsanalyse klaar. Tijdens het experiment noteer je waarnemingen en ruwe data: afgewogen massa’s, afgelezen volumes, meetwaarden, tijden, afwijkingen van het protocol en onverwachte dingen (kleuromslag, troebeling, gemorste vloeistof). Het journaal is bewijs dat je het experiment hebt gedaan en stelt een ander in staat het te herhalen. Bij deze module werk je digitaal in LabArchives en lever je elk experiment in met de functie *Handed-in*.
+
+Goed voorbereiden voorkomt fouten: je hoeft niet onder tijdsdruk te rekenen, je weet welke spullen je nodig hebt en je werkt rustiger en duurzamer (één pipetpunt in plaats van vijf).
+
+**Veelgemaakte fouten.**
+- Achteraf uit je hoofd invullen.
+- Alleen het eindresultaat noteren en geen ruwe data.
+
+**Controlevragen.**
+1. Noem drie redenen om een labjournaal bij te houden.
+2. Wat noteer je tijdens het experiment, en wat pas daarna?
+
+### Uit de collegeslides
+
 25 onderdelen · Veiligheidsquiz.
 
-### Labveiligheid
+#### Labveiligheid
 
-#### Maar wat gaan we leren bij biomoleculen in de praktijk?
+**Maar wat gaan we leren bij biomoleculen in de praktijk?**
 
 - Theorie biomoleculen
 
@@ -24,9 +181,9 @@ Jaar 1 · Periode 1 · 422 onderwerpen uit de collegeslides.
 
 *Bron: Labveiligheid_week1.pptx, slide 7.*
 
-### Link labarchives
+#### Link labarchives
 
-#### Belangrijke lab-regels in tekst
+**Belangrijke lab-regels in tekst**
 
 - Dichte labjas (met naam) en bril verplicht
 
@@ -70,7 +227,7 @@ Jaar 1 · Periode 1 · 422 onderwerpen uit de collegeslides.
 
 *Bron: Labveiligheid_week1.pptx, slide 23.*
 
-#### Omgaan met je labjas
+**Omgaan met je labjas**
 
 - Knopen dicht
 
@@ -84,15 +241,15 @@ Jaar 1 · Periode 1 · 422 onderwerpen uit de collegeslides.
 
 *Bron: Labveiligheid_week1.pptx, slide 24.*
 
-### Veiligheid op het lab
+#### Veiligheid op het lab
 
-#### Omstandigheden
+**Omstandigheden**
 
 Meld je labpartner, docent, SLB’er én TOA indien er bijzondere omstandigheden spelen (zwangerschap, chronische ziekten, allergie, kan niet tegen bloed enzovoort).
 
 *Bron: Labveiligheid_week1.pptx, slide 29.*
 
-#### Voorbeeld labjournaal (5 min)
+**Voorbeeld labjournaal (5 min)**
 
 - Kijk in het mapje “tijdens de les” naar “labjournaal voorbeeld.
 
@@ -100,7 +257,7 @@ Meld je labpartner, docent, SLB’er én TOA indien er bijzondere omstandigheden
 
 *Bron: Labveiligheid_week1.pptx, slide 31.*
 
-#### Waarom een labjournaal?
+**Waarom een labjournaal?**
 
 - Om:
 
@@ -130,7 +287,7 @@ Meld je labpartner, docent, SLB’er én TOA indien er bijzondere omstandigheden
 
 *Bron: Labveiligheid_week1.pptx, slide 33.*
 
-#### Waarom voorbereiden?
+**Waarom voorbereiden?**
 
 - Je voorkomt dat je onnodige fouten maakt met pijnlijke gevolgen!
 
@@ -150,7 +307,7 @@ Meld je labpartner, docent, SLB’er én TOA indien er bijzondere omstandigheden
 
 *Bron: Labveiligheid_week1.pptx, slide 34.*
 
-#### Incidenten per schooljaar
+**Incidenten per schooljaar**
 
 - Contaminatie van omgeving (lucht, labtafels, lichaam)
 
@@ -166,9 +323,9 @@ Meld je labpartner, docent, SLB’er én TOA indien er bijzondere omstandigheden
 
 *Bron: Labveiligheid_week1.pptx, slide 35.*
 
-### Veiligheid
+#### Veiligheid
 
-#### Practicum - labveiligheid
+**Practicum - labveiligheid**
 
 - Veiligheid op het lab
 
@@ -184,17 +341,17 @@ Meld je labpartner, docent, SLB’er én TOA indien er bijzondere omstandigheden
 
 *Bron: Labveiligheid_week1.pptx, slide 36.*
 
-### Type brandblussers
+#### Type brandblussers
 
-#### Uitwerking
+**Uitwerking**
 
 Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Labveiligheid_week1.pptx, slide 41.*
 
-### Afvalverwerking
+#### Afvalverwerking
 
-#### Afvalverwerking in fabriek
+**Afvalverwerking in fabriek**
 
 - Bedrijven die chemisch afval verwerken zijn niet transparant in hun verwerkingsproces….
 
@@ -210,7 +367,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Labveiligheid_week1.pptx, slide 45.*
 
-#### Hoe bepaal je in welk afvalvat de oplossing moet.
+**Hoe bepaal je in welk afvalvat de oplossing moet.**
 
 - Wat is het oplosmiddel?
 
@@ -234,7 +391,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Labveiligheid_week1.pptx, slide 46.*
 
-#### Voeg toe aan het labjournaal
+**Voeg toe aan het labjournaal**
 
 - Veiligheidsanalyse
 
@@ -246,7 +403,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Labveiligheid_week1.pptx, slide 51.*
 
-#### Belangrijk
+**Belangrijk**
 
 - Je hoeft niet voor elke stof een veiligheidsanalyse te schrijven.
 
@@ -266,7 +423,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Labveiligheid_week1.pptx, slide 52.*
 
-#### “Rubriek 2: Identificatie van de gevaren”
+**“Rubriek 2: Identificatie van de gevaren”**
 
 - Lees “Rubriek 2 Identificatie van de gevaren” in SDS en geef een oordeel of je wel of geen veiligheidsanalyse moet schrijven.
 
@@ -278,7 +435,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Labveiligheid_week1.pptx, slide 53.*
 
-#### Practicum – biomoleculen in de praktijk (wegen en volumepipet)
+**Practicum – biomoleculen in de praktijk (wegen en volumepipet)**
 
 - Afwegen en analytisch overbrengen van glucose
 
@@ -286,9 +443,9 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Labveiligheid_week1.pptx, slide 55.*
 
-### Documentatie in labjournaal
+#### Documentatie in labjournaal
 
-#### Methoden voorbereiden
+**Methoden voorbereiden**
 
 - Lees het experiment door
 
@@ -298,7 +455,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Labveiligheid_week1.pptx, slide 58.*
 
-#### Het belang van Waarnemingen
+**Het belang van Waarnemingen**
 
 - Beschrijf wat je ziet en vermeld geen aannames.
 
@@ -310,7 +467,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Labveiligheid_week1.pptx, slide 59.*
 
-#### Wat documenteer je tijdens het experiment (waarnemingen en ruwe data)
+**Wat documenteer je tijdens het experiment (waarnemingen en ruwe data)**
 
 - Beschrijf alles wat je ziet, ook de kleinste details.
 
@@ -326,7 +483,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Labveiligheid_week1.pptx, slide 60.*
 
-#### Wat moet je doen als….? Huiswerk (Zie opdracht theorieles 1 onder week 1 –tijdens de les)
+**Wat moet je doen als….? Huiswerk (Zie opdracht theorieles 1 onder week 1 –tijdens de les)**
 
 - 6 groepjes van 3-4 studenten
 
@@ -338,7 +495,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Labveiligheid_week1.pptx, slide 61.*
 
-#### Wat hebben we geleerd?
+**Wat hebben we geleerd?**
 
 - Theorieles 1.1
 
@@ -354,7 +511,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Labveiligheid_week1.pptx, slide 62.*
 
-### Kernvraag
+#### Kernvraag
 
 **Je wilt een eenvoudig experiment veilig uitvoeren. Welke drie stappen zet je vooraf op basis van het veiligheidsinformatieblad (SDS)?**
 
@@ -380,7 +537,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Labveiligheid_week1.pptx.*
 
-#### Waarom houd je een labjournaal bij en wat documenteer je tijdens het experiment zelf?
+**Waarom houd je een labjournaal bij en wat documenteer je tijdens het experiment zelf?**
 
 - Het labjournaal maakt je werk reproduceerbaar en controleerbaar: een ander moet het experiment ermee kunnen herhalen en jouw conclusies kunnen narekenen.
 
@@ -392,7 +549,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Labveiligheid_week1.pptx.*
 
-#### Wat is het verschil tussen een waarneming en een resultaat? Geef van elk een voorbeeld.
+**Wat is het verschil tussen een waarneming en een resultaat? Geef van elk een voorbeeld.**
 
 - Een waarneming is wat je met je zintuigen of je instrument direct vaststelt, zonder interpretatie: de oplossing werd blauw, de extinctie bij 260 nm was 0,43.
 
@@ -406,9 +563,88 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 ## Les 2 – Functionele groepen en IUPAC-naamgeving
 
+In deze les leer je functionele groepen herkennen en organische stoffen een systematische naam (IUPAC) geven. Deze stof komt terug bij de biomoleculen (suikers, vetten, eiwitten, DNA) en is ook getoetst met een Knowingo-opdracht over functionele groepen.
+
+### Koolwaterstoffen benoemen
+
+**Kern.** De naam bestaat uit de langste koolstofketen (stam), het type binding (-aan, -een, -yn) en zijketens met plaatsnummers.
+
+| Aantal C | Stam | Alkaan |
+|---|---|---|
+| 1 | meth- | methaan |
+| 2 | eth- | ethaan |
+| 3 | prop- | propaan |
+| 4 | but- | butaan |
+| 5 | pent- | pentaan |
+| 6 | hex- | hexaan |
+
+Stappenplan:
+1. Zoek de langste ononderbroken koolstofketen.
+2. Nummer zo dat de dubbele binding of de zijketens het laagste nummer krijgen.
+3. Benoem zijketens (methyl, ethyl) met hun plaatsnummer, alfabetisch vóór de stam.
+4. Een dubbele binding geeft -een met plaatsnummer (pent-2-een), een drievoudige -yn.
+
+Een koolstofatoom dat aan twee andere C-atomen vastzit heet secundair, aan drie tertiair.
+
+**Voorbeeld.** CH₃–CH(CH₃)–CH₂–CH₃: de langste keten heeft vier C-atomen (butaan), de methyl zit op C2: 2-methylbutaan. "3-methylbutaan" is dezelfde stof, maar verkeerd genummerd.
+
+**Veelgemaakte fouten.**
+- Niet de langste keten kiezen omdat die "om een hoek" loopt.
+- Van de verkeerde kant nummeren.
+
+**Controlevragen.**
+1. Geef de naam van CH₃–CH₂–CH(CH₃)–CH₂–CH₂–CH₃.
+2. Waarom bestaat "1-methylpropaan" niet als naam?
+
+### Functionele groepen herkennen
+
+**Kern.** Een functionele groep is een atoomgroep die de eigenschappen en reacties van een molecuul bepaalt.
+
+| Groep | Structuur | Stofklasse | Uitgang of voorvoegsel | Voorbeeld |
+|---|---|---|---|---|
+| Hydroxyl | –OH | alcohol | -ol / hydroxy- | ethanol |
+| Carbonyl aan het einde | –CHO | aldehyde | -al | propanal |
+| Carbonyl in de keten | C–CO–C | keton | -on | butanon |
+| Carboxyl | –COOH | carbonzuur | -zuur | ethaanzuur |
+| Ester | –COO–C | ester | alkyl...-oaat | ethylethanoaat |
+| Ether | C–O–C | ether | alkoxy- | dimethylether |
+| Amino | –NH₂ | amine | -amine / amino- | methylamine |
+| Amide | –CO–NH₂ | amide | -amide | ethaanamide |
+| Fosfaat | –O–PO₃²⁻ | fosfaatester | fosfo- | ATP |
+| Fenyl | C₆H₅– | aromaat | fenyl- | fenylalanine |
+
+Een carbonzuur is zuur omdat de OH-groep naast een C=O zit: na afgifte van H⁺ wordt de negatieve lading over twee zuurstofatomen verdeeld. Een amine is basisch omdat stikstof een vrij elektronenpaar heeft dat een H⁺ kan opnemen. Een amide is nauwelijks basisch, omdat dat elektronenpaar door de C=O wordt "weggetrokken". Amines zijn vaak giftig voor het milieu en gaan daarom in een apart afvalvat.
+
+Een aldehyde is makkelijk te oxideren (het is reducerend, zie de Benedict-test in les 7); een keton niet. ATP heeft drie fosfaatgroepen achter elkaar en is de energiedrager van de cel ("life’s battery").
+
+**Veelgemaakte fouten.**
+- Ether en ester verwarren: bij een ester zit er een C=O naast de C–O–C.
+- Amine en amide verwarren: bij een amide zit N direct aan C=O (de peptidebinding is een amidebinding).
+- Benzeen en fenyl verwarren: fenyl is een benzeenring die aan iets anders vastzit.
+
+**Controlevragen.**
+1. Waarom is een carbonzuur zuur en een amine basisch?
+2. Wat is het verschil tussen een aldehyde en een keton, en waarom is dat chemisch relevant?
+
+### Naamgeving bij meerdere functionele groepen
+
+**Kern.** De groep met de hoogste prioriteit bepaalt de uitgang; de andere groepen worden voorvoegsels.
+
+Volgorde van prioriteit (hoog naar laag): carbonzuur > ester > amide > aldehyde > keton > alcohol > amine. Een aminozuur heeft een carboxylgroep en een aminogroep; de naam eindigt dus op -zuur en de aminogroep wordt amino-: alanine is 2-aminopropaanzuur.
+
+Een ester ontstaat uit een carbonzuur en een alcohol (onder afsplitsing van water). In de naam komt eerst het alcoholdeel als alkylgroep en dan het zuurdeel met -oaat. Vetten zijn esters van glycerol met drie vetzuren.
+
+**Voorbeeld.** CH₃–COO–CH₂–CH₃ ontstaat uit ethaanzuur en ethanol en heet ethylethanoaat.
+
+**Controlevragen.**
+1. Welke groep geeft de uitgang bij een molecuul met een OH-groep en een COOH-groep?
+2. Welke twee stoffen ontstaan bij hydrolyse van ethylethanoaat?
+
+### Uit de collegeslides
+
 43 onderdelen · Kennistoets.
 
-### Koolwaterstoffen
+#### Koolwaterstoffen
 
 - Koolwaterstoffen zijn organisch chemische verbindingen van uitsluitend waterstof en koolstof
 
@@ -438,7 +674,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 4.*
 
-#### Naamgeving koolwaterstoffen
+**Naamgeving koolwaterstoffen**
 
 - Triviale naam | Officiële naam volgens IUPAC
 
@@ -452,7 +688,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 5.*
 
-#### Onvertakte alkanen
+**Onvertakte alkanen**
 
 - Naamgeving voor de simpele onvertakte alkanen
 
@@ -482,7 +718,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 6.*
 
-#### Helpt dit?
+**Helpt dit?**
 
 - Mama En Papa Beuken Pino Heel Hard Onderuit
 
@@ -492,7 +728,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 7.*
 
-#### Naamgeving van alkanen met zijketen
+**Naamgeving van alkanen met zijketen**
 
 - Zoek de langste aaneengesloten keten van koolstofatomen en gebruik dit als basis voor de naam.
 
@@ -500,7 +736,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 9.*
 
-#### Alkanen met zijketen 1/4
+**Alkanen met zijketen 1/4**
 
 - Zoek de langste aaneengesloten keten van koolstofatomen en gebruik dit als basis voor de naam.
 
@@ -508,7 +744,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 10.*
 
-#### Alkanen met zijketen 2/4
+**Alkanen met zijketen 2/4**
 
 - Zoek de langste aaneengesloten keten van koolstof atomen en gebruik dit als basis voor de naam.
 
@@ -522,7 +758,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 11.*
 
-#### Alkanen met zijketen 3/4
+**Alkanen met zijketen 3/4**
 
 - Zoek de langste aaneengesloten keten van koolstof atomen en gebruik dit als basis voor de naam.
 
@@ -540,7 +776,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 12.*
 
-#### Alkanen met zijketen 4/4
+**Alkanen met zijketen 4/4**
 
 - Zoek de langste aaneengesloten keten van koolstof atomen en gebruik dit als basis voor de naam.
 
@@ -556,9 +792,9 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 13.*
 
-### Alkenen & Alkynen
+#### Alkenen & Alkynen
 
-#### Alkenen & alkynen
+**Alkenen & alkynen**
 
 - Onverzadigde koolwaterstoffen met dubbele en drievoudige bindingen.
 
@@ -566,7 +802,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 14.*
 
-#### Alkenen & alkynen 1/2
+**Alkenen & alkynen 1/2**
 
 - Ongeveer gelijk aan alkanen, gebruik stap 1 – 5.
 
@@ -592,7 +828,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 15.*
 
-#### Alkenen & alkynen 2/2
+**Alkenen & alkynen 2/2**
 
 - Alkanen:
 
@@ -608,7 +844,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 16.*
 
-#### Een koolstofatoom dat is verbonden met 2 andere koolstofatomen wordt een secundair koolstofatoom genoemd.
+**Een koolstofatoom dat is verbonden met 2 andere koolstofatomen wordt een secundair koolstofatoom genoemd.**
 
 - Een koolstofatoom dat is verbonden met 3 andere koolstofatomen wordt een tertiair koolstofatoom genoemd.
 
@@ -618,7 +854,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 17.*
 
-#### Carbonzuren / carboxygroep
+**Carbonzuren / carboxygroep**
 
 - butaanzuur (boterzuur)
 
@@ -640,9 +876,9 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 19.*
 
-### Eigenschappen
+#### Eigenschappen
 
-#### Zure eigenschappen
+**Zure eigenschappen**
 
 - carbonzuur
 
@@ -664,7 +900,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 21.*
 
-#### Voorbeelden van alcoholen
+**Voorbeelden van alcoholen**
 
 - IUPAC: pentan-2-ol
 
@@ -686,9 +922,9 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 27.*
 
-### Stoffen met meerdere functionele groepen
+#### Stoffen met meerdere functionele groepen
 
-#### Meerdere functionele groepen
+**Meerdere functionele groepen**
 
 - Hoe geven we één molecuul met meerdere functionele groepen een naam?
 
@@ -704,7 +940,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 29.*
 
-#### Prioriteiten
+**Prioriteiten**
 
 - Opvallende punten:
 
@@ -744,7 +980,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 30.*
 
-#### Stoffen met meer functionele groepen
+**Stoffen met meer functionele groepen**
 
 - 5 koolstof atomen
 
@@ -766,9 +1002,9 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 31.*
 
-### Eigenschappen
+#### Eigenschappen
 
-#### Basische eigenschappen
+**Basische eigenschappen**
 
 - Een base is een stof die in staat is om een proton (H+) op te nemen.
 
@@ -782,7 +1018,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 35.*
 
-#### Voorbeelden van amines
+**Voorbeelden van amines**
 
 - Ammonium (kation)
 
@@ -800,7 +1036,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 36.*
 
-#### Vaak erg giftig voor het milieu (vandaar speciaal afvalvat #4 ).
+**Vaak erg giftig voor het milieu (vandaar speciaal afvalvat #4 ).**
 
 - Relatief hoog kookpunt vergeleken met alkanen
 
@@ -816,9 +1052,9 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 38.*
 
-### Ethers
+#### Ethers
 
-#### Ethers (geen esters!)
+**Ethers (geen esters!)**
 
 - Diethylether
 
@@ -836,7 +1072,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 41.*
 
-#### Nomenclatuur ethers
+**Nomenclatuur ethers**
 
 - 3 koolstof atomen
 
@@ -872,7 +1108,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 42.*
 
-#### De fenyl-groep
+**De fenyl-groep**
 
 - Functionele groep:
 
@@ -888,7 +1124,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 44.*
 
-#### Benzeen vs fenyl-groep
+**Benzeen vs fenyl-groep**
 
 - Kankerverwekkend
 
@@ -908,7 +1144,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 45.*
 
-#### Benzeen vs cycloalkanen
+**Benzeen vs cycloalkanen**
 
 - Benzeen | Cycloalkanen
 
@@ -920,7 +1156,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 46.*
 
-### Fosfaatgroep
+#### Fosfaatgroep
 
 - Zure eigenschappen: kan H+ afstaan.
 
@@ -942,7 +1178,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 49.*
 
-#### Life’s battery
+**Life’s battery**
 
 - Adenosine triphosphate: co-enzyme dat wordt gebruikt als een energie opslagmechanisme door alle levende organismes.
 
@@ -954,7 +1190,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 51.*
 
-### Esters
+#### Esters
 
 - Worden gebruikt in voedsel en parfums (geurstoffen).
 
@@ -976,7 +1212,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 53.*
 
-#### Naamgeving esters
+**Naamgeving esters**
 
 - Propaanzuur 
 
@@ -1000,7 +1236,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 55.*
 
-#### Voorbeelden van esters: vetten
+**Voorbeelden van esters: vetten**
 
 - Een vet
 
@@ -1020,7 +1256,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 57.*
 
-### Aldehydes
+#### Aldehydes
 
 - IUPAC: Methanal
 
@@ -1036,7 +1272,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 59.*
 
-#### Nomenclatuur aldehydes
+**Nomenclatuur aldehydes**
 
 - 5 koolstof atomen
 
@@ -1064,7 +1300,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 60.*
 
-#### Voorbeelden van aldehydes
+**Voorbeelden van aldehydes**
 
 - IUPAC: Fenylmethanal
 
@@ -1082,7 +1318,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 61.*
 
-### Ketonen
+#### Ketonen
 
 - IUPAC: Propaan-2-on
 
@@ -1100,7 +1336,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 63.*
 
-#### Naamgeving ketonen
+**Naamgeving ketonen**
 
 - 5 koolstof atomen
 
@@ -1128,9 +1364,9 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 64.*
 
-### Amides
+#### Amides
 
-#### Nomenclatuur amides
+**Nomenclatuur amides**
 
 - Pentaanzuur 
 
@@ -1156,7 +1392,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx, slide 67.*
 
-### Kernvraag
+#### Kernvraag
 
 **Geef de IUPAC-naam van een alkaan met zes koolstofatomen in de hoofdketen en een methylgroep aan het derde koolstofatoom, en leg uit hoe je aan die naam komt.**
 
@@ -1182,7 +1418,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx.*
 
-#### Waarom is een carbonzuur zuur en een amine basisch? Betrek de structuur in je antwoord.
+**Waarom is een carbonzuur zuur en een amine basisch? Betrek de structuur in je antwoord.**
 
 - Een carboxygroep kan het proton van de OH-groep afstaan; het achterblijvende carboxylaation is gestabiliseerd doordat de negatieve lading over twee zuurstofatomen is verdeeld (mesomerie).
 
@@ -1206,7 +1442,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Kennisslides  - Functionele Groepen & IUPAC Naamgeving (.pptx.*
 
-#### Wat is het verschil tussen een aldehyde en een keton, en waarom is dat verschil chemisch relevant?
+**Wat is het verschil tussen een aldehyde en een keton, en waarom is dat verschil chemisch relevant?**
 
 - Bij een aldehyde zit de carbonylgroep aan het einde van de keten: het carbonylkoolstof draagt nog één waterstofatoom (R–CHO).
 
@@ -1220,11 +1456,89 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 ## Les 3 – Biomoleculen week 2.1
 
+In deze les leer je het verschil tussen waarneming en resultaat, de bouw van atomen, valentie-elektronen en de octetregel, Lewisstructuren tekenen, zuren en basen en het rekenen met pH en pOH.
+
+### Waarnemingen en resultaten
+
+**Kern.** Een waarneming is wat je tijdens het werk ziet, ruikt of afleest; een resultaat is een uitkomst die je daarna uit je data afleidt.
+
+| Waarneming | Resultaat |
+|---|---|
+| "De oplossing kleurde na verwarmen steenrood." | "Monster X bevat reducerende suiker." |
+| "Op de balans stond 0,5012 g." | "De gemiddelde massa was 0,5010 g." |
+| "Er ontstonden gasbelletjes." | "De reactiesnelheid was 0,3 mL gas per minuut." |
+
+Een valkuil is dat je in je waarneming al interpreteert ("de reactie is gelukt"). Schrijf eerst feitelijk op wat je zag; foto’s helpen, mits ze een bijschrift hebben met wat er te zien is.
+
+**Controlevragen.**
+1. Is "de pH was 7,4" een waarneming of een resultaat als je hem van de pH-meter afleest?
+2. Waarom hoort "de reactie is mislukt" niet bij je waarnemingen?
+
+### Atoombouw, ionen en isotopen
+
+**Kern.** Het atoomnummer (protonen) bepaalt het element; neutronen bepalen de isotoop; elektronen bepalen lading en chemisch gedrag.
+
+- Atoomnummer Z = aantal protonen.
+- Massagetal A = protonen + neutronen.
+- Een ion heeft meer (negatief) of minder (positief) elektronen dan protonen.
+- Isotopen hebben evenveel protonen maar een ander aantal neutronen; ze reageren chemisch hetzelfde, want hun elektronen zijn gelijk.
+
+**Voorbeeld.** ³⁵Cl⁻ heeft 17 protonen, 35 − 17 = 18 neutronen en 17 + 1 = 18 elektronen.
+
+Valentie-elektronen zijn de elektronen in de buitenste schil. Atomen streven naar een edelgasconfiguratie (octetregel: acht valentie-elektronen; voor H twee). Natrium (één valentie-elektron) staat er één af en wordt Na⁺; chloor (zeven) neemt er één op en wordt Cl⁻. Tussen niet-metalen ontstaan covalente bindingen: gedeelde elektronenparen.
+
+**Controlevragen.**
+1. Hoeveel protonen, neutronen en elektronen heeft ²³Na⁺?
+2. Waarom reageren ³⁵Cl en ³⁷Cl chemisch hetzelfde?
+
+### Lewisstructuren tekenen
+
+**Kern.** Een Lewisstructuur laat alle valentie-elektronen zien als bindingen (streepjes) en vrije elektronenparen.
+
+1. Tel alle valentie-elektronen op (bij een negatief ion elektronen erbij, bij een positief ion eraf).
+2. Zet het minst elektronegatieve atoom (niet H) in het midden en verbind de atomen met enkele bindingen.
+3. Verdeel de overige elektronen als vrije paren, eerst over de buitenste atomen.
+4. Heeft het centrale atoom nog geen octet, maak dan dubbele of drievoudige bindingen.
+5. Controleer de formele ladingen (les 7).
+
+**Voorbeeld.** CO₂: 4 + 2 × 6 = 16 elektronen. Met alleen enkele bindingen heeft C geen octet; met twee dubbele bindingen wel: O=C=O, met twee vrije paren op elk O.
+
+**Controlevragen.**
+1. Hoeveel valentie-elektronen verdeel je in NH₃, en hoeveel vrije paren heeft N?
+2. Welke stappen loop je af om een Lewisstructuur te tekenen?
+
+### Zuren, basen, pH en pOH
+
+**Kern.** Een zuur staat H⁺ af, een base neemt H⁺ op; pH en pOH zijn logaritmische maten voor de concentraties H₃O⁺ en OH⁻.
+
+Een zuur en zijn geconjugeerde base verschillen één H⁺ (azijnzuur CH₃COOH en acetaat CH₃COO⁻). Water reageert een klein beetje met zichzelf: 2 H₂O ⇌ H₃O⁺ + OH⁻. Bij 25 °C geldt [H₃O⁺] × [OH⁻] = 1,0 · 10⁻¹⁴, dus pH + pOH = 14,00.
+
+| Formule | Gebruik |
+|---|---|
+| pH = −log[H₃O⁺] | van concentratie naar pH |
+| [H₃O⁺] = 10^(−pH) | van pH naar concentratie |
+| pOH = 14,00 − pH | bij 25 °C |
+| [OH⁻] = 10^(−pOH) | van pOH naar concentratie |
+
+**Rekenvoorbeeld.** pH = 3,5. [H₃O⁺] = 10^(−3,5) = 3 · 10⁻⁴ mol/L. pOH = 10,5 en [OH⁻] = 3 · 10⁻¹¹ mol/L.
+
+Significante cijfers: het aantal decimalen van de pH is het aantal significante cijfers van de concentratie. pH 7,40 geeft [H₃O⁺] = 4,0 · 10⁻⁸ mol/L (twee cijfers).
+
+**Veelgemaakte fouten.**
+- Het minteken vergeten bij 10^(−pH).
+- Denken dat pH 3 "twee keer zo zuur" is als pH 6: het verschil is een factor 10³ = 1000.
+
+**Controlevragen.**
+1. Van een oplossing is de pH 3,5. Bereken [H₃O⁺], pOH en [OH⁻].
+2. Hoeveel keer zo hoog is [H₃O⁺] bij pH 2,9 als bij pH 7,40?
+
+### Uit de collegeslides
+
 34 onderdelen · Kennistoets.
 
-### Biomoleculen week 2.1
+#### Biomoleculen week 2.1
 
-#### Verschil tussen waarnemingen en resultaat
+**Verschil tussen waarnemingen en resultaat**
 
 - Waarneming
 
@@ -1240,7 +1554,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx, slide 4.*
 
-#### Valkuil bij waarnemingen
+**Valkuil bij waarnemingen**
 
 - Foto’s maken zonder gebruik te maken van de zintuigen (kijken, ruiken, etc)
 
@@ -1254,9 +1568,9 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx, slide 5.*
 
-### Waarneming: dus niet
+#### Waarneming: dus niet
 
-#### Uitwerken van waarnemingen
+**Uitwerken van waarnemingen**
 
 - Figuur bevat een onderschrift, tabel bevat een bovenschrift.
 
@@ -1280,7 +1594,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx, slide 8.*
 
-#### Foto’s
+**Foto’s**
 
 - Overzichtelijke tabellen
 
@@ -1304,7 +1618,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx, slide 9.*
 
-#### Samen aan de slag (15 min)
+**Samen aan de slag (15 min)**
 
 - Maak overzichtelijke tabellen en zet de gemaakte foto’s om in tekst.
 
@@ -1312,7 +1626,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx, slide 11.*
 
-#### Samenvatting veiligheid
+**Samenvatting veiligheid**
 
 - Weet waarmee je op het lab gaat werken. Lees SDS van de stoffen en maak, wanneer nodig, een veiligheidsanalyse.
 
@@ -1328,9 +1642,9 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx, slide 12.*
 
-### De basis: electronen en protonen
+#### De basis: electronen en protonen
 
-#### Waarom scheikunde?
+**Waarom scheikunde?**
 
 - Organismen zijn opgebouwd uit moleculen die gemaakt en afgebroken worden.
 
@@ -1344,8 +1658,6 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx, slide 26.*
 
-#### \| 27
-
 - In een atoom
 
 - Lading (+1, 0, -1) | Massa (~0 / 1) | Locatie (kern / buiten kern)
@@ -1358,8 +1670,6 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx, slide 27.*
 
-#### \| 28
-
 - In een atoom
 
 - Lading (+1, 0, -1) | Massa (~0 / 1) | Locatie (kern / buiten kern)
@@ -1371,8 +1681,6 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 - Elektron | -1 | ~0 | Wolk
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx, slide 28.*
-
-#### \| 29
 
 - Voor veel lichte elementen: aantal neutronen ≈ aantal protonen
 
@@ -1396,7 +1704,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx, slide 29.*
 
-#### Massagetal & atoomnummer
+**Massagetal & atoomnummer**
 
 - Voor veel lichte elementen: aantal neutronen ≈ aantal protonen
 
@@ -1416,7 +1724,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx, slide 30.*
 
-#### Ionen
+**Ionen**
 
 - Positief geladen ion (kation): protonen > elektronen (bijv. H+)
 
@@ -1438,7 +1746,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx, slide 31.*
 
-#### Isotopen
+**Isotopen**
 
 - De massa op het periodieke systeem is het gewogen gemiddelde van alle natuurlijk voorkomende isotopen.
 
@@ -1454,7 +1762,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx, slide 33.*
 
-#### Elektronen in orbits
+**Elektronen in orbits**
 
 - Atoommodel van Bohr: elektronen bevinden zich in een vaste circulaire baan (orbit, schil) rondom een atoom.
 
@@ -1468,7 +1776,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx, slide 35.*
 
-#### Octetregel? Edelgasregel?
+**Octetregel? Edelgasregel?**
 
 - Het aantal valentie-elektronen van de hoofdgroep-elementen is makkelijk te bepalen.
 
@@ -1480,7 +1788,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx, slide 36.*
 
-#### Valentie-elektronen
+**Valentie-elektronen**
 
 - Het aantal valentie-elektronen van de hoofdgroep-elementen is makkelijk te bepalen.
 
@@ -1494,7 +1802,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx, slide 39.*
 
-#### Valentie-elektronen en chemisch gedrag
+**Valentie-elektronen en chemisch gedrag**
 
 - Wanneer de buitenste elektronenschil volledig wordt opgevuld met acht valentie-elektronen geldt:
 
@@ -1512,7 +1820,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx, slide 40.*
 
-#### Ionvorming
+**Ionvorming**
 
 - 1 t/m 3 valentie-elektronen:
 
@@ -1534,9 +1842,9 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx, slide 41.*
 
-### Biomoleculen week 2.1
+#### Biomoleculen week 2.1
 
-#### Vorming van covalente bindingen
+**Vorming van covalente bindingen**
 
 - 8 valentie-elektronen:
 
@@ -1558,9 +1866,9 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx, slide 42.*
 
-### Octetregel & Lewisstructuren
+#### Octetregel & Lewisstructuren
 
-#### Lewisstructuren
+**Lewisstructuren**
 
 - Atomen die covalente bindingen maken om aan de octetregel te voldoen:
 
@@ -1580,7 +1888,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx, slide 46.*
 
-#### Lewisstructuren tekenen
+**Lewisstructuren tekenen**
 
 - Ander voorbeeld: Lewisstructuur van H2O
 
@@ -1588,7 +1896,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx, slide 47.*
 
-#### Lewisstructuren tekenen mbv regels
+**Lewisstructuren tekenen mbv regels**
 
 - Tel alle valentie-elektronen
 
@@ -1606,7 +1914,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx, slide 48.*
 
-#### Lewisstructuren tekenen: oefenen
+**Lewisstructuren tekenen: oefenen**
 
 - Gebruik de regeltjes om Lewisstructuren te tekenen van de onderstaande moleculen.
 
@@ -1626,7 +1934,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx, slide 51.*
 
-#### Zuur en geconjungeerde base
+**Zuur en geconjungeerde base**
 
 - Voorbeeldreactie 1:
 
@@ -1640,7 +1948,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx, slide 58.*
 
-#### Water
+**Water**
 
 - Welke deeltjes zitten er in water?
 
@@ -1656,7 +1964,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx, slide 59.*
 
-#### pH en pOH
+**pH en pOH**
 
 - H3O+ concentraties lastig te lezen. Wat is zuurder?
 
@@ -1686,7 +1994,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx, slide 61.*
 
-#### Oefening (10 min)
+**Oefening (10 min)**
 
 - Bereken de pH van 2,4.10-4 mol.L-1 HCl
 
@@ -1698,7 +2006,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx, slide 62.*
 
-#### Uitwerking
+**Uitwerking**
 
 - pH van 2,4.10-4 mol.L-1 HCl: pH = -log [H3O+] dus: pH = -log[2,4 10-4] = 3,62
 
@@ -1716,9 +2024,9 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx, slide 63.*
 
-### Upload Excel bestand in labjournaal exp 2.2
+#### Upload Excel bestand in labjournaal exp 2.2
 
-#### Wat hebben we geleerd?
+**Wat hebben we geleerd?**
 
 - Labjournaal documentatie:
 
@@ -1738,7 +2046,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx, slide 69.*
 
-### Kernvraag
+#### Kernvraag
 
 **Een atoom heeft atoomnummer 17 en massagetal 37. Hoeveel protonen, neutronen en elektronen heeft het neutrale atoom, en wat verandert er als het een ion met lading 1− wordt?**
 
@@ -1752,7 +2060,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx.*
 
-#### Wat zijn valentie-elektronen en hoe voorspellen ze het chemisch gedrag van een atoom?
+**Wat zijn valentie-elektronen en hoe voorspellen ze het chemisch gedrag van een atoom?**
 
 - Valentie-elektronen zijn de elektronen in de buitenste schil; alleen die doen mee aan het vormen van bindingen.
 
@@ -1764,7 +2072,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx.*
 
-#### Welke stappen loop je af om een Lewisstructuur te tekenen?
+**Welke stappen loop je af om een Lewisstructuur te tekenen?**
 
 - Tel het totale aantal valentie-elektronen van alle atomen bij elkaar op, en tel de lading mee (negatief erbij, positief eraf).
 
@@ -1790,7 +2098,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.1.pptx.*
 
-#### Van een oplossing is de pH 3,5. Bereken de H3O⁺-concentratie, de pOH en de OH⁻-concentratie.
+**Van een oplossing is de pH 3,5. Bereken de H3O⁺-concentratie, de pOH en de OH⁻-concentratie.**
 
 - [H3O⁺] = 10^(−pH) = 10^(−3,5) = 3,2 × 10⁻⁴ mol/L.
 
@@ -1804,11 +2112,99 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 ## Les 4 – Biomoleculen week 2.2
 
+In deze les begin je met beschrijvende statistiek: soorten data en meetniveaus, maten voor het centrum en de spreiding, en het verschil tussen nauwkeurig, precies en juist. Daarnaast komt de ruimtelijke bouw van moleculen (VSEPR) aan bod. Rekenen met Excel is een vast onderdeel; ook de formatieve toets bevat Excel-vragen.
+
+### Soorten variabelen en meetniveaus
+
+**Kern.** Het meetniveau bepaalt welke berekeningen en grafieken zinvol zijn.
+
+| Meetniveau | Kenmerk | Voorbeeld | Centrummaat |
+|---|---|---|---|
+| Nominaal | Categorieën zonder volgorde | bloedgroep | modus |
+| Ordinaal | Categorieën met volgorde, afstanden onbekend | pijnscore licht/matig/ernstig | mediaan, modus |
+| Interval | Gelijke afstanden, geen absoluut nulpunt | temperatuur in °C | gemiddelde, mediaan, modus |
+| Ratio | Gelijke afstanden en een absoluut nulpunt | massa, concentratie | gemiddelde, mediaan, modus |
+
+Nominaal en ordinaal zijn kwalitatief (categorisch); interval en ratio kwantitatief. Kwantitatieve variabelen zijn discreet (tellingen) of continu (metingen). De onafhankelijke variabele stel je zelf in (x-as), de afhankelijke meet je als gevolg (y-as).
+
+**Controlevragen.**
+1. Noem de vier meetniveaus en geef per niveau aan welke centrummaat je mag gebruiken.
+2. Wat is de onafhankelijke variabele als je het effect van temperatuur op enzymactiviteit onderzoekt?
+
+### Centrum en spreiding
+
+**Kern.** Het gemiddelde is een eenvoudig model van je data; de standaarddeviatie zegt hoe goed dat model past.
+
+- Gemiddelde: som gedeeld door n. Gevoelig voor uitschieters.
+- Mediaan: de middelste waarde na sorteren. Robuust bij uitschieters.
+- Modus: de waarde die het vaakst voorkomt.
+
+De som van de afwijkingen van het gemiddelde is altijd nul, dus die zegt niets over de spreiding. Daarom kwadrateer je de afwijkingen (sum of squared errors, SS). De variantie is SS/(n − 1) voor een steekproef en SS/n voor een populatie; de standaarddeviatie is de wortel daaruit.
+
+| Excel-functie | Betekenis |
+|---|---|
+| GEMIDDELDE | gemiddelde |
+| MEDIAAN | mediaan |
+| MODUS | modus |
+| STDEV.S | standaarddeviatie van een steekproef (n − 1) |
+| STDEV.P | standaarddeviatie van een populatie (n) |
+
+Je werkt bijna altijd met een steekproef: je metingen zijn een kleine greep uit alle metingen die je zou kunnen doen. Delen door n − 1 corrigeert ervoor dat een steekproef de spreiding onderschat.
+
+**Rekenvoorbeeld.** Vijf wegingen glucose: 0,5012; 0,5008; 0,5021; 0,4995; 0,5014 g. Gemiddelde 0,5010 g, mediaan 0,5012 g. Afwijkingen in mg: +0,2; −0,2; +1,1; −1,5; +0,4. Kwadraten samen 3,70 mg², gedeeld door 4 is 0,925 mg², wortel 0,96 mg. De SD is dus ongeveer 1 mg.
+
+Een histogram laat de verdeling van je data zien. Kies even brede klassen die op elkaar aansluiten en een redelijk aantal (vaak 5 tot 10).
+
+**Veelgemaakte fouten.**
+- STDEV.P gebruiken voor een steekproef.
+- Het gemiddelde gebruiken bij ordinale data.
+
+**Controlevragen.**
+1. Waarom is het gemiddelde een statistisch model, en hoe beoordeel je hoe goed dat model past?
+2. Bereken de steekproef-SD van 4,0; 6,0 en 8,0 mL.
+
+### Nauwkeurig, precies en juist
+
+**Kern.** Precisie gaat over de spreiding van herhaalde metingen, juistheid over de afstand van het gemiddelde tot de werkelijke waarde.
+
+| | Kleine spreiding | Grote spreiding |
+|---|---|---|
+| Gemiddelde op de echte waarde | juist en precies (nauwkeurig) | juist, niet precies |
+| Gemiddelde naast de echte waarde | precies, niet juist (systematische fout) | niet juist en niet precies |
+
+Een systematische fout (bijvoorbeeld een verkeerd gekalibreerde balans) verschuift alle metingen dezelfde kant op; meer metingen helpen daar niet tegen. Toevallige fouten geven spreiding en worden kleiner in het gemiddelde als je vaker meet.
+
+**Voorbeeld.** In het weegvoorbeeld wijkt het gemiddelde 1,0 mg af van het doel (0,5000 g) bij een SD van 1 mg.
+
+**Controlevragen.**
+1. Kan een meting precies zijn maar niet juist? Geef een voorbeeld.
+2. Welk soort fout verdwijnt niet door vaker te meten?
+
+### Molecuulgeometrie (VSEPR)
+
+**Kern.** Elektronenparen rond een centraal atoom stoten elkaar af en gaan zo ver mogelijk uit elkaar liggen.
+
+| Molecuul | Elektronenparen (bindend + vrij) | Elektronengeometrie | Molecuulvorm | Hoek |
+|---|---|---|---|---|
+| CO₂ | 2 + 0 (dubbele bindingen tellen als één) | lineair | lineair | 180° |
+| BF₃ | 3 + 0 | vlak driehoekig | vlak driehoekig | 120° |
+| CH₄ | 4 + 0 | tetraëder | tetraëder | 109,5° |
+| NH₃ | 3 + 1 | tetraëder | driehoekige piramide | ≈107° |
+| H₂O | 2 + 2 | tetraëder | gebogen | ≈104,5° |
+
+Vrije elektronenparen nemen meer ruimte in dan bindende paren en duwen de bindingen dichter naar elkaar. In de les bouw je dit na met ballonnen: twee, drie of vier ballonnen nemen vanzelf deze vormen aan.
+
+**Controlevragen.**
+1. Waarom is NH₃ piramidaal en BF₃ vlak?
+2. Wat is het verschil tussen elektronengeometrie en molecuulvorm?
+
+### Uit de collegeslides
+
 31 onderdelen · Kennistoets.
 
-### Statistiek
+#### Statistiek
 
-#### Waarom statistiek
+**Waarom statistiek**
 
 - Gegevens worden gebruikt om beweringen te onderbouwen​.
 
@@ -1826,7 +2222,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.2.pptx, slide 4.*
 
-#### De klassieke onderzoeksopzet
+**De klassieke onderzoeksopzet**
 
 - Observatie van een fenomeen
 
@@ -1848,7 +2244,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.2.pptx, slide 5.*
 
-#### Maar eerst: wat voor type data is het? (1/2)
+**Maar eerst: wat voor type data is het? (1/2)**
 
 - Nominaal:Een nominale schaal classificeert gegevens in categorieën zonder numerieke waarde of rangorde. De categorieën zijn gelijkwaardig, je kunt alleen zeggen of iets hetzelfde of verschillend is.
 
@@ -1862,7 +2258,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.2.pptx, slide 6.*
 
-#### Maar eerst: wat voor type data is het? (2/2)
+**Maar eerst: wat voor type data is het? (2/2)**
 
 - Interval:Een intervalschaal heeft gelijke afstanden tussen waarden, maar géén absoluut nulpunt.
 
@@ -1882,7 +2278,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.2.pptx, slide 7.*
 
-#### Soorten variabelen (=welke factoren/eigenschappen kan je meten)
+**Soorten variabelen (=welke factoren/eigenschappen kan je meten)**
 
 - Continue variabelen
 
@@ -1912,7 +2308,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.2.pptx, slide 8.*
 
-#### Onafhankelijke en afhankelijke waarde
+**Onafhankelijke en afhankelijke waarde**
 
 - Onafhankelijke variabele (predictor / oorzaak):
 
@@ -1936,7 +2332,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.2.pptx, slide 9.*
 
-#### Oefening (1/2)
+**Oefening (1/2)**
 
 - op welk meetniveau en met welke variabele meten we?
 
@@ -1956,7 +2352,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.2.pptx, slide 10.*
 
-#### Oefening (2/2)
+**Oefening (2/2)**
 
 - Geef de (on)afhankelijke variabele(n) en bijbehorende meetniveau’s:
 
@@ -1968,7 +2364,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.2.pptx, slide 11.*
 
-#### Meetniveau’s samenvatting
+**Meetniveau’s samenvatting**
 
 - Meetniveau Voorbeelden | Nominaal Geslachtsregistratie godsdienst | Ordinaal Beoordeling (slecht–goed) Opleidingsniveau | Interval Kalenderjaar Temperatuur (°C) | Ratio Salaris Lengte Temperatuur (K)
 
@@ -1982,7 +2378,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.2.pptx, slide 12.*
 
-#### Beschrijvende statistiek
+**Beschrijvende statistiek**
 
 - Maten die het centrum van een dataset beschrijven (maten voor het centrum)
 
@@ -2006,7 +2402,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.2.pptx, slide 13.*
 
-#### Maten voor het centrum - mediaan
+**Maten voor het centrum - mediaan**
 
 - Aantal likes op posts op Instagram
 
@@ -2050,7 +2446,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.2.pptx, slide 14.*
 
-#### Maten voor het centrum - modus
+**Maten voor het centrum - modus**
 
 - Aantal likes op posts op Instagram
 
@@ -2092,7 +2488,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.2.pptx, slide 15.*
 
-#### Werk ik met een populatie of steekproef?
+**Werk ik met een populatie of steekproef?**
 
 - Populatie: de volledige verzameling van alle personen/objecten/elementen waarvan we een variabele/eigenschap willen bestuderen.
 
@@ -2102,7 +2498,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.2.pptx, slide 19.*
 
-#### Steekproef of populatie stdev?
+**Steekproef of populatie stdev?**
 
 - Een leraar stelt een toets op voor zijn leerlingen. De leraar wil de resultaten die de leerlingen hebben behaald samenvatten als een gemiddelde en standaardafwijking. Welke standaarddeviatie moet worden gebruikt?
 
@@ -2112,7 +2508,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.2.pptx, slide 20.*
 
-#### Gemiddelde is een simpel statistisch model
+**Gemiddelde is een simpel statistisch model**
 
 - Gemiddelde = (likes1 + likes2+likes3 +likes4+likes5) /aantal posts
 
@@ -2134,7 +2530,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.2.pptx, slide 21.*
 
-#### Fit van het gemiddelde beoordelen sum of errors =
+**Fit van het gemiddelde beoordelen sum of errors =**
 
 - Fit van het gemiddelde beoordelensum of errors =
 
@@ -2164,9 +2560,9 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.2.pptx, slide 22.*
 
-### Standaard deviatie (SD)
+#### Standaard deviatie (SD)
 
-#### Hoe goed wordt de data als centrum vertegenwoordigt met het gemiddelde?
+**Hoe goed wordt de data als centrum vertegenwoordigt met het gemiddelde?**
 
 - Influencer 1
 
@@ -2184,7 +2580,7 @@ Uitwerking veiligheidsanalyse zwavelzuur.docx
 
 *Bron: Biomoleculen in de praktijk_week 2.2.pptx, slide 25.*
 
-#### Verschil Stdev steekproef en populatie
+**Verschil Stdev steekproef en populatie**
 
 Stdev.steekproef = schatting van de populatiestandaardeviatie op basis van de steekproef.
 
@@ -2192,7 +2588,7 @@ Stdev.steekproef = schatting van de populatiestandaardeviatie op basis van de st
 
 *Bron: Biomoleculen in de praktijk_week 2.2.pptx, slide 26.*
 
-#### Terug naar populatie en steekproef  verzameling van data weergave in histrogram
+**Terug naar populatie en steekproef  verzameling van data weergave in histrogram**
 
 - Een histogram (ook wel frequentietabel) is een manier om veel data overzichtelijk weer te geven in groepen
 
@@ -2200,7 +2596,7 @@ Stdev.steekproef = schatting van de populatiestandaardeviatie op basis van de st
 
 *Bron: Biomoleculen in de praktijk_week 2.2.pptx, slide 27.*
 
-#### Gewicht gemeten exp 2.1.
+**Gewicht gemeten exp 2.1.**
 
 - Bereken de fractie van het gewicht. Zet het gewicht om in percentage (%) ten opzichte van totaalgewicht.
 
@@ -2210,9 +2606,9 @@ Stdev.steekproef = schatting van de populatiestandaardeviatie op basis van de st
 
 *Bron: Biomoleculen in de praktijk_week 2.2.pptx, slide 28.*
 
-### Normaaldistributie (SD van gemiddelde)
+#### Normaaldistributie (SD van gemiddelde)
 
-#### Normale verdeling + cumulatieve verdeling
+**Normale verdeling + cumulatieve verdeling**
 
 - Het oppervlak onder de grafiek van de normale verdeling geeft de som van alle kansen.
 
@@ -2220,9 +2616,9 @@ Stdev.steekproef = schatting van de populatiestandaardeviatie op basis van de st
 
 *Bron: Biomoleculen in de praktijk_week 2.2.pptx, slide 30.*
 
-### Statistiek
+#### Statistiek
 
-#### De statistiekmarathon
+**De statistiekmarathon**
 
 - vragen
 
@@ -2248,7 +2644,7 @@ Stdev.steekproef = schatting van de populatiestandaardeviatie op basis van de st
 
 *Bron: Biomoleculen in de praktijk_week 2.2.pptx, slide 34.*
 
-#### Histogram maken Klassen en klassenbreedte
+**Histogram maken Klassen en klassenbreedte**
 
 - Bij een histogram is het aantal klassen afhankelijk van het aantal metingen:
 
@@ -2256,7 +2652,7 @@ Stdev.steekproef = schatting van de populatiestandaardeviatie op basis van de st
 
 *Bron: Biomoleculen in de praktijk_week 2.2.pptx, slide 36.*
 
-#### Samenvatting
+**Samenvatting**
 
 - Sample (groep waarin gemeten wordt).
 
@@ -2284,9 +2680,9 @@ Stdev.steekproef = schatting van de populatiestandaardeviatie op basis van de st
 
 *Bron: Biomoleculen in de praktijk_week 2.2.pptx, slide 37.*
 
-### Nauwkeurig, precies (betrouwbaar) & juist (valide)
+#### Nauwkeurig, precies (betrouwbaar) & juist (valide)
 
-#### Vul met behulp van je huiswerk in!
+**Vul met behulp van je huiswerk in!**
 
 - die!
 
@@ -2300,9 +2696,9 @@ Stdev.steekproef = schatting van de populatiestandaardeviatie op basis van de st
 
 *Bron: Biomoleculen in de praktijk_week 2.2.pptx, slide 43.*
 
-### Electron en moleculaire geometrie
+#### Electron en moleculaire geometrie
 
-#### Bouw met ballonnen
+**Bouw met ballonnen**
 
 - Opdracht: knoop ballonnen zodat de gevraagde moleculaire geometrie ontstaat.
 
@@ -2326,8 +2722,6 @@ Stdev.steekproef = schatting van de populatiestandaardeviatie op basis van de st
 
 *Bron: Biomoleculen in de praktijk_week 2.2.pptx, slide 46.*
 
-#### \| 47
-
 - Aantal elektrondomeinen | Elektron geometrie | Moleculaire geometrie | Voorbeeld
 
 - Totaal | Bindingen − = ≡ | Vrije elektronen-paren ∙∙
@@ -2346,7 +2740,7 @@ Stdev.steekproef = schatting van de populatiestandaardeviatie op basis van de st
 
 *Bron: Biomoleculen in de praktijk_week 2.2.pptx, slide 47.*
 
-### Kernvraag
+#### Kernvraag
 
 **Wat is het verschil tussen een onafhankelijke en een afhankelijke variabele? Geef een voorbeeld uit een experiment met een spectrofotometer.**
 
@@ -2360,7 +2754,7 @@ Stdev.steekproef = schatting van de populatiestandaardeviatie op basis van de st
 
 *Bron: Biomoleculen in de praktijk_week 2.2.pptx.*
 
-#### Noem de vier meetniveaus en geef per niveau aan welke centrummaat je mag gebruiken.
+**Noem de vier meetniveaus en geef per niveau aan welke centrummaat je mag gebruiken.**
 
 - Nominaal: categorieën zonder rangorde (bloedgroep, soort bacterie); alleen de modus.
 
@@ -2374,7 +2768,7 @@ Stdev.steekproef = schatting van de populatiestandaardeviatie op basis van de st
 
 *Bron: Biomoleculen in de praktijk_week 2.2.pptx.*
 
-#### Waarom is het gemiddelde een statistisch model, en hoe beoordeel je hoe goed dat model bij je data past?
+**Waarom is het gemiddelde een statistisch model, en hoe beoordeel je hoe goed dat model bij je data past?**
 
 - Het gemiddelde is een voorspelling: het is de ene waarde waarmee je elke meting zou samenvatten, dus een simpel model van de data.
 
@@ -2400,11 +2794,85 @@ Stdev.steekproef = schatting van de populatiestandaardeviatie op basis van de st
 
 ## Les 5 – Biomoleculen week 3.1
 
+In deze les staan chemisch rekenen (mol, molaire massa, molariteit), reactievergelijkingen met het molbalansschema en de spectrofotometer met de wet van Lambert-Beer centraal. Het begint met het lezen van een SDS.
+
+### Rekenen met mol en molariteit
+
+**Kern.** De mol verbindt massa (g), hoeveelheid stof (mol) en concentratie (mol/L).
+
+| Grootheid | Formule | Eenheid |
+|---|---|---|
+| hoeveelheid stof | n = m / M | mol |
+| molaire massa | M (som van de atoommassa’s) | g/mol |
+| molariteit | c = n / V | mol/L (M) |
+| verdunnen | c₁ · V₁ = c₂ · V₂ | |
+
+Stappenplan: schrijf gegeven en gevraagd op, reken om naar mol, gebruik de molverhouding als er een reactie is, en reken terug naar de gevraagde eenheid. Met dimensieanalyse zet je de berekening als een keten van factoren waarin de eenheden wegvallen.
+
+**Rekenvoorbeeld.** 250,0 mL glucose van 0,100 M maken (M = 180,16 g/mol): n = 0,100 × 0,2500 = 0,02500 mol; m = 0,02500 × 180,16 = 4,504 g, dus 4,50 g afwegen.
+
+Je brengt de afgewogen stof kwantitatief over in een maatkolf: oplossen, naspoelen van bekerglas, weegschuitje en trechter, aanvullen tot net onder de streep en daarna druppelsgewijs tot de onderkant van de meniscus op de streep staat, en mengen.
+
+**Controlevragen.**
+1. Je lost 4,20 g NaCl (58,44 g/mol) op tot 250,0 mL. Bereken de molariteit.
+2. Hoeveel mL van een 1,00 M oplossing verdun je tot 100,0 mL van 0,050 M?
+
+### Reactievergelijkingen en het molbalansschema
+
+**Kern.** De coëfficiënten in een kloppende reactievergelijking geven de molverhouding; daarmee reken je van de ene stof naar de andere.
+
+Een reactievergelijking zegt niet of een reactie echt verloopt, hoe snel, of hoeveel energie er vrijkomt. Het molbalansschema heeft drie regels:
+
+| Regel | Inhoud (voorbeeld: verbranding van glucose) |
+|---|---|
+| 1. Reactievergelijking | C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O |
+| 2. Molverhouding | 1 : 6 : 6 : 6 |
+| 3. Hoeveelheden (mol) | 0,02500 : 0,1500 : 0,1500 : 0,1500 |
+
+Daaronder reken je eventueel om naar gram: 0,1500 mol CO₂ × 44,01 g/mol = 6,60 g.
+
+**Veelgemaakte fouten.**
+- Rekenen met grammen in plaats van mol bij de verhouding.
+- Een niet-kloppende vergelijking gebruiken.
+
+**Controlevragen.**
+1. Wat zegt een reactievergelijking je wél en wat juist niet?
+2. Hoe werkt een molbalansschema en wat zet je op elk van de drie regels?
+
+### Spectrofotometrie en de wet van Lambert-Beer
+
+**Kern.** Een opgeloste stof absorbeert licht van een bepaalde golflengte; de extinctie is evenredig met de concentratie.
+
+De spectrofotometer stuurt licht van één golflengte door een cuvet en meet hoeveel er doorheen komt. Transmissie T = I/I₀; extinctie (absorbantie) E = −log T. Je meet bij λmax, de golflengte waar de stof het sterkst absorbeert: daar is de meting het gevoeligst. Een gekleurde oplossing absorbeert de complementaire kleur van wat je ziet: een blauwe oplossing absorbeert oranje-rood licht.
+
+Wet van Lambert-Beer: **E = ε · l · c**, met ε de molaire extinctiecoëfficiënt (L·mol⁻¹·cm⁻¹), l de weglengte van de cuvet (cm) en c de concentratie (mol/L).
+
+| E | T |
+|---|---|
+| 0 | 100% |
+| 0,30 | 50% |
+| 1,0 | 10% |
+| 2,0 | 1% |
+
+**Rekenvoorbeeld.** E = 0,82 bij λmax, ε = 2,05 · 10⁴ L·mol⁻¹·cm⁻¹, l = 1,00 cm. c = 0,82 / (2,05 · 10⁴ × 1,00) = 4,0 · 10⁻⁵ mol/L.
+
+Eerst meet je altijd een blanco (oplosmiddel in dezelfde cuvet) om de absorptie van cuvet en oplosmiddel op nul te zetten.
+
+**Veelgemaakte fouten.**
+- Met transmissie rekenen in plaats van met extinctie.
+- De cuvet aan de doorzichtige kant vastpakken.
+
+**Controlevragen.**
+1. Waarom meet je bij λmax?
+2. Wat gebeurt er met E als je een cuvet van 0,5 cm gebruikt?
+
+### Uit de collegeslides
+
 30 onderdelen · Kennistoets.
 
-### Klik om stijl te bewerken
+#### Klik om stijl te bewerken
 
-#### SDS lezen (10 min)
+**SDS lezen (10 min)**
 
 - Bekijk SDS over Formamide
 
@@ -2428,9 +2896,9 @@ Stdev.steekproef = schatting van de populatiestandaardeviatie op basis van de st
 
 *Bron: Biomoleculen in de praktijk_week 3.1.pptx, slide 11.*
 
-### Chemisch rekenen
+#### Chemisch rekenen
 
-#### Active recall chemisch rekenen
+**Active recall chemisch rekenen**
 
 - De eenheid mol staat voor een aantal
 
@@ -2446,7 +2914,7 @@ Stdev.steekproef = schatting van de populatiestandaardeviatie op basis van de st
 
 *Bron: Biomoleculen in de praktijk_week 3.1.pptx, slide 16.*
 
-#### Oefening (5 min)
+**Oefening (5 min)**
 
 - Wat is de concentratie van CoCl2.2H2O in mol/L?
 
@@ -2458,7 +2926,7 @@ Stdev.steekproef = schatting van de populatiestandaardeviatie op basis van de st
 
 *Bron: Biomoleculen in de praktijk_week 3.1.pptx, slide 17.*
 
-#### Stappenplan
+**Stappenplan**
 
 - 1. Noteer eerst alle gegevens
 
@@ -2474,13 +2942,13 @@ Stdev.steekproef = schatting van de populatiestandaardeviatie op basis van de st
 
 *Bron: Biomoleculen in de praktijk_week 3.1.pptx, slide 18.*
 
-#### Opdracht (5 min)
+**Opdracht (5 min)**
 
 Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt echter alleen een voorraadfles met 4,00 molL1 natriumsulfaatoplossing. Uit deze voorraadfles pipetteer je 20,0 mL. Bereken het volume water dat moet worden toegevoegd om een concentratie van 0,500 molL1 te verkrijgen.
 
 *Bron: Biomoleculen in de praktijk_week 3.1.pptx, slide 21.*
 
-#### Gegevens
+**Gegevens**
 
 - 500 mM stockoplossing van EDTA
 
@@ -2492,9 +2960,9 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.1.pptx, slide 22.*
 
-### Reactievergelijkingen en stochiometrie
+#### Reactievergelijkingen en stochiometrie
 
-#### Reactievergelijkingen en stoichiometrie
+**Reactievergelijkingen en stoichiometrie**
 
 - Reactievergelijking:
 
@@ -2516,7 +2984,7 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.1.pptx, slide 30.*
 
-#### Reactievergelijk zegt niks over:
+**Reactievergelijk zegt niks over**
 
 - de hoeveelheden van de stoffen die aanwezig zijn,
 
@@ -2526,7 +2994,7 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.1.pptx, slide 31.*
 
-#### Wat is een reactievergelijking
+**Wat is een reactievergelijking**
 
 - Een voorbeeld: 2 H2 + O2  2 H2O
 
@@ -2550,7 +3018,7 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.1.pptx, slide 32.*
 
-#### Een paar tips
+**Een paar tips**
 
 - Kijk wat er gebeurt; bijvoorbeeld
 
@@ -2568,7 +3036,7 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.1.pptx, slide 36.*
 
-#### Samenvatting
+**Samenvatting**
 
 - Kloppend maken van reactievergelijkingen:
 
@@ -2582,7 +3050,7 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.1.pptx, slide 38.*
 
-#### Molbalansschema
+**Molbalansschema**
 
 - Voorbeeld van een molbalansschema
 
@@ -2598,7 +3066,7 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.1.pptx, slide 39.*
 
-#### Oefenopgave (10 min)
+**Oefenopgave (10 min)**
 
 - Ethanol (in de volksmond beter bekend als alcohol) kan ontstaan door de vergisting van suiker, C12H22O11:
 
@@ -2612,7 +3080,7 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.1.pptx, slide 44.*
 
-#### Gegevens en vraag
+**Gegevens en vraag**
 
 - 1 C12H22O11(aq) + 1 H2O  4 C2H5OH(aq) + 4 CO2(g)
 
@@ -2630,9 +3098,9 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.1.pptx, slide 45.*
 
-### = 2,92 mol sucrose
+#### = 2,92 mol sucrose
 
-#### Oefenopgave
+**Oefenopgave**
 
 - Ethanol (in de volksmond beter bekend als alcohol) kan ontstaan door de vergisting van suiker, C12H22O11:
 
@@ -2646,9 +3114,9 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.1.pptx, slide 47.*
 
-### Spectrofotometer
+#### Spectrofotometer
 
-#### Spectrofotometer wordt gebruikt voor:
+**Spectrofotometer wordt gebruikt voor**
 
 - kwantificatie van stof
 
@@ -2660,7 +3128,7 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.1.pptx, slide 52.*
 
-#### Transmissie
+**Transmissie**
 
 - Transmissie: De hoeveelheid licht die wordt doorgelaten in de oplossing
 
@@ -2672,17 +3140,13 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.1.pptx, slide 53.*
 
-### Absorptiemaxima bepalen
-
-#### \| 56
+#### Absorptiemaxima bepalen
 
 - Verband tussen transmissie en extinctie en concentratie
 
 - Extinctie: De hoeveelheid licht die wordt geabsorbeerd door een oplossing
 
 *Bron: Biomoleculen in de praktijk_week 3.1.pptx, slide 56.*
-
-#### \| 57
 
 - Logaritmisch verband
 
@@ -2698,7 +3162,7 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.1.pptx, slide 57.*
 
-#### Wet van lambert-beer:
+**Wet van lambert-beer**
 
 - E = ε⋅l⋅c
 
@@ -2716,9 +3180,9 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.1.pptx, slide 58.*
 
-### Uitwerking mbv dimensieanalyse
+#### Uitwerking mbv dimensieanalyse
 
-#### Belangrijk!
+**Belangrijk!**
 
 - Wet van Lambert-Beer zegt dus dat er een lineaire relatie is tussen absorptie van licht en de concentratie van het monster. Deze wet kan je dus alleen toepassen wanneer er een lineaire relatie is tussen absorptie en concentratie.
 
@@ -2728,7 +3192,7 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.1.pptx, slide 60.*
 
-#### Let op
+**Let op**
 
 - Cuvetten zijn gemaakt van moleculen en kunnen ook fotonen absorberen!
 
@@ -2738,7 +3202,7 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.1.pptx, slide 61.*
 
-#### Praktijkles spectrofotometrie
+**Praktijkles spectrofotometrie**
 
 - ʎmax bepalen van verschillende stoffen.
 
@@ -2756,7 +3220,7 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.1.pptx, slide 63.*
 
-#### Wat hebben we geleerd?
+**Wat hebben we geleerd?**
 
 - Wat ken & kun je na deze les:
 
@@ -2766,7 +3230,7 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.1.pptx, slide 65.*
 
-#### Praktijkles
+**Praktijkles**
 
 - Voorbereiding
 
@@ -2778,9 +3242,9 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.1.pptx, slide 67.*
 
-### Kernvraag
+#### Kernvraag
 
-#### Wat zegt een reactievergelijking je wél en wat juist niet?
+**Wat zegt een reactievergelijking je wél en wat juist niet?**
 
 - Wél: welke stoffen reageren en ontstaan, en in welke molverhouding dat gebeurt (de stoichiometrie).
 
@@ -2792,7 +3256,7 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.1.pptx.*
 
-#### Hoe werkt een molbalansschema en wat zet je op elk van de drie regels?
+**Hoe werkt een molbalansschema en wat zet je op elk van de drie regels?**
 
 - Regel 1 (begin): de hoeveelheden stof in mol die je aan het begin hebt, berekend uit massa en molmassa of uit volume en concentratie.
 
@@ -2828,7 +3292,7 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.1.pptx.*
 
-#### Je lost 4,20 g NaCl (M = 58,44 g/mol) op tot 250,0 mL oplossing. Bereken de molariteit.
+**Je lost 4,20 g NaCl (M = 58,44 g/mol) op tot 250,0 mL oplossing. Bereken de molariteit.**
 
 - Reken de massa om naar mol: n = m / M = 4,20 / 58,44 = 0,0719 mol.
 
@@ -2842,11 +3306,74 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 ## Les 6 – Biomoleculen week 3.2
 
+In deze les maak je een kalibratielijn in Excel en leer je wat R² betekent, je rekent met significante cijfers, je schrijft resultaten en je oefent met polariteit en molecuulgeometrie.
+
+### De kalibratielijn en R²
+
+**Kern.** Met standaarden van bekende concentratie maak je een rechte lijn E = a · c + b; daarmee reken je de concentratie van een monster uit.
+
+Werkwijze in Excel:
+1. Zet de concentraties (x) en extincties (y) in twee kolommen.
+2. Maak een spreidingsdiagram (geen lijngrafiek) met de concentratie op de x-as.
+3. Voeg een lineaire trendlijn toe met vergelijking en R².
+4. Reken het monster uit met c = (E − b) / a.
+
+R² is de fractie van de variatie in y die door x wordt verklaard: R² = SSR/SST. SST is de som van de gekwadrateerde afstanden van de punten tot het gemiddelde van y; SSR is het deel dat de lijn verklaart. Een R² van 0,999 betekent dat de punten heel goed op een rechte lijn liggen. R² zegt niets over de juistheid van je standaarden.
+
+Een meetwaarde buiten het bereik van de standaarden reken je niet uit (niet extrapoleren): verdun het monster en meet opnieuw.
+
+**Rekenvoorbeeld.** y = 0,00583x + 0,0022, monster E = 0,301: c = (0,301 − 0,0022) / 0,00583 = 51 g/L.
+
+Voor het praktijkverslag en de praktijktoets maak je een kalibratielijn van een (on)afhankelijke duplo in Excel. Het docententeam heeft daarvoor een Excel-bestand gemaakt (‘Hoe maak je de kalibratielijn’, onder Excel-vaardigheden) dat drie manieren laat zien, waarvan er twee niet goed zijn. Lees de uitleg erbij, zodat je weet waarom.
+
+**Controlevragen.**
+1. Wat betekent R² bij een kalibratielijn, en hoe is die waarde opgebouwd uit SST en SSR?
+2. Wat doe je met een monster waarvan de extinctie boven de hoogste standaard ligt?
+
+### Significante cijfers en exacte getallen
+
+**Kern.** Een antwoord is nooit nauwkeuriger dan de minst nauwkeurige meetwaarde.
+
+| Bewerking | Regel | Voorbeeld |
+|---|---|---|
+| Vermenigvuldigen en delen | evenveel significante cijfers als de meetwaarde met de minste | 4,20 g / 58,44 g/mol = 0,0719 mol |
+| Optellen en aftrekken | evenveel decimalen als de meetwaarde met de minste | 12,52 mL + 0,3 mL = 12,8 mL |
+
+Nullen vóór het eerste cijfer tellen niet mee (0,0050 heeft twee significante cijfers), nullen erachter wel. Exacte getallen (definities zoals 1 L = 1000 mL, tellingen zoals 5 metingen) beperken het aantal significante cijfers niet. Rond pas aan het eind af.
+
+**Controlevragen.**
+1. Welke twee regels gelden voor significante cijfers bij rekenen met meetwaarden?
+2. Hoeveel significante cijfers heeft 2,50 · 10³?
+
+### Resultaten schrijven
+
+**Kern.** De resultaten laten zien wat je gevonden hebt, in figuren en tabellen met een korte tekst; verklaringen komen in de discussie.
+
+- Begin met de belangrijkste uitkomst en verwijs naar de figuur of tabel.
+- Figuren hebben een nummer en titel onder de figuur, aslabels met eenheden; tabellen een nummer en titel erboven.
+- Geen ruwe data of tussenberekeningen (die staan in je labjournaal), geen verklaringen.
+
+**Controlevragen.**
+1. Waarom hoort "de waarde was te hoog door een vieze cuvet" niet in de resultaten?
+2. Wat moet er bij een figuur in een verslag staan?
+
+### Polariteit van moleculen
+
+**Kern.** Een molecuul is polair als het polaire bindingen heeft én de dipolen elkaar door de vorm niet opheffen.
+
+Een binding is polair als de atomen verschillen in elektronegativiteit (O en N trekken sterker aan elektronen dan C en H). CO₂ heeft twee polaire bindingen, maar is lineair: de dipolen heffen elkaar op en het molecuul is apolair. Water is gebogen en dus polair. NH₃ (piramide) is polair, CH₄ (symmetrische tetraëder) apolair.
+
+**Controlevragen.**
+1. Waarom is CO₂ apolair en H₂O polair?
+2. Is CH₂Cl₂ polair? Leg uit.
+
+### Uit de collegeslides
+
 19 onderdelen · Kennistoets.
 
-### Biomoleculen week 3.2
+#### Biomoleculen week 3.2
 
-#### Kalibratielijn maken in Excel
+**Kalibratielijn maken in Excel**
 
 - Pak het “Excel-bestand Spectrofotometrie” met de ingevulde gemeten extincties erbij.
 
@@ -2856,7 +3383,7 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.2.pptx, slide 4.*
 
-#### R2 = variantieverklaring
+**R2 = variantieverklaring**
 
 - R2 = Een index om te bepalen hoe goed jouw model past bij de verzamelde data. Dus: hoe goed komt de voorspelde data uit het model overeen met jouw waargenomen data?
 
@@ -2876,7 +3403,7 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.2.pptx, slide 7.*
 
-#### R2 wat zegt dit?
+**R2 wat zegt dit?**
 
 - De concentratie van blauwe kleurstof verklaart 96,5% van de variantie van de gemeten extinctie.
 
@@ -2906,7 +3433,7 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.2.pptx, slide 9.*
 
-#### SST berekenen
+**SST berekenen**
 
 - Concentratie Blauw (mmol/L) | Extincties
 
@@ -2956,7 +3483,7 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.2.pptx, slide 10.*
 
-#### SSR berekenen
+**SSR berekenen**
 
 - Concentratie Blauw (mmol/L) | Extincties | Voorspelling y = 0,022x-0,0373
 
@@ -2990,9 +3517,9 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.2.pptx, slide 11.*
 
-### Goede fit
+#### Goede fit
 
-#### Exacte getallen
+**Exacte getallen**
 
 - Exacte getallen versus niet-exacte getallen:
 
@@ -3008,9 +3535,9 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.2.pptx, slide 16.*
 
-### significantie
+#### significantie
 
-#### Significantie
+**Significantie**
 
 - Berekeningen
 
@@ -3024,7 +3551,7 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.2.pptx, slide 19.*
 
-#### Pas dit toe op jouw verkregen data (15 min)
+**Pas dit toe op jouw verkregen data (15 min)**
 
 - Hoeveel decimalen telde de spectrofotometer en sampler?
 
@@ -3038,7 +3565,7 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.2.pptx, slide 23.*
 
-#### Voorbeeld
+**Voorbeeld**
 
 - Bereken de pH van 0,10 M zoutzuur. Geef je antwoord in de juiste significantie.
 
@@ -3062,9 +3589,9 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.2.pptx, slide 25.*
 
-### Resultaten schrijven
+#### Resultaten schrijven
 
-#### Resultaten
+**Resultaten**
 
 - Resultaat kort inleiden.
 
@@ -3098,7 +3625,7 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.2.pptx, slide 27.*
 
-#### Voorbeeld opbouw van resultaten
+**Voorbeeld opbouw van resultaten**
 
 - In het experiment is gekeken of lactose en glucose door de bacteriën Lactobacillus delbrueckii spp bulgaricus en Streptococcus thermophilus worden omgezet. Tijdens de fermentatie van suikers zetten de twee bacteriën suikers om tot melkzuur. Melkzuur verlaagt de pH van het medium en dit
 
@@ -3130,15 +3657,15 @@ Stel dat je een 0,500 molL1 natriumsulfaatoplossing nodig hebt. Je hebt ec
 
 *Bron: Biomoleculen in de praktijk_week 3.2.pptx, slide 28.*
 
-#### Voorbeeld resultaten
+**Voorbeeld resultaten**
 
 In dit experiment is het effect van temperatuur op de activiteit van bovine alkalische fosfatase onderzocht. De omzetting van 4-nitrofenylfosfaat naar 4-nitrofenol is gemeten na 15 minuten incubatie met behulp van spectrofotometrie. De U/L zijn verder berekend uit de concentraties 4-nitrofenol (zie Excel). De enzymactiviteit als functie van temperatuur in °C een grafiek gezet. De duploverschil van 41 °C was 6% . Het optimum ligt tussen de 35,9 °C en 41°C.
 
 *Bron: Biomoleculen in de praktijk_week 3.2.pptx, slide 29.*
 
-### Labjournaal
+#### Labjournaal
 
-#### Samenvatting spectrofotometrie
+**Samenvatting spectrofotometrie**
 
 - Alleen heldere vloeistoffen kunnen gemeten worden in de spectrofotometer;
 
@@ -3152,7 +3679,7 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 3.2.pptx, slide 31.*
 
-#### Oefenen: geometrie en polariteit
+**Oefenen: geometrie en polariteit**
 
 - Trans-1,2-dichlooretheen
 
@@ -3214,9 +3741,7 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 3.2.pptx, slide 33.*
 
-### | 34
-
-#### \| 37
+#### | 34
 
 - Aantal elektrondomeinen | Elektron geometrie | Moleculaire geometrie | Voorbeeld
 
@@ -3236,9 +3761,9 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 3.2.pptx, slide 37.*
 
-### Kernvraag
+#### Kernvraag
 
-#### Wat betekent R² bij een kalibratielijn, en hoe is die waarde opgebouwd uit SST en SSR?
+**Wat betekent R² bij een kalibratielijn, en hoe is die waarde opgebouwd uit SST en SSR?**
 
 - R² is een index voor hoe goed het model (de regressielijn) bij je data past: hoe goed de voorspelde waarden overeenkomen met de gemeten waarden.
 
@@ -3262,7 +3787,7 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 3.2.pptx.*
 
-#### Welke twee regels gelden voor significante cijfers bij rekenen met meetwaarden?
+**Welke twee regels gelden voor significante cijfers bij rekenen met meetwaarden?**
 
 - Bij vermenigvuldigen en delen krijgt de uitkomst evenveel significante cijfers als de meetwaarde met het kleinste aantal significante cijfers.
 
@@ -3276,11 +3801,86 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 ## Les 7 – Biomoleculen week 4.1
 
+In deze les bouw je verder aan Lewisstructuren (uitzonderingen op de octetregel en formele lading), lees en teken je skeletformules, herken je functionele groepen in biomoleculen en leer je een doel en hypothese schrijven. Op het lab toon je reducerende suikers aan met Benedicts reagens.
+
+### Uitzonderingen op de octetregel en formele lading
+
+**Kern.** Niet elk atoom heeft in een Lewisstructuur precies acht elektronen; met de formele lading kies je de beste structuur.
+
+| Uitzondering | Voorbeeld | Toelichting |
+|---|---|---|
+| Elektronentekort | BF₃ | Boor heeft maar zes elektronen om zich heen |
+| Uitgebreid octet | PCl₅, SF₆ | Atomen vanaf periode 3 kunnen meer dan acht elektronen hebben |
+| Oneven aantal elektronen | NO | Niet elk atoom kan een octet krijgen (radicaal) |
+
+Formele lading (FL) = valentie-elektronen − vrije elektronen − ½ × bindende elektronen. De som van de formele ladingen is gelijk aan de lading van het deeltje. De beste structuur heeft zo klein mogelijke formele ladingen, en een eventuele negatieve lading op het meest elektronegatieve atoom.
+
+**Rekenvoorbeeld.** N in NH₄⁺: 5 − 0 − ½ × 8 = +1. In :C≡O: heeft C een FL van −1 en O van +1; de som is 0.
+
+**Controlevragen.**
+1. Wanneer mag een atoom in een Lewisstructuur van de octetregel afwijken, en hoe controleer je zo’n structuur?
+2. Bereken de formele lading van O in OH⁻.
+
+### Skeletformules
+
+**Kern.** In een skeletformule is elk hoekpunt en uiteinde een koolstofatoom; H-atomen aan koolstof teken je niet.
+
+- Elke lijn is een binding; een dubbele lijn een dubbele binding.
+- Heteroatomen (O, N, S, halogenen) en de H-atomen daaraan schrijf je wel uit (–OH, –NH₂).
+- Vul bij elk C-atoom aan tot vier bindingen met H-atomen.
+
+**Voorbeeld.** Een zigzaglijn met vijf punten en OH aan één uiteinde is pentaan-1-ol, C₅H₁₂O.
+
+**Voorbeeld.** HO–CH₂–CH₂–C(=O)–O–CH₂–CH(NH₂)–COOH bevat een hydroxylgroep, een ester, een aminogroep en een carboxylgroep. Bij hydrolyse van de ester ontstaan 3-hydroxypropaanzuur en het aminozuur serine.
+
+**Controlevragen.**
+1. Hoeveel H-atomen zitten er aan een C-atoom met twee lijnen eraan?
+2. Noem vier functionele groepen die je in biomoleculen tegenkomt en zeg per groep waar ze voorkomen.
+
+### Reducerende suikers en Benedicts reagens
+
+**Kern.** Benedicts reagens (blauw, Cu²⁺) wordt door een reducerende suiker bij verwarmen omgezet in een steenrood neerslag van Cu₂O.
+
+Een reducerende suiker heeft een vrije aldehydegroep of kan die vormen (de ring kan openklappen). De suiker wordt geoxideerd en Cu²⁺ wordt gereduceerd tot Cu⁺. De kleur loopt van groen (weinig) via geel en oranje naar steenrood (veel), dus de test is semikwantitatief.
+
+| Suiker | Benedict | Waarom |
+|---|---|---|
+| glucose | positief | vrije aldehydegroep in de open vorm |
+| fructose | positief | ketose, maar legt in basisch milieu om tot een vorm met aldehydegroep |
+| maltose, lactose | positief | één anomeer C-atoom is nog vrij |
+| sacharose | negatief | beide anomere C-atomen zitten in de glycosidische binding |
+| zetmeel | negatief | vrijwel geen vrije reducerende uiteinden |
+
+**Veelgemaakte fouten.**
+- Vergeten te verwarmen.
+- Denken dat sacharose reducerend is omdat het uit glucose en fructose bestaat.
+
+**Controlevragen.**
+1. Waarom geeft sacharose geen neerslag?
+2. Wat betekent een groene kleur na de test?
+
+### Doel en hypothese schrijven
+
+**Kern.** Het doel zegt wat je wilt weten (SMART); de hypothese is een onderbouwde, toetsbare verwachting.
+
+SMART: specifiek, meetbaar, acceptabel, realistisch, tijdgebonden. Een hypothese bevat een voorspelling én een reden ("... omdat ..."). In de conclusie beantwoord je het doel en bevestig of verwerp je de hypothese.
+
+| Niet goed | Wel goed |
+|---|---|
+| "Onderzoeken of glucose interessant is." | "Bepalen of de glucoseconcentratie in monster X lager is dan 5 mmol/L, met een kalibratielijn, tijdens het practicum van week 4." |
+| "Het experiment gaat lukken." | "Monster X bevat weinig reducerende suiker, omdat de Benedict-test groen kleurde." |
+
+**Controlevragen.**
+1. Waaraan moet een goede doelstelling van een experiment voldoen, en hoe verhoudt die zich tot de hypothese?
+2. Herschrijf "zo goed mogelijk meten" tot een SMART doel.
+
+### Uit de collegeslides
+
 24 onderdelen · Kennistoets.
 
-### Lewisstructuren die niet aan de octetregel voldoen
+#### Lewisstructuren die niet aan de octetregel voldoen
 
-#### Lewisstructuren
+**Lewisstructuren**
 
 - De allerbeste mooiste Lewisstructuren:
 
@@ -3296,7 +3896,7 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.1.pptx, slide 4.*
 
-#### Regels om Lewisstructuren te tekenen
+**Regels om Lewisstructuren te tekenen**
 
 - Zet alle atomen op de juiste positie zonder deze met elkaar te verbinden.
 
@@ -3318,7 +3918,7 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.1.pptx, slide 5.*
 
-#### Elektronen in orbits
+**Elektronen in orbits**
 
 - Atoommodel van Bohr: elektronen bevinden zich in een vaste circulaire baan (orbit, schil) rondom een atoom.
 
@@ -3334,7 +3934,7 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.1.pptx, slide 8.*
 
-#### Octetregel? Edelgasregel?
+**Octetregel? Edelgasregel?**
 
 - Het aantal valentie-elektronen van de hoofdgroep-elementen is makkelijk te bepalen.
 
@@ -3346,7 +3946,7 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.1.pptx, slide 9.*
 
-#### Octetregel vs Formele lading
+**Octetregel vs Formele lading**
 
 - Als de formele ladingen goed worden benoemd: dan mag er veel!
 
@@ -3376,7 +3976,7 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.1.pptx, slide 10.*
 
-#### Octet Rule vs Formal Charge IV
+**Octet Rule vs Formal Charge IV**
 
 - Les 1
 
@@ -3406,9 +4006,9 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.1.pptx, slide 12.*
 
-### Skeletstructuurformules
+#### Skeletstructuurformules
 
-#### Structuurformules
+**Structuurformules**
 
 - Lewisstructuur
 
@@ -3454,7 +4054,7 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.1.pptx, slide 14.*
 
-#### Skelet structuurformules 2/4
+**Skelet structuurformules 2/4**
 
 - Hoekpunt: CH2
 
@@ -3464,7 +4064,7 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.1.pptx, slide 16.*
 
-#### Oefening: skelet structuurformules 3/4 (10 min)
+**Oefening: skelet structuurformules 3/4 (10 min)**
 
 - Hoeveel koolstof- & waterstofatomen heeft dit molecuul?
 
@@ -3478,7 +4078,7 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.1.pptx, slide 17.*
 
-#### Oefening: skelet structuurformules 4/4 (10 min)
+**Oefening: skelet structuurformules 4/4 (10 min)**
 
 - Wat zien we hieronder?
 
@@ -3510,7 +4110,7 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.1.pptx, slide 18.*
 
-### Functionele groepen
+#### Functionele groepen
 
 - Functionele groepen zijn onderdelen van moleculen met een vaste samenstelling aan covalente bindingen. Deze zijn grotendeels verantwoordelijk voor de reactiviteit.
 
@@ -3518,7 +4118,7 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.1.pptx, slide 21.*
 
-#### Functionele groepen in Levende Chemie
+**Functionele groepen in Levende Chemie**
 
 - Fosfaatgroep
 
@@ -3554,9 +4154,9 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.1.pptx, slide 22.*
 
-### Huiswerk
+#### Huiswerk
 
-#### Type testen
+**Type testen**
 
 - Ordinaal
 
@@ -3576,9 +4176,9 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.1.pptx, slide 31.*
 
-### Benedict’s reagens
+#### Benedict’s reagens
 
-#### Bij een experiment hoort een doelstelling en hypothese
+**Bij een experiment hoort een doelstelling en hypothese**
 
 - Doelstellingen zijn:
 
@@ -3598,7 +4198,7 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.1.pptx, slide 35.*
 
-#### Doel is SMART
+**Doel is SMART**
 
 - Voorbeeld:
 
@@ -3614,9 +4214,9 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.1.pptx, slide 36.*
 
-### Schrijven van doel en hypothese
+#### Schrijven van doel en hypothese
 
-#### Hypothese
+**Hypothese**
 
 - Specifiek en toetsbaar
 
@@ -3634,7 +4234,7 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.1.pptx, slide 37.*
 
-#### Do Don’t
+**Do Don’t**
 
 - Toetsbare hypothese
 
@@ -3654,7 +4254,7 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.1.pptx, slide 38.*
 
-#### Rondje schrijven
+**Rondje schrijven**
 
 - Opdracht: Rondje schrijven in drie- of viertallen
 
@@ -3686,7 +4286,7 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.1.pptx, slide 40.*
 
-#### Let op!
+**Let op!**
 
 - Vergeet je eigen drankje niet mee te nemen naar het lab.
 
@@ -3696,7 +4296,7 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.1.pptx, slide 45.*
 
-#### Wat heb je geleerd?
+**Wat heb je geleerd?**
 
 - Wat ken & kun je na deze les:
 
@@ -3710,9 +4310,9 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.1.pptx, slide 46.*
 
-### Kernvraag
+#### Kernvraag
 
-#### Wanneer mag een atoom in een Lewisstructuur van de octetregel afwijken, en hoe controleer je zo’n structuur?
+**Wanneer mag een atoom in een Lewisstructuur van de octetregel afwijken, en hoe controleer je zo’n structuur?**
 
 - Atomen uit rij 1 en 2 van het periodiek systeem houden zich altijd aan de octetregel.
 
@@ -3724,7 +4324,7 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.1.pptx.*
 
-#### Noem vier functionele groepen die je in biomoleculen tegenkomt en zeg per groep waar ze voorkomen.
+**Noem vier functionele groepen die je in biomoleculen tegenkomt en zeg per groep waar ze voorkomen.**
 
 - Carboxygroep (COOH): in aminozuren en vetzuren; bij pH 7 gedeprotoneerd en dus negatief geladen.
 
@@ -3738,7 +4338,7 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.1.pptx.*
 
-#### Waaraan moet een goede doelstelling van een experiment voldoen, en hoe verhoudt die zich tot de hypothese?
+**Waaraan moet een goede doelstelling van een experiment voldoen, en hoe verhoudt die zich tot de hypothese?**
 
 - Het doel is SMART: specifiek, meetbaar, acceptabel, realistisch en tijdgebonden, en het benoemt wát je gaat bepalen met welke methode.
 
@@ -3764,11 +4364,68 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 ## Les 8 – Biomoleculen week 4.2
 
+In deze les gaat het over het verschil tussen labjournaal en praktijkverslag, het schrijven van materiaal en methoden en resultaten, en over isomerie.
+
+### Labjournaal versus praktijkverslag
+
+**Kern.** Het labjournaal is je werkdocument; het verslag is een lopende tekst voor een lezer.
+
+| | Labjournaal | Praktijkverslag |
+|---|---|---|
+| Wanneer | voor, tijdens en direct na het werk | achteraf |
+| Vorm | steekwoorden, schema’s, berekeningen | lopende tekst met vaste opbouw |
+| Data | ruwe data, alle waarnemingen, ook fouten | bewerkte resultaten in figuren en tabellen |
+| Lezer | jijzelf en je begeleider | een vakgenoot die het werk niet kent |
+
+Opbouw van het verslag: inleiding, materiaal en methoden, resultaten, discussie, conclusie (en literatuurlijst).
+
+### Materiaal en methoden en resultaten
+
+**Kern.** Materiaal en methoden beschrijft in de verleden tijd wat er gedaan is, zodat een vakgenoot het kan herhalen; de resultaten tonen wat er gevonden is, zonder verklaring.
+
+Materiaal en methoden:
+- Verleden tijd, beschrijvend ("Er werd 1,00 g glucose afgewogen..."), geen instructies ("Pak een maatkolf").
+- Noem wat nodig is om te herhalen: hoeveelheden, concentraties, apparatuur, golflengte, temperatuur.
+- Laat vanzelfsprekende handelingen weg.
+
+Resultaten:
+- Geen nietszeggende inleidende zinnen ("In dit hoofdstuk worden de resultaten weergegeven").
+- Data in figuren en tabellen; de tekst noemt de belangrijkste uitkomst en verwijst ernaar.
+- Geen verklaringen; die horen in de discussie.
+- Afwijkende waarden laat je zien en je vermeldt of je ze hebt meegenomen.
+
+**Controlevragen.**
+1. Wat zijn de belangrijkste verschillen tussen een labjournaal en een praktijkverslag?
+2. Welke regels gelden voor het hoofdstuk Resultaten van een praktijkverslag?
+
+### Isomerie
+
+**Kern.** Isomeren hebben dezelfde molecuulformule maar een andere structuur (constitutie-isomerie) of een andere ruimtelijke bouw (stereo-isomerie).
+
+| Soort | Kenmerk | Voorbeeld |
+|---|---|---|
+| Constitutie-isomerie | atomen in een andere volgorde | butaan en 2-methylpropaan; ethanol en dimethylether |
+| Cis-trans-isomerie | groepen aan dezelfde of tegenovergestelde kant van een dubbele binding of ring | cis- en trans-but-2-een |
+| Spiegelbeeldisomerie | niet-overlapbare spiegelbeelden (enantiomeren) door een chiraal C-atoom | L- en D-alanine |
+| Conformatie (géén isomerie) | draaiing om een enkelvoudige binding | eclipsed en staggered ethaan |
+
+Een chiraal koolstofatoom heeft vier verschillende groepen. In eiwitten komen vrijwel alleen L-aminozuren voor, in de natuur vooral D-suikers. Onderzoekers waarschuwen voor het maken van "spiegelbacteriën" die volledig uit spiegelbeeldmoleculen bestaan: enzymen en afweer herkennen moleculen op hun ruimtelijke vorm, dus zo’n bacterie zou mogelijk aan het immuunsysteem en natuurlijke vijanden ontsnappen.
+
+**Veelgemaakte fouten.**
+- Conformaties isomeren noemen.
+- Cis-trans zoeken bij een dubbele binding met twee gelijke groepen aan één C-atoom (zoals but-1-een).
+
+**Controlevragen.**
+1. Wat is het verschil tussen constitutie-isomerie, stereo-isomerie en een conformatie?
+2. Welk C-atoom in melkzuur (CH₃–CH(OH)–COOH) is chiraal?
+
+### Uit de collegeslides
+
 18 onderdelen · Kennistoets.
 
-### Labjournaal
+#### Labjournaal
 
-#### Voorbeeld I
+**Voorbeeld I**
 
 - Plot I
 
@@ -3792,7 +4449,7 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.2.pptx, slide 7.*
 
-#### Voorbeeld 2
+**Voorbeeld 2**
 
 - Plot I
 
@@ -3818,7 +4475,7 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.2.pptx, slide 8.*
 
-### Praktijkverslag
+#### Praktijkverslag
 
 **Overeenkomsten en verschillen tussen labjournaal en praktijkverslag Een praktijkverslag is een overzichtelijke weergave van experiment(en) d**
 
@@ -3834,9 +4491,9 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.2.pptx, slide 10.*
 
-### Materiaal en methoden
+#### Materiaal en methoden
 
-#### Opdracht materiaal en methoden
+**Opdracht materiaal en methoden**
 
 - Voorbeelden materiaal en methoden staan in Comproved (In jouw Avans-mail heb je de opdrachten toegestuurd gekregen)
 
@@ -3880,9 +4537,9 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.2.pptx, slide 14.*
 
-### Resultaten
+#### Resultaten
 
-#### Opdracht resultaten
+**Opdracht resultaten**
 
 - Ga naar jouw Avans-mail en open de opdracht Comproved - Resultaten
 
@@ -3894,7 +4551,7 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.2.pptx, slide 21.*
 
-#### (1) Direct resultaten geven óf (2) “foute inleidende zinnen”
+**(1) Direct resultaten geven óf (2) “foute inleidende zinnen”**
 
 - Voorbeeld:
 
@@ -3934,7 +4591,7 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.2.pptx, slide 23.*
 
-#### 15 x
+**15 x**
 
 - Overzichtelijke tabellen
 
@@ -3950,7 +4607,7 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.2.pptx, slide 24.*
 
-#### Data alleen in figuren en tabellen
+**Data alleen in figuren en tabellen**
 
 - Voorbeeld:
 
@@ -3968,7 +4625,7 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.2.pptx, slide 26.*
 
-#### Verklaringen geven voor de behaalde resultaten in het hoofdstuk resultaten.
+**Verklaringen geven voor de behaalde resultaten in het hoofdstuk resultaten.**
 
 - Voorbeeld:
 
@@ -3990,9 +4647,9 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.2.pptx, slide 27.*
 
-### isomerie
+#### isomerie
 
-#### Welke type isomerie is dit? En waarom?
+**Welke type isomerie is dit? En waarom?**
 
 - (groepen van) atomen zijn anders gerangschikt.
 
@@ -4014,7 +4671,7 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.2.pptx, slide 41.*
 
-#### Welke type isomerie is dit van arabinose? En waarom?
+**Welke type isomerie is dit van arabinose? En waarom?**
 
 - D- arabinose L-arabinose
 
@@ -4028,13 +4685,13 @@ In dit experiment is het effect van temperatuur op de activiteit van bovine alka
 
 *Bron: Biomoleculen in de praktijk_week 4.2.pptx, slide 43.*
 
-#### Spiegelbacteriën (synthetische bacteriën zijn in opspraak)
+**Spiegelbacteriën (synthetische bacteriën zijn in opspraak)**
 
 Potentiële infectieziekten waarop het immuunsysteem niet meer kan reageren en waarop medicijnen niet meer werken
 
 *Bron: Biomoleculen in de praktijk_week 4.2.pptx, slide 45.*
 
-#### Conformaties
+**Conformaties**
 
 - Moleculen zijn niet star, maar flexibel
 
@@ -4048,9 +4705,9 @@ Potentiële infectieziekten waarop het immuunsysteem niet meer kan reageren en w
 
 *Bron: Biomoleculen in de praktijk_week 4.2.pptx, slide 46.*
 
-### Kernvraag
+#### Kernvraag
 
-#### Wat zijn de belangrijkste verschillen tussen een labjournaal en een praktijkverslag?
+**Wat zijn de belangrijkste verschillen tussen een labjournaal en een praktijkverslag?**
 
 - Het labjournaal is chronologisch en volledig: alles wat je deed en zag, inclusief fouten, ruwe data en afwijkingen van het protocol, vastgelegd op het moment zelf.
 
@@ -4062,7 +4719,7 @@ Potentiële infectieziekten waarop het immuunsysteem niet meer kan reageren en w
 
 *Bron: Biomoleculen in de praktijk_week 4.2.pptx.*
 
-#### Welke regels gelden voor het hoofdstuk Resultaten van een praktijkverslag?
+**Welke regels gelden voor het hoofdstuk Resultaten van een praktijkverslag?**
 
 - Geef data alleen in figuren en tabellen, elk met een nummer en een zelfstandig leesbare titel of legenda; herhaal de getallen niet in de tekst.
 
@@ -4074,7 +4731,7 @@ Potentiële infectieziekten waarop het immuunsysteem niet meer kan reageren en w
 
 *Bron: Biomoleculen in de praktijk_week 4.2.pptx.*
 
-#### Wat is het verschil tussen constitutie-isomerie, stereo-isomerie en een conformatie?
+**Wat is het verschil tussen constitutie-isomerie, stereo-isomerie en een conformatie?**
 
 - Constitutie-isomeren (structuurisomeren) hebben dezelfde molecuulformule maar een andere volgorde van bindingen, bijvoorbeeld butaan en 2-methylpropaan.
 
@@ -4088,11 +4745,75 @@ Potentiële infectieziekten waarop het immuunsysteem niet meer kan reageren en w
 
 ## Les 9 – Biomoleculen week 5.1
 
+In deze les reken je aan titraties, leer je waarom je een titrant titerstelt, bereid je de DNA-isolatie uit aardbei voor en schrijf je een discussie en conclusie. Ook bespreek je hoe taalmodellen (LLM’s) werken en wat je ermee mag bij het verslag.
+
+### Titratie en titerstellen
+
+**Kern.** Bij een titratie voeg je een oplossing met bekende concentratie toe tot het equivalentiepunt; uit het verbruikte volume bereken je de onbekende hoeveelheid.
+
+Het equivalentiepunt is het punt waarop de stoffen precies in de molverhouding van de reactievergelijking hebben gereageerd. Een indicator laat dat zien als zijn omslagtraject in de steile sprong van de titratiecurve valt.
+
+Stappenplan berekening:
+1. Reactievergelijking en molverhouding.
+2. n(titrant) = c × V (in L).
+3. Via de molverhouding naar n(onbekende stof).
+4. Omrekenen naar de gevraagde eenheid (mol/L, g, mg/L).
+
+**Rekenvoorbeeld.** 25,00 mL HCl wordt getitreerd met 12,50 mL NaOH van 0,2000 M. n(NaOH) = 2,500 · 10⁻³ mol = n(HCl); c(HCl) = 2,500 · 10⁻³ / 0,02500 = 0,1000 mol/L.
+
+Titerstellen: NaOH is hygroscopisch en neemt CO₂ uit de lucht op, dus de echte concentratie wijkt af van wat je denkt. Je bepaalt de exacte concentratie met een oertiterstof, zoals kaliumwaterstofftalaat (KHP, 204,22 g/mol), die zuiver, stabiel en goed af te wegen is. Voorbeeld: 0,5105 g KHP vraagt 24,80 mL NaOH: c = (0,5105/204,22)/0,02480 = 0,1008 mol/L.
+
+**Veelgemaakte fouten.**
+- mL niet omrekenen naar L.
+- De buret niet naspoelen met titrant, waardoor de titrant verdund wordt.
+
+**Controlevragen.**
+1. Waarom moet je een titrant titerstellen voordat je er een onbekend gehalte mee bepaalt?
+2. Welke indicator past bij een titratie van een sterk zuur met een sterke base?
+
+### DNA isoleren uit aardbei
+
+**Kern.** Je breekt de cellen open, maakt het DNA los van eiwitten en laat het neerslaan in koude ethanol.
+
+| Stap | Functie |
+|---|---|
+| Pletten | celwanden mechanisch kapotmaken |
+| Afwasmiddel | membranen (cel en kern) oplossen |
+| Zout | ladingen afschermen en eiwitten van het DNA losmaken |
+| Filtreren | celresten verwijderen |
+| IJskoude ethanol | DNA lost er niet in op en slaat neer als witte draden |
+
+Gecultiveerde aardbeien hebben acht kopieën van elk chromosoom (octoploïd) en zijn zacht, daarom levert dit experiment veel DNA. In week 6 meet je de hoeveelheid en zuiverheid met de spectrofotometer (les 11).
+
+### Discussie en conclusie
+
+**Kern.** De conclusie beantwoordt kort het doel en de hypothese; de discussie legt uit wat de resultaten betekenen.
+
+Basisregels voor de discussie:
+- Noem het belangrijkste resultaat en vergelijk het met de verwachting of literatuur.
+- Verklaar afwijkingen, onderbouwd met waarnemingen of bronnen; niet "menselijke fouten".
+- Bespreek de betrouwbaarheid en de gevolgen.
+- Doe een concrete aanbeveling voor vervolgonderzoek.
+
+De conclusie bevat geen nieuwe resultaten en geen uitleg.
+
+### Taalmodellen (LLM’s) en het verslag
+
+**Kern.** Een taalmodel voorspelt woorden die waarschijnlijk volgen; het kan overtuigend klinken en toch feiten of bronnen verzinnen.
+
+Voor het praktijkverslag mag je AI alleen gebruiken voor taal en om bronnen te zoeken. Je neemt je prompts op in een promptlijst bij de literatuurlijst en controleert elke bron zelf, want een taalmodel is slecht in het geven van echte bronnen.
+
+**Controlevragen.**
+1. Wat hoort in de discussie van een praktijkverslag, en wat hoort juist in de conclusie?
+2. Welke afspraken gelden voor het gebruik van een taalmodel (LLM) bij je praktijkverslag?
+
+### Uit de collegeslides
+
 32 onderdelen · Kennistoets.
 
-### Titratie
+#### Titratie
 
-#### Titraties
+**Titraties**
 
 - Uitwerkingen oefeningen:
 
@@ -4110,7 +4831,7 @@ Potentiële infectieziekten waarop het immuunsysteem niet meer kan reageren en w
 
 *Bron: Biomoleculen in de praktijk_week 5.1.pptx, slide 4.*
 
-#### Titerstellen
+**Titerstellen**
 
 - De uitvoering van een titerstelling is het zelfde als een normale titratie. Het verschil zit in de stof die gebruikt wordt. Namelijk een oertiterstof, voorbeeld hiervan is oxaalzuur dihydraat (C2H2O4·2H2O)
 
@@ -4126,7 +4847,7 @@ Potentiële infectieziekten waarop het immuunsysteem niet meer kan reageren en w
 
 *Bron: Biomoleculen in de praktijk_week 5.1.pptx, slide 5.*
 
-#### Active recall (5 min)
+**Active recall (5 min)**
 
 - 3 2
 
@@ -4140,7 +4861,7 @@ Potentiële infectieziekten waarop het immuunsysteem niet meer kan reageren en w
 
 *Bron: Biomoleculen in de praktijk_week 5.1.pptx, slide 7.*
 
-#### Voorbeeld Titraties
+**Voorbeeld Titraties**
 
 - Voorbeeld titratie reactie:H2SO4 + 2 KOH  K2SO4 + 2 H2OBereken de concentratie van 25 mL KOH wanneer er 15,44 mL 0,101 M H2SO4 nodig is om alle KOH om te zetten.
 
@@ -4152,7 +4873,7 @@ Potentiële infectieziekten waarop het immuunsysteem niet meer kan reageren en w
 
 *Bron: Biomoleculen in de praktijk_week 5.1.pptx, slide 9.*
 
-#### Voorbeeld berekening titratie
+**Voorbeeld berekening titratie**
 
 - Stap 1: Schrijf reactievergelijking op
 
@@ -4170,7 +4891,7 @@ Potentiële infectieziekten waarop het immuunsysteem niet meer kan reageren en w
 
 *Bron: Biomoleculen in de praktijk_week 5.1.pptx, slide 10.*
 
-#### Stap 4: Reken om naar gewenste eenheid
+**Stap 4: Reken om naar gewenste eenheid**
 
 - 0,125 mol/L
 
@@ -4184,7 +4905,7 @@ Potentiële infectieziekten waarop het immuunsysteem niet meer kan reageren en w
 
 *Bron: Biomoleculen in de praktijk_week 5.1.pptx, slide 14.*
 
-#### Oefening titraties (10 min)
+**Oefening titraties (10 min)**
 
 - Een 0,1000 molL1 KOH-oplossing wordt getitreerd met zwavelzuur (H2SO4 = 0,1230 molL1).
 
@@ -4192,7 +4913,7 @@ Potentiële infectieziekten waarop het immuunsysteem niet meer kan reageren en w
 
 *Bron: Biomoleculen in de praktijk_week 5.1.pptx, slide 15.*
 
-#### Berekening titratie
+**Berekening titratie**
 
 - Stap 1: Schrijf reactievergelijking op
 
@@ -4206,7 +4927,7 @@ Potentiële infectieziekten waarop het immuunsysteem niet meer kan reageren en w
 
 *Bron: Biomoleculen in de praktijk_week 5.1.pptx, slide 16.*
 
-#### Oefening titraties (15 min)
+**Oefening titraties (15 min)**
 
 - 25,00 mL zwavelzuur wordt getitreerd met natronloog, CNaOH = 0,1226 molL1. Voor de titratie is 23,60 mL titreervloeistof nodig. Stel de kloppende reactievergelijking van de titratiereactie op en bereken CH2SO4.
 
@@ -4216,7 +4937,7 @@ Potentiële infectieziekten waarop het immuunsysteem niet meer kan reageren en w
 
 *Bron: Biomoleculen in de praktijk_week 5.1.pptx, slide 21.*
 
-#### Uitwerking molbalansschema
+**Uitwerking molbalansschema**
 
 - Voor
 
@@ -4232,7 +4953,7 @@ Potentiële infectieziekten waarop het immuunsysteem niet meer kan reageren en w
 
 *Bron: Biomoleculen in de praktijk_week 5.1.pptx, slide 23.*
 
-#### Antwoord vraag 2
+**Antwoord vraag 2**
 
 - In een erlenmeyer is 10,00 mL van een tweewaardig zuur opgelost. Voor de titratie tot het equivalentiepunt is 31,54 mL NaOH oplossing nodig, CNaOH = 0,0987 molL1. Bereken de concentratie van het tweewaardige zuur.
 
@@ -4246,7 +4967,7 @@ Potentiële infectieziekten waarop het immuunsysteem niet meer kan reageren en w
 
 *Bron: Biomoleculen in de praktijk_week 5.1.pptx, slide 24.*
 
-#### Labjournaal voorbereiden titratie
+**Labjournaal voorbereiden titratie**
 
 - Schrijf je eigen materialenlijst
 
@@ -4256,9 +4977,9 @@ Potentiële infectieziekten waarop het immuunsysteem niet meer kan reageren en w
 
 *Bron: Biomoleculen in de praktijk_week 5.1.pptx, slide 26.*
 
-### Isolatie van DNA uit aardbei
+#### Isolatie van DNA uit aardbei
 
-#### Labjournaal voorbereiden DNA isolatie en kwantificatie
+**Labjournaal voorbereiden DNA isolatie en kwantificatie**
 
 - Student A isoleert DNA uit aardbei
 
@@ -4274,9 +4995,9 @@ Potentiële infectieziekten waarop het immuunsysteem niet meer kan reageren en w
 
 *Bron: Biomoleculen in de praktijk_week 5.1.pptx, slide 30.*
 
-### Praktijk
+#### Praktijk
 
-#### Overeenkomsten en verschillen tussen labjournaal en praktijkverslag
+**Overeenkomsten en verschillen tussen labjournaal en praktijkverslag**
 
 - Labjournaal | Praktijkverslag
 
@@ -4290,7 +5011,7 @@ Potentiële infectieziekten waarop het immuunsysteem niet meer kan reageren en w
 
 *Bron: Biomoleculen in de praktijk_week 5.1.pptx, slide 33.*
 
-#### Basisregels discussie
+**Basisregels discussie**
 
 - Resultaten worden gerelateerd aan de doelstelling uit de inleiding
 
@@ -4308,9 +5029,7 @@ Potentiële infectieziekten waarop het immuunsysteem niet meer kan reageren en w
 
 *Bron: Biomoleculen in de praktijk_week 5.1.pptx, slide 36.*
 
-### Vervolg opbouw discussie
-
-#### \| 40
+#### Vervolg opbouw discussie
 
 - Komt wat je had verwacht (hypothese) overeen met wat je had gevonden?
 
@@ -4336,7 +5055,7 @@ Potentiële infectieziekten waarop het immuunsysteem niet meer kan reageren en w
 
 *Bron: Biomoleculen in de praktijk_week 5.1.pptx, slide 40.*
 
-#### Do Don’t
+**Do Don’t**
 
 - Geen introductie van de discussie
 
@@ -4364,7 +5083,7 @@ Potentiële infectieziekten waarop het immuunsysteem niet meer kan reageren en w
 
 *Bron: Biomoleculen in de praktijk_week 5.1.pptx, slide 41.*
 
-#### Voorbeeld discussie
+**Voorbeeld discussie**
 
 - In dit experiment is de concentratie glucose in Coca-cola gemeten. Reducerende suikers worden aangetoond met het Tollen’s reagens. In het experiment is als negatieve controle sucrose en als positieve controle glucose meegenomen in de proef. De sucrose, die geen aldehydegroep bevat, heeft niet gereageerd met het Tollen’s reagens. Glucose daarentegen, heeft wel gereageerd doordat neergeslagen koper te zien is.
 
@@ -4386,9 +5105,9 @@ Potentiële infectieziekten waarop het immuunsysteem niet meer kan reageren en w
 
 *Bron: Biomoleculen in de praktijk_week 5.1.pptx, slide 42.*
 
-### Conclusie/discussie
+#### Conclusie/discussie
 
-#### Conclusie
+**Conclusie**
 
 - Geef geen nieuwe informatie in de conclusie
 
@@ -4398,13 +5117,13 @@ Potentiële infectieziekten waarop het immuunsysteem niet meer kan reageren en w
 
 *Bron: Biomoleculen in de praktijk_week 5.1.pptx, slide 43.*
 
-#### Aanbeveling
+**Aanbeveling**
 
 Aanbevelingen voor verdere acties of verder onderzoek zijn concreet en sluiten aan bij het uitgevoerde onderzoek.
 
 *Bron: Biomoleculen in de praktijk_week 5.1.pptx, slide 44.*
 
-#### Vervolg studies zijn nodig.
+**Vervolg studies zijn nodig.**
 
 - Alles moet opnieuw.
 
@@ -4420,7 +5139,7 @@ Aanbevelingen voor verdere acties of verder onderzoek zijn concreet en sluiten a
 
 *Bron: Biomoleculen in de praktijk_week 5.1.pptx, slide 45.*
 
-#### Comproved opdracht
+**Comproved opdracht**
 
 - Opdracht:​
 
@@ -4440,7 +5159,7 @@ Aanbevelingen voor verdere acties of verder onderzoek zijn concreet en sluiten a
 
 *Bron: Biomoleculen in de praktijk_week 5.1.pptx, slide 46.*
 
-#### Hoe werken large language models (LLM)
+**Hoe werken large language models (LLM)**
 
 - Een taalmodel werkt op basis van patroonherkenningen.
 
@@ -4454,7 +5173,7 @@ Aanbevelingen voor verdere acties of verder onderzoek zijn concreet en sluiten a
 
 *Bron: Biomoleculen in de praktijk_week 5.1.pptx, slide 49.*
 
-#### Oeps…. AI gegenereerd plaatjes
+**Oeps…. AI gegenereerd plaatjes**
 
 - Je mag AI gegenereerde plaatjes gebruiken in artikelen met goede bronvermelding, maar check wel of de figuren kloppen…..
 
@@ -4464,9 +5183,9 @@ Aanbevelingen voor verdere acties of verder onderzoek zijn concreet en sluiten a
 
 *Bron: Biomoleculen in de praktijk_week 5.1.pptx, slide 50.*
 
-### Betrouwbaarheid LLM
+#### Betrouwbaarheid LLM
 
-#### Belangrijk om te weten als je met LLM aan de slag gaat
+**Belangrijk om te weten als je met LLM aan de slag gaat**
 
 - Een taalmodel is gebaseerd op patroonherkenningen en kansberekeningen en heeft geen begrip van onderliggende concepten.
 
@@ -4476,9 +5195,9 @@ Aanbevelingen voor verdere acties of verder onderzoek zijn concreet en sluiten a
 
 *Bron: Biomoleculen in de praktijk_week 5.1.pptx, slide 53.*
 
-### Praktijk
+#### Praktijk
 
-#### Plagiaat en AI. Voor praktijkverslag mag je alleen AI voor taal gebruiken en bronnen zoeken (niveau 2+3)
+**Plagiaat en AI. Voor praktijkverslag mag je alleen AI voor taal gebruiken en bronnen zoeken (niveau 2+3)**
 
 - Bij plagiaat: “onder plagiaat wordt verstaan: het nalaten een promptlijst op te nemen en te vermelden voor welk deel of welke delen van het ingeleverde werk AI-tools zijn gebruik”
 
@@ -4488,7 +5207,7 @@ Aanbevelingen voor verdere acties of verder onderzoek zijn concreet en sluiten a
 
 *Bron: Biomoleculen in de praktijk_week 5.1.pptx, slide 54.*
 
-#### Promptlijst opnemen in literatuurlijst
+**Promptlijst opnemen in literatuurlijst**
 
 - Prompt | Gegenereerde tekst
 
@@ -4496,7 +5215,7 @@ Aanbevelingen voor verdere acties of verder onderzoek zijn concreet en sluiten a
 
 *Bron: Biomoleculen in de praktijk_week 5.1.pptx, slide 55.*
 
-#### ChatGPT is niet goed in bronnen zoeken!
+**ChatGPT is niet goed in bronnen zoeken!**
 
 - Gebruik hiervoor:
 
@@ -4504,9 +5223,9 @@ Aanbevelingen voor verdere acties of verder onderzoek zijn concreet en sluiten a
 
 *Bron: Biomoleculen in de praktijk_week 5.1.pptx, slide 56.*
 
-### Kernvraag
+#### Kernvraag
 
-#### Waarom moet je een titrant titerstellen voordat je er een onbekend gehalte mee bepaalt?
+**Waarom moet je een titrant titerstellen voordat je er een onbekend gehalte mee bepaalt?**
 
 - De concentratie van een zelf gemaakte of bewaarde titrant is niet precies bekend: NaOH trekt CO2 en water aan, zuren verdampen of verdunnen.
 
@@ -4530,7 +5249,7 @@ Aanbevelingen voor verdere acties of verder onderzoek zijn concreet en sluiten a
 
 *Bron: Biomoleculen in de praktijk_week 5.1.pptx.*
 
-#### Wat hoort in de discussie van een praktijkverslag, en wat hoort juist in de conclusie?
+**Wat hoort in de discussie van een praktijkverslag, en wat hoort juist in de conclusie?**
 
 - In de discussie verklaar je je resultaten: je vergelijkt ze met de literatuur en met je hypothese, en je bespreekt welke systematische en toevallige fouten de uitkomst kunnen hebben beïnvloed.
 
@@ -4542,7 +5261,7 @@ Aanbevelingen voor verdere acties of verder onderzoek zijn concreet en sluiten a
 
 *Bron: Biomoleculen in de praktijk_week 5.1.pptx.*
 
-#### Welke afspraken gelden voor het gebruik van een taalmodel (LLM) bij je praktijkverslag?
+**Welke afspraken gelden voor het gebruik van een taalmodel (LLM) bij je praktijkverslag?**
 
 - Voor het praktijkverslag mag je een taalmodel alleen voor taal gebruiken, dus voor spelling, formulering en structuur, niet voor de inhoud of de interpretatie.
 
@@ -4556,11 +5275,62 @@ Aanbevelingen voor verdere acties of verder onderzoek zijn concreet en sluiten a
 
 ## Les 10 – Biomoleculen week 5.2
 
+In deze les oefen je rekenen met dimensieanalyse en titraties en leer je hoe een buffer werkt, met het bicarbonaatsysteem in het bloed als belangrijkste voorbeeld. Ook geef je elkaar feedback op het verslag.
+
+### Dimensieanalyse
+
+**Kern.** Schrijf een berekening als een keten van omrekenfactoren; de eenheden moeten wegvallen tot de gevraagde eenheid.
+
+**Voorbeeld.** Hoeveel mg NaCl zit er in 25 mL van 0,150 M? 25 mL × (1 L/1000 mL) × (0,150 mol/L) × (58,44 g/mol) × (1000 mg/g) = 219 mg.
+
+Klopt de eenheid aan het eind niet, dan zit er een fout in de berekening.
+
+### Buffers
+
+**Kern.** Een buffer bestaat uit een zwak zuur en zijn geconjugeerde base en houdt de pH ongeveer constant bij toevoegen van kleine hoeveelheden sterk zuur of sterke base.
+
+- Toegevoegd H₃O⁺ reageert met de base: A⁻ + H₃O⁺ → HA + H₂O.
+- Toegevoegd OH⁻ reageert met het zuur: HA + OH⁻ → A⁻ + H₂O.
+- De pH hangt af van de verhouding base : zuur: pH = pKa + log([A⁻]/[HA]).
+- De buffercapaciteit is het grootst bij pH = pKa en bij hoge concentraties.
+
+**Rekenvoorbeeld.** Azijnzuur/acetaat, pKa 4,76. Verhouding 1 : 1 geeft pH 4,76; verhouding base : zuur = 10 : 1 geeft pH 5,76.
+
+Een HF/NaF-buffer werkt hetzelfde: F⁻ vangt toegevoegd zuur weg en HF vangt toegevoegde base weg.
+
+**Veelgemaakte fouten.**
+- Denken dat een sterk zuur met zijn zout (HCl/NaCl) een buffer is.
+- Verwachten dat een buffer onbeperkt zuur kan opvangen.
+
+### Het bicarbonaatsysteem in het bloed
+
+**Kern.** De pH van het bloed (7,35–7,45) wordt vooral geregeld door CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻, met de longen en nieren als regelaars.
+
+Met pKa = 6,1 en een verhouding [HCO₃⁻] : [H₂CO₃] van 20 : 1 is de pH 6,1 + log 20 = 7,4. Het systeem is zo effectief omdat het open is: de longen voeren CO₂ af en de nieren sturen HCO₃⁻ bij.
+
+| Situatie | Gevolg |
+|---|---|
+| Hyperventileren (veel CO₂ uitademen) | evenwicht naar links, minder H⁺, pH stijgt |
+| Te langzaam ademen | CO₂ hoopt op, pH daalt |
+| Veel melkzuur bij inspanning | HCO₃⁻ wordt verbruikt, pH daalt; versneld ademen compenseert |
+
+**Controlevragen.**
+1. Wat is een buffer en hoe houdt een HF/NaF-buffer de pH stabiel als je sterk zuur of sterke base toevoegt?
+2. Welke rol speelt bicarbonaat in het bloed en waarom is dat systeem zo effectief?
+
+### Feedback geven
+
+**Kern.** Nuttige feedback is concreet, gekoppeld aan de criteria en bevat een verbetersuggestie.
+
+Wijs een bepaalde zin of figuur aan, zeg welk criterium niet gehaald wordt en hoe het beter kan, en noem ook wat al goed is.
+
+### Uit de collegeslides
+
 13 onderdelen · Kennistoets.
 
-### Biomoleculen week 5.2
+#### Biomoleculen week 5.2
 
-#### Sommetjes oefenen (10 min)
+**Sommetjes oefenen (10 min)**
 
 - Je moet in het laboratorium een oplossing maken van 0,250 mol/L NaCl met een totaalvolume van 500 mL.
 
@@ -4574,7 +5344,7 @@ Aanbevelingen voor verdere acties of verder onderzoek zijn concreet en sluiten a
 
 *Bron: Biomoleculen in de praktijk_week 5.2.pptx, slide 2.*
 
-#### Los op met dimensieanalyse
+**Los op met dimensieanalyse**
 
 - Laat de formules zien hoe ze tot het antwoord van 8,5×1028 moleculen/m3 zijn gekomen.
 
@@ -4586,15 +5356,15 @@ Aanbevelingen voor verdere acties of verder onderzoek zijn concreet en sluiten a
 
 *Bron: Biomoleculen in de praktijk_week 5.2.pptx, slide 3.*
 
-#### Berekening titratie exp 5.1
+**Berekening titratie exp 5.1**
 
 Wat is de concentratie van HCl na titerstellen?
 
 *Bron: Biomoleculen in de praktijk_week 5.2.pptx, slide 6.*
 
-### Buffer
+#### Buffer
 
-#### Wat is een buffer?
+**Wat is een buffer?**
 
 - Een buffer is een oplossing die de pH in een bepaald gebied redelijk stabiel kan houden.
 
@@ -4606,7 +5376,7 @@ Wat is de concentratie van HCl na titerstellen?
 
 *Bron: Biomoleculen in de praktijk_week 5.2.pptx, slide 8.*
 
-#### Werking buffer
+**Werking buffer**
 
 - Welke reactie treedt op als het sterke zuur HCl wordt toegevoegd?
 
@@ -4618,15 +5388,15 @@ Wat is de concentratie van HCl na titerstellen?
 
 *Bron: Biomoleculen in de praktijk_week 5.2.pptx, slide 9.*
 
-#### Bicarbonaat (HCO3-) in bloed
+**Bicarbonaat (HCO3-) in bloed**
 
 Carbon Dioxide Transport in Blood - PaulilKaufman
 
 *Bron: Biomoleculen in de praktijk_week 5.2.pptx, slide 12.*
 
-### Ratio’s
+#### Ratio’s
 
-#### Oefenen
+**Oefenen**
 
 - Aantal blauwe vierkanten ten opzichte van oranje vierkanten
 
@@ -4642,9 +5412,9 @@ Carbon Dioxide Transport in Blood - PaulilKaufman
 
 *Bron: Biomoleculen in de praktijk_week 5.2.pptx, slide 19.*
 
-### Oefening (10 min)
+#### Oefening (10 min)
 
-#### Wat is nuttige feedback?
+**Wat is nuttige feedback?**
 
 - Formuleer onpersoonlijk
 
@@ -4660,15 +5430,13 @@ Carbon Dioxide Transport in Blood - PaulilKaufman
 
 *Bron: Biomoleculen in de praktijk_week 5.2.pptx, slide 26.*
 
-#### \| 27
-
 - huiswerk
 
 - Bestudeer de powerpoints van week 5 en maak de opdrachten zelfstandig.
 
 *Bron: Biomoleculen in de praktijk_week 5.2.pptx, slide 27.*
 
-#### Thuis voorbereiden/uitwerken praktijk 5.2
+**Thuis voorbereiden/uitwerken praktijk 5.2**
 
 - Huiswerk
 
@@ -4678,9 +5446,9 @@ Carbon Dioxide Transport in Blood - PaulilKaufman
 
 *Bron: Biomoleculen in de praktijk_week 5.2.pptx, slide 28.*
 
-### Kernvraag
+#### Kernvraag
 
-#### Wat is een buffer en hoe houdt een HF/NaF-buffer de pH stabiel als je sterk zuur of sterke base toevoegt?
+**Wat is een buffer en hoe houdt een HF/NaF-buffer de pH stabiel als je sterk zuur of sterke base toevoegt?**
 
 - Een buffer is een oplossing die de pH in een bepaald gebied redelijk stabiel houdt; hij bestaat uit een zwak zuur en zijn geconjugeerde base, hier HF en F⁻.
 
@@ -4692,7 +5460,7 @@ Carbon Dioxide Transport in Blood - PaulilKaufman
 
 *Bron: Biomoleculen in de praktijk_week 5.2.pptx.*
 
-#### Welke rol speelt bicarbonaat (HCO3⁻) in het bloed en waarom is dat systeem zo effectief?
+**Welke rol speelt bicarbonaat (HCO3⁻) in het bloed en waarom is dat systeem zo effectief?**
 
 - Bicarbonaat vormt met koolzuur het belangrijkste buffersysteem van het bloed en houdt de pH rond 7,4: CO2 + H2O ⇌ H2CO3 ⇌ H⁺ + HCO3⁻.
 
@@ -4718,11 +5486,63 @@ Carbon Dioxide Transport in Blood - PaulilKaufman
 
 ## Les 11 – Biomoleculen week 6.1
 
+In deze les bepaal je de DNA-concentratie met een kalibratielijn en met de standaardcoëfficiënt, beoordeel je de zuiverheid met A260/A280 en A260/A230, en leer je de intermoleculaire krachten en polariteit. Een uitstapje naar cocaïne en heroïne laat zien hoe protonatie de eigenschappen van een stof verandert.
+
+### DNA-concentratie en zuiverheid meten
+
+**Kern.** DNA absorbeert UV-licht bij 260 nm door de basen; eiwit bij 280 nm door aromatische aminozuren; zouten en andere resten bij 230 nm.
+
+| Golflengte | Wat absorbeert | Gebruik |
+|---|---|---|
+| 230 nm | zouten, koolhydraten, fenol, buffercomponenten | A260/A230 ≈ 2,0–2,2 bij zuiver DNA |
+| 260 nm | basen in DNA en RNA | concentratie |
+| 280 nm | tryptofaan en tyrosine in eiwit | A260/A280 ≈ 1,8 bij zuiver DNA |
+| 320 nm | niets; alleen troebelheid | correctie: aftrekken van de andere waarden |
+
+Concentratie met de standaardcoëfficiënt: 1 A260-eenheid ≈ 50 µg/mL dsDNA (33 voor ssDNA, 40 voor RNA). c = (A260 − A320) × 50 µg/mL × verdunningsfactor. Je kunt ook zelf een kalibratielijn van dsDNA maken en daaruit de extinctiecoëfficiënt bepalen.
+
+**Rekenvoorbeeld.** Isolaat 10× verdund: A260 = 0,95, A280 = 0,52, A320 = 0,03. c = 0,92 × 50 × 10 = 460 µg/mL. A260/A280 = 0,92/0,49 = 1,9: weinig eiwit.
+
+De Ehrlich-test toont indoolringen (tryptofaan) aan; een positieve test wijst op eiwit in het isolaat. Ninhydrine toont aminozuren aan.
+
+**Veelgemaakte fouten.**
+- De verdunningsfactor vergeten.
+- A320 niet aftrekken.
+
+**Controlevragen.**
+1. Waarom trek je bij een DNA-meting de extinctie bij 320 nm af van die bij 260 nm?
+2. Hoe toon je met een spectrofotometer aan dat je DNA-isolaat verontreinigd is?
+
+### Intermoleculaire krachten
+
+**Kern.** De krachten tussen moleculen bepalen kookpunt, smeltpunt en oplosbaarheid.
+
+| Interactie | Tussen | Sterkte |
+|---|---|---|
+| Vanderwaalskracht (Londonkracht) | alle moleculen; groter bij grotere moleculen | zwakst |
+| Dipool-dipoolinteractie | polaire moleculen | middel |
+| Waterstofbrug | H aan N, O of F en een vrij elektronenpaar op N, O of F | sterk |
+| Ion-dipoolinteractie | ionen en polaire moleculen (zout in water) | sterkst van deze vier |
+
+**Voorbeeld.** Ethanol (78 °C) en dimethylether (−24 °C) hebben dezelfde formule C₂H₆O, maar alleen ethanol vormt waterstofbruggen. "Soort lost op in soort": polaire stoffen lossen op in water, apolaire in apolaire oplosmiddelen.
+
+### Protonatie: van cocablad tot zout
+
+**Kern.** Een geprotoneerde amine is geladen en lost goed op in water; de ongeladen vrije base is minder polair en vluchtiger.
+
+Cocaïne komt als zout (cocaïne-HCl) en als vrije base voor; het verschil zit alleen in de protonatie van de aminegroep. Het zout lost goed op in water door ion-dipoolinteracties; de vrije base lost slecht op in water. Veel natuurstoffen uit planten (alkaloïden zoals cocaïne en morfine, waaruit heroïne wordt gemaakt) zijn op die manier te isoleren en om te zetten.
+
+**Controlevragen.**
+1. Rangschik waterstofbrug, dipool-dipool en vanderwaalskracht van zwak naar sterk.
+2. Waarom lost cocaïne-HCl beter op in water dan de vrije base?
+
+### Uit de collegeslides
+
 20 onderdelen · Kennistoets.
 
-### Biomoleculen week 6.1
+#### Biomoleculen week 6.1
 
-#### Hoe maak je de kalibratielijn?
+**Hoe maak je de kalibratielijn?**
 
 - Welke formule ga je gebruiken om je
 
@@ -4734,7 +5554,7 @@ Carbon Dioxide Transport in Blood - PaulilKaufman
 
 *Bron: Biomoleculen in de praktijk_week 6.1.pptx, slide 4.*
 
-#### Extinctiecoëfficient en standaardcoëfficient
+**Extinctiecoëfficient en standaardcoëfficient**
 
 - Wat is jullie berekende extinctiecoëfficient
 
@@ -4744,7 +5564,7 @@ Carbon Dioxide Transport in Blood - PaulilKaufman
 
 *Bron: Biomoleculen in de praktijk_week 6.1.pptx, slide 5.*
 
-#### DNA concentratie aardbei berekenen
+**DNA concentratie aardbei berekenen**
 
 - Concentratie berekend?
 
@@ -4754,7 +5574,7 @@ Carbon Dioxide Transport in Blood - PaulilKaufman
 
 *Bron: Biomoleculen in de praktijk_week 6.1.pptx, slide 6.*
 
-#### Hoeveel DNA heb je geïsoleerd uit aardbei?
+**Hoeveel DNA heb je geïsoleerd uit aardbei?**
 
 - Komt absorptiespectrum overeen met zuiver DNA?
 
@@ -4762,9 +5582,9 @@ Carbon Dioxide Transport in Blood - PaulilKaufman
 
 *Bron: Biomoleculen in de praktijk_week 6.1.pptx, slide 9.*
 
-### DNA kalibratiecurve en DNA isolatie en analyse.
+#### DNA kalibratiecurve en DNA isolatie en analyse.
 
-#### DNA isolatie
+**DNA isolatie**
 
 - DNA kan uit verschillende materialen worden geïsoleerd bv:
 
@@ -4790,7 +5610,7 @@ Carbon Dioxide Transport in Blood - PaulilKaufman
 
 *Bron: Biomoleculen in de praktijk_week 6.1.pptx, slide 11.*
 
-#### Aantonen van contaminatie mbv spectrofotometrie
+**Aantonen van contaminatie mbv spectrofotometrie**
 
 - A260/A280 ~1.8
 
@@ -4802,15 +5622,15 @@ Carbon Dioxide Transport in Blood - PaulilKaufman
 
 *Bron: Biomoleculen in de praktijk_week 6.1.pptx, slide 12.*
 
-### Indool-ringen aantonen met Ehrlich’s test
+#### Indool-ringen aantonen met Ehrlich’s test
 
-#### Tabel intermoleculaire krachten
+**Tabel intermoleculaire krachten**
 
 Welke intermoleculaire krachten kunnen functionele groepen aangaan?
 
 *Bron: Biomoleculen in de praktijk_week 6.1.pptx, slide 20.*
 
-#### Active Recall
+**Active Recall**
 
 - Voorkennis activeren: bepaal hoe polair de volgende moleculen zijn:
 
@@ -4826,7 +5646,7 @@ Welke intermoleculaire krachten kunnen functionele groepen aangaan?
 
 *Bron: Biomoleculen in de praktijk_week 6.1.pptx, slide 22.*
 
-#### Tip: chemicalize.Org
+**Tip: chemicalize.Org**
 
 - Login met Avans email voor gratis toegang!
 
@@ -4834,7 +5654,7 @@ Welke intermoleculaire krachten kunnen functionele groepen aangaan?
 
 *Bron: Biomoleculen in de praktijk_week 6.1.pptx, slide 24.*
 
-#### Oefening: polariteit & intermoleculaire krachten
+**Oefening: polariteit & intermoleculaire krachten**
 
 - Hieronder staan 3 structuurformules.
 
@@ -4850,7 +5670,7 @@ Welke intermoleculaire krachten kunnen functionele groepen aangaan?
 
 *Bron: Biomoleculen in de praktijk_week 6.1.pptx, slide 25.*
 
-#### Oefening: polariteit & intermol. Krachten
+**Oefening: polariteit & intermol. Krachten**
 
 - “Meest polair” naar “Minst polair”
 
@@ -4874,9 +5694,9 @@ Welke intermoleculaire krachten kunnen functionele groepen aangaan?
 
 *Bron: Biomoleculen in de praktijk_week 6.1.pptx, slide 27.*
 
-### Cocablad naar “crystal”
+#### Cocablad naar “crystal”
 
-#### Cocablad naar “crystal” (verschil zit in de protonatie)
+**Cocablad naar “crystal” (verschil zit in de protonatie)**
 
 - Cocaplant bladeren worden met o.a. kerosine als oplosmiddel behandeld voor extractie cocaïne-base (is een alkaloïd).
 
@@ -4890,7 +5710,7 @@ Welke intermoleculaire krachten kunnen functionele groepen aangaan?
 
 *Bron: Biomoleculen in de praktijk_week 6.1.pptx, slide 29.*
 
-#### Vraag (10 min)
+**Vraag (10 min)**
 
 - Cocaïne-base wordt gerookt mbv van een pijpje, omdat je op deze sneller “high” wordt.
 
@@ -4906,9 +5726,9 @@ Welke intermoleculaire krachten kunnen functionele groepen aangaan?
 
 *Bron: Biomoleculen in de praktijk_week 6.1.pptx, slide 30.*
 
-### Cocaïne
+#### Cocaïne
 
-#### Heroïne
+**Heroïne**
 
 - Meer over het brein
 
@@ -4916,7 +5736,7 @@ Welke intermoleculaire krachten kunnen functionele groepen aangaan?
 
 *Bron: Biomoleculen in de praktijk_week 6.1.pptx, slide 37.*
 
-#### Heroïne en Cocaïne zijn voorbeelden van Fytotherapie (maar nu is het illegale fytotherapie )
+**Heroïne en Cocaïne zijn voorbeelden van Fytotherapie (maar nu is het illegale fytotherapie )**
 
 - Kinine uit bast van chinchona boom tegen malaria en reumatische aandoeningen
 
@@ -4928,7 +5748,7 @@ Welke intermoleculaire krachten kunnen functionele groepen aangaan?
 
 *Bron: Biomoleculen in de praktijk_week 6.1.pptx, slide 38.*
 
-#### Practicum 6.1
+**Practicum 6.1**
 
 - Praktijk
 
@@ -4938,9 +5758,9 @@ Welke intermoleculaire krachten kunnen functionele groepen aangaan?
 
 *Bron: Biomoleculen in de praktijk_week 6.1.pptx, slide 40.*
 
-### Kernvraag
+#### Kernvraag
 
-#### Waarom trek je bij een DNA-meting de extinctie bij 320 nm af van die bij 260 nm?
+**Waarom trek je bij een DNA-meting de extinctie bij 320 nm af van die bij 260 nm?**
 
 - DNA absorbeert bij 260 nm, maar bij 320 nm absorberen nucleïnezuren en eiwitten niet.
 
@@ -4952,7 +5772,7 @@ Welke intermoleculaire krachten kunnen functionele groepen aangaan?
 
 *Bron: Biomoleculen in de praktijk_week 6.1.pptx.*
 
-#### Hoe toon je met een spectrofotometer aan dat je DNA-isolaat verontreinigd is?
+**Hoe toon je met een spectrofotometer aan dat je DNA-isolaat verontreinigd is?**
 
 - Je maakt een purity scan en bepaalt de ratio A260/A280: bij zuiver DNA is die ongeveer 1,8. Een lagere waarde wijst op eiwitverontreiniging, want eiwitten absorberen bij 280 nm.
 
@@ -4990,11 +5810,61 @@ Welke intermoleculaire krachten kunnen functionele groepen aangaan?
 
 ## Les 12 – Biomoleculen week 6.2
 
+In deze les krijg je feedback op het praktijkverslag, bereken je de zuiverheid van je DNA uit de experimenten, schrijf je de resultaten en discussie verder uit en reken je met massa- en volumepercentages.
+
+### Massa- en volumepercentage
+
+**Kern.** Een percentage geeft aan hoeveel opgeloste stof er per 100 eenheden oplossing is; let op of het om massa of volume gaat.
+
+| Notatie | Betekenis | Voorbeeld |
+|---|---|---|
+| % (m/m) | gram stof per 100 g oplossing | 5,0 g glucose in 95,0 g water = 5,0% (m/m) |
+| % (m/v) | gram stof per 100 mL oplossing | fysiologisch zout: 0,9 g NaCl per 100 mL |
+| % (v/v) | mL stof per 100 mL oplossing | 70% ethanol: 70 mL ethanol per 100 mL |
+
+**Rekenvoorbeelden.**
+- 250 mL 0,9% (m/v) NaCl: 0,9 × 250/100 = 2,25 g NaCl, aanvullen tot 250 mL.
+- 500 mL 70% ethanol uit 96%: V = 500 × 70/96 = 365 mL, aanvullen met water tot 500 mL (het volume krimpt iets bij mengen).
+- Molariteit van 0,9% NaCl: 9 g/L ÷ 58,44 g/mol = 0,15 mol/L.
+
+**Veelgemaakte fouten.**
+- "Voeg 250 mL water toe" in plaats van "vul aan tot 250 mL".
+- Bij m/m het oplosmiddel als totaal nemen (5 g in 100 g water is 4,8%, niet 5%).
+
+**Controlevragen.**
+1. Wat is het verschil tussen massapercentage (m/m), massa-volumepercentage (m/v) en volumepercentage (v/v)?
+2. Hoeveel gram agarose heb je nodig voor 50 mL 1,5% (m/v) gel?
+
+### Zuiverheid van je DNA beoordelen en bespreken
+
+**Kern.** Je berekent de verhoudingen A260/A280 en A260/A230 (na aftrekken van A320) en bespreekt in de discussie wat ze betekenen.
+
+Zuiver DNA: A260/A280 ≈ 1,8 en A260/A230 ≈ 2,0–2,2. Lager dan 1,8 wijst op eiwit; een lage A260/A230 op zouten, koolhydraten of andere resten van de isolatie. In de discussie vergelijk je met deze waarden, geef je een concrete verklaring (bijvoorbeeld: pellet niet goed gewassen) en de gevolgen (de concentratie uit A260 kan te hoog zijn), en doe je een aanbeveling.
+
+**Voorbeeldconclusie.** "Het geïsoleerde aardbei-DNA was niet zuiver: het bevatte eiwit en stoffen die bij 230 nm absorberen."
+
+### Resultaten en discussie opbouwen
+
+**Kern.** Resultaten: wat je vond, met verwijzing naar figuren. Discussie: wat het betekent, waarom het afwijkt en wat je zou verbeteren.
+
+| Do | Don’t |
+|---|---|
+| Begin met de belangrijkste uitkomst | Begin met "In dit hoofdstuk..." |
+| Verwijs naar figuur en tabel | Herhaal alle getallen uit de tabel in de tekst |
+| Verklaar met een mechanisme | Schrijf "door menselijke fouten" |
+| Doe een concrete aanbeveling | Schrijf "meer onderzoek is nodig" zonder te zeggen welk |
+
+**Controlevragen.**
+1. Waarom is "het DNA was onzuiver door menselijke fouten" geen goede discussiezin?
+2. Hoort een verklaring van een afwijking in de resultaten of in de discussie?
+
+### Uit de collegeslides
+
 9 onderdelen · Kennistoets.
 
-### Feedback praktijkverslag
+#### Feedback praktijkverslag
 
-#### Vul de tabel in (15 min)
+**Vul de tabel in (15 min)**
 
 - Extinctie gemeten bij 230 nm  (+). Abs maxima van deze stof <230 nm
 
@@ -5014,9 +5884,9 @@ Welke intermoleculaire krachten kunnen functionele groepen aangaan?
 
 *Bron: Biomoleculen in de praktijk_week 6.2.pptx, slide 7.*
 
-### Zuiverheid
+#### Zuiverheid
 
-#### Bereken zuiverheid van DNA uit experiment 5.1A en aardbei DNA
+**Bereken zuiverheid van DNA uit experiment 5.1A en aardbei DNA**
 
 - DNA purity (A260/A280) = (A260 reading – A320 reading) ÷ (A280 reading – A320 reading)
 
@@ -5028,7 +5898,7 @@ Welke intermoleculaire krachten kunnen functionele groepen aangaan?
 
 *Bron: Biomoleculen in de praktijk_week 6.2.pptx, slide 9.*
 
-#### Opbouw paragraaf Resultaten
+**Opbouw paragraaf Resultaten**
 
 - Benoem het doel
 
@@ -5042,13 +5912,13 @@ Welke intermoleculaire krachten kunnen functionele groepen aangaan?
 
 *Bron: Biomoleculen in de praktijk_week 6.2.pptx, slide 10.*
 
-#### Discussie (15 min)
+**Discussie (15 min)**
 
 Brainstorm in duo’s over onderwerpen die in de discussie opgenomen kunnen worden.
 
 *Bron: Biomoleculen in de praktijk_week 6.2.pptx, slide 12.*
 
-#### Do Don’t
+**Do Don’t**
 
 - Geen introductie van de discussie
 
@@ -5076,7 +5946,7 @@ Brainstorm in duo’s over onderwerpen die in de discussie opgenomen kunnen word
 
 *Bron: Biomoleculen in de praktijk_week 6.2.pptx, slide 13.*
 
-### Massa- en volumepercentage
+#### Massa- en volumepercentage
 
 - Voorbeeld:
 
@@ -5084,7 +5954,7 @@ Brainstorm in duo’s over onderwerpen die in de discussie opgenomen kunnen word
 
 *Bron: Biomoleculen in de praktijk_week 6.2.pptx, slide 22.*
 
-#### Toepassing van de kernformules: oefenopgave
+**Toepassing van de kernformules: oefenopgave**
 
 - In een vat bevindt zich 2,00 liter zwavelzuuroplossing (H2SO4). Het massapercentage H2SO4 in de oplossing is 40,0 (m/m)-%.
 
@@ -5104,7 +5974,7 @@ Brainstorm in duo’s over onderwerpen die in de discussie opgenomen kunnen word
 
 *Bron: Biomoleculen in de praktijk_week 6.2.pptx, slide 27.*
 
-### Kernvraag
+#### Kernvraag
 
 **Een vat bevat 2,00 L zwavelzuuroplossing met 40,0 massaprocent H2SO4; de dichtheid is 1,3028 g/mL en M(H2SO4) = 98,08 g/mol. Bereken de molariteit.**
 
@@ -5118,7 +5988,7 @@ Brainstorm in duo’s over onderwerpen die in de discussie opgenomen kunnen word
 
 *Bron: Biomoleculen in de praktijk_week 6.2.pptx.*
 
-#### Wat is het verschil tussen massapercentage (m/m), massa-volumepercentage (m/v) en volumepercentage (v/v)?
+**Wat is het verschil tussen massapercentage (m/m), massa-volumepercentage (m/v) en volumepercentage (v/v)?**
 
 - m/m: gram stof per 100 gram oplossing; onafhankelijk van temperatuur, want massa verandert niet.
 
@@ -5132,11 +6002,88 @@ Brainstorm in duo’s over onderwerpen die in de discussie opgenomen kunnen word
 
 ## Les 13 – Biomoleculen week 8.1+8.2
 
+In deze dubbele les komen de biomoleculen samen (koolhydraten, lipiden, eiwitten en nucleïnezuren), met de experimenten nierschade (8.1) en de biomoleculen-challenge (8.2). Daarna ga je verder met statistiek: de normale verdeling en z-scores.
+
+### Eiwit in de urine (experiment 8.1)
+
+**Kern.** Of iemand te veel eiwit uitscheidt, beoordeel je op de totale hoeveelheid in 24 uur, niet op een losse concentratie.
+
+Twee patiënten vangen elk 2,15 L urine op in 24 uur. Je bepaalt de eiwitconcentratie (biureetreactie met een kalibratielijn) en vermenigvuldigt met het volume. Meer dan 150 mg per 24 uur wijst op mogelijke nierschade.
+
+**Rekenvoorbeeld.** 110 mg/L × 2,15 L = 237 mg per 24 uur: boven de grens.
+
+### Biomoleculen herkennen (experiment 8.2)
+
+**Kern.** Met een slimme volgorde van testen identificeer je onbekende biomoleculen met zo weinig mogelijk indicatortesten.
+
+| Test | Toont aan | Positief |
+|---|---|---|
+| UV-spectrum | DNA (260 nm), eiwit (280 nm) | piek |
+| Jodiumtest | zetmeel | blauwzwart |
+| Benedicts reagens | reducerende suikers | groen tot steenrood neerslag |
+| Biureetreactie | eiwit (peptidebindingen) | paars |
+| Ninhydrine | aminozuren en eiwit | paars |
+| Emulsietest | lipiden | melkwitte troebeling in water |
+
+Begin met de spectrofotometer: dat kost geen monster en splitst DNA en eiwit meteen af van de koolhydraten en lipiden.
+
+### De vier groepen biomoleculen
+
+**Kern.** Elk macromolecuul is opgebouwd uit bouwstenen die via een kenmerkende binding (condensatie) aan elkaar zitten.
+
+| Biomolecuul | Bouwsteen | Binding | Functies |
+|---|---|---|---|
+| Koolhydraten | monosachariden (glucose, fructose) | glycosidische binding | energie (zetmeel, glycogeen), structuur (cellulose) |
+| Lipiden | glycerol en vetzuren | esterbinding | energieopslag, membranen (fosfolipiden), hormonen |
+| Eiwitten | aminozuren | peptidebinding (amide) | enzymen, transport, structuur, afweer |
+| Nucleïnezuren | nucleotiden | fosfodi-esterbinding | opslag en overdracht van erfelijke informatie |
+
+Eiwitstructuur:
+1. **Primair**: de volgorde van aminozuren.
+2. **Secundair**: α-helix en β-sheet, door waterstofbruggen tussen de backbone (C=O en N–H).
+3. **Tertiair**: de 3D-vouwing door interacties tussen zijketens: hydrofobe interacties, waterstofbruggen, ionbindingen en disulfidebruggen.
+4. **Quaternair**: meerdere ketens samen (zoals hemoglobine).
+
+Aminozuren worden ingedeeld op hun zijketen: apolair (valine, leucine), polair ongeladen (serine), zuur (glutaminezuur, aspartaat) en basisch (lysine, arginine). In het bloed (waterig) zitten polaire zijketens vooral aan de buitenkant van een eiwit, apolaire binnenin.
+
+| Puntmutatie | Gevolg |
+|---|---|
+| Stil (silent) | hetzelfde aminozuur |
+| Missense | één ander aminozuur |
+| Nonsense | stopcodon, verkort eiwit |
+
+**Controlevragen.**
+1. Welke vier niveaus van eiwitstructuur zijn er en welke interacties houden elk niveau bij elkaar?
+2. Noem drie typen puntmutaties en beschrijf per type het gevolg voor het eiwit.
+
+### De normale verdeling en z-scores
+
+**Kern.** Veel meetwaarden zijn normaal verdeeld; met de z-score reken je elke normale verdeling om naar de standaardnormale verdeling.
+
+Eigenschappen van de normale verdeling (gausscurve): symmetrisch rond het gemiddelde μ; gemiddelde, mediaan en modus vallen samen; ongeveer 68% ligt binnen μ ± 1σ, 95% binnen μ ± 2σ en 99,7% binnen μ ± 3σ.
+
+z = (x − μ) / σ. De standaardnormale verdeling heeft μ = 0 en σ = 1.
+
+| Excel | Geeft |
+|---|---|
+| NORM.VERD.N(x; μ; σ; WAAR) | kans P(X ≤ x) |
+| 1 − NORM.VERD.N(x; μ; σ; WAAR) | kans P(X > x) |
+| NORM.INV(p; μ; σ) | de waarde x bij een kans p |
+| STANDAARDISEREN(x; μ; σ) | de z-score |
+
+**Rekenvoorbeeld.** μ = 500 mg, σ = 2 mg. Een potje van 505 mg heeft z = 2,5. Boven 504 mg (z = 2) ligt ongeveer 2,5% (exact 2,3%).
+
+**Controlevragen.**
+1. Noem drie eigenschappen van de normale verdeling en zeg wat je eraan kunt aflezen.
+2. Bereken de kans op een waarde onder 497 mg in Excel.
+
+### Uit de collegeslides
+
 46 onderdelen · Kennistoets.
 
-### Exp 8.1 Nierschade
+#### Exp 8.1 Nierschade
 
-#### Onderzoek
+**Onderzoek**
 
 - 2 personen laten symptomen zien van nierschade.
 
@@ -5148,9 +6095,9 @@ Brainstorm in duo’s over onderwerpen die in de discussie opgenomen kunnen word
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 5.*
 
-### Biomoleculen
+#### Biomoleculen
 
-#### Exp 8.2 Biomoleculen challenge
+**Exp 8.2 Biomoleculen challenge**
 
 - Op het lab krijg je 7 structuurformules van biomoleculen op A4 en 7 epjes met biomoleculen in oplossing
 
@@ -5172,9 +6119,9 @@ Brainstorm in duo’s over onderwerpen die in de discussie opgenomen kunnen word
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 10.*
 
-### Conceptmap carbohydrates
+#### Conceptmap carbohydrates
 
-#### Conceptmap maken (30min)
+**Conceptmap maken (30min)**
 
 - Onderstreep kernwoorden in de samenvatting of pak je lijst van kernwoorden. Maak van deze woorden een mindmap (10 min).
 
@@ -5198,7 +6145,7 @@ Brainstorm in duo’s over onderwerpen die in de discussie opgenomen kunnen word
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 30.*
 
-#### Vraag 1 DNA
+**Vraag 1 DNA**
 
 - Uit welke (functionele) groepen bestaat een nucleotiden?
 
@@ -5206,7 +6153,7 @@ Brainstorm in duo’s over onderwerpen die in de discussie opgenomen kunnen word
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 31.*
 
-#### Vraag 2 DNA
+**Vraag 2 DNA**
 
 - Hoeveel aromatische ringen hebben adenine, guanine, thymine en cytosine?
 
@@ -5216,7 +6163,7 @@ Brainstorm in duo’s over onderwerpen die in de discussie opgenomen kunnen word
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 32.*
 
-#### Vraag 3 DNA
+**Vraag 3 DNA**
 
 - DNA wordt gerepliceerd in de cel. Met welke biochemische reactie worden nucleotiden aan elkaar gekoppeld?
 
@@ -5224,13 +6171,13 @@ Brainstorm in duo’s over onderwerpen die in de discussie opgenomen kunnen word
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 33.*
 
-#### Vraag 4 DNA
+**Vraag 4 DNA**
 
 Wat is de leesrichting van DNA replicatie. Wijs de leesrichting aan op DNA molecuul bij vraag 1 mbv van een pijl.
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 34.*
 
-#### Vraag 5 DNA
+**Vraag 5 DNA**
 
 - Functie
 
@@ -5266,7 +6213,7 @@ Wat is de leesrichting van DNA replicatie. Wijs de leesrichting aan op DNA molec
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 35.*
 
-#### Vraag 6 DNA
+**Vraag 6 DNA**
 
 - We hebben een pool aan DNA strengen met verschillende volgordes.
 
@@ -5276,7 +6223,7 @@ Wat is de leesrichting van DNA replicatie. Wijs de leesrichting aan op DNA molec
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 37.*
 
-#### Vraag 1 Eiwit
+**Vraag 1 Eiwit**
 
 - Teken 2 aminozuren.
 
@@ -5292,13 +6239,13 @@ Wat is de leesrichting van DNA replicatie. Wijs de leesrichting aan op DNA molec
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 38.*
 
-#### Vraag 2: Classificeer de aminozuren in de tabel (werkblad tabel A4).
+**Vraag 2: Classificeer de aminozuren in de tabel (werkblad tabel A4).**
 
 Polair – niet geladen zijketen | Polair – postief geladen zijketen | Polair – negatief geladen zijketen | Apolaire zijketen
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 39.*
 
-#### Polariteit in bloed
+**Polariteit in bloed**
 
 - Serine
 
@@ -5330,9 +6277,9 @@ Leg de twee ketens op een vel papier en teken met potlood (!) de intermoleculair
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 44.*
 
-### Backbone aminozuur - Waterstofbruggen
+#### Backbone aminozuur - Waterstofbruggen
 
-#### Vraag 4 – tertiare structuur
+**Vraag 4 – tertiare structuur**
 
 - Welke aminozuren kunnen intermoleculaire krachten vormen met de restgroep?
 
@@ -5342,7 +6289,7 @@ Leg de twee ketens op een vel papier en teken met potlood (!) de intermoleculair
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 47.*
 
-#### Wat als…
+**Wat als…**
 
 - Wat is het effect van deze mutatie?
 
@@ -5354,7 +6301,7 @@ Leg de twee ketens op een vel papier en teken met potlood (!) de intermoleculair
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 49.*
 
-#### Type puntmutaties
+**Type puntmutaties**
 
 Nonsense Mutation - Definition, Example, Outcomes | Biology Dictionary
 
@@ -5362,9 +6309,9 @@ Nonsense Mutation - Definition, Example, Outcomes | Biology Dictionary
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 50.*
 
-### Eiwit structuur: 4° structuur
+#### Eiwit structuur: 4° structuur
 
-#### Samenvatting eiwit
+**Samenvatting eiwit**
 
 - Primaire structuur | Polypeptide N’terminus  C’terminus
 
@@ -5376,7 +6323,7 @@ Nonsense Mutation - Definition, Example, Outcomes | Biology Dictionary
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 52.*
 
-#### Vraag 1 Carbohydraten
+**Vraag 1 Carbohydraten**
 
 - Koeien die met antibiotica worden behandeld krijgen probiotica toegediend.
 
@@ -5388,7 +6335,7 @@ Nonsense Mutation - Definition, Example, Outcomes | Biology Dictionary
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 53.*
 
-#### Vraag 1: Lipiden
+**Vraag 1: Lipiden**
 
 - Hormonen reguleren homeostase. Hormonen binden aan receptoren en initieren een signalering in de cel. Steroide hormonen als peptide hormonen zijn bekend.
 
@@ -5396,7 +6343,7 @@ Nonsense Mutation - Definition, Example, Outcomes | Biology Dictionary
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 54.*
 
-#### Vraag 2: lipiden
+**Vraag 2: lipiden**
 
 - Bewerkt voedsel bevat trans-vetten (TFA), denk aan chips en koekjes. Het is aangetoond dat TFA in plasmamembranen gevonden kunnen worden.
 
@@ -5406,7 +6353,7 @@ Nonsense Mutation - Definition, Example, Outcomes | Biology Dictionary
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 55.*
 
-#### Vraag 3:
+**Vraag 3**
 
 - Bij het biomimicry project hebben jullie gezien dat papegaaien pigment maken voor kleur.
 
@@ -5416,9 +6363,9 @@ Nonsense Mutation - Definition, Example, Outcomes | Biology Dictionary
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 56.*
 
-### Voorbereidingsvragen statistiek
+#### Voorbereidingsvragen statistiek
 
-#### Opgave 1a - reader
+**Opgave 1a - reader**
 
 - Definitie populatie en steekproef
 
@@ -5428,21 +6375,21 @@ Nonsense Mutation - Definition, Example, Outcomes | Biology Dictionary
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 66.*
 
-#### Opgave 1b - reader
+**Opgave 1b - reader**
 
 Conclusies uit metingen aan een steekproef mag je, indien de steekproef juist is samengesteld, 'doortrekken' naar de populatie. Dwz dat de resultaten uit een steekproef indicatief zouden moeten zijn voor de populatie
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 67.*
 
-#### Opgave 1c - reader
+**Opgave 1c - reader**
 
 Een representatieve steekproef is een goede afspiegeling van de populatie
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 68.*
 
-### Opgave 3 - BS
+#### Opgave 3 - BS
 
-#### Soorten variabelen
+**Soorten variabelen**
 
 - Onderscheid op meetniveau (schaal waarop variabelen kunnen worden gemeten):
 
@@ -5460,7 +6407,7 @@ Een representatieve steekproef is een goede afspiegeling van de populatie
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 74.*
 
-#### Kwantitatieve variabelen
+**Kwantitatieve variabelen**
 
 - Onderscheid op waarde:
 
@@ -5470,7 +6417,7 @@ Een representatieve steekproef is een goede afspiegeling van de populatie
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 75.*
 
-#### Data verder bekijken met behulp van histogrammen
+**Data verder bekijken met behulp van histogrammen**
 
 - In plaats van kijken hoe vaak een waarde voorkomt, kun je ook kijken hoe groot de kans is dat een waarde voorkomt
 
@@ -5484,7 +6431,7 @@ Een representatieve steekproef is een goede afspiegeling van de populatie
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 79.*
 
-#### Kansverdelingen
+**Kansverdelingen**
 
 - Wiskundigen hebben meerdere (ideale) kansverdelingen geïdentificeerd om kansen te berekenen van bepaalde scores gebaseerd op de frequentie waarmee deze score voorkomt in deze verdeling
 
@@ -5494,7 +6441,7 @@ Een representatieve steekproef is een goede afspiegeling van de populatie
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 80.*
 
-#### De normale verdeling
+**De normale verdeling**
 
 - Bij een oneindig aantal waarden en een oneindig aantal klassen benader je de kansdichtheidsfunctie
 
@@ -5504,7 +6451,7 @@ Een representatieve steekproef is een goede afspiegeling van de populatie
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 81.*
 
-#### Eigenschappen Gauss curve
+**Eigenschappen Gauss curve**
 
 - Symmetrisch rondom μ
 
@@ -5526,9 +6473,9 @@ Een representatieve steekproef is een goede afspiegeling van de populatie
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 82.*
 
-### Data van week 2
+#### Data van week 2
 
-#### Normale verdeling
+**Normale verdeling**
 
 - Maar er zijn ontelbaar normale verdelingen:
 
@@ -5544,7 +6491,7 @@ Een representatieve steekproef is een goede afspiegeling van de populatie
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 84.*
 
-#### Standaard normale verdeling
+**Standaard normale verdeling**
 
 - Voor een normale verdeling met een gemiddelde (µ) = 0 en standaarddeviatie (σ) = 1 zijn alle kansen berekend
 
@@ -5560,7 +6507,7 @@ Een representatieve steekproef is een goede afspiegeling van de populatie
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 85.*
 
-#### Omzetten (normaliseren) van een dataset
+**Omzetten (normaliseren) van een dataset**
 
 - Elke dataset kan omgezet worden in een dataset met gemiddelde 0 en standaarddeviatie 1.
 
@@ -5570,15 +6517,15 @@ Een representatieve steekproef is een goede afspiegeling van de populatie
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 87.*
 
-### Z-scores en kansberekening
+#### Z-scores en kansberekening
 
-#### Z-score
+**Z-score**
 
 De Z-score geeft dus aan hoeveel standaarddeviaties een bepaalde waarde van zijn gemiddelde af ligt.
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 88.*
 
-#### Kans berekenen met Excel
+**Kans berekenen met Excel**
 
 - Stel z=2
 
@@ -5596,7 +6543,7 @@ De Z-score geeft dus aan hoeveel standaarddeviaties een bepaalde waarde van zijn
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 89.*
 
-#### Opgaven
+**Opgaven**
 
 - Bereken in een populatie N(0,1) onderstaande kansen:
 
@@ -5620,7 +6567,7 @@ De Z-score geeft dus aan hoeveel standaarddeviaties een bepaalde waarde van zijn
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 90.*
 
-#### Data van week 2
+**Data van week 2**
 
 - Hoe groot is de kans dat een student een hartslag van 65 hartslagen/min of minder heeft P(x<65)?
 
@@ -5632,7 +6579,7 @@ De Z-score geeft dus aan hoeveel standaarddeviaties een bepaalde waarde van zijn
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 92.*
 
-#### Normaliseren met Excel
+**Normaliseren met Excel**
 
 - Omrekenen naar kleiner dan kans van x kan ook in Excel (=NORM.VERD.N)
 
@@ -5640,7 +6587,7 @@ De Z-score geeft dus aan hoeveel standaarddeviaties een bepaalde waarde van zijn
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 93.*
 
-#### Het kan ook andersom!
+**Het kan ook andersom!**
 
 - Het kan ook andersom! Als je de kans weet, kan je de z-waarde opzoeken!
 
@@ -5656,7 +6603,7 @@ De Z-score geeft dus aan hoeveel standaarddeviaties een bepaalde waarde van zijn
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 94.*
 
-#### Opgave
+**Opgave**
 
 - Lees in tabel af welke z-waarde bij 30% hoort.
 
@@ -5674,7 +6621,7 @@ De Z-score geeft dus aan hoeveel standaarddeviaties een bepaalde waarde van zijn
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 95.*
 
-#### Excel functies
+**Excel functies**
 
 - ZIE 2.7:
 
@@ -5700,9 +6647,9 @@ De Z-score geeft dus aan hoeveel standaarddeviaties een bepaalde waarde van zijn
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx, slide 99.*
 
-### Kernvraag
+#### Kernvraag
 
-#### Welke vier niveaus van eiwitstructuur zijn er en welke interacties houden elk niveau bij elkaar?
+**Welke vier niveaus van eiwitstructuur zijn er en welke interacties houden elk niveau bij elkaar?**
 
 - Primaire structuur: de aminozuurvolgorde, vastgehouden door covalente peptidebindingen.
 
@@ -5730,7 +6677,7 @@ De Z-score geeft dus aan hoeveel standaarddeviaties een bepaalde waarde van zijn
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx.*
 
-#### Noem drie typen puntmutaties en beschrijf per type het gevolg voor het eiwit.
+**Noem drie typen puntmutaties en beschrijf per type het gevolg voor het eiwit.**
 
 - Stille (silent) mutatie: de base verandert, maar door de redundantie van de genetische code codeert het codon voor hetzelfde aminozuur; het eiwit verandert niet.
 
@@ -5754,7 +6701,7 @@ De Z-score geeft dus aan hoeveel standaarddeviaties een bepaalde waarde van zijn
 
 *Bron: Biomoleculen in de praktijk_week 8.1+8.2.pptx.*
 
-#### Noem drie eigenschappen van de normale verdeling (gausscurve) en zeg wat je eraan kunt aflezen.
+**Noem drie eigenschappen van de normale verdeling (gausscurve) en zeg wat je eraan kunt aflezen.**
 
 - De curve is symmetrisch en klokvormig rond het gemiddelde; gemiddelde, mediaan en modus vallen samen.
 
@@ -5768,11 +6715,60 @@ De Z-score geeft dus aan hoeveel standaarddeviaties een bepaalde waarde van zijn
 
 ## Les 14 – Biomoleculen week 8.2-9.1 (betrouwbaarheidsinterval)
 
+In deze les leer je van een steekproef een uitspraak doen over de populatie: de standaardfout, de centrale limietstelling, de t-verdeling en het betrouwbaarheidsinterval.
+
+### Van steekproef naar populatie: de standaardfout
+
+**Kern.** Steekproefgemiddelden variëren minder dan losse metingen; die spreiding is de standaardfout SE = s/√n.
+
+- s beschrijft de spreiding van losse metingen.
+- SE beschrijft hoe ver een steekproefgemiddelde van het populatiegemiddelde kan liggen.
+- Vier keer zoveel metingen halveert de SE.
+
+**Centrale limietstelling.** Gemiddelden van steekproeven zijn bij voldoende grote n bij benadering normaal verdeeld, ook als de losse waarden dat niet zijn. Daarom mag je met gemiddelden rekenen alsof ze normaal verdeeld zijn.
+
+**Controlevragen.**
+1. Wat zegt de centrale limietstelling, en waarom is die zo belangrijk voor labmetingen?
+2. Wat is het verschil tussen de standaarddeviatie van losse metingen en de standaarddeviatie van het gemiddelde?
+
+### Het betrouwbaarheidsinterval
+
+**Kern.** Een 95%-betrouwbaarheidsinterval (BI) geeft de grenzen waarbinnen het populatiegemiddelde waarschijnlijk ligt: x̄ ± t* · s/√n.
+
+Omdat σ van de populatie onbekend is en je s uit een kleine steekproef gebruikt, gebruik je de t-verdeling met df = n − 1 vrijheidsgraden. De t-verdeling heeft dikkere staarten dan de normale verdeling; bij veel vrijheidsgraden nadert t* de 1,96 van de normale verdeling.
+
+| df | t* (95%) |
+|---|---|
+| 4 | 2,776 |
+| 7 | 2,365 |
+| 9 | 2,262 |
+| 11 | 2,201 |
+| 19 | 2,093 |
+| ∞ | 1,960 |
+
+Vrijheidsgraden: als het gemiddelde vastligt, zijn nog maar n − 1 waarden vrij te kiezen (zoals een trainer die bij elf spelers voor de laatste positie geen keus meer heeft).
+
+**Rekenvoorbeeld.** Hartslag in rust: n = 12, x̄ = 68, s = 6,3. SE = 1,82; marge = 2,201 × 1,82 = 4,0. BI = 64 tot 72 slagen per minuut.
+
+Voorwaarden voor het t-model: onafhankelijke metingen, een willekeurige steekproef en data die bij benadering normaal verdeeld zijn (of een grote n). De vuistregel n > 30 is niet heilig: bij sterk scheve data of uitschieters kijk je altijd naar een histogram.
+
+### Betrouwbaarheidsintervallen vergelijken
+
+**Kern.** Overlappen twee BI’s niet, dan is het verschil waarschijnlijk significant; overlappen ze wel, dan is een verschil niet aangetoond (wat niet hetzelfde is als "geen verschil").
+
+**Voorbeeld.** Hartslag in rust: 64–72; direct na inspanning: 106–118; na vijf minuten herstel: 69–79 slagen per minuut. Inspanning verschilt duidelijk van rust; na herstel overlapt het interval weer met rust.
+
+**Controlevragen.**
+1. Wanneer gebruik je de t-verdeling in plaats van de z-verdeling, en wat zijn de vrijheidsgraden?
+2. Aan welke aannames moet je data voldoen voordat je een t-model mag gebruiken?
+
+### Uit de collegeslides
+
 21 onderdelen · Kennistoets.
 
-### Opgave 1 - Brightspace
+#### Opgave 1 - Brightspace
 
-#### Vraagstelling
+**Vraagstelling**
 
 - Stel je wilt de hartslag in rust en na inspanning weten van gezonde personen tussen de 17 –23 jaar die de opleiding BML volgen.
 
@@ -5782,7 +6778,7 @@ De Z-score geeft dus aan hoeveel standaarddeviaties een bepaalde waarde van zijn
 
 *Bron: Biomoleculen in de praktijk_week 8.2-9.1_Betrouwbaarheidsinterval.pptx, slide 14.*
 
-#### Schatting van eigenschappen van de populatie
+**Schatting van eigenschappen van de populatie**
 
 - Belangrijk bij een steekproef:
 
@@ -5800,7 +6796,7 @@ De Z-score geeft dus aan hoeveel standaarddeviaties een bepaalde waarde van zijn
 
 *Bron: Biomoleculen in de praktijk_week 8.2-9.1_Betrouwbaarheidsinterval.pptx, slide 15.*
 
-### Kansverdeling steekproefgemiddelde
+#### Kansverdeling steekproefgemiddelde
 
 - Voor een échte kansverdeling van steekproefgemiddelden, heb je uiteraard héél véél steekproeven nodig.
 
@@ -5816,9 +6812,9 @@ De Z-score geeft dus aan hoeveel standaarddeviaties een bepaalde waarde van zijn
 
 *Bron: Biomoleculen in de praktijk_week 8.2-9.1_Betrouwbaarheidsinterval.pptx, slide 21.*
 
-### Standaardfout
+#### Standaardfout
 
-#### Voorbeeld
+**Voorbeeld**
 
 - FEV1 in L van 1 steekproef is gemeten (n=45)
 
@@ -5850,13 +6846,13 @@ De Z-score geeft dus aan hoeveel standaarddeviaties een bepaalde waarde van zijn
 
 *Bron: Biomoleculen in de praktijk_week 8.2-9.1_Betrouwbaarheidsinterval.pptx, slide 23.*
 
-#### Standaarddeviatie van losse metingen en van het gemiddelde
+**Standaarddeviatie van losse metingen en van het gemiddelde**
 
 9.5: Sampling Distribution of the Mean - Statistics LibreTexts
 
 *Bron: Biomoleculen in de praktijk_week 8.2-9.1_Betrouwbaarheidsinterval.pptx, slide 26.*
 
-### Centrale limietstelling
+#### Centrale limietstelling
 
 - Stel populatie is NIET normaal verdeeld
 
@@ -5872,9 +6868,9 @@ De Z-score geeft dus aan hoeveel standaarddeviaties een bepaalde waarde van zijn
 
 *Bron: Biomoleculen in de praktijk_week 8.2-9.1_Betrouwbaarheidsinterval.pptx, slide 28.*
 
-### Eerste aanzet betrouwbaarheidsintervallen
+#### Eerste aanzet betrouwbaarheidsintervallen
 
-#### Betrouwbaarheidsinterval
+**Betrouwbaarheidsinterval**
 
 - Met hoeveel zekerheid kan je zeggen wat het populatiegemiddelde is met behulp van een steekproef?
 
@@ -5886,9 +6882,9 @@ De Z-score geeft dus aan hoeveel standaarddeviaties een bepaalde waarde van zijn
 
 *Bron: Biomoleculen in de praktijk_week 8.2-9.1_Betrouwbaarheidsinterval.pptx, slide 33.*
 
-### Beslissing betrouwbaarheidsinterval
+#### Beslissing betrouwbaarheidsinterval
 
-#### T-verdeling
+**T-verdeling**
 
 - Indien de populatiestandaarddeviatie σ niet bekend is, moeten we deze schatten met behulp van de steekproefstandaarddeviatie s
 
@@ -5898,9 +6894,9 @@ De Z-score geeft dus aan hoeveel standaarddeviaties een bepaalde waarde van zijn
 
 *Bron: Biomoleculen in de praktijk_week 8.2-9.1_Betrouwbaarheidsinterval.pptx, slide 41.*
 
-### df definitie (analogie met voetbal)
+#### df definitie (analogie met voetbal)
 
-#### df definitie
+**df definitie**
 
 - Dus hoe kom je tot een antwoord van een gemiddelde van 20 met 5 getallen?
 
@@ -5914,9 +6910,9 @@ De Z-score geeft dus aan hoeveel standaarddeviaties een bepaalde waarde van zijn
 
 *Bron: Biomoleculen in de praktijk_week 8.2-9.1_Betrouwbaarheidsinterval.pptx, slide 44.*
 
-### Beslissing betrouwbaarheidsinterval
+#### Beslissing betrouwbaarheidsinterval
 
-#### Is n>30 altijd heilig?
+**Is n>30 altijd heilig?**
 
 - NEE!
 
@@ -5936,7 +6932,7 @@ De Z-score geeft dus aan hoeveel standaarddeviaties een bepaalde waarde van zijn
 
 *Bron: Biomoleculen in de praktijk_week 8.2-9.1_Betrouwbaarheidsinterval.pptx, slide 48.*
 
-#### Terug naar de vraagstelling
+**Terug naar de vraagstelling**
 
 - Stel je wilt de hartslag in rust en na inspanning weten van gezonde personen tussen de 17 –23 jaar die de opleiding BML volgen.
 
@@ -5946,9 +6942,9 @@ De Z-score geeft dus aan hoeveel standaarddeviaties een bepaalde waarde van zijn
 
 *Bron: Biomoleculen in de praktijk_week 8.2-9.1_Betrouwbaarheidsinterval.pptx, slide 49.*
 
-### Statistiek
+#### Statistiek
 
-#### De BI van steekproef in rust overlappen niet met steekproef na inspanning. Wat zegt dit?
+**De BI van steekproef in rust overlappen niet met steekproef na inspanning. Wat zegt dit?**
 
 De BI geeft de interval aan waarbinnen het populatiegemiddelde met een bepaalde zekerheid (bijvoorbeeld 95%) ligt.
 
@@ -5956,7 +6952,7 @@ De BI geeft de interval aan waarbinnen het populatiegemiddelde met een bepaalde 
 
 *Bron: Biomoleculen in de praktijk_week 8.2-9.1_Betrouwbaarheidsinterval.pptx, slide 52.*
 
-#### Twee opties
+**Twee opties**
 
 - De BI geeft de interval aan waarin het populatie gemiddelde valt.
 
@@ -5968,9 +6964,9 @@ De BI geeft de interval aan waarbinnen het populatiegemiddelde met een bepaalde 
 
 *Bron: Biomoleculen in de praktijk_week 8.2-9.1_Betrouwbaarheidsinterval.pptx, slide 53.*
 
-### Significant verschillend
+#### Significant verschillend
 
-#### Assumptions t-model
+**Assumptions t-model**
 
 - Randomization condition (De datapunten moeten onafhankelijk van elkaar zijn).
 
@@ -5988,9 +6984,9 @@ De BI geeft de interval aan waarbinnen het populatiegemiddelde met een bepaalde 
 
 *Bron: Biomoleculen in de praktijk_week 8.2-9.1_Betrouwbaarheidsinterval.pptx, slide 55.*
 
-### Betrouwbaarheidsintervallen
+#### Betrouwbaarheidsintervallen
 
-#### Opgave
+**Opgave**
 
 - Een student doet een aantal metingen. Bepaal het BI(95%) en het BI(99%).
 
@@ -6002,9 +6998,9 @@ De BI geeft de interval aan waarbinnen het populatiegemiddelde met een bepaalde 
 
 *Bron: Biomoleculen in de praktijk_week 8.2-9.1_Betrouwbaarheidsinterval.pptx, slide 58.*
 
-### Kernvraag
+#### Kernvraag
 
-#### Wat zegt de centrale limietstelling, en waarom is die zo belangrijk voor labmetingen?
+**Wat zegt de centrale limietstelling, en waarom is die zo belangrijk voor labmetingen?**
 
 - De stelling zegt dat de steekproefgemiddelden normaal verdeeld zijn, zelfs als de populatie zelf niet normaal verdeeld is; bij het gooien van een dobbelsteen is de populatie uniform, maar de gemiddelden zijn normaal.
 
@@ -6016,7 +7012,7 @@ De BI geeft de interval aan waarbinnen het populatiegemiddelde met een bepaalde 
 
 *Bron: Biomoleculen in de praktijk_week 8.2-9.1_Betrouwbaarheidsinterval.pptx.*
 
-#### Wat is het verschil tussen de standaarddeviatie van losse metingen en de standaarddeviatie van het gemiddelde?
+**Wat is het verschil tussen de standaarddeviatie van losse metingen en de standaarddeviatie van het gemiddelde?**
 
 - De standaarddeviatie s van losse metingen beschrijft de spreiding van de individuele meetwaarden en wordt niet kleiner als je meer meet.
 
@@ -6028,7 +7024,7 @@ De BI geeft de interval aan waarbinnen het populatiegemiddelde met een bepaalde 
 
 *Bron: Biomoleculen in de praktijk_week 8.2-9.1_Betrouwbaarheidsinterval.pptx.*
 
-#### Wanneer gebruik je de t-verdeling in plaats van de z-verdeling, en wat zijn de vrijheidsgraden?
+**Wanneer gebruik je de t-verdeling in plaats van de z-verdeling, en wat zijn de vrijheidsgraden?**
 
 - Is de populatiestandaarddeviatie σ onbekend, dan schat je die met de steekproefstandaarddeviatie s; die schatting brengt extra onzekerheid mee.
 
@@ -6052,7 +7048,7 @@ De BI geeft de interval aan waarbinnen het populatiegemiddelde met een bepaalde 
 
 *Bron: Biomoleculen in de praktijk_week 8.2-9.1_Betrouwbaarheidsinterval.pptx.*
 
-#### Aan welke aannames moet je data voldoen voordat je een t-model mag gebruiken?
+**Aan welke aannames moet je data voldoen voordat je een t-model mag gebruiken?**
 
 - De metingen zijn onafhankelijk van elkaar: de ene meting beïnvloedt de andere niet.
 
@@ -6066,11 +7062,41 @@ De BI geeft de interval aan waarbinnen het populatiegemiddelde met een bepaalde 
 
 ## Les 15 – Biomoleculen week 9.1
 
+In deze les maak je de statistiekopgaven over het 95%-betrouwbaarheidsinterval af en oefen je met Excel, als voorbereiding op de praktijktoets en de formatieve toets.
+
+### Het 95%-betrouwbaarheidsinterval in Excel
+
+**Kern.** BETROUWBAARHEID.T(α; s; n) geeft de marge; het interval is gemiddelde ± marge.
+
+1. Zet de metingen in een kolom.
+2. Bereken GEMIDDELDE en STDEV.S.
+3. Marge: =BETROUWBAARHEID.T(0,05; s; n) (α = 1 − 0,95).
+4. Ondergrens = gemiddelde − marge; bovengrens = gemiddelde + marge.
+
+**Rekenvoorbeeld.** Glucose acht keer gemeten: 5,40 mmol/L, s = 0,42. SE = 0,148; marge = 2,365 × 0,148 = 0,35. BI = 5,05 tot 5,75 mmol/L.
+
+### Het BI goed interpreteren
+
+**Kern.** Het BI gaat over het gemiddelde, niet over losse metingen.
+
+| Uitspraak | Juist? |
+|---|---|
+| Met deze methode bevat 95% van de intervallen het echte gemiddelde | ja |
+| 95% van de losse metingen ligt in het interval | nee |
+| Een 99%-BI is breder dan een 95%-BI | ja |
+| Meer metingen geven een smaller BI | ja |
+
+**Controlevragen.**
+1. Wat gebeurt er met het BI als je het betrouwbaarheidsniveau verhoogt?
+2. Twee methoden geven BI’s van 448–476 en 431–445 µg/mL. Wat concludeer je?
+
+### Uit de collegeslides
+
 1 onderdeel · Kennistoets.
 
-### 95%
+#### 95%
 
-#### Opgave 2c en 2D
+**Opgave 2c en 2D**
 
 - Opgave 2.c
 
@@ -6094,11 +7120,62 @@ De BI geeft de interval aan waarbinnen het populatiegemiddelde met een bepaalde 
 
 ## Les 16 – Oefenvragen biomoleculen
 
+Deze les bevat oefenvragen over de biomoleculen: eiwitstructuur, mutaties, koolhydraten en lipiden. Gebruik ze om de stof van les 13 te herhalen.
+
+### Eiwitten: van mutatie tot functie
+
+**Kern.** Eén ander aminozuur kan de vouwing en de interacties van een eiwit veranderen.
+
+**Voorbeeld: sikkelcelanemie.** In de β-keten van hemoglobine is op positie 6 glutaminezuur (geladen, hydrofiel) vervangen door valine (apolair, hydrofoob) door een missense-mutatie (GAG → GTG). De hydrofobe plek aan het oppervlak laat hemoglobinemoleculen bij weinig zuurstof aan elkaar plakken tot vezels; de rode bloedcellen krijgen een sikkelvorm.
+
+Bij hoge temperatuur of een extreme pH breken de zwakke interacties: secundaire, tertiaire en quaternaire structuur gaan verloren (denaturatie), de primaire structuur blijft.
+
+### Koolhydraten
+
+**Kern.** Monosachariden worden via glycosidische bindingen gekoppeld tot di- en polysachariden.
+
+| Suiker | Soort | Reducerend |
+|---|---|---|
+| glucose | monosacharide (aldose) | ja |
+| fructose | monosacharide (ketose) | ja |
+| maltose | disacharide (glucose + glucose) | ja |
+| lactose | disacharide (galactose + glucose) | ja |
+| sacharose | disacharide (glucose + fructose) | nee |
+| zetmeel | polysacharide, α-1,4 (en α-1,6) | nauwelijks |
+| cellulose | polysacharide, β-1,4 | nauwelijks |
+
+Het verschil tussen α- en β-bindingen bepaalt de vorm: zetmeel vormt spiralen (verteerbaar), cellulose rechte vezels (voor mensen onverteerbaar).
+
+### Lipiden
+
+**Kern.** Hoe meer cis-dubbele bindingen in een vetzuur, hoe lager het smeltpunt.
+
+| Vetzuur | Notatie | Smeltpunt |
+|---|---|---|
+| stearinezuur | C18:0 | 69 °C |
+| oliezuur | C18:1 (cis) | 13 °C |
+| linolzuur | C18:2 (cis) | −5 °C |
+
+Een cis-dubbele binding geeft een knik; de ketens stapelen slechter en de vanderwaalskrachten zijn zwakker. Een triglyceride ontstaat uit glycerol en drie vetzuren via esterbindingen (drie H₂O komen vrij). Fosfolipiden hebben een hydrofiele kop en twee hydrofobe staarten en vormen in water vanzelf een dubbellaag.
+
+### Nucleïnezuren
+
+**Kern.** DNA is een dubbele helix van twee nucleotideketens; de basen paren via waterstofbruggen.
+
+Een nucleotide bestaat uit een fosfaatgroep, een suiker (desoxyribose in DNA, ribose in RNA) en een base. A paart met T (twee waterstofbruggen), G met C (drie). RNA bevat uracil in plaats van thymine. G–C-rijk DNA is stabieler en smelt bij een hogere temperatuur.
+
+**Controlevragen.**
+1. Waarom heeft de vervanging van glutaminezuur door valine aan het oppervlak van hemoglobine zoveel effect?
+2. Verklaar het verschil in smeltpunt tussen stearinezuur en oliezuur.
+3. Waarom is sacharose geen reducerende suiker?
+
+### Uit de collegeslides
+
 11 onderdelen · Kennistoets.
 
-### Oefenvragen biomoleculen
+#### Oefenvragen biomoleculen
 
-#### Vraag 1 Eiwit
+**Vraag 1 Eiwit**
 
 - Teken 2 aminozuren.
 
@@ -6110,7 +7187,7 @@ De BI geeft de interval aan waarbinnen het populatiegemiddelde met een bepaalde 
 
 *Bron: Vragen biomoleculen_studentversie.pptx, slide 3.*
 
-#### Vraag 2 eiwitten
+**Vraag 2 eiwitten**
 
 - Maak een beta-sheet met 2 aminozuurketens 
 
@@ -6118,7 +7195,7 @@ De BI geeft de interval aan waarbinnen het populatiegemiddelde met een bepaalde 
 
 *Bron: Vragen biomoleculen_studentversie.pptx, slide 4.*
 
-#### Vraag 3 – tertiaire structuur
+**Vraag 3 – tertiaire structuur**
 
 - Serine cysteïne glutaminezuur valine
 
@@ -6128,7 +7205,7 @@ De BI geeft de interval aan waarbinnen het populatiegemiddelde met een bepaalde 
 
 *Bron: Vragen biomoleculen_studentversie.pptx, slide 5.*
 
-#### Vraag 4 – tertiare structuur
+**Vraag 4 – tertiare structuur**
 
 - Welke aminozuren kunnen (inter)moleculaire krachten vormen met de restgroep? Verbind de plaatjes met elkaar.
 
@@ -6138,7 +7215,7 @@ De BI geeft de interval aan waarbinnen het populatiegemiddelde met een bepaalde 
 
 *Bron: Vragen biomoleculen_studentversie.pptx, slide 6.*
 
-#### Vraag 5 eiwit: Wat als…
+**Vraag 5 eiwit: Wat als…**
 
 - Wat is het effect van deze mutatie?
 
@@ -6150,13 +7227,13 @@ De BI geeft de interval aan waarbinnen het populatiegemiddelde met een bepaalde 
 
 *Bron: Vragen biomoleculen_studentversie.pptx, slide 7.*
 
-#### Vraag 1 Carbohydraten
+**Vraag 1 Carbohydraten**
 
 Geef in de tekening aan waar de α-1,4-glycosidische en α-1,6-glycosidische bindingen bevinden.
 
 *Bron: Vragen biomoleculen_studentversie.pptx, slide 8.*
 
-#### Vraag 1: Lipiden
+**Vraag 1: Lipiden**
 
 - Hormonen reguleren homeostase. Hormonen binden aan receptoren en initieren een signalering in de cel. Steroide hormonen als peptide hormonen zijn bekend.
 
@@ -6164,7 +7241,7 @@ Geef in de tekening aan waar de α-1,4-glycosidische en α-1,6-glycosidische bin
 
 *Bron: Vragen biomoleculen_studentversie.pptx, slide 9.*
 
-#### Vraag 2: lipiden
+**Vraag 2: lipiden**
 
 - Bewerkt voedsel bevat trans-vetten (TFA), denk aan chips en koekjes. Het is aangetoond dat TFA in plasmamembranen gevonden kunnen worden.
 
@@ -6174,7 +7251,7 @@ Geef in de tekening aan waar de α-1,4-glycosidische en α-1,6-glycosidische bin
 
 *Bron: Vragen biomoleculen_studentversie.pptx, slide 10.*
 
-#### Papegaaien zijn bijzonder omdat ze hun eigen pigment aanmaken.
+**Papegaaien zijn bijzonder omdat ze hun eigen pigment aanmaken.**
 
 - Kleur wordt veroorzaakt door het lipide-achtige pigment psittacofulvin.
 
@@ -6184,7 +7261,7 @@ Geef in de tekening aan waar de α-1,4-glycosidische en α-1,6-glycosidische bin
 
 *Bron: Vragen biomoleculen_studentversie.pptx, slide 11.*
 
-### Kernvraag
+#### Kernvraag
 
 **Welke vier klassen biomoleculen zijn er, uit welke bouwstenen bestaan ze en welke binding verbindt die bouwstenen?**
 
@@ -6214,11 +7291,68 @@ Geef in de tekening aan waar de α-1,4-glycosidische en α-1,6-glycosidische bin
 
 ## Les 17 – Themales Oncologie
 
+In de themales oncologie maak je kennis met kankeronderzoek: wat kanker is, de kenmerken van tumorcellen, histologie met de H&E-kleuring, de celcyclus en zijn controlepunten, en het meten van celproliferatie met de WST-1-assay. Het bijbehorende experiment bespreek je in de werkbespreking.
+
+### Wat is kanker?
+
+**Kern.** Kanker is een ziekte waarbij cellen door een opeenstapeling van mutaties ongeremd delen, in omliggend weefsel groeien en kunnen uitzaaien.
+
+Kenmerken van tumorcellen:
+- Ze delen zonder groeisignaal en negeren remmende signalen.
+- Ze ontwijken geprogrammeerde celdood (apoptose).
+- Ze kunnen onbeperkt delen.
+- Ze stimuleren de aanleg van nieuwe bloedvaten.
+- Ze groeien invasief en kunnen uitzaaien (metastase).
+
+Een goedaardige tumor groeit lokaal en zaait niet uit; een kwaadaardige tumor groeit invasief en kan uitzaaien.
+
+### Histologie en de H&E-kleuring
+
+**Kern.** Hematoxyline (basisch) kleurt zure structuren zoals DNA in de kern blauw-paars; eosine (zuur) kleurt basische eiwitten in cytoplasma en bindweefsel roze.
+
+Stappen: weefsel fixeren, inbedden, dunne coupes snijden, kleuren met hematoxyline, tegenkleuren met eosine, afdekken. Een patholoog herkent tumorweefsel onder meer aan grote, donkere, onregelmatige kernen, veel delingsfiguren en verlies van de normale weefselopbouw.
+
+Bij het uitwerken van microscopiebeelden geef je een figuurnummer en titel met weefsel en kleuring, de totale vergroting of een schaalbalk, en labels bij de structuren die je bespreekt. Je beschrijft wat je ziet, zonder te interpreteren in het bijschrift.
+
+### De celcyclus en zijn controlepunten
+
+**Kern.** De celcyclus (G1, S, G2, M) wordt bewaakt door controlepunten; in kankercellen werken die vaak niet meer.
+
+| Fase of controlepunt | Wat gebeurt er |
+|---|---|
+| G1 | groei van de cel, aanmaak van eiwitten |
+| Controlepunt eind G1 | is het DNA onbeschadigd, is de cel groot genoeg, zijn er groeisignalen? |
+| S | DNA-replicatie |
+| G2 | voorbereiding op de deling |
+| Controlepunt eind G2 | is al het DNA correct gerepliceerd? |
+| M | mitose en celdeling |
+| Controlepunt in de M-fase | zitten alle chromosomen goed aan de spoelfiguur? |
+| G0 | rustfase buiten de cyclus |
+
+p53 is een tumorsuppressor die de cyclus bij DNA-schade stillegt (reparatie of apoptose). Is p53 gemuteerd, dan gaat de cel met beschadigd DNA verder en stapelen mutaties zich op.
+
+### Proliferatie meten met de WST-1-assay
+
+**Kern.** Levende, metabool actieve cellen zetten het tetrazoliumzout WST-1 om in een gekleurd formazan; de extinctie (rond 450 nm) is een maat voor het aantal levende cellen.
+
+Levensvatbaarheid (%) = (A − blanco) / (A controle − blanco) × 100%. De blanco bevat medium met WST-1 zonder cellen.
+
+**Rekenvoorbeeld.** Controle 1,20, blanco 0,06, behandeld met 10 µM: 0,66. (0,66 − 0,06)/(1,20 − 0,06) = 53%.
+
+Let op: de assay meet stofwisseling. Een stof die de stofwisseling remt zonder cellen te doden, lijkt ook giftig.
+
+**Controlevragen.**
+1. Welke eigenschappen onderscheiden een kankercel van een gezonde cel bij het G1-controlepunt?
+2. Hoe werkt een H&E-kleuring, en welke structuren krijgen welke kleur?
+3. Hoe meet je met een WST-1-assay de proliferatie van cellen, en wat meet je precies?
+
+### Uit de collegeslides
+
 23 onderdelen · Themales.
 
-### Kankeronderzoek – inleiding
+#### Kankeronderzoek – inleiding
 
-#### Kanker – het grote plaatje
+**Kanker – het grote plaatje**
 
 - Veel onderzoeken zoomen in op een klein aspect van kanker.
 
@@ -6226,7 +7360,7 @@ Geef in de tekening aan waar de α-1,4-glycosidische en α-1,6-glycosidische bin
 
 *Bron: Oncologie.pptx, slide 6.*
 
-#### Opdracht -1 (10 min)
+**Opdracht -1 (10 min)**
 
 - Ga naar de website kankeratlas.iknl.nl en start de atlas
 
@@ -6248,9 +7382,9 @@ Geef in de tekening aan waar de α-1,4-glycosidische en α-1,6-glycosidische bin
 
 *Bron: Oncologie.pptx, slide 7.*
 
-### Wat is kanker?
+#### Wat is kanker?
 
-#### Cellulaire reacties op weefselschade
+**Cellulaire reacties op weefselschade**
 
 - Atrofie (afname van celgrootte en functie)
 
@@ -6264,15 +7398,15 @@ Geef in de tekening aan waar de α-1,4-glycosidische en α-1,6-glycosidische bin
 
 *Bron: Oncologie.pptx, slide 12.*
 
-### Kenmerken van tumorcellen
+#### Kenmerken van tumorcellen
 
-#### Histologie (Microscopie Van Weefsel)
+**Histologie (Microscopie Van Weefsel)**
 
 Doel: Identificeren van tumorweefsel en gezond weefsel met behulp van histologie.
 
 *Bron: Oncologie.pptx, slide 17.*
 
-#### Principe Haematoxyline & Eosine (H&E) staining
+**Principe Haematoxyline & Eosine (H&E) staining**
 
 - Haematoxyline – paarse kleur
 
@@ -6298,7 +7432,7 @@ Doel: Identificeren van tumorweefsel en gezond weefsel met behulp van histologie
 
 *Bron: Oncologie.pptx, slide 18.*
 
-#### Opdracht – 2 (15 min)
+**Opdracht – 2 (15 min)**
 
 - Bestudeer de twee foto’s van het weefsel (slides 26-39).
 
@@ -6310,9 +7444,9 @@ Doel: Identificeren van tumorweefsel en gezond weefsel met behulp van histologie
 
 *Bron: Oncologie.pptx, slide 19.*
 
-### Celdeling
+#### Celdeling
 
-#### celdeling
+**celdeling**
 
 - MITOTIC
 
@@ -6332,7 +7466,7 @@ Doel: Identificeren van tumorweefsel en gezond weefsel met behulp van histologie
 
 *Bron: Oncologie.pptx, slide 36.*
 
-#### Interfase
+**Interfase**
 
 - Interfase (ongeveer 90% van de celdeling) kan worden opgedeeld in:
 
@@ -6348,9 +7482,9 @@ Doel: Identificeren van tumorweefsel en gezond weefsel met behulp van histologie
 
 *Bron: Oncologie.pptx, slide 37.*
 
-### Regulatie van celdeling
+#### Regulatie van celdeling
 
-#### G1 – Checkpoint in kankercellen
+**G1 – Checkpoint in kankercellen**
 
 - Voorbeeld:
 
@@ -6366,9 +7500,9 @@ Doel: Identificeren van tumorweefsel en gezond weefsel met behulp van histologie
 
 *Bron: Oncologie.pptx, slide 43.*
 
-### S-phase
+#### S-phase
 
-#### G2-phase
+**G2-phase**
 
 - Cel klaarmaken voor mitose
 
@@ -6376,9 +7510,9 @@ Doel: Identificeren van tumorweefsel en gezond weefsel met behulp van histologie
 
 *Bron: Oncologie.pptx, slide 45.*
 
-### Kankeronderzoek – inleiding
+#### Kankeronderzoek – inleiding
 
-#### Kankeronderzoek
+**Kankeronderzoek**
 
 - Lange termijn
 
@@ -6448,7 +7582,7 @@ Doel: Identificeren van tumorweefsel en gezond weefsel met behulp van histologie
 
 *Bron: Oncologie.pptx, slide 47.*
 
-#### Toelichting experimenten
+**Toelichting experimenten**
 
 - Doel: effect van DMSO op de proliferatie en viabiliteit van HL-60 cellen bepalen
 
@@ -6466,7 +7600,7 @@ Doel: Identificeren van tumorweefsel en gezond weefsel met behulp van histologie
 
 *Bron: Oncologie.pptx, slide 49.*
 
-#### WST-1 proliferatie assay
+**WST-1 proliferatie assay**
 
 - Te meten met
 
@@ -6478,7 +7612,7 @@ Doel: Identificeren van tumorweefsel en gezond weefsel met behulp van histologie
 
 *Bron: Oncologie.pptx, slide 50.*
 
-#### Opdracht - 3
+**Opdracht - 3**
 
 - De WST-1 proliferatie assay wordt in een 96wells-plaat uitgevoerd. Geef op het werkblad weer wat er aan ieder welletje wordt toegevoegd in stap 1 t/m 3
 
@@ -6488,7 +7622,7 @@ Doel: Identificeren van tumorweefsel en gezond weefsel met behulp van histologie
 
 *Bron: Oncologie.pptx, slide 51.*
 
-#### Opdracht - 4 (10 min)
+**Opdracht - 4 (10 min)**
 
 - Waar wijkt ons protocol af? (Hint: hoeveel reagens moet worden toegevoegd aan hoeveel μl celsuspensie)
 
@@ -6500,7 +7634,7 @@ Doel: Identificeren van tumorweefsel en gezond weefsel met behulp van histologie
 
 *Bron: Oncologie.pptx, slide 52.*
 
-#### Uitwerken histologische plaatjes
+**Uitwerken histologische plaatjes**
 
 - In dit experiment teken je eerst de weefsels na met potlood en pen.
 
@@ -6508,7 +7642,7 @@ Doel: Identificeren van tumorweefsel en gezond weefsel met behulp van histologie
 
 *Bron: Oncologie.pptx, slide 54.*
 
-#### Uitwerken van microscopische plaatjes
+**Uitwerken van microscopische plaatjes**
 
 - Noteer altijd de vergrotingsfactor (zet dat in de bestandsnaam..)
 
@@ -6524,7 +7658,7 @@ Doel: Identificeren van tumorweefsel en gezond weefsel met behulp van histologie
 
 *Bron: Oncologie.pptx, slide 55.*
 
-#### Do’s
+**Do’s**
 
 - Maak samengestelde figuren dus met deel A en B etc..
 
@@ -6534,7 +7668,7 @@ Doel: Identificeren van tumorweefsel en gezond weefsel met behulp van histologie
 
 *Bron: Oncologie.pptx, slide 56.*
 
-#### Don’ts
+**Don’ts**
 
 - Maak GEEN “tunnel foto’s”
 
@@ -6546,7 +7680,7 @@ Doel: Identificeren van tumorweefsel en gezond weefsel met behulp van histologie
 
 *Bron: Oncologie.pptx, slide 57.*
 
-#### Uitwerken WST-1 assay
+**Uitwerken WST-1 assay**
 
 - Staafgrafiek met standaard deviatie.
 
@@ -6554,9 +7688,9 @@ Doel: Identificeren van tumorweefsel en gezond weefsel met behulp van histologie
 
 *Bron: Oncologie.pptx, slide 58.*
 
-### Kernvraag
+#### Kernvraag
 
-#### Welke eigenschappen onderscheiden een kankercel van een gezonde cel bij het G1-checkpoint?
+**Welke eigenschappen onderscheiden een kankercel van een gezonde cel bij het G1-checkpoint?**
 
 - Een kankercel wordt niet geremd door de aanwezigheid van buurcellen en stopt dus niet met delen bij hoge celdichtheid.
 
@@ -6568,7 +7702,7 @@ Doel: Identificeren van tumorweefsel en gezond weefsel met behulp van histologie
 
 *Bron: Oncologie.pptx.*
 
-#### Hoe werkt een haematoxyline-eosinekleuring (H&E), en welke structuren krijgen welke kleur?
+**Hoe werkt een haematoxyline-eosinekleuring (H&E), en welke structuren krijgen welke kleur?**
 
 - Haematoxyline wordt door oxidatie omgezet in hemateïne; een mordant met Al³⁺ versterkt de binding daarvan aan negatief geladen structuren. Resultaat: paarsblauwe kleuring van de kern, want DNA heeft fosfaatgroepen en chromatine is negatief geladen.
 
@@ -6580,7 +7714,7 @@ Doel: Identificeren van tumorweefsel en gezond weefsel met behulp van histologie
 
 *Bron: Oncologie.pptx.*
 
-#### Hoe meet je met een WST-1-assay de proliferatie van cellen, en wat meet je precies?
+**Hoe meet je met een WST-1-assay de proliferatie van cellen, en wat meet je precies?**
 
 - Levende, metabool actieve cellen zetten het WST-1-reagens om in formazan, een gekleurd product.
 
@@ -6594,11 +7728,55 @@ Doel: Identificeren van tumorweefsel en gezond weefsel met behulp van histologie
 
 ## Les 18 – Themales Biotechnologie
 
+In de themales biotechnologie leer je wat biotechnologie is, welke richtingen er zijn, en hoe je met restrictie-analyse aantoont welke bacterie welk plasmide bevat. Ook bespreek je de ethiek: waar ligt jouw moreel kompas?
+
+### Wat is biotechnologie?
+
+**Kern.** Biotechnologie is het doelgericht combineren van technische kennis met organismen (bacteriën, gisten, planten, dieren) om stoffen, medicijnen of voedsel te maken of functies te verbeteren.
+
+Een klassiek voorbeeld is insuline. Rond 1910 kregen diabetespatiënten alleen een streng dieet; vanaf 1921 werd dierlijke insuline gebruikt; sinds 1982 maken genetisch gemodificeerde micro-organismen humane insuline, genoeg voor de groeiende vraag. Andere voorbeelden zijn droogteresistente gewassen, eiwitvezels uit micro-organismen voor textiel, en bacteriën die plastic afbreken.
+
+Om in de biotechnologie te werken moet je onder meer cellen kweken, DNA knippen en plakken, DNA sequencen en muteren, DNA labelen met fluorescentie en eiwitten aantonen.
+
+### Restrictie-analyse van pUC19 en pGLO
+
+**Kern.** Restrictie-enzymen knippen DNA bij een vaste herkenningssequentie; de lengtes van de fragmenten op een gel verraden welk plasmide er in een bacterie zit.
+
+Restrictie-enzymen komen van nature voor in bacteriën, waar ze binnendringend virus-DNA knippen. XbaI herkent 5’-TCTAGA-3’ en PvuI 5’-CGATCG-3’. Een circulair plasmide met n knipplaatsen geeft n fragmenten.
+
+| Plasmide | Lengte | Knipplaatsen | Fragmenten |
+|---|---|---|---|
+| pUC19 | 2686 bp | 656, 803, 1699 | 1699 − 803 = 896; 803 − 656 = 147; (2686 − 1699) + 656 = 1643 |
+| pGLO | 5371 bp | 2090, 3051 | 3051 − 2090 = 961; (5371 − 3051) + 2090 = 4410 |
+
+Controleer altijd dat de fragmenten samen de plasmidelengte geven.
+
+Op de gel lopen kleine fragmenten het verst (naar de positieve pool, want DNA is negatief geladen). Kolonie 1 heeft drie banden (pUC19), kolonie 2 twee (pGLO).
+
+### X-gal en GFP
+
+**Kern.** X-gal is een kleurloos substraat dat door β-galactosidase wordt gesplitst in galactose en een blauwe kleurstof; GFP is zelf een fluorescerend eiwit.
+
+De bacteriestam in dit practicum maakt zelf geen volledig β-galactosidase; pUC19 levert het ontbrekende deel, zodat kolonies met pUC19 op X-gal blauw kleuren. GFP komt oorspronkelijk uit de kwal *Aequorea victoria*; het neemt UV- of blauw licht op en zendt groen licht uit, dus kolonies met pGLO fluoresceren onder UV (bij pGLO alleen als er arabinose in de bodem zit).
+
+### Normen, waarden en je moreel kompas
+
+**Kern.** Waarden zijn wat mensen belangrijk vinden; normen zijn de gedragsregels die daaruit volgen.
+
+Moraal is het geheel van opvattingen over goed en kwaad in een groep; ethiek is het nadenken daarover. In de biotechnologie botsen waarden vaak: gezondheid en voedselzekerheid tegenover natuurlijkheid, veiligheid of dierenwelzijn. Voorbeelden om over na te denken: genetisch gemodificeerde gewassen, CRISPR tegen sikkelcelanemie, een varkensnier transplanteren naar een mens, insuline uit bacteriën, of embryo-DNA aanpassen voor uiterlijk.
+
+**Controlevragen.**
+1. Hoe werkt een blauw-witselectie met X-gal, en wat laat een blauwe kolonie zien?
+2. Een plasmide van 2686 bp heeft restrictieplaatsen op 656, 803 en 1699 bp. Bereken de lengtes van de drie fragmenten.
+3. Geef een voorbeeld van een norm die volgt uit de waarde "veiligheid" in de biotechnologie.
+
+### Uit de collegeslides
+
 22 onderdelen · Themales.
 
-### Themales Biotechnologie
+#### Themales Biotechnologie
 
-#### Opdracht (5 min)
+**Opdracht (5 min)**
 
 - Vorm groepjes van 3-4 studenten
 
@@ -6608,9 +7786,9 @@ Doel: Identificeren van tumorweefsel en gezond weefsel met behulp van histologie
 
 *Bron: Biotech.pptx, slide 4.*
 
-### Wat is biotechnologie
+#### Wat is biotechnologie
 
-#### Wat is Biotechnologie
+**Wat is Biotechnologie**
 
 - Het doelgericht combineren van (technische ) kennis en wetenschap met organismen, met als doel nieuwe stoffen, medicijnen of voedsel, of verbetering van (medische) functie te ontwikkelen. Deze organismen kunnen zowel planten, bacteriën, dieren als andere organismen zijn. Een biotechnoloog maakt gebruik van eigenschappen die het organismen heeft of modificeert het DNA van het organismen om het product van interesse te maken.
 
@@ -6628,9 +7806,9 @@ Doel: Identificeren van tumorweefsel en gezond weefsel met behulp van histologie
 
 *Bron: Biotech.pptx, slide 5.*
 
-### Richtingen in de Biotechnologie
+#### Richtingen in de Biotechnologie
 
-#### Diabetes type I door de jaren:
+**Diabetes type I door de jaren**
 
 - 1910: Diabetes type 1 :
 
@@ -6644,9 +7822,9 @@ Doel: Identificeren van tumorweefsel en gezond weefsel met behulp van histologie
 
 *Bron: Biotech.pptx, slide 9.*
 
-### Iris van Herpen
+#### Iris van Herpen
 
-#### Sculping the senses
+**Sculping the senses**
 
 - Couture en technologie:
 
@@ -6658,9 +7836,9 @@ Doel: Identificeren van tumorweefsel en gezond weefsel met behulp van histologie
 
 *Bron: Biotech.pptx, slide 14.*
 
-### Planten beschermen tegen droogte
+#### Planten beschermen tegen droogte
 
-#### Wat moet je kunnen om in de biotech te kunnen werken – Molecuclaire Biologie
+**Wat moet je kunnen om in de biotech te kunnen werken – Molecuclaire Biologie**
 
 - Kweken van prokaryote en eukaryote cellen
 
@@ -6676,7 +7854,7 @@ Doel: Identificeren van tumorweefsel en gezond weefsel met behulp van histologie
 
 *Bron: Biotech.pptx, slide 21.*
 
-#### Voorbereidende vragen (20 min)
+**Voorbereidende vragen (20 min)**
 
 - Wat is een plasmide en waar wordt het voor gebruikt?
 
@@ -6692,9 +7870,9 @@ Doel: Identificeren van tumorweefsel en gezond weefsel met behulp van histologie
 
 *Bron: Biotech.pptx, slide 23.*
 
-### Restrictie-analyse
+#### Restrictie-analyse
 
-#### Doel: aantonen welke bacterie welke plasmide bevat met behulp van restrictie-analyse.
+**Doel: aantonen welke bacterie welke plasmide bevat met behulp van restrictie-analyse.**
 
 - Bacterie die X-gal omzet in een blauwe kleur, of juist niet!
 
@@ -6704,7 +7882,7 @@ Doel: Identificeren van tumorweefsel en gezond weefsel met behulp van histologie
 
 *Bron: Biotech.pptx, slide 24.*
 
-#### Bacterie (een cel)
+**Bacterie (een cel)**
 
 - Produceert voor zichzelf o.a. eiwitten.
 
@@ -6714,9 +7892,9 @@ Doel: Identificeren van tumorweefsel en gezond weefsel met behulp van histologie
 
 *Bron: Biotech.pptx, slide 25.*
 
-### E. coli als producent van DNA en eiwitten
+#### E. coli als producent van DNA en eiwitten
 
-#### Bacterie
+**Bacterie**
 
 - Produceert voor zichzelf o.a. eiwitten.
 
@@ -6726,9 +7904,7 @@ Doel: Identificeren van tumorweefsel en gezond weefsel met behulp van histologie
 
 *Bron: Biotech.pptx, slide 27.*
 
-### E.coli als producent van DNA en eiwitten
-
-#### \| 29
+#### E.coli als producent van DNA en eiwitten
 
 E.coli maakt enzymen voor hun eigen huishouden/homeostase. Die kunnen wij manipuleren.
 
@@ -6736,7 +7912,7 @@ E.coli maakt enzymen voor hun eigen huishouden/homeostase. Die kunnen wij manipu
 
 *Bron: Biotech.pptx, slide 29.*
 
-#### Wat is X-gal … en hoe wordt het blauw?
+**Wat is X-gal … en hoe wordt het blauw?**
 
 - Substraat voor Beta-galactosidase (enzym).
 
@@ -6744,7 +7920,7 @@ E.coli maakt enzymen voor hun eigen huishouden/homeostase. Die kunnen wij manipu
 
 *Bron: Biotech.pptx, slide 30.*
 
-#### Wat is GFP?
+**Wat is GFP?**
 
 - Green Fluorescent Protein in kwallen (Jellyfish)
 
@@ -6754,7 +7930,7 @@ E.coli maakt enzymen voor hun eigen huishouden/homeostase. Die kunnen wij manipu
 
 *Bron: Biotech.pptx, slide 31.*
 
-#### pGLO en Puc19 plasmiden
+**pGLO en Puc19 plasmiden**
 
 - pGLO plasmide
 
@@ -6768,7 +7944,7 @@ E.coli maakt enzymen voor hun eigen huishouden/homeostase. Die kunnen wij manipu
 
 *Bron: Biotech.pptx, slide 32.*
 
-### Restrictie-analyse
+#### Restrictie-analyse
 
 - Plasmide wordt 'geknipt' door enzymen die DNA herkennen.
 
@@ -6780,7 +7956,7 @@ E.coli maakt enzymen voor hun eigen huishouden/homeostase. Die kunnen wij manipu
 
 *Bron: Biotech.pptx, slide 33.*
 
-#### Hypothese restrictie-analyse
+**Hypothese restrictie-analyse**
 
 - Samen oefenen.
 
@@ -6804,7 +7980,7 @@ E.coli maakt enzymen voor hun eigen huishouden/homeostase. Die kunnen wij manipu
 
 *Bron: Biotech.pptx, slide 36.*
 
-#### Fragmentlengte berekenen
+**Fragmentlengte berekenen**
 
 - Fragment 1 = 1699-803= 896 bp
 
@@ -6832,7 +8008,7 @@ E.coli maakt enzymen voor hun eigen huishouden/homeostase. Die kunnen wij manipu
 
 *Bron: Biotech.pptx, slide 37.*
 
-#### Wat ga je doen op het lab
+**Wat ga je doen op het lab**
 
 - Doel: Aantonen welke bacterie het pUC19 of pGLO plasmide bevat met behulp van restrictie-analyse.
 
@@ -6844,9 +8020,9 @@ E.coli maakt enzymen voor hun eigen huishouden/homeostase. Die kunnen wij manipu
 
 *Bron: Biotech.pptx, slide 41.*
 
-### Richtingen in de biotechnologie
+#### Richtingen in de biotechnologie
 
-#### Wat zijn normen en waarden?
+**Wat zijn normen en waarden?**
 
 - Ethiek <-> Moraal
 
@@ -6868,7 +8044,7 @@ E.coli maakt enzymen voor hun eigen huishouden/homeostase. Die kunnen wij manipu
 
 *Bron: Biotech.pptx, slide 44.*
 
-#### We kunnen al heel veel: waar ligt jouw moreel kompas?
+**We kunnen al heel veel: waar ligt jouw moreel kompas?**
 
 - GMO-gewassen voor verbeterde voedselproductie
 
@@ -6912,9 +8088,9 @@ E.coli maakt enzymen voor hun eigen huishouden/homeostase. Die kunnen wij manipu
 
 *Bron: Biotech.pptx, slide 45.*
 
-### Kernvraag
+#### Kernvraag
 
-#### Hoe werkt een blauw-witselectie met X-gal, en wat laat een blauwe kolonie zien?
+**Hoe werkt een blauw-witselectie met X-gal, en wat laat een blauwe kolonie zien?**
 
 - X-gal is een substraat voor het enzym bèta-galactosidase (het product van het lacZ-gen).
 
@@ -6949,4 +8125,3 @@ E.coli maakt enzymen voor hun eigen huishouden/homeostase. Die kunnen wij manipu
 > **Aanvulling.** pGLO is ook fenotypisch te herkennen: die bacteriën fluoresceren groen door GFP als arabinose aanwezig is.
 
 *Bron: Biotech.pptx.*
-

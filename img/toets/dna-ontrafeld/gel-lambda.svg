@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" font-family="Arial,Helvetica,sans-serif">
+<rect width="400" height="320" fill="#ffffff"/>
+<rect x="40" y="18" width="320" height="270" rx="6" fill="#2b2140"/>
+<rect x="56" y="22" width="48" height="6" fill="#120c1f"/>
+<text x="80" y="306" font-size="13" text-anchor="middle" fill="#222">1</text>
+<rect x="136" y="22" width="48" height="6" fill="#120c1f"/>
+<text x="160" y="306" font-size="13" text-anchor="middle" fill="#222">2</text>
+<rect x="216" y="22" width="48" height="6" fill="#120c1f"/>
+<text x="240" y="306" font-size="13" text-anchor="middle" fill="#222">3</text>
+<rect x="296" y="22" width="48" height="6" fill="#120c1f"/>
+<text x="320" y="306" font-size="13" text-anchor="middle" fill="#222">4</text>
+<rect x="57.0" y="69.5" width="46" height="5" rx="1.5" fill="#f4f1ff" opacity="1"/>
+<rect x="57.0" y="118.3" width="46" height="5" rx="1.5" fill="#f4f1ff" opacity="1"/>
+<rect x="57.0" y="137.9" width="46" height="5" rx="1.5" fill="#f4f1ff" opacity="1"/>
+<rect x="57.0" y="160.1" width="46" height="5" rx="1.5" fill="#f4f1ff" opacity="1"/>
+<rect x="57.0" y="194.3" width="46" height="5" rx="1.5" fill="#f4f1ff" opacity="1"/>
+<rect x="57.0" y="201.6" width="46" height="5" rx="1.5" fill="#f4f1ff" opacity="1"/>
+<rect x="57.0" y="271.1" width="46" height="5" rx="1.5" fill="#f4f1ff" opacity="1"/>
+<rect x="137.0" y="74.1" width="46" height="5" rx="1.5" fill="#f4f1ff" opacity="1"/>
+<rect x="137.0" y="131.2" width="46" height="5" rx="1.5" fill="#f4f1ff" opacity="1"/>
+<rect x="137.0" y="143.5" width="46" height="7" rx="1.5" fill="#f4f1ff" opacity="1"/>
+<rect x="137.0" y="154.0" width="46" height="5" rx="1.5" fill="#f4f1ff" opacity="1"/>
+<rect x="137.0" y="171.5" width="46" height="5" rx="1.5" fill="#f4f1ff" opacity="1"/>
+<rect x="217.0" y="28.3" width="46" height="7" rx="1.5" fill="#f4f1ff" opacity="1"/>
+<rect x="217" y="35.8" width="46" height="28" fill="#f4f1ff" opacity="0.12"/>
+<text x="34" y="76.0" font-size="10" text-anchor="end" fill="#222">23130</text>
+<text x="34" y="124.8" font-size="10" text-anchor="end" fill="#222">9416</text>
+<text x="34" y="144.4" font-size="10" text-anchor="end" fill="#222">6557</text>
+<text x="34" y="166.6" font-size="10" text-anchor="end" fill="#222">4361</text>
+<text x="34" y="200.8" font-size="10" text-anchor="end" fill="#222">2322</text>
+<text x="34" y="208.1" font-size="10" text-anchor="end" fill="#222">2027</text>
+<text x="34" y="277.6" font-size="10" text-anchor="end" fill="#222">564</text>
+<text x="200" y="12" font-size="11" text-anchor="middle" fill="#222">− (putjes)</text>
+</svg>

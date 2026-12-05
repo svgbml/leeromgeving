@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="600" height="340" fill="#f7fbfc"/>
+<rect x="90" y="70" width="460" height="210" fill="#f0ece2" stroke="#4a6572"/>
+<text x="82" y="94" font-size="11" text-anchor="end" fill="#1b2b34">6,0 kb</text>
+<line x1="86" y1="90" x2="90" y2="90" stroke="#4a6572"/>
+<text x="82" y="134" font-size="11" text-anchor="end" fill="#1b2b34">4,1 kb</text>
+<line x1="86" y1="130" x2="90" y2="130" stroke="#4a6572"/>
+<text x="82" y="184" font-size="11" text-anchor="end" fill="#1b2b34">2,9 kb</text>
+<line x1="86" y1="180" x2="90" y2="180" stroke="#4a6572"/>
+<text x="82" y="214" font-size="11" text-anchor="end" fill="#1b2b34">2,2 kb</text>
+<line x1="86" y1="210" x2="90" y2="210" stroke="#4a6572"/>
+<text x="82" y="254" font-size="11" text-anchor="end" fill="#1b2b34">1,5 kb</text>
+<line x1="86" y1="250" x2="90" y2="250" stroke="#4a6572"/>
+
+<rect x="110" y="126" width="44" height="8" rx="2" fill="#2b2b2b"/>
+<text x="132" y="300" font-size="11" text-anchor="middle" fill="#1b2b34">1</text>
+
+<rect x="185" y="126" width="44" height="8" rx="2" fill="#2b2b2b"/>
+<text x="207" y="300" font-size="11" text-anchor="middle" fill="#1b2b34">2</text>
+
+<rect x="260" y="126" width="44" height="8" rx="2" fill="#2b2b2b"/>
+<rect x="260" y="206" width="44" height="8" rx="2" fill="#2b2b2b"/>
+<text x="282" y="300" font-size="11" text-anchor="middle" fill="#1b2b34">3</text>
+
+<rect x="335" y="206" width="44" height="8" rx="2" fill="#2b2b2b"/>
+<rect x="335" y="246" width="44" height="8" rx="2" fill="#2b2b2b"/>
+<text x="357" y="300" font-size="11" text-anchor="middle" fill="#1b2b34">4</text>
+
+<rect x="410" y="126" width="44" height="8" rx="2" fill="#2b2b2b"/>
+<text x="432" y="300" font-size="11" text-anchor="middle" fill="#1b2b34">5</text>
+
+<text x="485" y="300" font-size="11" text-anchor="middle" fill="#1b2b34">6</text>
+
+<text x="20" y="34" font-size="13" text-anchor="start" fill="#1b2b34" font-weight="bold">Southern blot, HindIII-digestie, probe tegen het cryA-ORF</text>
+<text x="20" y="52" font-size="11" text-anchor="start" fill="#1b2b34">Laan 1 t/m 5: vijf onafhankelijke transformanten. Laan 6: ongetransformeerde plant.</text>
+<text x="20" y="320" font-size="11" text-anchor="start" fill="#1b2b34">De intacte expressiecassette geeft een fragment van 4,1 kb.</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 350" width="560" height="350" font-family="Arial, Helvetica, sans-serif" font-size="13" role="img" aria-label="UV-spectrum van DNA met een piek bij 260 nm en een dal rond 230 nm">
+<rect width="560" height="350" fill="#f7fbfc"/>
+<line x1="80.0" y1="290.0" x2="520.0" y2="290.0" stroke="#1b2b34" stroke-width="1.5"/>
+<line x1="80.0" y1="50.0" x2="80.0" y2="290.0" stroke="#1b2b34" stroke-width="1.5"/>
+<line x1="80.0" y1="290.0" x2="80.0" y2="295.0" stroke="#1b2b34" stroke-width="1.5"/>
+<text x="80.0" y="309.0" font-size="11" text-anchor="middle" fill="#1b2b34">220</text>
+<line x1="153.3" y1="290.0" x2="153.3" y2="295.0" stroke="#1b2b34" stroke-width="1.5"/>
+<text x="153.3" y="309.0" font-size="11" text-anchor="middle" fill="#1b2b34">240</text>
+<line x1="226.7" y1="290.0" x2="226.7" y2="295.0" stroke="#1b2b34" stroke-width="1.5"/>
+<text x="226.7" y="309.0" font-size="11" text-anchor="middle" fill="#1b2b34">260</text>
+<line x1="300.0" y1="290.0" x2="300.0" y2="295.0" stroke="#1b2b34" stroke-width="1.5"/>
+<text x="300.0" y="309.0" font-size="11" text-anchor="middle" fill="#1b2b34">280</text>
+<line x1="373.3" y1="290.0" x2="373.3" y2="295.0" stroke="#1b2b34" stroke-width="1.5"/>
+<text x="373.3" y="309.0" font-size="11" text-anchor="middle" fill="#1b2b34">300</text>
+<line x1="446.7" y1="290.0" x2="446.7" y2="295.0" stroke="#1b2b34" stroke-width="1.5"/>
+<text x="446.7" y="309.0" font-size="11" text-anchor="middle" fill="#1b2b34">320</text>
+<line x1="520.0" y1="290.0" x2="520.0" y2="295.0" stroke="#1b2b34" stroke-width="1.5"/>
+<text x="520.0" y="309.0" font-size="11" text-anchor="middle" fill="#1b2b34">340</text>
+<line x1="75.0" y1="290.0" x2="80.0" y2="290.0" stroke="#1b2b34" stroke-width="1.5"/>
+<text x="72.0" y="294.0" font-size="11" text-anchor="end" fill="#1b2b34">0,0</text>
+<line x1="80.0" y1="290.0" x2="520.0" y2="290.0" stroke="#dbe4e8" stroke-width="1"/>
+<line x1="75.0" y1="242.0" x2="80.0" y2="242.0" stroke="#1b2b34" stroke-width="1.5"/>
+<text x="72.0" y="246.0" font-size="11" text-anchor="end" fill="#1b2b34">0,2</text>
+<line x1="80.0" y1="242.0" x2="520.0" y2="242.0" stroke="#dbe4e8" stroke-width="1"/>
+<line x1="75.0" y1="194.0" x2="80.0" y2="194.0" stroke="#1b2b34" stroke-width="1.5"/>
+<text x="72.0" y="198.0" font-size="11" text-anchor="end" fill="#1b2b34">0,4</text>
+<line x1="80.0" y1="194.0" x2="520.0" y2="194.0" stroke="#dbe4e8" stroke-width="1"/>
+<line x1="75.0" y1="146.0" x2="80.0" y2="146.0" stroke="#1b2b34" stroke-width="1.5"/>
+<text x="72.0" y="150.0" font-size="11" text-anchor="end" fill="#1b2b34">0,6</text>
+<line x1="80.0" y1="146.0" x2="520.0" y2="146.0" stroke="#dbe4e8" stroke-width="1"/>
+<line x1="75.0" y1="98.0" x2="80.0" y2="98.0" stroke="#1b2b34" stroke-width="1.5"/>
+<text x="72.0" y="102.0" font-size="11" text-anchor="end" fill="#1b2b34">0,8</text>
+<line x1="80.0" y1="98.0" x2="520.0" y2="98.0" stroke="#dbe4e8" stroke-width="1"/>
+<line x1="75.0" y1="50.0" x2="80.0" y2="50.0" stroke="#1b2b34" stroke-width="1.5"/>
+<text x="72.0" y="54.0" font-size="11" text-anchor="end" fill="#1b2b34">1,0</text>
+<line x1="80.0" y1="50.0" x2="520.0" y2="50.0" stroke="#dbe4e8" stroke-width="1"/>
+<text x="300.0" y="328.0" font-size="12" text-anchor="middle" fill="#1b2b34">golflengte (nm)</text>
+<text x="32.0" y="170.0" font-size="12" text-anchor="middle" fill="#1b2b34" transform="rotate(-90 32 170.0)">extinctie</text>
+<path d="M80.0,122.0 C83.1,128.0 92.2,149.2 98.3,158.0 C104.4,166.8 110.6,171.6 116.7,174.8 C122.8,178.0 128.9,179.2 135.0,177.2 C141.1,175.2 147.2,170.4 153.3,162.8 C159.4,155.2 165.6,143.2 171.7,131.6 C177.8,120.0 183.9,103.6 190.0,93.2 C196.1,82.8 202.2,74.4 208.3,69.2 C214.4,64.0 220.6,62.4 226.7,62.0 C232.8,61.6 238.9,62.8 245.0,66.8 C251.1,70.8 257.2,76.8 263.3,86.0 C269.4,95.2 275.6,108.8 281.7,122.0 C287.8,135.2 293.9,151.6 300.0,165.2 C306.1,178.8 312.2,191.6 318.3,203.6 C324.4,215.6 327.5,226.0 336.7,237.2 C345.8,248.4 361.1,263.6 373.3,270.8 C385.6,278.0 397.8,278.4 410.0,280.4 C422.2,282.4 434.4,282.4 446.7,282.8 C458.9,283.2 471.1,282.8 483.3,282.8 C495.6,282.8 513.9,282.8 520.0,282.8" fill="none" stroke="#1f6f8b" stroke-width="2.5"/>
+<line x1="116.7" y1="290.0" x2="116.7" y2="50.0" stroke="#b5532f" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="116.7" y="46.0" font-size="11" text-anchor="middle" fill="#b5532f" font-weight="bold">230</text>
+<line x1="226.7" y1="290.0" x2="226.7" y2="50.0" stroke="#b5532f" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="226.7" y="46.0" font-size="11" text-anchor="middle" fill="#b5532f" font-weight="bold">260</text>
+<line x1="300.0" y1="290.0" x2="300.0" y2="50.0" stroke="#b5532f" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="300.0" y="46.0" font-size="11" text-anchor="middle" fill="#b5532f" font-weight="bold">280</text>
+<line x1="446.7" y1="290.0" x2="446.7" y2="50.0" stroke="#b5532f" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="446.7" y="46.0" font-size="11" text-anchor="middle" fill="#b5532f" font-weight="bold">320</text>
+<text x="20.0" y="30.0" font-size="14" text-anchor="start" fill="#1b2b34" font-weight="bold">UV-spectrum van een DNA-isolaat (cuvet 1,00 cm)</text>
+</svg>

@@ -1,0 +1,5237 @@
+{
+ "versie": 1,
+ "module": "de-cel",
+ "toelichting": "Eigen oefenvragen, gemaakt bij de lessen van De cel. Deeltoets Microbiologie en celbiologie in de praktijk = les 1 t/m 7; deeltoets Statistiek, chemisch rekenen en evenwichten = les 8 t/m 14 (inclusief stof uit module 1.1).",
+ "casussen": [
+  {
+   "id": "cel-c01",
+   "titel": "Kiemgetal van rauwe melk",
+   "lessen": [
+    1
+   ],
+   "tekst": "<p>Een voedingsmiddelenlab bepaalt het aantal levende bacteriën in een monster rauwe melk. Een analist maakt een tienvoudige verdunningsreeks in fysiologisch zout (telkens 100 µl in 900 µl) en strijkt van drie verdunningen <b>100 µl</b> uit op nutriëntagar met een Drigalski-spatel. Na 48 uur bij 30 °C telt ze de kolonies.</p><table><caption>Tabel 1. Plaattelling</caption><thead><tr><th>Verdunning</th><th>10<sup>−4</sup></th><th>10<sup>−5</sup></th><th>10<sup>−6</sup></th></tr></thead><tbody><tr><td>Kolonies</td><td>ontelbaar</td><td>64</td><td>7</td></tr></tbody></table>",
+   "gegeven": [
+    "Per verdunning is één plaat gemaakt.",
+    "Betrouwbaar telbereik: 30 tot 300 kolonies per plaat."
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/platen-verdunning.svg",
+     "alt": "Drie agarplaten: bij 10^-4 honderden kolonies, bij 10^-5 enkele tientallen, bij 10^-6 een handvol",
+     "bijschrift": "Eigen schematische figuur."
+    }
+   ]
+  },
+  {
+   "id": "cel-c02",
+   "titel": "Een isolaat uit een huidwond",
+   "lessen": [
+    1,
+    2
+   ],
+   "tekst": "<p>Uit een geïnfecteerde huidwond wordt een monster geënt op drie voedingsbodems. Na 24 uur bij 37 °C ziet het lab het volgende.</p><table><caption>Tabel 2. Groei op voedingsbodems</caption><thead><tr><th>Voedingsbodem</th><th>Groei</th><th>Waarneming</th></tr></thead><tbody><tr><td>Bloedagar (BA)</td><td>ja</td><td>middelgrote, ronde, bolle, glanzende crème-gele kolonies met een heldere zone eromheen</td></tr><tr><td>Mannitol-zoutagar (MZA)</td><td>ja</td><td>medium rond de kolonies geel</td></tr><tr><td>MacConkey (MCC)</td><td>nee</td><td>—</td></tr></tbody></table>",
+   "gegeven": [
+    "Gramkleuring van een BA-kolonie: paarse bolletjes in trosjes."
+   ]
+  },
+  {
+   "id": "cel-c03",
+   "titel": "Groei van E. coli in LB-medium",
+   "lessen": [
+    1,
+    11
+   ],
+   "tekst": "<p>Een student volgt de groei van <i>E. coli</i> in een erlenmeyer met LB-medium bij 37 °C door elk uur het kiemgetal te bepalen.</p><table><caption>Tabel 3. Kiemgetal in de tijd</caption><thead><tr><th>Tijd (h)</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th></tr></thead><tbody><tr><td>KVE/ml</td><td>1,0·10<sup>5</sup></td><td>1,2·10<sup>5</sup></td><td>4,0·10<sup>5</sup></td><td>1,6·10<sup>6</sup></td><td>6,4·10<sup>6</sup></td><td>2,0·10<sup>7</sup></td><td>2,1·10<sup>7</sup></td><td>2,1·10<sup>7</sup></td></tr></tbody></table>",
+   "gegeven": [
+    "Neem aan dat de groei tussen 2 en 4 uur exponentieel is."
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/groeicurve.svg",
+     "alt": "Groeicurve met de fasen A tot en met D",
+     "bijschrift": "Eigen schematische figuur."
+    }
+   ]
+  },
+  {
+   "id": "cel-c04",
+   "titel": "Determinatie van een urineweginfectie",
+   "lessen": [
+    2,
+    1
+   ],
+   "tekst": "<p>Uit de urine van een patiënt met een blaasontsteking groeit één soort bacterie. Het lab voert een reeks testen uit.</p><table><caption>Tabel 4. Resultaten</caption><thead><tr><th>Test</th><th>Uitslag</th></tr></thead><tbody><tr><td>Gramkleuring</td><td>roze staafjes</td></tr><tr><td>Oxidase</td><td>negatief (geen kleur binnen 10 s)</td></tr><tr><td>MacConkey</td><td>groei, roze kolonies</td></tr><tr><td>Indol</td><td>+</td></tr><tr><td>Methylrood</td><td>+</td></tr><tr><td>Voges-Proskauer</td><td>−</td></tr><tr><td>Citraat</td><td>−</td></tr></tbody></table>"
+  },
+  {
+   "id": "cel-c05",
+   "titel": "Gram-positieve kokken uit een keelwat",
+   "lessen": [
+    2,
+    1
+   ],
+   "tekst": "<p>Uit een keelwat van een kind met keelpijn groeien op bloedagar kleine kolonies met een heldere zone. De Gramkleuring laat paarse kokken in ketens zien. Een student doet de katalasetest op een objectglas, met materiaal dat ze van de bloedagarplaat afneemt.</p>",
+   "gegeven": [
+    "Katalase: 2 H<sub>2</sub>O<sub>2</sub> → 2 H<sub>2</sub>O + O<sub>2</sub>",
+    "Ze ziet een paar kleine belletjes."
+   ]
+  },
+  {
+   "id": "cel-c06",
+   "titel": "Een cel die insuline maakt",
+   "lessen": [
+    3,
+    4
+   ],
+   "tekst": "<p>β-cellen in de alvleesklier maken het eiwithormoon insuline en scheiden het uit in het bloed. Onderzoekers volgen de route van insuline met een radioactief gelabeld aminozuur dat ze kort aan de cellen geven. Daarna meten ze op verschillende tijdstippen waar het label zit.</p><table><caption>Tabel 5. Plaats van het label</caption><thead><tr><th>Tijd na toevoegen</th><th>Meeste label in</th></tr></thead><tbody><tr><td>3 min</td><td>?</td></tr><tr><td>20 min</td><td>Golgi-apparaat</td></tr><tr><td>90 min</td><td>secretieblaasjes bij het plasmamembraan</td></tr></tbody></table>",
+   "gegeven": [
+    "Insuline is een eiwit dat de cel verlaat."
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/dierlijke-cel.svg",
+     "alt": "Schematische dierlijke cel met zes genummerde onderdelen",
+     "bijschrift": "Eigen schematische figuur."
+    }
+   ]
+  },
+  {
+   "id": "cel-c07",
+   "titel": "Een onbekende cel onder de microscoop",
+   "lessen": [
+    3
+   ],
+   "tekst": "<p>Een student krijgt drie preparaten zonder etiket en noteert wat ze ziet en wat een collega met de elektronenmicroscoop vond.</p><table><caption>Tabel 6. Waarnemingen</caption><thead><tr><th>Preparaat</th><th>Celwand</th><th>Kern</th><th>Chloroplasten</th><th>Grootte</th></tr></thead><tbody><tr><td>X</td><td>ja</td><td>nee</td><td>nee</td><td>2 µm</td></tr><tr><td>Y</td><td>ja</td><td>ja</td><td>nee</td><td>80 µm, rechthoekig, grote vacuole</td></tr><tr><td>Z</td><td>nee</td><td>ja</td><td>nee</td><td>15 µm, onregelmatig</td></tr></tbody></table>"
+  },
+  {
+   "id": "cel-c08",
+   "titel": "Dialysezakjes in suikeroplossingen",
+   "lessen": [
+    4
+   ],
+   "tekst": "<p>Een student vult dialysezakjes (poriën laten water en glucose door, geen zetmeel) met 10 ml oplossing, weegt ze en hangt ze 30 minuten in een bekerglas.</p><table><caption>Tabel 7. Massa van de dialysezakjes</caption><thead><tr><th>Zakje</th><th>Inhoud</th><th>Bekerglas</th><th>Massa begin (g)</th><th>Massa eind (g)</th></tr></thead><tbody><tr><td>1</td><td>10% zetmeel</td><td>demiwater</td><td>12,0</td><td>13,8</td></tr><tr><td>2</td><td>demiwater</td><td>10% zetmeel</td><td>11,6</td><td>10,4</td></tr><tr><td>3</td><td>10% glucose</td><td>10% glucose</td><td>11,8</td><td>11,8</td></tr></tbody></table>",
+   "gegeven": [
+    "Procentuele verandering = (eind − begin) / begin × 100%"
+   ]
+  },
+  {
+   "id": "cel-c09",
+   "titel": "Rode bloedcellen in zoutoplossingen",
+   "lessen": [
+    4
+   ],
+   "tekst": "<p>Een analist brengt druppels bloed in drie oplossingen: 0,3% NaCl, 0,9% NaCl en 3% NaCl. Na een half uur bekijkt hij de cellen onder de microscoop (figuur).</p>",
+   "gegeven": [
+    "0,9% NaCl is isotoon met het cytoplasma van rode bloedcellen."
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/tonie.svg",
+     "alt": "Drie rode bloedcellen: A verschrompeld met stekelige rand, B normaal, C sterk opgezwollen en rond",
+     "bijschrift": "Eigen schematische figuur."
+    }
+   ]
+  },
+  {
+   "id": "cel-c10",
+   "titel": "Mitotische index van een uienwortel",
+   "lessen": [
+    5
+   ],
+   "tekst": "<p>Twee studenten maken een pletpreparaat van een uienwortelpuntje en tellen de cellen in verschillende stadia. Ze tellen ook een stuk wortel op 1 cm van de punt.</p><table><caption>Tabel 8. Getelde cellen</caption><thead><tr><th>Stadium</th><th>Wortelpunt (meristeem)</th><th>1 cm van de punt</th></tr></thead><tbody><tr><td>Interfase</td><td>331</td><td>396</td></tr><tr><td>Profase</td><td>38</td><td>3</td></tr><tr><td>Metafase</td><td>12</td><td>1</td></tr><tr><td>Anafase</td><td>6</td><td>0</td></tr><tr><td>Telofase</td><td>13</td><td>0</td></tr></tbody></table>",
+   "gegeven": [
+    "Mitotische index = cellen in mitose / totaal getelde cellen × 100%"
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/mitose-stadia.svg",
+     "alt": "Vier schematische cellen P, Q, R en S in verschillende stadia van de mitose",
+     "bijschrift": "Eigen schematische figuur."
+    }
+   ]
+  },
+  {
+   "id": "cel-c11",
+   "titel": "DNA-hoeveelheid tijdens de meiose bij gist",
+   "lessen": [
+    5
+   ],
+   "tekst": "<p>Onderzoekers brengen diploïde gistcellen over naar een voedingsarm medium, waardoor ze in meiose gaan. Ze meten elk uur de gemiddelde hoeveelheid DNA per cel (figuur). Bij de start zitten bijna alle cellen in G1.</p>",
+   "gegeven": [
+    "De getallen in de figuur zijn een eigen voorbeeld."
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/dna-meiose.svg",
+     "alt": "Grafiek van DNA per cel in de tijd met vijf genummerde trajecten",
+     "bijschrift": "Eigen schematische figuur."
+    }
+   ]
+  },
+  {
+   "id": "cel-c12",
+   "titel": "Fotosynthese van een waterplant",
+   "lessen": [
+    6
+   ],
+   "tekst": "<p>Een student zet een takje waterpest in een buis met water met opgelost natriumwaterstofcarbonaat (een bron van CO₂). Ze telt de gasbelletjes per minuut bij verschillende kleuren licht van gelijke sterkte.</p><table><caption>Tabel 9. Belletjes per minuut</caption><thead><tr><th>Kleur licht</th><th>Blauw (450 nm)</th><th>Groen (530 nm)</th><th>Rood (680 nm)</th><th>Donker</th></tr></thead><tbody><tr><td>Belletjes/min</td><td>24</td><td>6</td><td>27</td><td>0</td></tr></tbody></table>",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/chloroplast.svg",
+     "alt": "Schematische chloroplast met drie genummerde onderdelen",
+     "bijschrift": "Eigen schematische figuur."
+    }
+   ]
+  },
+  {
+   "id": "cel-c13",
+   "titel": "ATP uit een protonengradiënt",
+   "lessen": [
+    6,
+    7
+   ],
+   "tekst": "<p>In een klassiek experiment worden geïsoleerde thylakoïden in het donker eerst een tijd in een oplossing van pH 4 gelegd. Daarna worden ze snel overgebracht naar een oplossing van pH 8 met ADP en fosfaat, nog steeds in het donker.</p>",
+   "gegeven": [
+    "Na overbrengen naar pH 8 wordt ATP gemaakt.",
+    "Het thylakoïdmembraan is nauwelijks doorlaatbaar voor H⁺, behalve via ATP-synthase."
+   ]
+  },
+  {
+   "id": "cel-c14",
+   "titel": "Gist in een bioreactor",
+   "lessen": [
+    7,
+    6
+   ],
+   "tekst": "<p>Een bedrijf kweekt bakkersgist (<i>Saccharomyces cerevisiae</i>, facultatief anaeroob) in een bioreactor met glucose. In fase 1 wordt er lucht doorheen geblazen, in fase 2 wordt de luchttoevoer afgesloten.</p><table><caption>Tabel 10. Metingen per fase</caption><thead><tr><th></th><th>Fase 1 (met lucht)</th><th>Fase 2 (zonder lucht)</th></tr></thead><tbody><tr><td>Glucoseverbruik (g/h)</td><td>10</td><td>80</td></tr><tr><td>Ethanol</td><td>nauwelijks</td><td>veel</td></tr><tr><td>CO₂-productie</td><td>ja</td><td>ja</td></tr><tr><td>Toename biomassa</td><td>snel</td><td>langzaam</td></tr></tbody></table>",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/gisting-ballon.jpg",
+     "alt": "Flesjes met suikerwater en gist waarop opgeblazen ballonnen zitten",
+     "bijschrift": "Foto: Tess Watson, CC BY 2.0, Wikimedia Commons."
+    }
+   ]
+  },
+  {
+   "id": "cel-c15",
+   "titel": "Spierkramp na een sprint",
+   "lessen": [
+    7
+   ],
+   "tekst": "<p>Een sporter sprint 400 meter. Daarna is de lactaatconcentratie in haar bloed sterk gestegen. Na een half uur rustig uitlopen is die weer bijna normaal.</p>",
+   "gegeven": [
+    "Spiercellen kunnen pyruvaat omzetten in lactaat.",
+    "De lever kan lactaat weer omzetten in pyruvaat en glucose."
+   ]
+  },
+  {
+   "id": "cel-c16",
+   "titel": "Ammoniaksynthese in een gesloten vat",
+   "lessen": [
+    8
+   ],
+   "tekst": "<p>In een vat van 1,0 L stelt zich bij 500 °C het evenwicht N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g) in. De reactie naar rechts is exotherm.</p><table><caption>Tabel 11. Evenwichtsconcentraties bij 500 °C</caption><thead><tr><th>Stof</th><th>N₂</th><th>H₂</th><th>NH₃</th></tr></thead><tbody><tr><td>Concentratie (mol/L)</td><td>0,50</td><td>1,00</td><td>0,20</td></tr></tbody></table>",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/no2-temperatuur.jpg",
+     "alt": "Vijf dichtgesmolten ampullen met hetzelfde gas, van links naar rechts van kleurloos naar donker roodbruin",
+     "bijschrift": "Foto: Eframgoldberg, CC BY-SA 3.0, Wikimedia Commons. Dezelfde ampul NO₂/N₂O₄ bij −196, 0, 23, 35 en 50 °C."
+    }
+   ]
+  },
+  {
+   "id": "cel-c17",
+   "titel": "Is de dobbelsteen van het spel eerlijk?",
+   "lessen": [
+    8
+   ],
+   "tekst": "<p>Een student vermoedt dat een dobbelsteen vaker een 6 gooit. Ze gooit 120 keer.</p><table><caption>Tabel 12. Waargenomen worpen</caption><thead><tr><th>Ogen</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr></thead><tbody><tr><td>Aantal</td><td>16</td><td>18</td><td>22</td><td>17</td><td>15</td><td>32</td></tr></tbody></table>",
+   "gegeven": [
+    "Kritieke χ²-waarden bij α = 0,05: df 4 → 9,49; df 5 → 11,07; df 6 → 12,59."
+   ]
+  },
+  {
+   "id": "cel-c18",
+   "titel": "Leukocytendifferentiatie van een patiënt",
+   "lessen": [
+    9,
+    3
+   ],
+   "tekst": "<p>Een analist telt 200 witte bloedcellen in een uitstrijkje van een patiënt met koorts. Ze vergelijkt dat met een normaal bloedbeeld.</p><table><caption>Tabel 13. Telling</caption><thead><tr><th>Celtype</th><th>Geteld (O)</th><th>Normaal (%)</th></tr></thead><tbody><tr><td>Neutrofiel</td><td>150</td><td>60</td></tr><tr><td>Lymfocyt</td><td>36</td><td>30</td></tr><tr><td>Monocyt</td><td>10</td><td>6</td></tr><tr><td>Eosinofiel</td><td>4</td><td>4</td></tr></tbody></table>",
+   "gegeven": [
+    "Basofielen zijn bij de eosinofielen opgeteld.",
+    "Kritieke χ²-waarde bij α = 0,05 en df = 3: 7,81."
+   ]
+  },
+  {
+   "id": "cel-c19",
+   "titel": "Een evenwicht met de abc-formule",
+   "lessen": [
+    9
+   ],
+   "tekst": "<p>In een kolf van 1,0 L wordt 0,20 mol N₂O₄ gebracht. Bij 25 °C stelt zich het evenwicht N₂O₄(g) ⇌ 2 NO₂(g) in met Kc = 4,6 · 10⁻³.</p>",
+   "gegeven": [
+    "Noem de afname van [N₂O₄] gelijk aan x."
+   ]
+  },
+  {
+   "id": "cel-c20",
+   "titel": "De pH van azijn",
+   "lessen": [
+    10
+   ],
+   "tekst": "<p>Huishoudazijn bevat ongeveer 0,80 M azijnzuur (CH₃COOH). Een student wil de pH berekenen en controleren of ze x mag verwaarlozen.</p>",
+   "gegeven": [
+    "K<sub>a</sub>(CH₃COOH) = 1,8 · 10⁻⁵",
+    "Verwaarlozen mag als x kleiner is dan 5% van de beginconcentratie."
+   ]
+  },
+  {
+   "id": "cel-c21",
+   "titel": "Casus Bacteriegroei: de Exceltool",
+   "lessen": [
+    10,
+    11
+   ],
+   "tekst": "<p>Een student bouwt een Exceltool voor bacteriegroei. In cel B1 staat de beginpopulatie N₀ = 50, in B2 de generatietijd g = 0,5 h. In kolom A staat de tijd in uren (A5 tot en met A25), in kolom B het aantal bacteriën en in kolom C ln(N).</p>",
+   "gegeven": [
+    "De formule voor het aantal bacteriën is N = N₀ · 2^(t/g)."
+   ]
+  },
+  {
+   "id": "cel-c22",
+   "titel": "Salmonella in een salade",
+   "lessen": [
+    11
+   ],
+   "tekst": "<p>Een salade raakt bij 25 °C besmet met 100 <i>Salmonella</i>-bacteriën. Onder deze omstandigheden is de generatietijd 40 minuten.</p>",
+   "gegeven": [
+    "N = N₀ · 2^(t/g) en μ = ln 2 / g",
+    "Een besmettelijke dosis ligt (voor dit voorbeeld) rond 10⁵ bacteriën."
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/salmonella-xld.jpg",
+     "alt": "Roze XLD-agarplaat met kolonies met een zwart centrum",
+     "bijschrift": "Foto: Nathan Reading, CC BY 2.0, Wikimedia Commons."
+    }
+   ]
+  },
+  {
+   "id": "cel-c23",
+   "titel": "Monod-kinetiek in een bioreactor",
+   "lessen": [
+    11,
+    12
+   ],
+   "tekst": "<p>Een bacterie heeft onder ideale omstandigheden μmax = 1,2 h⁻¹ en voor glucose een halfverzadigingsconstante Ks = 0,40 g/L. De figuur toont de vorm van de Monod-curve (met andere getallen).</p>",
+   "gegeven": [
+    "μ = μmax · S / (Ks + S)"
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/monod.svg",
+     "alt": "Monod-curve die steil stijgt en daarna afvlakt naar een gestippelde horizontale lijn bij μmax",
+     "bijschrift": "Eigen schematische figuur."
+    }
+   ]
+  },
+  {
+   "id": "cel-c24",
+   "titel": "Handalcohol en ziekenhuisinfecties",
+   "lessen": [
+    12
+   ],
+   "tekst": "<p>Een ziekenhuis vergelijkt twee afdelingen. Op afdeling 1 hangen bij elk bed dispensers met handalcohol, op afdeling 2 niet. Over een jaar wordt bijgehouden hoeveel patiënten een ziekenhuisinfectie kregen.</p><table><caption>Tabel 14. Waargenomen aantallen</caption><thead><tr><th></th><th>Infectie</th><th>Geen infectie</th><th>Totaal</th></tr></thead><tbody><tr><td>Afdeling 1 (met handalcohol)</td><td>12</td><td>188</td><td>200</td></tr><tr><td>Afdeling 2 (zonder)</td><td>30</td><td>170</td><td>200</td></tr><tr><td>Totaal</td><td>42</td><td>358</td><td>400</td></tr></tbody></table>",
+   "gegeven": [
+    "Kritieke χ²-waarde bij α = 0,05 en df = 1: 3,84."
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/handalcohol.jpg",
+     "alt": "Dispenser met handalcohol aan een muur",
+     "bijschrift": "Foto: Sergei S. Scurfield, CC BY-SA 3.0, Wikimedia Commons."
+    }
+   ]
+  },
+  {
+   "id": "cel-c25",
+   "titel": "Fosfaatbuffer voor een celkweek",
+   "lessen": [
+    12,
+    13
+   ],
+   "tekst": "<p>Een analist maakt 1,0 L fosfaatbuffer met 0,050 mol NaH₂PO₄ en 0,050 mol Na₂HPO₄. Daarna onderzoekt ze wat er gebeurt als er zuur of base bij komt. De figuur toont ter vergelijking de titratiecurve van een ander zwak zuur (azijnzuur).</p>",
+   "gegeven": [
+    "pKa(H₂PO₄⁻/HPO₄²⁻) = 7,21",
+    "pH = pKa + log(n(base) / n(zuur))"
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/titratiecurve.svg",
+     "alt": "Titratiecurve van azijnzuur met natronloog met de punten A, B, C en D",
+     "bijschrift": "Eigen schematische figuur."
+    }
+   ]
+  },
+  {
+   "id": "cel-c26",
+   "titel": "Een acetaatbuffer van pH 5,00 maken",
+   "lessen": [
+    13
+   ],
+   "tekst": "<p>Voor een enzymproef is 500 ml buffer van pH 5,00 nodig. Op het lab staan 0,10 M azijnzuur, vast natriumacetaat (M = 82,0 g/mol), 1,0 M NaOH en 1,0 M HCl.</p>",
+   "gegeven": [
+    "pKa(azijnzuur) = 4,74"
+   ]
+  },
+  {
+   "id": "cel-c27",
+   "titel": "Betrouwbaarheidsinterval van een glucosemeting",
+   "lessen": [
+    13
+   ],
+   "tekst": "<p>Een lab controleert een nieuwe glucosemeter door 9 keer hetzelfde controlemonster te meten.</p><table><caption>Tabel 15. Resultaten (mmol/L)</caption><thead><tr><th>n</th><th>Gemiddelde</th><th>Standaarddeviatie s</th></tr></thead><tbody><tr><td>9</td><td>4,80</td><td>0,60</td></tr></tbody></table>",
+   "gegeven": [
+    "t* (95%) bij df = 8: 2,306",
+    "z* (95%) = 1,96"
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/glucosemeting.jpg",
+     "alt": "Glucosemeter met een teststrip en een vinger met een druppel bloed",
+     "bijschrift": "Foto: David-i98, CC BY-SA 3.0, Wikimedia Commons."
+    }
+   ]
+  },
+  {
+   "id": "cel-c28",
+   "titel": "Een lysisbuffer samenstellen",
+   "lessen": [
+    14
+   ],
+   "tekst": "<p>Voor een DNA-isolatie moet een student 200 ml lysisbuffer maken met de eindconcentraties hieronder.</p><table><caption>Tabel 16. Recept</caption><thead><tr><th>Component</th><th>Stock</th><th>Eindconcentratie</th></tr></thead><tbody><tr><td>Tris-HCl pH 8,0</td><td>1,0 M</td><td>50 mM</td></tr><tr><td>EDTA</td><td>0,50 M</td><td>10 mM</td></tr><tr><td>NaCl</td><td>5,0 M</td><td>100 mM</td></tr><tr><td>SDS</td><td>10% (w/v)</td><td>0,5%</td></tr></tbody></table>",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/micropipet.jpg",
+     "alt": "Twee verstelbare micropipetten naast elkaar",
+     "bijschrift": "Foto: Microrao, CC BY-SA 4.0, Wikimedia Commons."
+    }
+   ]
+  },
+  {
+   "id": "cel-c29",
+   "titel": "Hartfrequentie in rust",
+   "lessen": [
+    14
+   ],
+   "tekst": "<p>Vijf studenten meten hun hartfrequentie in rust (slagen per minuut).</p><table><caption>Tabel 17. Hartfrequentie</caption><thead><tr><th>Student</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr></thead><tbody><tr><td>Slagen/min</td><td>62</td><td>70</td><td>68</td><td>90</td><td>70</td></tr></tbody></table>"
+  }
+ ],
+ "vragen": [
+  {
+   "id": "cel-q001",
+   "les_nr": 1,
+   "onderwerp": "Kiemgetal",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "cel-c01",
+   "vraag": "Bereken het kiemgetal van de rauwe melk in KVE/ml.",
+   "waarom": "Alleen de plaat van 10<sup>−5</sup> valt binnen 30–300. KVE/ml = 64 × 10<sup>5</sup> × 10 = 6,4 · 10<sup>7</sup> KVE/ml. De factor 10 komt doordat 0,1 ml is uitgeplaat.",
+   "valkuil": "De factor 10 voor het uitplaten van 0,1 ml vergeten, of de verdunning (10<sup>−5</sup>) in plaats van de verdunningsfactor (10<sup>5</sup>) gebruiken.",
+   "reken": {
+    "antwoord": 64000000,
+    "eenheid": "KVE/ml",
+    "marge": 0.03,
+    "uitwerking": "64 kolonies × verdunningsfactor 10⁵ × 10 (0,1 ml → 1 ml) = 6,4 · 10⁷ KVE/ml"
+   }
+  },
+  {
+   "id": "cel-q002",
+   "les_nr": 1,
+   "onderwerp": "Kiemgetal",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "cel-c01",
+   "vraag": "Waarom gebruikt de analist de plaat van 10<sup>−6</sup> niet voor de berekening?",
+   "waarom": "Onder de 30 kolonies is het toeval te groot: één kolonie meer of minder verandert de uitkomst sterk. De plaat is wel een nuttige controle, want 7 is ongeveer een tiende van 64.",
+   "opties": [
+    "Er staan minder dan 30 kolonies op, dus de telling is statistisch onbetrouwbaar.",
+    "Bij die verdunning zijn de bacteriën doodgegaan door het fysiologisch zout.",
+    "Op hoge verdunningen groeien alleen schimmels.",
+    "De plaat is besmet, want hij past niet bij de andere platen."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q003",
+   "les_nr": 1,
+   "onderwerp": "Kiemgetal",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "cel-c01",
+   "vraag": "De analist meet ook de OD<sub>600</sub> van een bouillonkweek uit dezelfde melk en schat daarmee een hoger aantal cellen dan met de plaattelling. Geef twee verklaringen.",
+   "waarom": "Troebelheid meet alle deeltjes; de plaattelling alleen cellen die op dit medium onder deze omstandigheden een kolonie vormen.",
+   "kern": [
+    "Een OD-meting telt <b>levende én dode cellen</b> (en ander troebel materiaal); een plaattelling alleen levende, kweekbare cellen.",
+    "Een <b>klontje of keten van cellen</b> geeft op de plaat maar één kolonie (één KVE), waardoor de plaattelling lager uitvalt."
+   ]
+  },
+  {
+   "id": "cel-q004",
+   "les_nr": 1,
+   "onderwerp": "Kiemgetal",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "cel-c01",
+   "vraag": "Beoordeel de beweringen over deze bepaling.",
+   "waarom": "Bij elke stap een nieuwe punt voorkomt overdracht van bacteriën; het resultaat geldt alleen voor bacteriën die op nutriëntagar bij 30 °C groeien.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "Bij elke verdunningsstap gebruik je een nieuwe pipetpunt.",
+      0
+     ],
+     [
+      "Een plaat met 450 kolonies geeft het nauwkeurigste resultaat, omdat er veel geteld is.",
+      1
+     ],
+     [
+      "Het kiemgetal zegt alleen iets over bacteriën die op dit medium bij deze temperatuur groeien.",
+      0
+     ],
+     [
+      "Als je 1 ml in plaats van 0,1 ml uitplaat, vermenigvuldig je ook met 10.",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cel-q005",
+   "les_nr": 1,
+   "onderwerp": "Voedingsbodems",
+   "niveau": "analyseren",
+   "punten": 1,
+   "casus": "cel-c02",
+   "vraag": "Wat kun je afleiden uit het feit dat de bacterie niet groeit op MacConkey?",
+   "waarom": "De galzouten (en het kristalviolet) in MacConkey remmen de meeste Gram-positieve bacteriën. Geen groei past dus bij een Gram-positieve bacterie, wat klopt met de paarse kokken.",
+   "opties": [
+    "De bacterie is waarschijnlijk Gram-positief.",
+    "De bacterie fermenteert geen lactose.",
+    "De bacterie is een obligate anaeroob.",
+    "De bacterie is ongevoelig voor zout."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q006",
+   "les_nr": 1,
+   "onderwerp": "Voedingsbodems",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "cel-c02",
+   "vraag": "Leg uit wat de groei en de gele kleur op MZA zeggen over deze bacterie.",
+   "waarom": "MZA is selectief (7,5% NaCl) én differentiërend (mannitol + fenolrood).",
+   "kern": [
+    "Groei op MZA: de bacterie is <b>zouttolerant</b> (7,5% NaCl), wat past bij stafylokokken.",
+    "Gele kleur: de bacterie <b>fermenteert mannitol</b> tot zuur, waardoor de indicator fenolrood van rood naar geel omslaat."
+   ]
+  },
+  {
+   "id": "cel-q007",
+   "les_nr": 1,
+   "onderwerp": "Voedingsbodems",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "cel-c02",
+   "vraag": "Wat betekent de heldere zone rond de kolonies op bloedagar?",
+   "waarom": "Een heldere, kleurloze zone is β-hemolyse: de rode bloedcellen zijn volledig afgebroken. α-hemolyse geeft een groenige verkleuring, γ geen verandering.",
+   "opties": [
+    "β-hemolyse: volledige afbraak van de rode bloedcellen",
+    "α-hemolyse: gedeeltelijke afbraak met groenverkleuring",
+    "γ-hemolyse: geen afbraak",
+    "Een remmingszone door een antibioticum"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q008",
+   "les_nr": 1,
+   "onderwerp": "Determinatie",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "cel-c02",
+   "vraag": "Bij welk micro-organisme passen alle waarnemingen samen het best?",
+   "waarom": "Gram-positieve kokken in trosjes, zouttolerant, mannitol-positief en β-hemolytisch: het klassieke beeld van <i>S. aureus</i>. <i>S. epidermidis</i> groeit wel op MZA maar laat het rood.",
+   "opties": [
+    "<i>Staphylococcus aureus</i>",
+    "<i>Staphylococcus epidermidis</i>",
+    "<i>Escherichia coli</i>",
+    "<i>Streptococcus pyogenes</i>",
+    "<i>Pseudomonas aeruginosa</i>"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q009",
+   "les_nr": 1,
+   "onderwerp": "Groei",
+   "niveau": "toepassen",
+   "punten": 3,
+   "casus": "cel-c03",
+   "vraag": "Bereken de generatietijd van <i>E. coli</i> tussen t = 2 h en t = 4 h, in minuten.",
+   "waarom": "N/N₀ = 6,4·10⁶ / 4,0·10⁵ = 16 = 2⁴, dus 4 generaties in 2 uur. g = 120 min / 4 = 30 min.",
+   "valkuil": "De lag-fase (0–1 h) meenemen in de berekening.",
+   "reken": {
+    "antwoord": 30,
+    "eenheid": "min",
+    "marge": 0.03,
+    "uitwerking": "n = log(6,4·10⁶ / 4,0·10⁵) / log 2 = log 16 / 0,301 = 4; g = 120 min / 4 = 30 min"
+   }
+  },
+  {
+   "id": "cel-q010",
+   "les_nr": 1,
+   "onderwerp": "Groei",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "cel-c03",
+   "vraag": "In welke fase van de groeicurve bevindt de kweek zich tussen t = 6 h en t = 7 h?",
+   "waarom": "Het kiemgetal blijft gelijk: delingen en sterfte zijn in evenwicht omdat voedsel opraakt en afvalstoffen ophopen.",
+   "aanwijs": {
+    "afbeelding": {
+     "src": "img/toets/de-cel/groeicurve.svg",
+     "alt": "Groeicurve van een batchkweek: log aantal cellen tegen de tijd, met de fasen A tot en met D"
+    },
+    "gebieden": [
+     {
+      "id": "A",
+      "x": 11,
+      "y": 64,
+      "w": 16,
+      "h": 20,
+      "label": "fase A"
+     },
+     {
+      "id": "B",
+      "x": 27,
+      "y": 22,
+      "w": 29,
+      "h": 62,
+      "label": "fase B"
+     },
+     {
+      "id": "C",
+      "x": 56,
+      "y": 18,
+      "w": 24,
+      "h": 15,
+      "label": "fase C"
+     },
+     {
+      "id": "D",
+      "x": 80,
+      "y": 20,
+      "w": 16,
+      "h": 36,
+      "label": "fase D"
+     }
+    ],
+    "correct": "C"
+   }
+  },
+  {
+   "id": "cel-q011",
+   "les_nr": 1,
+   "onderwerp": "Groei",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "cel-c03",
+   "vraag": "Geef twee oorzaken waardoor de kweek na ongeveer 5 uur niet meer exponentieel groeit.",
+   "waarom": "In een gesloten (batch)systeem wordt niets aangevuld of afgevoerd.",
+   "kern": [
+    "Een essentiële <b>voedingsstof raakt op</b> (substraatlimitatie).",
+    "<b>Afvalstoffen</b> (bijvoorbeeld zuren) hopen op en remmen de groei; ook zuurstof kan beperkend worden."
+   ]
+  },
+  {
+   "id": "cel-q012",
+   "les_nr": 1,
+   "onderwerp": "Voedingsbodems",
+   "niveau": "onthouden",
+   "punten": 4,
+   "vraag": "Koppel elke voedingsbodem aan het bestanddeel dat hem selectief of differentiërend maakt.",
+   "waarom": "Het selectieve bestanddeel remt groei; het differentiërende maakt een verschil zichtbaar.",
+   "paren": [
+    {
+     "term": "MacConkey-agar",
+     "oms": "galzouten remmen de meeste Gram-positieven; lactose met neutraalrood"
+    },
+    {
+     "term": "Mannitol-zoutagar",
+     "oms": "7,5% NaCl; mannitol met fenolrood"
+    },
+    {
+     "term": "Bloedagar",
+     "oms": "rode bloedcellen laten hemolyse zien"
+    },
+    {
+     "term": "LB-agar met ampicilline",
+     "oms": "alleen resistente bacteriën groeien"
+    }
+   ]
+  },
+  {
+   "id": "cel-q013",
+   "les_nr": 1,
+   "onderwerp": "Voedingsbodems",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Waarom beënt je bij meerdere platen uit één monster eerst de niet-selectieve plaat en daarna pas de selectieve?",
+   "waarom": "Anders neem je met de öse remmende stoffen (zout, galzouten, antibioticum) mee naar de rijke plaat, waardoor gevoelige bacteriën daar ten onrechte niet groeien.",
+   "opties": [
+    "Om geen remmende stoffen van de selectieve plaat mee te nemen naar de niet-selectieve plaat.",
+    "Omdat selectieve platen sneller uitdrogen.",
+    "Omdat de öse eerst moet afkoelen op een rijke plaat.",
+    "Om te voorkomen dat de selectieve plaat besmet raakt met schimmels."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q014",
+   "les_nr": 1,
+   "onderwerp": "Gramkleuring",
+   "niveau": "onthouden",
+   "punten": 2,
+   "vraag": "Zet de stappen van de Gramkleuring in de goede volgorde (na het fixeren).",
+   "waarom": "Kristalviolet kleurt alle cellen, lugol fixeert de kleurstof, alcohol ontkleurt alleen Gram-negatieven, de tegenkleuring maakt die roze.",
+   "volgorde": [
+    "Kristalviolet opbrengen en afspoelen",
+    "Lugol (jodium) opbrengen en afspoelen",
+    "Ontkleuren met alcohol en direct afspoelen",
+    "Tegenkleuren met fuchsine (of safranine) en afspoelen",
+    "Drogen en bekijken met 100× olie-immersie"
+   ]
+  },
+  {
+   "id": "cel-q015",
+   "les_nr": 1,
+   "onderwerp": "Gramkleuring",
+   "niveau": "analyseren",
+   "punten": 2,
+   "vraag": "Je bekijkt een Gramgekleurd preparaat van één kolonie en ziet het beeld in de figuur. Wat is de beste conclusie?",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/grampreparaat.svg",
+     "alt": "Microscopisch beeld met paarse bolletjes in trosjes en roze staafjes",
+     "bijschrift": "Eigen schematische figuur."
+    }
+   ],
+   "waarom": "Er zijn twee verschillende celtypen: paarse (Gram-positieve) kokken in trosjes én roze (Gram-negatieve) staafjes. De kolonie is dus geen reincultuur; maak een nieuwe reinstrijk.",
+   "valkuil": "Denken dat een deel van de kokken 'te ver ontkleurd' is: ontkleuren verandert de vorm niet.",
+   "opties": [
+    "Het is een mengcultuur van Gram-positieve kokken en Gram-negatieve staven.",
+    "Het is een reincultuur van een bacterie die van vorm wisselt.",
+    "Alle cellen zijn Gram-positief, maar de staafjes zijn te lang ontkleurd.",
+    "Het zijn Gram-negatieve kokken die in trosjes liggen."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q016",
+   "les_nr": 1,
+   "onderwerp": "Gramkleuring",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Beoordeel de beweringen over het maken en kleuren van een Grampreparaat.",
+   "waarom": "Drogen vóór fixeren voorkomt dat cellen koken; na fixeren zijn de bacteriën dood. Te lang ontkleuren maakt Gram-positieven vals negatief.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "Een preparaat dat aan de lucht gedroogd is maar nog niet gefixeerd, is nog besmettelijk.",
+      0
+     ],
+     [
+      "Te lang ontkleuren met alcohol kan Gram-positieve bacteriën roze laten lijken.",
+      0
+     ],
+     [
+      "Gram-negatieve bacteriën kleuren roze omdat hun peptidoglycaanlaag dikker is.",
+      1
+     ],
+     [
+      "Na het fixeren mag het objectglas in de glasbak.",
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cel-q017",
+   "les_nr": 1,
+   "onderwerp": "Microscopie",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Leg uit waarom je na het bekijken met het 100×-objectief met olie niet meer terugdraait naar het 40×-objectief.",
+   "waarom": "Het 40×-objectief is een droog objectief met een werkafstand van minder dan 1 mm.",
+   "kern": [
+    "Het 40×-objectief heeft een <b>heel kleine werkafstand</b> en zou door de olie op het preparaat gaan.",
+    "Olie op een droog objectief <b>vervuilt of beschadigt de lens</b> en geeft een wazig beeld."
+   ]
+  },
+  {
+   "id": "cel-q018",
+   "les_nr": 1,
+   "onderwerp": "Microscopie",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Met welk oculair en objectief bereik je een totale vergroting van 400×, en is daarbij olie nodig?",
+   "waarom": "Totale vergroting = oculair × objectief = 10 × 40 = 400×. Alleen het 100×-objectief is een olie-immersieobjectief.",
+   "opties": [
+    "Oculair 10× met objectief 40×, zonder olie",
+    "Oculair 10× met objectief 40×, met olie",
+    "Oculair 4× met objectief 100×, met olie",
+    "Oculair 40× met objectief 10×, zonder olie"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q019",
+   "les_nr": 1,
+   "onderwerp": "Koloniemorfologie",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Welke beschrijving van een kolonie is het meest volledig volgens de kenmerken uit de les?",
+   "waarom": "Een goede beschrijving noemt systematisch grootte, vorm, hoogte, rand, doorzichtigheid, oppervlak, kleur en eventueel hemolyse.",
+   "opties": [
+    "Klein, rond, bol, gladde rand, ondoorzichtig, glanzend, wit, geen hemolyse",
+    "Witte kolonie die er gezond uitziet",
+    "Ronde gele kolonie",
+    "Veel kolonies, sommige groot, sommige klein"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q020",
+   "les_nr": 2,
+   "onderwerp": "Determinatie",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "cel-c04",
+   "vraag": "Tot welke groep bacteriën hoort dit isolaat, en welke soort is het waarschijnlijkst?",
+   "waarom": "Gram-negatieve staaf, oxidase-negatief en lactose-positief op MacConkey: een lactose-fermenterende Enterobacterales. Het IMViC-patroon + + − − is typisch voor <i>E. coli</i>, de meest voorkomende verwekker van blaasontsteking.",
+   "opties": [
+    "Enterobacterales; <i>Escherichia coli</i>",
+    "Enterobacterales; <i>Klebsiella pneumoniae</i>",
+    "Pseudomonaden; <i>Pseudomonas aeruginosa</i>",
+    "Stafylokokken; <i>Staphylococcus saprophyticus</i>"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q021",
+   "les_nr": 2,
+   "onderwerp": "Determinatie",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "cel-c04",
+   "vraag": "Waarom zijn de kolonies op MacConkey roze?",
+   "waarom": "MacConkey is differentiërend door lactose en de pH-indicator neutraalrood.",
+   "kern": [
+    "De bacterie <b>fermenteert lactose</b> tot zuren.",
+    "Het zuur verlaagt de pH, waardoor de indicator <b>neutraalrood</b> rood-roze kleurt."
+   ]
+  },
+  {
+   "id": "cel-q022",
+   "les_nr": 2,
+   "onderwerp": "Katalase en oxidase",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "cel-c04",
+   "vraag": "Het lab wil zeker weten dat de oxidasetest goed werkte. Welke controles neemt het mee?",
+   "waarom": "Een bekende positieve stam laat zien dat het reagens werkt; een bekende negatieve stam laat zien dat er geen vals-positieve reactie optreedt.",
+   "kern": [
+    "Een <b>positieve controle</b>, een stam die zeker oxidase-positief is (bijvoorbeeld <i>Pseudomonas aeruginosa</i>).",
+    "Een <b>negatieve controle</b>, een stam die zeker oxidase-negatief is (bijvoorbeeld <i>E. coli</i>)."
+   ]
+  },
+  {
+   "id": "cel-q023",
+   "les_nr": 2,
+   "onderwerp": "Determinatie",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "cel-c04",
+   "vraag": "Een collega stelt voor het isolaat met MALDI-TOF te identificeren. Wat meet dit apparaat?",
+   "waarom": "MALDI-TOF meet de massa/ladingverhouding van geïoniseerde eiwitten (vooral ribosomale). Het spectrum is een vingerafdruk die met een database wordt vergeleken.",
+   "opties": [
+    "Het massaspectrum van eiwitten uit de bacterie",
+    "De volgorde van het 16S-rRNA-gen",
+    "De kleuromslag van 20 biochemische substraten",
+    "Welke antilichamen aan de bacterie binden"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q024",
+   "les_nr": 2,
+   "onderwerp": "Katalase en oxidase",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "cel-c05",
+   "vraag": "De student concludeert: 'katalase-positief, dus een stafylokok'. Waarom is die conclusie niet betrouwbaar?",
+   "waarom": "Rode bloedcellen bevatten zelf katalase. Een beetje meegenomen bloedagar geeft daardoor belletjes. Bovendien passen ketens en β-hemolyse bij streptokokken, die katalase-negatief zijn.",
+   "valkuil": "Belletjes altijd als positief lezen, ongeacht waar het materiaal vandaan kwam.",
+   "kern": [
+    "Ze nam materiaal van <b>bloedagar</b>: rode bloedcellen bevatten zelf katalase en geven een <b>vals-positief</b> resultaat.",
+    "<b>Kokken in ketens</b> met β-hemolyse passen bij streptokokken, die katalase-negatief zijn."
+   ]
+  },
+  {
+   "id": "cel-q025",
+   "les_nr": 2,
+   "onderwerp": "Katalase en oxidase",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "cel-c05",
+   "vraag": "Hoe voert ze de test opnieuw uit om een betrouwbaar resultaat te krijgen?",
+   "waarom": "Herhaal de test met materiaal van een bodem zonder bloed en controleer met bekende stammen.",
+   "kern": [
+    "Neem materiaal van een <b>bodem zonder bloed</b> (subcultuur op bijvoorbeeld nutriëntagar), of alleen van de top van de kolonie.",
+    "Neem een <b>positieve</b> (<i>Staphylococcus</i>) en een <b>negatieve</b> (<i>Streptococcus</i>) controlestam mee."
+   ]
+  },
+  {
+   "id": "cel-q026",
+   "les_nr": 2,
+   "onderwerp": "Katalase en oxidase",
+   "niveau": "onthouden",
+   "punten": 1,
+   "casus": "cel-c05",
+   "vraag": "Waar gooi je het objectglas van de katalasetest weg?",
+   "waarom": "Het glas bevat levende bacteriën (niet gefixeerd) én is scherp. Daarom gaat het in de naaldencontainer en niet in een autoclaafzak of de glasbak.",
+   "opties": [
+    "In de naaldencontainer voor besmet scherp afval",
+    "In de glasbak",
+    "In de autoclaafemmer met rode zak",
+    "In de gewone afvalbak na afspoelen"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q027",
+   "les_nr": 2,
+   "onderwerp": "Taxonomie",
+   "niveau": "onthouden",
+   "punten": 3,
+   "vraag": "Koppel elk begrip aan de juiste omschrijving.",
+   "waarom": "Classificatie ordent, nomenclatuur benoemt, identificatie stelt vast welke soort een isolaat is.",
+   "paren": [
+    {
+     "term": "Classificatie",
+     "oms": "ordenen van organismen in een hiërarchie van domein tot soort"
+    },
+    {
+     "term": "Nomenclatuur",
+     "oms": "naamgeving volgens internationale regels"
+    },
+    {
+     "term": "Identificatie",
+     "oms": "vaststellen tot welke soort een geïsoleerde bacterie hoort"
+    }
+   ]
+  },
+  {
+   "id": "cel-q028",
+   "les_nr": 2,
+   "onderwerp": "Taxonomie",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Waarop is de indeling in de drie domeinen Bacteria, Archaea en Eukarya gebaseerd?",
+   "waarom": "Woese vergeleek in 1990 de sequenties van ribosomaal RNA; het rRNA-gen is in alle organismen aanwezig en sterk geconserveerd.",
+   "opties": [
+    "Vergelijking van rRNA-sequenties",
+    "De Gramkleuring",
+    "De aanwezigheid van een celwand",
+    "De vorm en grootte van de cel"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q029",
+   "les_nr": 2,
+   "onderwerp": "Determinatie",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Geef van elke methode aan of hij fenotypisch of genotypisch is.",
+   "waarom": "Fenotypisch = wat het organisme tot expressie brengt (eiwitten, enzymactiviteit, uiterlijk); genotypisch = de DNA-volgorde.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "API 20E is een genotypische methode.",
+      1
+     ],
+     [
+      "16S-rRNA-sequencing is een genotypische methode.",
+      0
+     ],
+     [
+      "MALDI-TOF is een fenotypische methode.",
+      0
+     ],
+     [
+      "Agglutinatie met antisera is een genotypische methode.",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cel-q030",
+   "les_nr": 2,
+   "onderwerp": "Determinatie",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Zet de stappen van een identificatie met MALDI-TOF in de goede volgorde.",
+   "waarom": "Monster met matrix → laser → ionen versneld → vluchttijd gemeten → spectrum vergeleken met database.",
+   "volgorde": [
+    "Kolonie met matrixoplossing op een plaat brengen",
+    "De plaat in vacuüm met een laser beschieten, zodat eiwitten ioniseren",
+    "Ionen versnellen in een elektrisch veld en door de vluchtbuis laten vliegen",
+    "De vluchttijd meten: lichte ionen komen eerst aan",
+    "Het massaspectrum vergelijken met een database"
+   ]
+  },
+  {
+   "id": "cel-q031",
+   "les_nr": 2,
+   "onderwerp": "Katalase en oxidase",
+   "niveau": "onthouden",
+   "punten": 3,
+   "vraag": "Koppel elke test aan het resultaat bij een positieve uitslag.",
+   "waarom": "Katalase maakt O₂ uit H₂O₂; cytochroom-c-oxidase oxideert het reagens tot een donkerpaars product; coagulase laat plasma stollen.",
+   "paren": [
+    {
+     "term": "Katalasetest",
+     "oms": "direct belletjes in waterstofperoxide"
+    },
+    {
+     "term": "Oxidasetest",
+     "oms": "binnen seconden donkerpaars op het filtreerpapier"
+    },
+    {
+     "term": "Coagulasetest",
+     "oms": "plasma stolt"
+    },
+    {
+     "term": "Mannitol op MZA",
+     "oms": "medium wordt geel"
+    }
+   ]
+  },
+  {
+   "id": "cel-q032",
+   "les_nr": 2,
+   "onderwerp": "Katalase en oxidase",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Waarom gebruik je bij de oxidasetest geen metalen (nikkel-chroom) öse?",
+   "waarom": "Metaal kan het oxidasereagens zelf oxideren, waardoor het ook zonder enzym donker kleurt: vals-positief.",
+   "opties": [
+    "Metaal kan het reagens oxideren en een vals-positief resultaat geven.",
+    "De öse wordt te heet van het reagens.",
+    "Metaal doodt de bacteriën, waardoor het enzym niet meer werkt.",
+    "Een metalen öse neemt te weinig materiaal op."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q033",
+   "les_nr": 2,
+   "onderwerp": "Determinatieschema",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Een isolaat is een Gram-positieve kok, katalase-positief en coagulase-negatief, en laat MZA rood. Wat is de beste conclusie?",
+   "waarom": "Katalase-positieve Gram-positieve kokken zijn stafylokokken; coagulase-negatief en mannitol-negatief past bij een coagulase-negatieve stafylokok zoals <i>S. epidermidis</i>.",
+   "opties": [
+    "Een coagulase-negatieve stafylokok, bijvoorbeeld <i>S. epidermidis</i>",
+    "<i>Staphylococcus aureus</i>",
+    "Een streptokok",
+    "Een Enterobacterales"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q034",
+   "les_nr": 2,
+   "onderwerp": "Metabolisme",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Een bacterie gebruikt CO₂ als koolstofbron en haalt energie uit de oxidatie van ammonium. Welk type is dit?",
+   "waarom": "Koolstof uit CO₂ = autotroof; energie uit anorganische stoffen = chemolitho(troof).",
+   "opties": [
+    "Chemolithoautotroof",
+    "Foto-autotroof",
+    "Chemo-organoheterotroof",
+    "Fotoheterotroof"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q035",
+   "les_nr": 2,
+   "onderwerp": "Determinatie",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Noem twee voordelen van een geautomatiseerd systeem zoals VITEK boven een handmatige lange bonte rij.",
+   "waarom": "VITEK gebruikt kaartjes met miniatuurtesten die het apparaat zelf afleest.",
+   "kern": [
+    "Het is <b>sneller</b> en kost minder handwerk.",
+    "Het is <b>gestandaardiseerd</b> (minder afleesfouten) en kan tegelijk de <b>antibioticagevoeligheid</b> bepalen."
+   ]
+  },
+  {
+   "id": "cel-q036",
+   "les_nr": 3,
+   "onderwerp": "Endomembraansysteem",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "cel-c06",
+   "vraag": "Waar zit het meeste label na 3 minuten? Klik het onderdeel aan in de figuur.",
+   "waarom": "Secretie-eiwitten worden gemaakt door ribosomen op het ruw ER. Daar verschijnt het label het eerst.",
+   "aanwijs": {
+    "afbeelding": {
+     "src": "img/toets/de-cel/dierlijke-cel.svg",
+     "alt": "Schematische dierlijke cel met zes genummerde onderdelen"
+    },
+    "gebieden": [
+     {
+      "id": "kern",
+      "x": 33,
+      "y": 32,
+      "w": 24,
+      "h": 36,
+      "label": "1 (kern)"
+     },
+     {
+      "id": "rer",
+      "x": 20,
+      "y": 19,
+      "w": 17,
+      "h": 37,
+      "label": "2"
+     },
+     {
+      "id": "golgi",
+      "x": 67,
+      "y": 24,
+      "w": 13,
+      "h": 28,
+      "label": "3"
+     },
+     {
+      "id": "mito",
+      "x": 61,
+      "y": 64,
+      "w": 18,
+      "h": 15,
+      "label": "4"
+     },
+     {
+      "id": "lyso",
+      "x": 20,
+      "y": 68,
+      "w": 9,
+      "h": 13,
+      "label": "5"
+     },
+     {
+      "id": "membraan",
+      "x": 89,
+      "y": 42,
+      "w": 9,
+      "h": 16,
+      "label": "6"
+     }
+    ],
+    "correct": "rer"
+   }
+  },
+  {
+   "id": "cel-q037",
+   "les_nr": 3,
+   "onderwerp": "Endomembraansysteem",
+   "niveau": "onthouden",
+   "punten": 2,
+   "casus": "cel-c06",
+   "vraag": "Zet de onderdelen die insuline doorloopt in de goede volgorde.",
+   "waarom": "Ruw ER → transportblaasje → Golgi (cis naar trans) → secretieblaasje → exocytose.",
+   "volgorde": [
+    "Ruw endoplasmatisch reticulum",
+    "Transportblaasje",
+    "Golgi-apparaat",
+    "Secretieblaasje",
+    "Plasmamembraan (exocytose)"
+   ]
+  },
+  {
+   "id": "cel-q038",
+   "les_nr": 3,
+   "onderwerp": "Endomembraansysteem",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "cel-c06",
+   "vraag": "Wat gebeurt er met insuline in het Golgi-apparaat?",
+   "waarom": "Het Golgi-apparaat bewerkt, sorteert en verpakt producten uit het ER.",
+   "kern": [
+    "Het eiwit wordt verder <b>bewerkt</b> (bijvoorbeeld aanpassing van suikergroepen; bij insuline het knippen van de voorloper).",
+    "Het wordt <b>gesorteerd en verpakt</b> in blaasjes die naar het plasmamembraan gaan."
+   ]
+  },
+  {
+   "id": "cel-q039",
+   "les_nr": 3,
+   "onderwerp": "Organellen",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "cel-c06",
+   "vraag": "De onderzoekers remmen de ATP-productie van de cel. Welk genummerd organel is daarvoor het belangrijkst?",
+   "waarom": "Mitochondriën maken het meeste ATP via de celademhaling; exocytose en eiwitsynthese kosten energie.",
+   "aanwijs": {
+    "afbeelding": {
+     "src": "img/toets/de-cel/dierlijke-cel.svg",
+     "alt": "Schematische dierlijke cel met zes genummerde onderdelen"
+    },
+    "gebieden": [
+     {
+      "id": "kern",
+      "x": 33,
+      "y": 32,
+      "w": 24,
+      "h": 36,
+      "label": "1 (kern)"
+     },
+     {
+      "id": "rer",
+      "x": 20,
+      "y": 19,
+      "w": 17,
+      "h": 37,
+      "label": "2"
+     },
+     {
+      "id": "golgi",
+      "x": 67,
+      "y": 24,
+      "w": 13,
+      "h": 28,
+      "label": "3"
+     },
+     {
+      "id": "mito",
+      "x": 61,
+      "y": 64,
+      "w": 18,
+      "h": 15,
+      "label": "4"
+     },
+     {
+      "id": "lyso",
+      "x": 20,
+      "y": 68,
+      "w": 9,
+      "h": 13,
+      "label": "5"
+     },
+     {
+      "id": "membraan",
+      "x": 89,
+      "y": 42,
+      "w": 9,
+      "h": 16,
+      "label": "6"
+     }
+    ],
+    "correct": "mito"
+   }
+  },
+  {
+   "id": "cel-q040",
+   "les_nr": 3,
+   "onderwerp": "Prokaryoot en eukaryoot",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "cel-c07",
+   "vraag": "Koppel elk preparaat aan het meest waarschijnlijke celtype.",
+   "waarom": "Geen kern = prokaryoot. Celwand + kern + grote vacuole zonder chloroplasten = plantencel uit een niet-groen deel (ui). Kern zonder wand = dierlijke cel.",
+   "paren": [
+    {
+     "term": "Preparaat X",
+     "oms": "bacterie"
+    },
+    {
+     "term": "Preparaat Y",
+     "oms": "uienvliescel"
+    },
+    {
+     "term": "Preparaat Z",
+     "oms": "wangslijmvliescel"
+    }
+   ]
+  },
+  {
+   "id": "cel-q041",
+   "les_nr": 3,
+   "onderwerp": "Prokaryoot en eukaryoot",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "cel-c07",
+   "vraag": "Preparaat Y heeft geen chloroplasten. Is het daardoor geen plantencel? Leg uit.",
+   "waarom": "Chloroplasten zitten alleen in delen die fotosynthetiseren.",
+   "kern": [
+    "Het is wel een plantencel: <b>celwand en grote centrale vacuole</b> wijzen daarop.",
+    "Chloroplasten zitten alleen in <b>groene, belichte delen</b>; een uienrok groeit onder de grond en fotosynthetiseert niet."
+   ]
+  },
+  {
+   "id": "cel-q042",
+   "les_nr": 3,
+   "onderwerp": "Prokaryoot en eukaryoot",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "cel-c07",
+   "vraag": "Welke structuur verwacht je in alle drie de preparaten?",
+   "waarom": "Alle cellen hebben ribosomen, een plasmamembraan, cytosol en DNA.",
+   "opties": [
+    "Ribosomen",
+    "Mitochondriën",
+    "Een kernmembraan",
+    "Een celwand"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q043",
+   "les_nr": 3,
+   "onderwerp": "Organellen",
+   "niveau": "onthouden",
+   "punten": 5,
+   "vraag": "Koppel elk organel aan zijn functie.",
+   "waarom": "Elk organel heeft een eigen taak in de cel.",
+   "paren": [
+    {
+     "term": "Glad ER",
+     "oms": "lipidesynthese en ontgifting"
+    },
+    {
+     "term": "Lysosoom",
+     "oms": "afbraak met zure hydrolasen"
+    },
+    {
+     "term": "Peroxisoom",
+     "oms": "oxidatiereacties waarbij H₂O₂ ontstaat en wordt afgebroken"
+    },
+    {
+     "term": "Nucleolus",
+     "oms": "aanmaak van rRNA en ribosoomonderdelen"
+    },
+    {
+     "term": "Centrale vacuole",
+     "oms": "opslag van water en ionen, turgor"
+    }
+   ]
+  },
+  {
+   "id": "cel-q044",
+   "les_nr": 3,
+   "onderwerp": "Organellen",
+   "niveau": "onthouden",
+   "punten": 1,
+   "vraag": "Klik in de figuur het onderdeel aan waar ribosoom-subeenheden worden gemaakt.",
+   "waarom": "Ribosoom-subeenheden worden in de nucleolus in de kern gemaakt.",
+   "aanwijs": {
+    "afbeelding": {
+     "src": "img/toets/de-cel/dierlijke-cel.svg",
+     "alt": "Schematische dierlijke cel met zes genummerde onderdelen"
+    },
+    "gebieden": [
+     {
+      "id": "kern",
+      "x": 33,
+      "y": 32,
+      "w": 24,
+      "h": 36,
+      "label": "1 (kern)"
+     },
+     {
+      "id": "rer",
+      "x": 20,
+      "y": 19,
+      "w": 17,
+      "h": 37,
+      "label": "2"
+     },
+     {
+      "id": "golgi",
+      "x": 67,
+      "y": 24,
+      "w": 13,
+      "h": 28,
+      "label": "3"
+     },
+     {
+      "id": "mito",
+      "x": 61,
+      "y": 64,
+      "w": 18,
+      "h": 15,
+      "label": "4"
+     },
+     {
+      "id": "lyso",
+      "x": 20,
+      "y": 68,
+      "w": 9,
+      "h": 13,
+      "label": "5"
+     },
+     {
+      "id": "membraan",
+      "x": 89,
+      "y": 42,
+      "w": 9,
+      "h": 16,
+      "label": "6"
+     }
+    ],
+    "correct": "kern"
+   }
+  },
+  {
+   "id": "cel-q045",
+   "les_nr": 3,
+   "onderwerp": "Endosymbiontentheorie",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Beoordeel welke waarnemingen de endosymbiontentheorie ondersteunen.",
+   "waarom": "Mitochondriën en chloroplasten lijken op bacteriën: eigen circulair DNA, 70S-ribosomen, dubbel membraan, deling.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "Mitochondriën hebben eigen circulair DNA.",
+      0
+     ],
+     [
+      "Mitochondriën hebben 70S-ribosomen.",
+      0
+     ],
+     [
+      "Mitochondriën worden door het Golgi-apparaat gemaakt.",
+      1
+     ],
+     [
+      "Chloroplasten hebben een dubbel membraan.",
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cel-q046",
+   "les_nr": 3,
+   "onderwerp": "Endomembraansysteem",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Waarom beschadigt een lysosoom dat openbarst de cel meestal maar weinig?",
+   "waarom": "De lysosomale enzymen werken het best bij pH ongeveer 5; in het cytosol (pH ongeveer 7,2) zijn ze weinig actief.",
+   "opties": [
+    "De enzymen werken slecht bij de neutrale pH van het cytosol.",
+    "Het cytosol bevat remmers van alle eiwitten.",
+    "Lysosomale enzymen breken alleen bacteriën af.",
+    "De enzymen worden direct door het Golgi-apparaat weer opgenomen."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q047",
+   "les_nr": 3,
+   "onderwerp": "Celgrootte",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Bereken de oppervlakte/volumeverhouding van een bolvormige cel met straal 3 µm (S/V = 3/r).",
+   "waarom": "S = 4πr², V = 4/3 πr³, dus S/V = 3/r = 3/3 = 1 µm⁻¹. Een kleinere cel heeft een grotere S/V en wisselt relatief meer uit.",
+   "reken": {
+    "antwoord": 1,
+    "eenheid": "µm⁻¹",
+    "marge": 0.02,
+    "uitwerking": "S/V = 3/r = 3 / 3 µm = 1,0 µm⁻¹"
+   }
+  },
+  {
+   "id": "cel-q048",
+   "les_nr": 3,
+   "onderwerp": "Plant en dier",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Welke combinatie hoort uitsluitend bij plantencellen?",
+   "waarom": "Celwand, chloroplasten en plasmodesmata komen in dierlijke cellen niet voor. Mitochondriën hebben beide.",
+   "opties": [
+    "Celwand, chloroplasten en plasmodesmata",
+    "Mitochondriën, celwand en lysosomen",
+    "Centriolen, chloroplasten en kern",
+    "Ribosomen, celwand en gap junctions"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q049",
+   "les_nr": 3,
+   "onderwerp": "Leukocyten",
+   "niveau": "onthouden",
+   "punten": 4,
+   "vraag": "Koppel elk type witte bloedcel aan zijn kenmerk in een gekleurd uitstrijkje.",
+   "waarom": "Kernvorm en korrels zijn de belangrijkste kenmerken.",
+   "paren": [
+    {
+     "term": "Neutrofiele granulocyt",
+     "oms": "kern met 2–5 lobben, fijne lichte korrels"
+    },
+    {
+     "term": "Lymfocyt",
+     "oms": "kleine cel met grote ronde kern"
+    },
+    {
+     "term": "Monocyt",
+     "oms": "grootste cel met boonvormige kern"
+    },
+    {
+     "term": "Eosinofiele granulocyt",
+     "oms": "grote oranjerode korrels, kern met twee lobben"
+    }
+   ]
+  },
+  {
+   "id": "cel-q050",
+   "les_nr": 3,
+   "onderwerp": "Organellen",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Een cel maakt veel steroïdhormoon. Welk organel is in deze cel sterk ontwikkeld?",
+   "waarom": "Steroïden zijn lipiden; het glad ER maakt lipiden.",
+   "opties": [
+    "Glad endoplasmatisch reticulum",
+    "Ruw endoplasmatisch reticulum",
+    "Lysosomen",
+    "Chloroplasten"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q051",
+   "les_nr": 3,
+   "onderwerp": "Kern en ribosomen",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Leg uit waarom een spijsverteringsenzym door gebonden ribosomen wordt gemaakt en een glycolyse-enzym door vrije ribosomen.",
+   "waarom": "De bestemming van het eiwit bepaalt waar het gemaakt wordt.",
+   "kern": [
+    "Een spijsverteringsenzym wordt <b>uitgescheiden</b>: het moet het endomembraansysteem in, dus wordt het op het <b>ruw ER</b> gemaakt.",
+    "Een glycolyse-enzym werkt in het <b>cytosol</b> en blijft daar, dus maken vrije ribosomen het."
+   ]
+  },
+  {
+   "id": "cel-q052",
+   "les_nr": 4,
+   "onderwerp": "Osmose en tonie",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "cel-c08",
+   "vraag": "Bereken de procentuele massaverandering van zakje 1.",
+   "waarom": "(13,8 − 12,0) / 12,0 × 100% = +15%. Water is netto het zakje in gegaan, naar de kant met meer opgeloste (niet-doorlaatbare) stof.",
+   "reken": {
+    "antwoord": 15,
+    "eenheid": "%",
+    "marge": 0.02,
+    "uitwerking": "(13,8 − 12,0) / 12,0 × 100% = 15%"
+   }
+  },
+  {
+   "id": "cel-q053",
+   "les_nr": 4,
+   "onderwerp": "Osmose en tonie",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "cel-c08",
+   "vraag": "Bereken de procentuele massaverandering van zakje 2.",
+   "waarom": "(10,4 − 11,6) / 11,6 × 100% = −10,3%. De oplossing buiten is hypertoon ten opzichte van de inhoud; water gaat naar buiten.",
+   "reken": {
+    "antwoord": -10.3,
+    "eenheid": "%",
+    "marge": 0.03,
+    "uitwerking": "(10,4 − 11,6) / 11,6 × 100% = −10,3%"
+   }
+  },
+  {
+   "id": "cel-q054",
+   "les_nr": 4,
+   "onderwerp": "Osmose en tonie",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "cel-c08",
+   "vraag": "Verklaar waarom zakje 3 niet van massa verandert.",
+   "waarom": "Er is geen concentratieverschil, dus geen netto beweging.",
+   "kern": [
+    "De oplossing binnen en buiten is <b>isotoon</b>: geen concentratieverschil voor water.",
+    "Water en glucose bewegen wel heen en weer, maar <b>netto</b> evenveel in beide richtingen."
+   ]
+  },
+  {
+   "id": "cel-q055",
+   "les_nr": 4,
+   "onderwerp": "Osmose en tonie",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "cel-c08",
+   "vraag": "De student vervangt in zakje 1 het zetmeel door 10% glucose en laat het zakje een nacht hangen. Wat verwacht je?",
+   "waarom": "Glucose kan de poriën wel passeren en verdeelt zich over binnen en buiten; uiteindelijk is er geen netto osmotische drijfkracht meer.",
+   "opties": [
+    "Eerst stijgt de massa iets, daarna verdwijnt het verschil doordat glucose naar buiten diffundeert.",
+    "De massa stijgt de hele nacht door, net als bij zetmeel.",
+    "De massa daalt direct, omdat glucose water aantrekt naar buiten.",
+    "Er gebeurt niets, want glucose is te groot voor de poriën."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q056",
+   "les_nr": 4,
+   "onderwerp": "Osmose en tonie",
+   "niveau": "toepassen",
+   "punten": 3,
+   "casus": "cel-c09",
+   "vraag": "Koppel elke cel uit de figuur aan de oplossing waarin hij zat.",
+   "waarom": "In een hypertone oplossing (3%) verliest de cel water en verschrompelt (A); isotoon (0,9%) blijft normaal (B); hypotoon (0,3%) neemt water op en zwelt (C).",
+   "paren": [
+    {
+     "term": "Cel A",
+     "oms": "3% NaCl (hypertoon)"
+    },
+    {
+     "term": "Cel B",
+     "oms": "0,9% NaCl (isotoon)"
+    },
+    {
+     "term": "Cel C",
+     "oms": "0,3% NaCl (hypotoon)"
+    }
+   ]
+  },
+  {
+   "id": "cel-q057",
+   "les_nr": 4,
+   "onderwerp": "Osmose en tonie",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "cel-c09",
+   "vraag": "Wat gebeurt er met cel C als hij in demiwater komt, en waarom gebeurt dat niet bij een plantencel?",
+   "waarom": "Dierlijke cellen hebben geen celwand die het opzwellen tegenhoudt.",
+   "kern": [
+    "Cel C neemt zoveel water op dat hij <b>barst (hemolyse)</b>.",
+    "Een plantencel heeft een <b>celwand</b> die tegendruk geeft; de cel wordt stevig (turgescent) maar barst niet."
+   ]
+  },
+  {
+   "id": "cel-q058",
+   "les_nr": 4,
+   "onderwerp": "Osmose en tonie",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "cel-c09",
+   "vraag": "Welke uitspraak over de 3%-oplossing is juist?",
+   "waarom": "De vergelijking gaat altijd over de oplossing ten opzichte van het cytoplasma.",
+   "opties": [
+    "Deze oplossing is hypertoon ten opzichte van de rode bloedcel.",
+    "Water stroomt de cel in, naar de hoge waterconcentratie.",
+    "Na⁺ en Cl⁻ stromen vrij de cel in tot beide kanten gelijk zijn.",
+    "De cel verandert niet, want NaCl passeert het membraan niet."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q059",
+   "les_nr": 4,
+   "onderwerp": "Membraanbouw",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Welke beschrijving van een biologisch membraan is het juist?",
+   "waarom": "Twee lagen fosfolipiden met eiwitten die erdoorheen steken of eraan vastzitten (fluid-mosaicmodel).",
+   "opties": [
+    "Een dubbellaag van fosfolipiden met eiwitten die erdoorheen steken of aan het oppervlak liggen",
+    "Twee lagen eiwit met daartussen een laag fosfolipiden",
+    "Eén laag fosfolipiden met de staarten naar buiten",
+    "Een star netwerk van covalent gebonden lipiden en eiwitten"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q060",
+   "les_nr": 4,
+   "onderwerp": "Membraanbouw",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Beoordeel de beweringen over membraanvloeibaarheid.",
+   "waarom": "Onverzadigde vetzuren hebben knikken en pakken minder dicht; cholesterol werkt als buffer; flip-flop is zeldzaam.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "Meer onverzadigde vetzuren maken een membraan vloeibaarder.",
+      0
+     ],
+     [
+      "Cholesterol voorkomt dat een membraan bij lage temperatuur stolt.",
+      0
+     ],
+     [
+      "Fosfolipiden wisselen vaak van de ene naar de andere laag.",
+      1
+     ],
+     [
+      "Membraaneiwitten bewegen sneller dan lipiden.",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cel-q061",
+   "les_nr": 4,
+   "onderwerp": "Transport",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Rangschik de stoffen van snelste naar langzaamste doorgang door een zuivere lipidedubbellaag zonder eiwitten.",
+   "waarom": "Kleine apolaire moleculen het snelst, dan kleine polaire, dan grote polaire, ionen het langzaamst.",
+   "volgorde": [
+    "O₂",
+    "H₂O",
+    "glucose",
+    "Na⁺"
+   ]
+  },
+  {
+   "id": "cel-q062",
+   "les_nr": 4,
+   "onderwerp": "Transport",
+   "niveau": "onthouden",
+   "punten": 4,
+   "vraag": "Koppel elk transportmechanisme aan een voorbeeld.",
+   "waarom": "Let op: energie nodig bij actief transport en bulktransport.",
+   "paren": [
+    {
+     "term": "Gefaciliteerde diffusie",
+     "oms": "glucose via een GLUT-draagereiwit met de gradiënt mee"
+    },
+    {
+     "term": "Primair actief transport",
+     "oms": "Na⁺/K⁺-pomp verbruikt ATP"
+    },
+    {
+     "term": "Cotransport",
+     "oms": "sucrose de cel in samen met H⁺ dat terugstroomt"
+    },
+    {
+     "term": "Fagocytose",
+     "oms": "witte bloedcel neemt een bacterie op"
+    }
+   ]
+  },
+  {
+   "id": "cel-q063",
+   "les_nr": 4,
+   "onderwerp": "Transport",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Je onderzoekt een pompeiwit in het lab. Wat moet je zeker toevoegen zodat de pomp werkt?",
+   "waarom": "Een pomp is primair actief transport en verbruikt ATP.",
+   "opties": [
+    "ATP",
+    "Glucose",
+    "Zuiver water",
+    "DNA"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q064",
+   "les_nr": 4,
+   "onderwerp": "Transport",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Waarom heet de natrium-kaliumpomp elektrogeen?",
+   "waarom": "Per cyclus 3 Na⁺ naar buiten en 2 K⁺ naar binnen.",
+   "kern": [
+    "Hij pompt <b>3 Na⁺ naar buiten en 2 K⁺ naar binnen</b>: netto één positieve lading naar buiten.",
+    "Daardoor draagt hij bij aan de <b>membraanpotentiaal</b> (binnenkant negatief)."
+   ]
+  },
+  {
+   "id": "cel-q065",
+   "les_nr": 4,
+   "onderwerp": "Membraaneiwitten",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Welke aminozuren verwacht je vooral in het deel van een membraaneiwit dat door de lipidelaag loopt?",
+   "waarom": "Het binnenste van het membraan is hydrofoob; daar passen hydrofobe zijketens zoals die van valine en leucine.",
+   "opties": [
+    "Hydrofobe aminozuren zoals valine",
+    "Geladen aminozuren zoals lysine",
+    "Polaire aminozuren zoals serine",
+    "Er is geen voorkeur"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q066",
+   "les_nr": 4,
+   "onderwerp": "Celverbindingen",
+   "niveau": "onthouden",
+   "punten": 3,
+   "vraag": "Koppel de celverbinding aan de functie.",
+   "waarom": "Tight junctions dichten, desmosomen hechten, gap junctions verbinden het cytoplasma.",
+   "paren": [
+    {
+     "term": "Tight junction",
+     "oms": "voorkomt lekken van vloeistof tussen cellen"
+    },
+    {
+     "term": "Desmosoom",
+     "oms": "hecht cellen stevig aan elkaar"
+    },
+    {
+     "term": "Gap junction",
+     "oms": "kanaaltje voor ionen tussen buurcellen"
+    }
+   ]
+  },
+  {
+   "id": "cel-q067",
+   "les_nr": 5,
+   "onderwerp": "Mitotische index",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "cel-c10",
+   "vraag": "Bereken de mitotische index van de wortelpunt.",
+   "waarom": "In mitose: 38 + 12 + 6 + 13 = 69. Totaal: 331 + 69 = 400. Index = 69/400 × 100% = 17,3%.",
+   "valkuil": "De interfasecellen meetellen als 'in mitose', of alleen door de interfase delen.",
+   "reken": {
+    "antwoord": 17.25,
+    "eenheid": "%",
+    "marge": 0.02,
+    "uitwerking": "(38 + 12 + 6 + 13) / 400 × 100% = 17,3%"
+   }
+  },
+  {
+   "id": "cel-q068",
+   "les_nr": 5,
+   "onderwerp": "Mitotische index",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "cel-c10",
+   "vraag": "Verklaar het verschil in mitotische index tussen de wortelpunt en het stuk op 1 cm.",
+   "waarom": "Groei in lengte vindt plaats vanuit het apicale meristeem; verder naar achteren strekken cellen zich en differentiëren.",
+   "kern": [
+    "In het <b>meristeem</b> van de wortelpunt delen cellen actief.",
+    "Op 1 cm van de punt zijn cellen vooral aan het <b>strekken en differentiëren</b> en delen ze nauwelijks."
+   ]
+  },
+  {
+   "id": "cel-q069",
+   "les_nr": 5,
+   "onderwerp": "Mitose",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "cel-c10",
+   "vraag": "Welke cel in de figuur hoort bij het stadium waarvan de studenten er 12 telden?",
+   "waarom": "12 is het aantal metafasecellen; in de metafase liggen de chromosomen op één lijn in het midden (cel P).",
+   "aanwijs": {
+    "afbeelding": {
+     "src": "img/toets/de-cel/mitose-stadia.svg",
+     "alt": "Vier schematische cellen P, Q, R en S in verschillende stadia van de mitose"
+    },
+    "gebieden": [
+     {
+      "id": "P",
+      "x": 3,
+      "y": 17,
+      "w": 21,
+      "h": 58,
+      "label": "cel P"
+     },
+     {
+      "id": "Q",
+      "x": 27,
+      "y": 17,
+      "w": 21,
+      "h": 58,
+      "label": "cel Q"
+     },
+     {
+      "id": "R",
+      "x": 51,
+      "y": 17,
+      "w": 21,
+      "h": 58,
+      "label": "cel R"
+     },
+     {
+      "id": "S",
+      "x": 75,
+      "y": 17,
+      "w": 21,
+      "h": 58,
+      "label": "cel S"
+     }
+    ],
+    "correct": "P"
+   }
+  },
+  {
+   "id": "cel-q070",
+   "les_nr": 5,
+   "onderwerp": "Mitose",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "cel-c10",
+   "vraag": "Zet de cellen uit de figuur in de volgorde waarin de stadia in de mitose voorkomen.",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/mitose-stadia.svg",
+     "alt": "Vier schematische cellen P, Q, R en S in verschillende stadia van de mitose",
+     "bijschrift": "Eigen schematische figuur."
+    }
+   ],
+   "waarom": "Profase (Q) → metafase (P) → anafase (S) → telofase (R).",
+   "volgorde": [
+    "Q (profase)",
+    "P (metafase)",
+    "S (anafase)",
+    "R (telofase)"
+   ]
+  },
+  {
+   "id": "cel-q071",
+   "les_nr": 5,
+   "onderwerp": "Meiose",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "cel-c11",
+   "vraag": "Welk traject in de grafiek hoort bij de S-fase?",
+   "waarom": "In de S-fase wordt DNA gerepliceerd: de hoeveelheid stijgt geleidelijk van 20 naar 40 pg (traject 2). Geleidelijk, omdat niet alle cellen tegelijk repliceren.",
+   "aanwijs": {
+    "afbeelding": {
+     "src": "img/toets/de-cel/dna-meiose.svg",
+     "alt": "Grafiek van DNA per cel in de tijd met vijf genummerde trajecten"
+    },
+    "gebieden": [
+     {
+      "id": "1",
+      "x": 11,
+      "y": 50,
+      "w": 14,
+      "h": 14,
+      "label": "traject 1"
+     },
+     {
+      "id": "2",
+      "x": 25,
+      "y": 25,
+      "w": 20,
+      "h": 33,
+      "label": "traject 2"
+     },
+     {
+      "id": "3",
+      "x": 45,
+      "y": 17,
+      "w": 20,
+      "h": 18,
+      "label": "traject 3"
+     },
+     {
+      "id": "4",
+      "x": 68,
+      "y": 47,
+      "w": 11,
+      "h": 15,
+      "label": "traject 4"
+     },
+     {
+      "id": "5",
+      "x": 81,
+      "y": 61,
+      "w": 12,
+      "h": 15,
+      "label": "traject 5"
+     }
+    ],
+    "correct": "2"
+   }
+  },
+  {
+   "id": "cel-q072",
+   "les_nr": 5,
+   "onderwerp": "Meiose",
+   "niveau": "analyseren",
+   "punten": 1,
+   "casus": "cel-c11",
+   "vraag": "Welke gebeurtenis veroorzaakt de daling aan het eind van traject 3?",
+   "waarom": "De eerste halvering is het einde van meiose I: homologe chromosomen zijn gescheiden en de cel deelt (telofase I + cytokinese).",
+   "opties": [
+    "Cytokinese aan het eind van meiose I, na het scheiden van de homologen",
+    "Het scheiden van zusterchromatiden in anafase II",
+    "De DNA-replicatie in de S-fase",
+    "Crossing-over in profase I"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q073",
+   "les_nr": 5,
+   "onderwerp": "Meiose",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "cel-c11",
+   "vraag": "Hoeveel pg DNA bevat een haploïde gistspore aan het eind van traject 5, en hoeveel basenparen is dat als 1 pg ongeveer 9,8 · 10⁸ bp is?",
+   "waarom": "Het eindniveau is 10 pg. 10 × 9,8 · 10⁸ = 9,8 · 10⁹ bp. (Dat is veel groter dan echt gistgenoom; de getallen zijn een rekenvoorbeeld.)",
+   "kern": [
+    "Een haploïde spore bevat <b>10 pg</b> DNA (een kwart van de 40 pg in G2).",
+    "10 pg × 9,8 · 10⁸ bp/pg = <b>9,8 · 10⁹ bp</b>."
+   ]
+  },
+  {
+   "id": "cel-q074",
+   "les_nr": 5,
+   "onderwerp": "Meiose",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "cel-c11",
+   "vraag": "In welk traject vindt crossing-over plaats?",
+   "waarom": "Crossing-over gebeurt in profase I, na de replicatie en vóór de eerste deling: dus op het hoge niveau (traject 3).",
+   "aanwijs": {
+    "afbeelding": {
+     "src": "img/toets/de-cel/dna-meiose.svg",
+     "alt": "Grafiek van DNA per cel in de tijd met vijf genummerde trajecten"
+    },
+    "gebieden": [
+     {
+      "id": "1",
+      "x": 11,
+      "y": 50,
+      "w": 14,
+      "h": 14,
+      "label": "traject 1"
+     },
+     {
+      "id": "2",
+      "x": 25,
+      "y": 25,
+      "w": 20,
+      "h": 33,
+      "label": "traject 2"
+     },
+     {
+      "id": "3",
+      "x": 45,
+      "y": 17,
+      "w": 20,
+      "h": 18,
+      "label": "traject 3"
+     },
+     {
+      "id": "4",
+      "x": 68,
+      "y": 47,
+      "w": 11,
+      "h": 15,
+      "label": "traject 4"
+     },
+     {
+      "id": "5",
+      "x": 81,
+      "y": 61,
+      "w": 12,
+      "h": 15,
+      "label": "traject 5"
+     }
+    ],
+    "correct": "3"
+   }
+  },
+  {
+   "id": "cel-q075",
+   "les_nr": 5,
+   "onderwerp": "Mitose en meiose",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Beoordeel de beweringen over mitose en meiose.",
+   "waarom": "Beide hebben één replicatie; meiose heeft twee delingen, synaps en crossing-over en levert vier verschillende haploïde cellen.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "Bij beide processen wordt het DNA één keer gerepliceerd.",
+      0
+     ],
+     [
+      "Bij mitose paren homologe chromosomen in de profase.",
+      1
+     ],
+     [
+      "Meiose II lijkt sterk op mitose.",
+      0
+     ],
+     [
+      "Na meiose I is elke cel diploïd.",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cel-q076",
+   "les_nr": 5,
+   "onderwerp": "Celcyclus",
+   "niveau": "onthouden",
+   "punten": 4,
+   "vraag": "Koppel elke fase aan wat er gebeurt.",
+   "waarom": "G1 groei, S replicatie, G2 voorbereiding, M deling; G0 is uit de cyclus.",
+   "paren": [
+    {
+     "term": "G1",
+     "oms": "groei en normale celfuncties"
+    },
+    {
+     "term": "S",
+     "oms": "DNA-replicatie"
+    },
+    {
+     "term": "G2",
+     "oms": "voorbereiding op de deling"
+    },
+    {
+     "term": "G0",
+     "oms": "cel deelt niet meer"
+    }
+   ]
+  },
+  {
+   "id": "cel-q077",
+   "les_nr": 5,
+   "onderwerp": "Regulatie",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Wat is de functie van separase bij het begin van de anafase?",
+   "waarom": "Separase knipt cohesine, het eiwit dat zusterchromatiden bijeenhoudt; het wordt pas actief na afbraak van securine via APC/C.",
+   "opties": [
+    "Het knipt cohesine, zodat zusterchromatiden loslaten.",
+    "Het bouwt de spoelfiguur op.",
+    "Het repliceert het DNA.",
+    "Het breekt het kernmembraan af."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q078",
+   "les_nr": 5,
+   "onderwerp": "Regulatie",
+   "niveau": "analyseren",
+   "punten": 2,
+   "vraag": "Een G1-cel wordt gefuseerd met een cel in de S-fase. Wat gebeurt er met de G1-kern, en wat bewijst dat?",
+   "waarom": "Het fusie-experiment liet zien dat signaalmoleculen in het cytoplasma de cyclus sturen.",
+   "kern": [
+    "De G1-kern gaat <b>direct DNA repliceren</b> (komt in S-fase).",
+    "Dat wijst op <b>moleculen in het cytoplasma</b> die de overgang naar de volgende fase sturen."
+   ]
+  },
+  {
+   "id": "cel-q079",
+   "les_nr": 5,
+   "onderwerp": "Kanker",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Welke eigenschap past bij kankercellen in een kweekschaal?",
+   "waarom": "Kankercellen negeren dichtheidsremming en verankeringsafhankelijkheid en stapelen zich op.",
+   "opties": [
+    "Ze groeien in meerdere lagen door, ook als de bodem vol is.",
+    "Ze stoppen met delen als ze een gesloten laag vormen.",
+    "Ze delen alleen als ze aan de bodem vastzitten.",
+    "Ze hebben meer groeifactor van buiten nodig dan normale cellen."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q080",
+   "les_nr": 5,
+   "onderwerp": "Genetische variatie",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Hoeveel verschillende combinaties van chromosomen kunnen door onafhankelijke verdeling ontstaan bij een soort met 2n = 10?",
+   "waarom": "n = 5, dus 2⁵ = 32 combinaties.",
+   "reken": {
+    "antwoord": 32,
+    "eenheid": "combinaties",
+    "marge": 0,
+    "uitwerking": "n = 10/2 = 5; aantal combinaties = 2⁵ = 32"
+   }
+  },
+  {
+   "id": "cel-q081",
+   "les_nr": 5,
+   "onderwerp": "Genetische variatie",
+   "niveau": "onthouden",
+   "punten": 3,
+   "vraag": "Noem de drie mechanismen die genetische variatie tussen nakomelingen veroorzaken.",
+   "waarom": "Alle drie hangen samen met meiose en bevruchting.",
+   "kern": [
+    "<b>Onafhankelijke verdeling</b> van homologe chromosomen in metafase I.",
+    "<b>Crossing-over</b> in profase I.",
+    "<b>Willekeurige bevruchting</b> van eicel door zaadcel."
+   ]
+  },
+  {
+   "id": "cel-q082",
+   "les_nr": 5,
+   "onderwerp": "Celcyclus",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Een menselijke cel in G1 bevat 6,6 pg DNA. Hoeveel DNA bevat de cel in de metafase van de mitose?",
+   "waarom": "Na de S-fase is het DNA verdubbeld en dat blijft zo tot de deling: 13,2 pg.",
+   "reken": {
+    "antwoord": 13.2,
+    "eenheid": "pg",
+    "marge": 0.02,
+    "uitwerking": "G1 = 6,6 pg; na replicatie 2 × 6,6 = 13,2 pg tot aan de cytokinese"
+   }
+  },
+  {
+   "id": "cel-q083",
+   "les_nr": 5,
+   "onderwerp": "Membraanintegriteit",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Waarom is de absorbantie van het water rond verhitte bietstukjes een maat voor membraanschade?",
+   "waarom": "Het rode pigment zit in de vacuole en komt alleen vrij als de membranen beschadigd zijn.",
+   "kern": [
+    "Het rode pigment (betanine) zit opgesloten in de <b>vacuole</b>, omgeven door membranen.",
+    "Hitte <b>beschadigt de membranen</b>, het pigment lekt naar buiten en de absorbantie stijgt."
+   ]
+  },
+  {
+   "id": "cel-q084",
+   "les_nr": 6,
+   "onderwerp": "Pigmenten",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "cel-c12",
+   "vraag": "Verklaar waarom groen licht veel minder belletjes geeft dan blauw en rood licht.",
+   "waarom": "Het werkingsspectrum volgt het absorptiespectrum van de chlorofylen.",
+   "kern": [
+    "Chlorofyl <b>absorbeert vooral blauw en rood</b> licht; groen wordt grotendeels weerkaatst (daarom is de plant groen).",
+    "Minder geabsorbeerd licht betekent minder aangeslagen elektronen, dus <b>minder fotosynthese en minder O₂</b>."
+   ]
+  },
+  {
+   "id": "cel-q085",
+   "les_nr": 6,
+   "onderwerp": "Lichtreacties",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "cel-c12",
+   "vraag": "Uit welke stof is het zuurstof in de belletjes afkomstig?",
+   "waarom": "O₂ ontstaat bij het splitsen van water in fotosysteem II.",
+   "opties": [
+    "Water",
+    "CO₂",
+    "Glucose",
+    "Natriumwaterstofcarbonaat"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q086",
+   "les_nr": 6,
+   "onderwerp": "Lichtreacties",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "cel-c12",
+   "vraag": "Klik in de figuur het deel van de chloroplast aan waar de belletjes-producerende reacties plaatsvinden.",
+   "waarom": "De lichtreacties, waarbij O₂ vrijkomt, vinden plaats in de thylakoïdmembranen (gestapeld tot grana).",
+   "aanwijs": {
+    "afbeelding": {
+     "src": "img/toets/de-cel/chloroplast.svg",
+     "alt": "Schematische chloroplast met drie genummerde onderdelen"
+    },
+    "gebieden": [
+     {
+      "id": "membraan",
+      "x": 40,
+      "y": 3,
+      "w": 20,
+      "h": 12,
+      "label": "1"
+     },
+     {
+      "id": "granum",
+      "x": 19,
+      "y": 34,
+      "w": 12,
+      "h": 30,
+      "label": "2"
+     },
+     {
+      "id": "stroma",
+      "x": 72,
+      "y": 38,
+      "w": 16,
+      "h": 24,
+      "label": "3"
+     }
+    ],
+    "correct": "granum"
+   }
+  },
+  {
+   "id": "cel-q087",
+   "les_nr": 6,
+   "onderwerp": "Calvincyclus",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "cel-c12",
+   "vraag": "De student zet de buis 2 minuten in het donker. Welke stof hoopt zich in het stroma kort op, en waarom?",
+   "waarom": "Zonder licht ontbreken ATP en NADPH; de fixatie door rubisco gaat nog even door, maar de reductie stopt.",
+   "kern": [
+    "<b>3-fosfoglyceraat</b> hoopt zich op (RuBP raakt op).",
+    "Zonder licht zijn er <b>geen ATP en NADPH</b> meer om het verder te reduceren tot G3P en RuBP te regenereren."
+   ]
+  },
+  {
+   "id": "cel-q088",
+   "les_nr": 6,
+   "onderwerp": "Chemiosmose",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "cel-c13",
+   "vraag": "Waarom ontstaat er ATP, terwijl er geen licht is?",
+   "waarom": "Het experiment scheidt de twee helften van chemiosmose: de gradiënt werd kunstmatig gemaakt in plaats van door de elektronentransportketen.",
+   "kern": [
+    "In de pH 4-oplossing raakt het <b>lumen zuur</b> (veel H⁺).",
+    "Na overbrengen naar pH 8 stromen de protonen met hun gradiënt via <b>ATP-synthase</b> naar buiten, en dat drijft de ATP-synthese aan."
+   ]
+  },
+  {
+   "id": "cel-q089",
+   "les_nr": 6,
+   "onderwerp": "Chemiosmose",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "cel-c13",
+   "vraag": "Wat doet de elektronentransportketen normaal in dit proces?",
+   "waarom": "De keten gebruikt de energie van elektronen om protonen het lumen in te pompen.",
+   "opties": [
+    "Protonen naar het thylakoïdlumen pompen",
+    "Rechtstreeks ATP maken",
+    "CO₂ vastleggen",
+    "Glucose afbreken"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q090",
+   "les_nr": 6,
+   "onderwerp": "Chemiosmose",
+   "niveau": "begrijpen",
+   "punten": 4,
+   "casus": "cel-c13",
+   "vraag": "Vergelijk de chloroplast met het mitochondrion: koppel elk kenmerk.",
+   "waarom": "Hetzelfde mechanisme, andere plaats en andere elektronenbron.",
+   "paren": [
+    {
+     "term": "Protonen gepompt naar (chloroplast)",
+     "oms": "thylakoïdlumen"
+    },
+    {
+     "term": "Protonen gepompt naar (mitochondrion)",
+     "oms": "intermembraanruimte"
+    },
+    {
+     "term": "Elektronenbron (chloroplast)",
+     "oms": "water"
+    },
+    {
+     "term": "Laatste elektronenacceptor (mitochondrion)",
+     "oms": "zuurstof"
+    }
+   ]
+  },
+  {
+   "id": "cel-q091",
+   "les_nr": 6,
+   "onderwerp": "Fotosynthese",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Beoordeel de beweringen over de lichtreacties en de Calvincyclus.",
+   "waarom": "Lichtreacties: thylakoïd, maken ATP, NADPH en O₂. Calvincyclus: stroma, gebruikt ATP en NADPH om CO₂ te reduceren.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "De Calvincyclus vindt plaats in het stroma.",
+      0
+     ],
+     [
+      "De lichtreacties leveren NADPH aan de Calvincyclus.",
+      0
+     ],
+     [
+      "De Calvincyclus kan wekenlang in het donker doorgaan.",
+      1
+     ],
+     [
+      "Bij de lichtreacties wordt CO₂ vastgelegd.",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cel-q092",
+   "les_nr": 6,
+   "onderwerp": "Calvincyclus",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Hoeveel ATP is nodig voor de netto synthese van één glucosemolecuul (2 G3P) in de Calvincyclus?",
+   "waarom": "Per G3P: 3 CO₂, 9 ATP en 6 NADPH. Voor 2 G3P: 18 ATP en 12 NADPH.",
+   "reken": {
+    "antwoord": 18,
+    "eenheid": "ATP",
+    "marge": 0,
+    "uitwerking": "1 G3P kost 9 ATP; 2 G3P = 18 ATP"
+   }
+  },
+  {
+   "id": "cel-q093",
+   "les_nr": 6,
+   "onderwerp": "Calvincyclus",
+   "niveau": "onthouden",
+   "punten": 1,
+   "vraag": "Zet de fasen van de Calvincyclus in de goede volgorde.",
+   "waarom": "Fixatie door rubisco → reductie tot G3P → regeneratie van RuBP.",
+   "volgorde": [
+    "Koolstoffixatie: rubisco koppelt CO₂ aan RuBP",
+    "Reductie: 3-fosfoglyceraat wordt met ATP en NADPH G3P",
+    "Regeneratie van RuBP met ATP"
+   ]
+  },
+  {
+   "id": "cel-q094",
+   "les_nr": 6,
+   "onderwerp": "C4 en CAM",
+   "niveau": "onthouden",
+   "punten": 3,
+   "vraag": "Koppel het planttype aan de manier waarop het fotorespiratie beperkt.",
+   "waarom": "C4 scheidt in de ruimte, CAM in de tijd.",
+   "paren": [
+    {
+     "term": "C3-plant (tarwe)",
+     "oms": "rubisco legt CO₂ direct vast; gevoelig voor fotorespiratie"
+    },
+    {
+     "term": "C4-plant (mais)",
+     "oms": "PEP-carboxylase in mesofylcellen, Calvincyclus in bundelschedecellen"
+    },
+    {
+     "term": "CAM-plant (cactus)",
+     "oms": "huidmondjes 's nachts open, CO₂ opgeslagen als organisch zuur"
+    }
+   ]
+  },
+  {
+   "id": "cel-q095",
+   "les_nr": 6,
+   "onderwerp": "C4 en CAM",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Waarom treedt fotorespiratie vooral op bij hete, droge dagen?",
+   "waarom": "Rubisco kan ook O₂ binden.",
+   "kern": [
+    "De plant <b>sluit de huidmondjes</b> om water te sparen, waardoor CO₂ in het blad daalt en O₂ stijgt.",
+    "Rubisco bindt dan <b>O₂ in plaats van CO₂</b>; dat kost energie en levert geen suiker op."
+   ]
+  },
+  {
+   "id": "cel-q096",
+   "les_nr": 6,
+   "onderwerp": "Celademhaling",
+   "niveau": "onthouden",
+   "punten": 4,
+   "vraag": "Koppel elke stap van de celademhaling aan de plaats in de cel.",
+   "waarom": "Alleen de glycolyse gebeurt buiten het mitochondrion.",
+   "paren": [
+    {
+     "term": "Glycolyse",
+     "oms": "cytosol"
+    },
+    {
+     "term": "Pyruvaatoxidatie",
+     "oms": "mitochondriale matrix"
+    },
+    {
+     "term": "Citroenzuurcyclus",
+     "oms": "mitochondriale matrix"
+    },
+    {
+     "term": "Oxidatieve fosforylering",
+     "oms": "binnenmembraan van het mitochondrion"
+    }
+   ]
+  },
+  {
+   "id": "cel-q097",
+   "les_nr": 6,
+   "onderwerp": "Celademhaling",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Ontkiemende kikkererwten verbruiken in een afgesloten vat O₂. Welke controle laat het best zien dat dit door levende cellen komt?",
+   "waarom": "Gekookte erwten hebben gedenatureerde enzymen; geven die geen verandering, dan komt het effect door levend weefsel.",
+   "opties": [
+    "Een vat met evenveel gekookte kikkererwten",
+    "Een vat met twee keer zoveel gekiemde erwten",
+    "Een vat met gekiemde erwten bij een hogere temperatuur",
+    "Een leeg vat zonder deksel"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q098",
+   "les_nr": 6,
+   "onderwerp": "Pigmenten",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Wat is de functie van hulppigmenten zoals chlorofyl b en carotenoïden?",
+   "waarom": "Ze vangen licht van golflengten die chlorofyl a slecht absorbeert en geven de energie door; carotenoïden beschermen ook tegen te veel licht.",
+   "opties": [
+    "Het absorptiegebied verbreden en (carotenoïden) beschermen tegen te veel licht",
+    "CO₂ vastleggen in het stroma",
+    "Water splitsen in fotosysteem II",
+    "ATP maken via ATP-synthase"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q099",
+   "les_nr": 7,
+   "onderwerp": "Fermentatie",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "cel-c14",
+   "vraag": "Verklaar waarom het glucoseverbruik in fase 2 veel hoger is.",
+   "waarom": "Fermentatie levert per glucose ongeveer 2 ATP, aerobe ademhaling ongeveer 30–32.",
+   "kern": [
+    "Zonder O₂ gaat de gist over op <b>alcoholgisting</b>, die per glucose maar <b>2 ATP</b> oplevert.",
+    "Aeroob levert één glucose ongeveer <b>30–32 ATP</b>; voor dezelfde ATP-behoefte is anaeroob dus veel meer glucose nodig."
+   ]
+  },
+  {
+   "id": "cel-q100",
+   "les_nr": 7,
+   "onderwerp": "Fermentatie",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "cel-c14",
+   "vraag": "Wat is het biologische nut van de omzetting van pyruvaat in ethanol in fase 2?",
+   "waarom": "Fermentatie regenereert NAD⁺, zodat de glycolyse door kan gaan.",
+   "opties": [
+    "NAD⁺ terugwinnen, zodat de glycolyse doorloopt",
+    "Extra ATP maken in de elektronentransportketen",
+    "Zuurstof produceren",
+    "Ethanol als energievoorraad opslaan"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q101",
+   "les_nr": 7,
+   "onderwerp": "Fermentatie",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "cel-c14",
+   "vraag": "Hoeveel glucose is nodig om 640 ATP te maken via alcoholgisting?",
+   "waarom": "2 ATP per glucose: 640 / 2 = 320 glucosemoleculen. Aeroob (32 ATP) zou 20 glucose zijn.",
+   "reken": {
+    "antwoord": 320,
+    "eenheid": "glucosemoleculen",
+    "marge": 0,
+    "uitwerking": "640 ATP / 2 ATP per glucose = 320"
+   }
+  },
+  {
+   "id": "cel-q102",
+   "les_nr": 7,
+   "onderwerp": "Fermentatie",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "cel-c14",
+   "vraag": "Beoordeel de beweringen over deze gistkweek.",
+   "waarom": "Bij alcoholgisting ontstaat CO₂ bij de omzetting van pyruvaat naar acetaldehyde; in fase 1 ontstaat CO₂ in de pyruvaatoxidatie en citroenzuurcyclus.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "In beide fasen ontstaat CO₂.",
+      0
+     ],
+     [
+      "In fase 2 is zuurstof de laatste elektronenacceptor.",
+      1
+     ],
+     [
+      "In fase 1 levert de oxidatieve fosforylering het meeste ATP.",
+      0
+     ],
+     [
+      "Gist kan zonder zuurstof niet overleven.",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cel-q103",
+   "les_nr": 7,
+   "onderwerp": "Fermentatie",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "cel-c15",
+   "vraag": "Waarom maken de spiercellen tijdens de sprint lactaat?",
+   "waarom": "Bij een zuurstoftekort stokt de elektronentransportketen; NADH kan dan alleen via fermentatie terug naar NAD⁺.",
+   "kern": [
+    "De spieren krijgen <b>te weinig O₂</b> voor de vraag naar ATP, waardoor de ademhalingsketen het niet bijhoudt.",
+    "Door pyruvaat om te zetten in lactaat wordt <b>NAD⁺ teruggewonnen</b>, zodat de glycolyse ATP blijft leveren."
+   ]
+  },
+  {
+   "id": "cel-q104",
+   "les_nr": 7,
+   "onderwerp": "Fermentatie",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "cel-c15",
+   "vraag": "Welk verschil is er tussen melkzuurgisting en alcoholgisting?",
+   "waarom": "Bij melkzuurgisting wordt pyruvaat direct gereduceerd tot lactaat zonder CO₂-afsplitsing.",
+   "opties": [
+    "Bij melkzuurgisting komt geen CO₂ vrij, bij alcoholgisting wel.",
+    "Melkzuurgisting levert 30 ATP per glucose.",
+    "Alcoholgisting gebruikt zuurstof als eindacceptor.",
+    "Bij melkzuurgisting ontstaat NADH in plaats van NAD⁺."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q105",
+   "les_nr": 7,
+   "onderwerp": "Redox",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "cel-c15",
+   "vraag": "Wordt pyruvaat bij de omzetting tot lactaat geoxideerd of gereduceerd?",
+   "waarom": "Pyruvaat neemt elektronen (van NADH) op: het wordt gereduceerd; NADH wordt geoxideerd tot NAD⁺.",
+   "opties": [
+    "Gereduceerd: het neemt elektronen op van NADH",
+    "Geoxideerd: het staat elektronen af aan NAD⁺",
+    "Geen van beide: het is geen redoxreactie",
+    "Gereduceerd: het neemt zuurstof op"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q106",
+   "les_nr": 7,
+   "onderwerp": "Cytoskelet",
+   "niveau": "onthouden",
+   "punten": 3,
+   "vraag": "Koppel elke cytoskeletvezel aan een functie.",
+   "waarom": "Microtubuli: spoel en rails; microfilamenten: contractie en insnoering; intermediaire filamenten: trekvastheid.",
+   "paren": [
+    {
+     "term": "Microtubuli",
+     "oms": "spoelfiguur bij de celdeling en rails voor blaasjes"
+    },
+    {
+     "term": "Microfilamenten (actine)",
+     "oms": "insnoeringsgroeve bij cytokinese en spiercontractie"
+    },
+    {
+     "term": "Intermediaire filamenten",
+     "oms": "trekvastheid en verankering van de kern"
+    }
+   ]
+  },
+  {
+   "id": "cel-q107",
+   "les_nr": 7,
+   "onderwerp": "Cytoskelet",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Een stof blokkeert de vorming van microtubuli. Wat is het directe gevolg voor delende cellen?",
+   "waarom": "Zonder microtubuli geen spoelfiguur; chromosomen worden niet verdeeld en de cel blijft in de mitose steken (zo werken sommige cytostatica).",
+   "opties": [
+    "Er vormt zich geen spoelfiguur, waardoor de mitose stopt.",
+    "De DNA-replicatie stopt.",
+    "Het kernmembraan kan niet meer afbreken.",
+    "De cel maakt geen ATP meer."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q108",
+   "les_nr": 7,
+   "onderwerp": "Ademhaling en fermentatie",
+   "niveau": "onthouden",
+   "punten": 3,
+   "vraag": "Koppel elk proces aan zijn laatste elektronenacceptor.",
+   "waarom": "Aeroob: O₂; anaeroob: een ander anorganisch molecuul; fermentatie: een organisch molecuul.",
+   "paren": [
+    {
+     "term": "Aerobe ademhaling",
+     "oms": "zuurstof"
+    },
+    {
+     "term": "Anaerobe ademhaling van sulfaatreduceerders",
+     "oms": "sulfaat (er ontstaat H₂S)"
+    },
+    {
+     "term": "Melkzuurgisting",
+     "oms": "pyruvaat"
+    }
+   ]
+  },
+  {
+   "id": "cel-q109",
+   "les_nr": 7,
+   "onderwerp": "Ademhaling en fermentatie",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Beoordeel de beweringen.",
+   "waarom": "Glycolyse werkt met en zonder O₂; obligate anaeroben kunnen niet tegen O₂; NADH en NADPH zijn verschillende dragers.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "De glycolyse levert ook zonder zuurstof netto 2 ATP per glucose.",
+      0
+     ],
+     [
+      "NADPH is de elektronendrager van de celademhaling.",
+      1
+     ],
+     [
+      "Een obligaat anaerobe bacterie groeit niet in aanwezigheid van zuurstof.",
+      0
+     ],
+     [
+      "Bij fermentatie wordt de elektronentransportketen gebruikt.",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cel-q110",
+   "les_nr": 7,
+   "onderwerp": "Redox",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Wat is de geoxideerde vorm van de elektronendrager in de glycolyse?",
+   "waarom": "NAD⁺ is de geoxideerde vorm; het neemt elektronen op en wordt NADH.",
+   "opties": [
+    "NAD⁺",
+    "NADH",
+    "NADPH",
+    "FADH₂"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q111",
+   "les_nr": 7,
+   "onderwerp": "Celademhaling",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Zet de stappen van de aerobe afbraak van glucose in de goede volgorde.",
+   "waarom": "Glycolyse → pyruvaatoxidatie → citroenzuurcyclus → elektronentransportketen en chemiosmose.",
+   "volgorde": [
+    "Glycolyse",
+    "Pyruvaatoxidatie tot acetyl-CoA",
+    "Citroenzuurcyclus",
+    "Elektronentransportketen",
+    "ATP-synthese door chemiosmose"
+   ]
+  },
+  {
+   "id": "cel-q112",
+   "les_nr": 7,
+   "onderwerp": "Osmose (herhaling)",
+   "niveau": "analyseren",
+   "punten": 2,
+   "vraag": "Een membraan laat water en glucose door, maar geen sucrose. Binnen: 0,03 M sucrose en 0,02 M glucose. Buiten: 0,01 M sucrose en 0,05 M glucose. Wat is de netto beweging?",
+   "waarom": "Glucose verdeelt zich tot 0,035 M aan beide kanten. Voor de tonie telt alleen de sucrose: binnen meer, dus buiten is hypotoon.",
+   "kern": [
+    "<b>Glucose</b> diffundeert naar binnen tot de concentratie aan beide kanten gelijk is.",
+    "<b>Water</b> gaat netto naar binnen, omdat er binnen meer niet-doorlaatbare sucrose zit (buiten is hypotoon)."
+   ]
+  },
+  {
+   "id": "cel-q113",
+   "les_nr": 7,
+   "onderwerp": "Celademhaling",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Waarom levert oxidatieve fosforylering zoveel meer ATP dan substraatfosforylering?",
+   "waarom": "Bijna 90% van het ATP komt uit de keten plus ATP-synthase.",
+   "kern": [
+    "De energie uit <b>NADH en FADH₂</b> wordt stapsgewijs in de keten vrijgemaakt en gebruikt om een protonengradiënt op te bouwen.",
+    "<b>ATP-synthase</b> zet die gradiënt om in veel ATP; substraatfosforylering levert maar enkele ATP per glucose."
+   ]
+  },
+  {
+   "id": "cel-q114",
+   "les_nr": 7,
+   "onderwerp": "Cytoskelet",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Welke cytoskeletvezel vormt de insnoeringsgroeve bij de cytokinese van een dierlijke cel?",
+   "waarom": "Een ring van actinefilamenten met myosine trekt samen en snoert de cel in.",
+   "opties": [
+    "Microfilamenten (actine) met myosine",
+    "Microtubuli",
+    "Intermediaire filamenten",
+    "Cellulosevezels"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q115",
+   "les_nr": 8,
+   "onderwerp": "Evenwichtsconstante",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "cel-c16",
+   "vraag": "Bereken Kc bij 500 °C.",
+   "waarom": "Kc = [NH₃]² / ([N₂]·[H₂]³) = 0,20² / (0,50 × 1,00³) = 0,040 / 0,50 = 0,080.",
+   "valkuil": "De coëfficiënten niet als exponent gebruiken.",
+   "reken": {
+    "antwoord": 0.08,
+    "eenheid": "",
+    "marge": 0.02,
+    "uitwerking": "Kc = 0,20² / (0,50 × 1,00³) = 0,080"
+   }
+  },
+  {
+   "id": "cel-q116",
+   "les_nr": 8,
+   "onderwerp": "Le Châtelier",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "cel-c16",
+   "vraag": "Hoe verschuift het evenwicht als het volume van het vat wordt gehalveerd, en verandert Kc?",
+   "waarom": "Hogere druk: het evenwicht verschuift naar de kant met minder gasdeeltjes (rechts: 2 tegen 4). Kc blijft gelijk; alleen de temperatuur verandert Kc.",
+   "kern": [
+    "Het evenwicht verschuift naar <b>rechts</b>, naar de kant met minder gasdeeltjes (2 in plaats van 4).",
+    "<b>Kc verandert niet</b>, want de temperatuur blijft gelijk."
+   ]
+  },
+  {
+   "id": "cel-q117",
+   "les_nr": 8,
+   "onderwerp": "Le Châtelier",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "cel-c16",
+   "vraag": "Wat gebeurt er met Kc als de temperatuur verhoogd wordt naar 600 °C?",
+   "waarom": "De heenreactie is exotherm; een hogere temperatuur bevoordeelt de endotherme teruggaande reactie, dus het evenwicht verschuift naar links en Kc wordt kleiner.",
+   "opties": [
+    "Kc wordt kleiner",
+    "Kc wordt groter",
+    "Kc blijft gelijk",
+    "Kc wordt 0"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q118",
+   "les_nr": 8,
+   "onderwerp": "Evenwichtsconstante",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "cel-c16",
+   "vraag": "Wat is Kc voor de ontleding 2 NH₃ ⇌ N₂ + 3 H₂ bij 500 °C?",
+   "waarom": "De omgekeerde reactie heeft 1/Kc = 1/0,080 = 12,5.",
+   "reken": {
+    "antwoord": 12.5,
+    "eenheid": "",
+    "marge": 0.02,
+    "uitwerking": "Kc' = 1 / 0,080 = 12,5"
+   }
+  },
+  {
+   "id": "cel-q119",
+   "les_nr": 8,
+   "onderwerp": "Chi-kwadraat",
+   "niveau": "onthouden",
+   "punten": 2,
+   "casus": "cel-c17",
+   "vraag": "Formuleer de nulhypothese en de alternatieve hypothese.",
+   "waarom": "H₀ is altijd 'geen afwijking van de verwachting'.",
+   "kern": [
+    "H₀: elk aantal ogen komt <b>even vaak</b> voor (kans 1/6).",
+    "Hₐ: de ogen komen <b>niet</b> allemaal even vaak voor."
+   ]
+  },
+  {
+   "id": "cel-q120",
+   "les_nr": 8,
+   "onderwerp": "Chi-kwadraat",
+   "niveau": "toepassen",
+   "punten": 3,
+   "casus": "cel-c17",
+   "vraag": "Bereken χ².",
+   "waarom": "E = 120/6 = 20 per vlak. De afwijkingen O − E zijn −4, −2, +2, −3, −5 en +12. χ² = (16 + 4 + 4 + 9 + 25 + 144) / 20 = 202 / 20 = 10,1.",
+   "reken": {
+    "antwoord": 10.1,
+    "eenheid": "",
+    "marge": 0.02,
+    "uitwerking": "E = 120/6 = 20; Σ(O−E)²/E = (16 + 4 + 4 + 9 + 25 + 144) / 20 = 10,1"
+   }
+  },
+  {
+   "id": "cel-q121",
+   "les_nr": 8,
+   "onderwerp": "Chi-kwadraat",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "cel-c17",
+   "vraag": "Wat is de juiste conclusie bij α = 0,05?",
+   "waarom": "df = 6 − 1 = 5; kritieke waarde 11,07. χ² = 10,1 < 11,07, dus H₀ wordt behouden (p ≈ 0,07). Dat bewijst niet dat de steen eerlijk is: met meer worpen kan een afwijking wel significant worden.",
+   "valkuil": "df gelijk nemen aan het aantal categorieën (6), of 'H₀ is bewezen' concluderen.",
+   "opties": [
+    "H₀ behouden: er is geen significante afwijking aangetoond (χ²(5) = 10,1 < 11,07).",
+    "H₀ verwerpen: de dobbelsteen gooit significant vaker 6.",
+    "H₀ verwerpen, want χ² > 9,49.",
+    "H₀ is bewezen: de dobbelsteen is eerlijk."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q122",
+   "les_nr": 8,
+   "onderwerp": "Meetniveaus",
+   "niveau": "toepassen",
+   "punten": 4,
+   "vraag": "Koppel elke variabele aan het meetniveau.",
+   "waarom": "Nominaal: categorieën zonder volgorde; ordinaal: met volgorde; interval: zonder absoluut nulpunt; ratio: met absoluut nulpunt.",
+   "paren": [
+    {
+     "term": "Gramreactie (positief/negatief)",
+     "oms": "nominaal"
+    },
+    {
+     "term": "Groei beoordeeld als −, +, ++, +++",
+     "oms": "ordinaal"
+    },
+    {
+     "term": "Temperatuur in °C",
+     "oms": "interval"
+    },
+    {
+     "term": "Concentratie in mg/L",
+     "oms": "ratio"
+    }
+   ]
+  },
+  {
+   "id": "cel-q123",
+   "les_nr": 8,
+   "onderwerp": "Evenwichtsconstante",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Geef de evenwichtsvoorwaarde voor CaCO₃(s) ⇌ CaO(s) + CO₂(g).",
+   "waarom": "Vaste stoffen komen niet in de evenwichtsvoorwaarde.",
+   "opties": [
+    "Kc = [CO₂]",
+    "Kc = [CaO][CO₂] / [CaCO₃]",
+    "Kc = [CaCO₃] / ([CaO][CO₂])",
+    "Kc = 1 / [CO₂]"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q124",
+   "les_nr": 8,
+   "onderwerp": "Le Châtelier",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Beoordeel de beweringen over evenwichten.",
+   "waarom": "Een katalysator versnelt beide richtingen evenveel; in evenwicht lopen beide reacties nog; Kc hangt alleen van T af.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "In evenwicht lopen de heen- en teruggaande reactie even snel.",
+      0
+     ],
+     [
+      "Een katalysator verschuift het evenwicht naar rechts.",
+      1
+     ],
+     [
+      "Toevoegen van een reactant verandert de waarde van Kc.",
+      1
+     ],
+     [
+      "Bij Kc ≫ 1 ligt het evenwicht rechts.",
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cel-q125",
+   "les_nr": 8,
+   "onderwerp": "p-waarde",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Welke interpretatie van p = 0,03 is juist?",
+   "waarom": "De p-waarde is de kans op deze of extremere data áls H₀ waar is.",
+   "opties": [
+    "Als H₀ waar is, is er 3% kans op deze of een nog extremere uitkomst.",
+    "Er is 3% kans dat H₀ waar is.",
+    "Er is 97% kans dat Hₐ waar is.",
+    "Het effect is 3% groot."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q126",
+   "les_nr": 8,
+   "onderwerp": "Chi-kwadraat",
+   "niveau": "onthouden",
+   "punten": 2,
+   "vraag": "Zet de stappen van een chi-kwadraattoets in de goede volgorde.",
+   "waarom": "Hypothesen → verwachte aantallen → χ² → df en kritieke waarde of p → conclusie.",
+   "volgorde": [
+    "H₀ en Hₐ formuleren",
+    "Verwachte aantallen berekenen",
+    "χ² = Σ(O − E)²/E berekenen",
+    "Vrijheidsgraden bepalen en p of de kritieke waarde opzoeken",
+    "Conclusie trekken en rapporteren"
+   ]
+  },
+  {
+   "id": "cel-q127",
+   "les_nr": 8,
+   "onderwerp": "Chi-kwadraat",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Welke aanname van de chi-kwadraattoets is geschonden als je percentages invult in plaats van aantallen?",
+   "waarom": "De toets werkt met getelde frequenties; percentages veranderen χ² en maken de uitkomst ongeldig.",
+   "opties": [
+    "De data moeten tellingen (frequenties) zijn.",
+    "De data moeten normaal verdeeld zijn.",
+    "Er moeten precies twee categorieën zijn.",
+    "De steekproef moet kleiner zijn dan 30."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q128",
+   "les_nr": 8,
+   "onderwerp": "Chi-kwadraat",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Een goodness-of-fit-toets heeft 5 categorieën en levert χ² = 7,2. Wat is de conclusie bij α = 0,05 (kritieke waarde 9,49)?",
+   "waarom": "df = 4; 7,2 < 9,49, dus H₀ wordt behouden.",
+   "opties": [
+    "H₀ behouden",
+    "H₀ verwerpen",
+    "Niet te bepalen zonder het aantal waarnemingen",
+    "Hₐ is bewezen"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q129",
+   "les_nr": 8,
+   "onderwerp": "Le Châtelier",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Bij het evenwicht CO₂(g) + H₂O(l) ⇌ H₂CO₃(aq) blaas je extra CO₂ in de oplossing. Wat gebeurt er?",
+   "waarom": "Toevoegen van een reactant verschuift het evenwicht weg van die stof, naar rechts; Kc blijft gelijk.",
+   "opties": [
+    "Het evenwicht verschuift naar rechts; Kc blijft gelijk.",
+    "Het evenwicht verschuift naar links; Kc wordt kleiner.",
+    "Het evenwicht verschuift naar rechts; Kc wordt groter.",
+    "Er gebeurt niets, want water staat niet in Kc."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q130",
+   "les_nr": 9,
+   "onderwerp": "Chi-kwadraat",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "cel-c18",
+   "vraag": "Bereken het verwachte aantal neutrofielen.",
+   "waarom": "E = 60% van 200 = 120.",
+   "reken": {
+    "antwoord": 120,
+    "eenheid": "cellen",
+    "marge": 0,
+    "uitwerking": "0,60 × 200 = 120"
+   }
+  },
+  {
+   "id": "cel-q131",
+   "les_nr": 9,
+   "onderwerp": "Chi-kwadraat",
+   "niveau": "toepassen",
+   "punten": 3,
+   "casus": "cel-c18",
+   "vraag": "Bereken χ² voor deze telling.",
+   "waarom": "E = 120, 60, 12, 8. (150−120)²/120 = 7,5; (36−60)²/60 = 9,6; (10−12)²/12 = 0,33; (4−8)²/8 = 2,0. Totaal 19,4.",
+   "reken": {
+    "antwoord": 19.43,
+    "eenheid": "",
+    "marge": 0.02,
+    "uitwerking": "7,50 + 9,60 + 0,33 + 2,00 = 19,4"
+   }
+  },
+  {
+   "id": "cel-q132",
+   "les_nr": 9,
+   "onderwerp": "Chi-kwadraat",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "cel-c18",
+   "vraag": "Wat concludeer je, en past dat bij koorts door een bacteriële infectie?",
+   "waarom": "χ²(3) = 19,4 > 7,81, dus de verdeling wijkt significant af. Er zijn veel meer neutrofielen dan verwacht (neutrofilie), wat past bij een bacteriële infectie.",
+   "kern": [
+    "χ² = 19,4 is groter dan de kritieke waarde 7,81: <b>H₀ verwerpen</b>, het bloedbeeld wijkt af.",
+    "Vooral het aantal <b>neutrofielen</b> is hoger dan verwacht (150 tegen 120), en lymfocyten lager.",
+    "Een verhoogd aandeel neutrofielen <b>past bij een bacteriële infectie</b>."
+   ]
+  },
+  {
+   "id": "cel-q133",
+   "les_nr": 9,
+   "onderwerp": "Chi-kwadraat",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "cel-c18",
+   "vraag": "Waarom zijn de basofielen bij de eosinofielen opgeteld?",
+   "waarom": "Met 1% basofielen is het verwachte aantal bij 200 cellen 2, minder dan 5. Samenvoegen voorkomt dat de aanname 'elke E ≥ 5' geschonden wordt.",
+   "opties": [
+    "Omdat het verwachte aantal basofielen kleiner dan 5 zou zijn",
+    "Omdat basofielen en eosinofielen dezelfde cellen zijn",
+    "Om de toets significanter te maken",
+    "Omdat basofielen niet geteld kunnen worden"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q134",
+   "les_nr": 9,
+   "onderwerp": "Rekenen met Kc",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "cel-c19",
+   "vraag": "Vul het molbalansschema in: wat is de evenwichtsconcentratie van NO₂, uitgedrukt in x?",
+   "waarom": "Per mol N₂O₄ dat reageert ontstaan 2 mol NO₂: [NO₂] = 2x en [N₂O₄] = 0,20 − x.",
+   "opties": [
+    "2x",
+    "x",
+    "x²",
+    "0,20 − 2x"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q135",
+   "les_nr": 9,
+   "onderwerp": "Rekenen met Kc",
+   "niveau": "toepassen",
+   "punten": 3,
+   "casus": "cel-c19",
+   "vraag": "Bereken x met de abc-formule (4x² + Kc·x − Kc·0,20 = 0) en geef [NO₂] in mol/L.",
+   "waarom": "4x² + 4,6·10⁻³ x − 9,2·10⁻⁴ = 0 → x = (−4,6·10⁻³ + √(2,1·10⁻⁵ + 1,47·10⁻²)) / 8 = 0,0146. [NO₂] = 2x = 0,029 M.",
+   "reken": {
+    "antwoord": 0.0292,
+    "eenheid": "mol/L",
+    "marge": 0.03,
+    "uitwerking": "x = (−0,0046 + √(0,0046² + 16 × 0,00092)) / 8 = 0,0146; [NO₂] = 2x = 0,029 M"
+   }
+  },
+  {
+   "id": "cel-q136",
+   "les_nr": 9,
+   "onderwerp": "Rekenen met Kc",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "cel-c19",
+   "vraag": "Waarom valt de tweede oplossing van de abc-formule af?",
+   "waarom": "De tweede oplossing is negatief; een negatieve x zou een negatieve NO₂-concentratie geven.",
+   "opties": [
+    "Die geeft een negatieve concentratie.",
+    "Die is te klein om te meten.",
+    "De abc-formule heeft maar één oplossing.",
+    "Die geldt alleen bij een andere temperatuur."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q137",
+   "les_nr": 9,
+   "onderwerp": "Zuren en basen",
+   "niveau": "toepassen",
+   "punten": 4,
+   "vraag": "Koppel in de reactie NH₃ + H₂O ⇌ NH₄⁺ + OH⁻ elk deeltje aan zijn rol.",
+   "waarom": "H₂O geeft een proton af (zuur) aan NH₃ (base).",
+   "paren": [
+    {
+     "term": "NH₃",
+     "oms": "base"
+    },
+    {
+     "term": "H₂O",
+     "oms": "zuur"
+    },
+    {
+     "term": "NH₄⁺",
+     "oms": "geconjugeerd zuur"
+    },
+    {
+     "term": "OH⁻",
+     "oms": "geconjugeerde base"
+    }
+   ]
+  },
+  {
+   "id": "cel-q138",
+   "les_nr": 9,
+   "onderwerp": "pH",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Bereken de pH van 0,0040 M HCl.",
+   "waarom": "HCl is sterk en splitst volledig: pH = −log 0,0040 = 2,40.",
+   "reken": {
+    "antwoord": 2.4,
+    "eenheid": "",
+    "marge": 0.01,
+    "uitwerking": "pH = −log(0,0040) = 2,40"
+   }
+  },
+  {
+   "id": "cel-q139",
+   "les_nr": 9,
+   "onderwerp": "pH",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Bereken de pH van 0,025 M NaOH.",
+   "waarom": "pOH = −log 0,025 = 1,60; pH = 14,00 − 1,60 = 12,40.",
+   "valkuil": "−log[OH⁻] direct als pH opgeven.",
+   "reken": {
+    "antwoord": 12.4,
+    "eenheid": "",
+    "marge": 0.01,
+    "uitwerking": "pOH = −log 0,025 = 1,60; pH = 14,00 − 1,60 = 12,40"
+   }
+  },
+  {
+   "id": "cel-q140",
+   "les_nr": 9,
+   "onderwerp": "pH",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Een oplossing heeft pH 3,70. Wat is [OH⁻]?",
+   "waarom": "pOH = 14,00 − 3,70 = 10,30; [OH⁻] = 10⁻¹⁰·³⁰ = 5,0 · 10⁻¹¹ M.",
+   "reken": {
+    "antwoord": 5e-11,
+    "eenheid": "mol/L",
+    "marge": 0.03,
+    "uitwerking": "pOH = 10,30; [OH⁻] = 10^−10,30 = 5,0 · 10⁻¹¹ M"
+   }
+  },
+  {
+   "id": "cel-q141",
+   "les_nr": 9,
+   "onderwerp": "Zuren en basen",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Beoordeel de beweringen over zuren en basen.",
+   "waarom": "Brønsted: zuur = protondonor; Kw = 1,0·10⁻¹⁴ bij 25 °C; één pH-eenheid = factor 10.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "Volgens Brønsted-Lowry is een base een protonacceptor.",
+      0
+     ],
+     [
+      "Water kan zowel als zuur als als base reageren.",
+      0
+     ],
+     [
+      "Een oplossing met pH 4 bevat twee keer zoveel H₃O⁺ als een oplossing met pH 5.",
+      1
+     ],
+     [
+      "Bij 25 °C geldt pH + pOH = 14,00.",
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cel-q142",
+   "les_nr": 9,
+   "onderwerp": "Zuren en basen",
+   "niveau": "onthouden",
+   "punten": 1,
+   "vraag": "Wat is de geconjugeerde base van H₂PO₄⁻?",
+   "waarom": "Een geconjugeerde base heeft één H⁺ minder: HPO₄²⁻.",
+   "opties": [
+    "HPO₄²⁻",
+    "H₃PO₄",
+    "PO₄³⁻",
+    "H₂PO₄²⁻"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q143",
+   "les_nr": 9,
+   "onderwerp": "Rekenen met Kc",
+   "niveau": "onthouden",
+   "punten": 2,
+   "vraag": "Zet de stappen voor het berekenen van evenwichtsconcentraties in de goede volgorde.",
+   "waarom": "Eerst de reactie en Kc-uitdrukking, dan het schema, dan oplossen en controleren.",
+   "volgorde": [
+    "Reactievergelijking en evenwichtsvoorwaarde opschrijven",
+    "Beginconcentraties in mol/L invullen",
+    "Verandering x met de coëfficiënten invullen",
+    "Evenwichtsconcentraties in Kc invullen en x oplossen",
+    "Controleren op negatieve concentraties en terugrekenen"
+   ]
+  },
+  {
+   "id": "cel-q144",
+   "les_nr": 9,
+   "onderwerp": "Rekenen met Kc",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Voor A ⇌ B is Kc = 3,0. Je begint met 0,40 M A en geen B. Bereken [B] in evenwicht.",
+   "waarom": "x / (0,40 − x) = 3,0 → x = 1,2 − 3x → 4x = 1,2 → x = 0,30 M.",
+   "reken": {
+    "antwoord": 0.3,
+    "eenheid": "mol/L",
+    "marge": 0.02,
+    "uitwerking": "x / (0,40 − x) = 3,0 → x = 0,30 M"
+   }
+  },
+  {
+   "id": "cel-q145",
+   "les_nr": 10,
+   "onderwerp": "Zwakke zuren",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "cel-c20",
+   "vraag": "Bereken [H₃O⁺] in de azijn.",
+   "waarom": "x² / 0,80 = 1,8·10⁻⁵ → x = √(1,44·10⁻⁵) = 3,8 · 10⁻³ M.",
+   "reken": {
+    "antwoord": 0.00379,
+    "eenheid": "mol/L",
+    "marge": 0.03,
+    "uitwerking": "x = √(1,8·10⁻⁵ × 0,80) = 3,8 · 10⁻³ M"
+   }
+  },
+  {
+   "id": "cel-q146",
+   "les_nr": 10,
+   "onderwerp": "Zwakke zuren",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "cel-c20",
+   "vraag": "Bereken de pH van de azijn.",
+   "waarom": "pH = −log(3,8·10⁻³) = 2,42.",
+   "reken": {
+    "antwoord": 2.42,
+    "eenheid": "",
+    "marge": 0.01,
+    "uitwerking": "pH = −log(3,79 · 10⁻³) = 2,42"
+   }
+  },
+  {
+   "id": "cel-q147",
+   "les_nr": 10,
+   "onderwerp": "Zwakke zuren",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "cel-c20",
+   "vraag": "Mocht de student x verwaarlozen? Laat zien hoe je dat controleert.",
+   "waarom": "3,8·10⁻³ / 0,80 × 100% = 0,47% < 5%: verwaarlozen mag.",
+   "kern": [
+    "Bereken x / c₀ × 100% = 3,8·10⁻³ / 0,80 × 100% = <b>0,47%</b>.",
+    "Dat is <b>kleiner dan 5%</b>, dus de benadering 0,80 − x ≈ 0,80 is toegestaan."
+   ]
+  },
+  {
+   "id": "cel-q148",
+   "les_nr": 10,
+   "onderwerp": "Zwakke zuren",
+   "niveau": "analyseren",
+   "punten": 1,
+   "casus": "cel-c20",
+   "vraag": "Een student rekent de pH uit als −log 0,80 = 0,10. Wat is haar fout?",
+   "waarom": "Ze behandelt azijnzuur als een sterk zuur dat volledig splitst; een zwak zuur splitst maar voor een klein deel.",
+   "opties": [
+    "Ze rekent alsof azijnzuur volledig splitst, terwijl het een zwak zuur is.",
+    "Ze had pOH moeten berekenen.",
+    "Ze had Kw moeten gebruiken.",
+    "Er is geen fout; dit is de juiste pH."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q149",
+   "les_nr": 10,
+   "onderwerp": "Exceltool",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "cel-c21",
+   "vraag": "Welke formule hoort in cel B5, zodat je hem naar beneden kunt doortrekken?",
+   "waarom": "N₀ en g moeten met een absolute verwijzing ($) vastliggen; de tijd (A5) moet meeschuiven.",
+   "opties": [
+    "=$B$1*2^(A5/$B$2)",
+    "=B1*2^(A5/B2)",
+    "=$B$1*2^($A$5/$B$2)",
+    "=B1*EXP(A5/B2)"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q150",
+   "les_nr": 10,
+   "onderwerp": "Exceltool",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "cel-c21",
+   "vraag": "Hoeveel bacteriën berekent de tool na 3 uur?",
+   "waarom": "N = 50 · 2^(3/0,5) = 50 · 2⁶ = 3200.",
+   "reken": {
+    "antwoord": 3200,
+    "eenheid": "bacteriën",
+    "marge": 0,
+    "uitwerking": "N = 50 × 2^(3/0,5) = 50 × 64 = 3200"
+   }
+  },
+  {
+   "id": "cel-q151",
+   "les_nr": 10,
+   "onderwerp": "Exceltool",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "cel-c21",
+   "vraag": "De student voegt bij de grafiek van ln(N) tegen t een lineaire trendlijn toe. Wat verwacht je voor de helling en het snijpunt met de y-as?",
+   "waarom": "ln N = ln N₀ + μt met μ = ln 2 / g.",
+   "kern": [
+    "Helling = μ = ln 2 / g = 0,693 / 0,5 = <b>1,39 per uur</b>.",
+    "Snijpunt = ln N₀ = ln 50 = <b>3,91</b>."
+   ]
+  },
+  {
+   "id": "cel-q152",
+   "les_nr": 10,
+   "onderwerp": "Exceltool",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "cel-c21",
+   "vraag": "Waarom kiest de student een spreidingsdiagram en geen lijndiagram?",
+   "waarom": "In een lijndiagram behandelt Excel de x-waarden als labels op gelijke afstand; in een spreidingsdiagram worden de echte x-waarden gebruikt, wat nodig is voor een trendlijn.",
+   "opties": [
+    "Alleen een spreidingsdiagram gebruikt de echte x-waarden, nodig voor een correcte trendlijn.",
+    "Een lijndiagram kan geen logaritmen weergeven.",
+    "Een spreidingsdiagram is mooier.",
+    "Een lijndiagram kan maar tien punten aan."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q153",
+   "les_nr": 10,
+   "onderwerp": "Sterke en zwakke zuren",
+   "niveau": "onthouden",
+   "punten": 1,
+   "vraag": "Welk van deze zuren is een zwak zuur?",
+   "waarom": "HF is een zwak zuur; HCl, HNO₃ en HClO₄ horen bij de sterke zuren.",
+   "opties": [
+    "HF",
+    "HCl",
+    "HNO₃",
+    "HClO₄"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q154",
+   "les_nr": 10,
+   "onderwerp": "Logaritmen",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Los op: 5 · 2ˣ = 640.",
+   "waarom": "2ˣ = 128 = 2⁷, dus x = 7.",
+   "reken": {
+    "antwoord": 7,
+    "eenheid": "",
+    "marge": 0,
+    "uitwerking": "2ˣ = 640/5 = 128; x = log 128 / log 2 = 7"
+   }
+  },
+  {
+   "id": "cel-q155",
+   "les_nr": 10,
+   "onderwerp": "Logaritmen",
+   "niveau": "begrijpen",
+   "punten": 4,
+   "vraag": "Koppel elke uitdrukking aan de gelijkwaardige vorm.",
+   "waarom": "Rekenregels voor logaritmen en machten.",
+   "paren": [
+    {
+     "term": "log(a · b)",
+     "oms": "log a + log b"
+    },
+    {
+     "term": "ln(eᵃ)",
+     "oms": "a"
+    },
+    {
+     "term": "(aˣ)ʸ",
+     "oms": "aˣʸ"
+    },
+    {
+     "term": "−log(a/b)",
+     "oms": "log(b/a)"
+    }
+   ]
+  },
+  {
+   "id": "cel-q156",
+   "les_nr": 10,
+   "onderwerp": "Asymptoten",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Wat zijn de asymptoten van y = (3x + 1) / (x − 2)?",
+   "waarom": "Verticaal waar de noemer 0 is: x = 2. Horizontaal voor grote x: y ≈ 3x/x = 3.",
+   "opties": [
+    "Verticaal x = 2, horizontaal y = 3",
+    "Verticaal x = −2, horizontaal y = 3",
+    "Verticaal x = 2, horizontaal y = 1",
+    "Alleen een verticale asymptoot x = 2"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q157",
+   "les_nr": 10,
+   "onderwerp": "Zwakke zuren",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "0,10 M van een zwak zuur heeft pH 3,00. Bereken Ka.",
+   "waarom": "[H₃O⁺] = [A⁻] = 1,0·10⁻³; [HA] = 0,10 − 0,001 = 0,099. Ka = (10⁻³)² / 0,099 = 1,0 · 10⁻⁵.",
+   "reken": {
+    "antwoord": 0.0000101,
+    "eenheid": "",
+    "marge": 0.03,
+    "uitwerking": "Ka = (1,0·10⁻³)² / 0,099 = 1,0 · 10⁻⁵"
+   }
+  },
+  {
+   "id": "cel-q158",
+   "les_nr": 10,
+   "onderwerp": "Zwakke zuren",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Beoordeel de beweringen over zwakke zuren.",
+   "waarom": "Hoe groter Ka (kleiner pKa), hoe sterker het zuur; de 5%-regel bepaalt of je x mag verwaarlozen.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "Een zuur met pKa 3,2 is sterker dan een zuur met pKa 4,7.",
+      0
+     ],
+     [
+      "Bij een zwak zuur is [H₃O⁺] gelijk aan de beginconcentratie van het zuur.",
+      1
+     ],
+     [
+      "Verwaarlozen van x mag als x kleiner is dan 5% van de beginconcentratie.",
+      0
+     ],
+     [
+      "H₂SO₄ is een zwak zuur.",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cel-q159",
+   "les_nr": 10,
+   "onderwerp": "Zwakke zuren",
+   "niveau": "onthouden",
+   "punten": 2,
+   "vraag": "Zet de stappen voor het berekenen van de pH van een zwak zuur in de goede volgorde.",
+   "waarom": "Reactie → schema → Ka-vergelijking → x oplossen → controleren → pH.",
+   "volgorde": [
+    "Protolysereactie en Ka-uitdrukking opschrijven",
+    "Molbalansschema invullen met x = [H₃O⁺]",
+    "x oplossen (eventueel na verwaarlozen)",
+    "Controleren of x < 5% van c₀",
+    "pH = −log x berekenen"
+   ]
+  },
+  {
+   "id": "cel-q160",
+   "les_nr": 10,
+   "onderwerp": "Natuurlijke logaritme",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Schrijf 2ᵗ als een macht van e.",
+   "waarom": "2 = e^ln2, dus 2ᵗ = e^(t·ln 2) ≈ e^(0,693t).",
+   "opties": [
+    "e^(t · ln 2)",
+    "e^(2t)",
+    "e^(t / ln 2)",
+    "ln(2t)"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q161",
+   "les_nr": 11,
+   "onderwerp": "Groeisnelheid",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "cel-c22",
+   "vraag": "Bereken de specifieke groeisnelheid μ in h⁻¹.",
+   "waarom": "g = 40 min = 0,667 h. μ = 0,693 / 0,667 = 1,04 h⁻¹.",
+   "valkuil": "g in minuten laten staan terwijl μ in per uur gevraagd wordt.",
+   "reken": {
+    "antwoord": 1.04,
+    "eenheid": "h⁻¹",
+    "marge": 0.02,
+    "uitwerking": "μ = ln 2 / g = 0,693 / 0,667 h = 1,04 h⁻¹"
+   }
+  },
+  {
+   "id": "cel-q162",
+   "les_nr": 11,
+   "onderwerp": "Groeisnelheid",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "cel-c22",
+   "vraag": "Hoeveel bacteriën zijn er na 4 uur?",
+   "waarom": "n = 240/40 = 6 generaties; N = 100 · 2⁶ = 6400.",
+   "reken": {
+    "antwoord": 6400,
+    "eenheid": "bacteriën",
+    "marge": 0.01,
+    "uitwerking": "N = 100 × 2^(240/40) = 100 × 64 = 6400"
+   }
+  },
+  {
+   "id": "cel-q163",
+   "les_nr": 11,
+   "onderwerp": "Groeisnelheid",
+   "niveau": "toepassen",
+   "punten": 3,
+   "casus": "cel-c22",
+   "vraag": "Na hoeveel uur is de besmettelijke dosis van 10⁵ bacteriën bereikt?",
+   "waarom": "10⁵ = 100 · 2^(t/g) → 2^(t/g) = 1000 → t/g = log 1000 / log 2 = 9,97 → t = 9,97 × 0,667 h = 6,6 h.",
+   "reken": {
+    "antwoord": 6.64,
+    "eenheid": "h",
+    "marge": 0.03,
+    "uitwerking": "t = g · log(N/N₀)/log 2 = 0,667 × 9,97 = 6,6 h"
+   }
+  },
+  {
+   "id": "cel-q164",
+   "les_nr": 11,
+   "onderwerp": "Groeisnelheid",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "cel-c22",
+   "vraag": "Waarom is deze berekening waarschijnlijk een overschatting van de snelheid in de praktijk?",
+   "waarom": "Het model gaat uit van ideale omstandigheden.",
+   "kern": [
+    "Het model gaat uit van <b>directe exponentiële groei</b>; in werkelijkheid is er eerst een <b>lag-fase</b>.",
+    "Voedsel, temperatuur en concurrentie met andere micro-organismen zijn in een salade <b>niet ideaal</b>."
+   ]
+  },
+  {
+   "id": "cel-q165",
+   "les_nr": 11,
+   "onderwerp": "Monod",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "cel-c23",
+   "vraag": "Bereken μ bij S = 2,0 g/L.",
+   "waarom": "μ = 1,2 × 2,0 / (0,40 + 2,0) = 2,4 / 2,4 = 1,0 h⁻¹.",
+   "reken": {
+    "antwoord": 1,
+    "eenheid": "h⁻¹",
+    "marge": 0.02,
+    "uitwerking": "μ = 1,2 × 2,0 / 2,4 = 1,0 h⁻¹"
+   }
+  },
+  {
+   "id": "cel-q166",
+   "les_nr": 11,
+   "onderwerp": "Monod",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "cel-c23",
+   "vraag": "Bij welke glucoseconcentratie is μ precies 0,60 h⁻¹?",
+   "waarom": "0,60 is de helft van μmax; dat is per definitie bij S = Ks = 0,40 g/L.",
+   "opties": [
+    "0,40 g/L",
+    "0,20 g/L",
+    "0,60 g/L",
+    "1,2 g/L"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q167",
+   "les_nr": 11,
+   "onderwerp": "Monod",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "cel-c23",
+   "vraag": "Geef de vereenvoudigde vergelijking voor S ≪ Ks en voor S ≫ Ks.",
+   "waarom": "Bij S ≪ Ks valt S in de noemer weg; bij S ≫ Ks valt Ks weg.",
+   "kern": [
+    "S ≪ Ks: μ ≈ <b>(μmax / Ks) · S</b>, een rechte lijn door de oorsprong.",
+    "S ≫ Ks: μ ≈ <b>μmax</b>, onafhankelijk van S (de horizontale asymptoot)."
+   ]
+  },
+  {
+   "id": "cel-q168",
+   "les_nr": 11,
+   "onderwerp": "Zwakke basen",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Bereken de pH van 0,10 M NH₃ (Kb = 1,8 · 10⁻⁵).",
+   "waarom": "x = √(1,8·10⁻⁶) = 1,34·10⁻³ M = [OH⁻]; pOH = 2,87; pH = 11,13.",
+   "reken": {
+    "antwoord": 11.13,
+    "eenheid": "",
+    "marge": 0.01,
+    "uitwerking": "[OH⁻] = √(1,8·10⁻⁵ × 0,10) = 1,34·10⁻³; pOH = 2,87; pH = 11,13"
+   }
+  },
+  {
+   "id": "cel-q169",
+   "les_nr": 11,
+   "onderwerp": "Zwakke basen",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Bereken Kb van het acetaation als Ka(azijnzuur) = 1,8 · 10⁻⁵.",
+   "waarom": "Kb = Kw / Ka = 1,0·10⁻¹⁴ / 1,8·10⁻⁵ = 5,6 · 10⁻¹⁰.",
+   "reken": {
+    "antwoord": 5.56e-10,
+    "eenheid": "",
+    "marge": 0.02,
+    "uitwerking": "Kb = 1,0·10⁻¹⁴ / 1,8·10⁻⁵ = 5,6·10⁻¹⁰"
+   }
+  },
+  {
+   "id": "cel-q170",
+   "les_nr": 11,
+   "onderwerp": "Zwakke basen",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Welke stof is een zwakke base?",
+   "waarom": "Methylamine heeft een N met een vrij elektronenpaar en neemt gedeeltelijk een proton op.",
+   "opties": [
+    "Methylamine (CH₃NH₂)",
+    "Natriumhydroxide (NaOH)",
+    "Ammonium (NH₄⁺)",
+    "Natriumchloride (NaCl)"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q171",
+   "les_nr": 11,
+   "onderwerp": "Buffers",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Bereken met Henderson-Hasselbalch de pH van een buffer van 0,30 mol NH₄Cl en 0,10 mol NH₃ (pKa NH₄⁺ = 9,25).",
+   "waarom": "pH = 9,25 + log(0,10 / 0,30) = 9,25 − 0,48 = 8,77.",
+   "reken": {
+    "antwoord": 8.77,
+    "eenheid": "",
+    "marge": 0.01,
+    "uitwerking": "pH = 9,25 + log(0,10/0,30) = 8,77"
+   }
+  },
+  {
+   "id": "cel-q172",
+   "les_nr": 11,
+   "onderwerp": "Buffers",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Beoordeel de beweringen over buffers.",
+   "waarom": "Een buffer bevat een zwak zuur en zijn geconjugeerde base; de pH hangt van de verhouding af, niet van het volume.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "Een mengsel van azijnzuur en natriumacetaat is een buffer.",
+      0
+     ],
+     [
+      "Een mengsel van HCl en NaCl is een buffer.",
+      1
+     ],
+     [
+      "Een buffer twee keer verdunnen verandert de pH nauwelijks.",
+      0
+     ],
+     [
+      "Bij [A⁻] = [HA] is de pH gelijk aan pKa.",
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cel-q173",
+   "les_nr": 11,
+   "onderwerp": "Exceltool",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Bij de peerreview van de Exceltool controleer je onder meer de aanpasbaarheid. Wat bedoel je daarmee?",
+   "waarom": "N₀ en g moeten op één plek te wijzigen zijn, waarna tabel en grafiek automatisch meeveranderen.",
+   "opties": [
+    "Je kunt N₀ en g op één plek veranderen en tabel en grafiek passen zich automatisch aan.",
+    "Je kunt de kleuren van de grafiek aanpassen.",
+    "Het bestand opent ook in Google Sheets.",
+    "Je kunt nieuwe tabbladen toevoegen."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q174",
+   "les_nr": 11,
+   "onderwerp": "Groeisnelheid",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Een cultuur groeit in 3 uur van 2,0 · 10³ naar 1,6 · 10⁴ cellen/ml. Bereken de generatietijd in minuten.",
+   "waarom": "N/N₀ = 8 = 2³, dus 3 generaties in 180 min: g = 60 min.",
+   "reken": {
+    "antwoord": 60,
+    "eenheid": "min",
+    "marge": 0.02,
+    "uitwerking": "n = log 8 / log 2 = 3; g = 180 min / 3 = 60 min"
+   }
+  },
+  {
+   "id": "cel-q175",
+   "les_nr": 11,
+   "onderwerp": "Groeisnelheid",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "In welke fase van de groeicurve geldt de formule N = N₀ · e^(μt) met een constante μ?",
+   "waarom": "Alleen in de exponentiële fase is μ constant en maximaal.",
+   "aanwijs": {
+    "afbeelding": {
+     "src": "img/toets/de-cel/groeicurve.svg",
+     "alt": "Groeicurve van een batchkweek: log aantal cellen tegen de tijd, met de fasen A tot en met D"
+    },
+    "gebieden": [
+     {
+      "id": "A",
+      "x": 11,
+      "y": 64,
+      "w": 16,
+      "h": 20,
+      "label": "fase A"
+     },
+     {
+      "id": "B",
+      "x": 27,
+      "y": 22,
+      "w": 29,
+      "h": 62,
+      "label": "fase B"
+     },
+     {
+      "id": "C",
+      "x": 56,
+      "y": 18,
+      "w": 24,
+      "h": 15,
+      "label": "fase C"
+     },
+     {
+      "id": "D",
+      "x": 80,
+      "y": 20,
+      "w": 16,
+      "h": 36,
+      "label": "fase D"
+     }
+    ],
+    "correct": "B"
+   }
+  },
+  {
+   "id": "cel-q176",
+   "les_nr": 12,
+   "onderwerp": "Onafhankelijkheidstoets",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "cel-c24",
+   "vraag": "Bereken het verwachte aantal infecties op afdeling 1 als H₀ waar is.",
+   "waarom": "E = rijtotaal × kolomtotaal / totaal = 200 × 42 / 400 = 21.",
+   "reken": {
+    "antwoord": 21,
+    "eenheid": "patiënten",
+    "marge": 0,
+    "uitwerking": "E = 200 × 42 / 400 = 21"
+   }
+  },
+  {
+   "id": "cel-q177",
+   "les_nr": 12,
+   "onderwerp": "Onafhankelijkheidstoets",
+   "niveau": "toepassen",
+   "punten": 3,
+   "casus": "cel-c24",
+   "vraag": "Bereken χ².",
+   "waarom": "E: 21 en 179 voor beide afdelingen. χ² = 9²/21 + 9²/179 + 9²/21 + 9²/179 = 3,86 + 0,45 + 3,86 + 0,45 = 8,6.",
+   "reken": {
+    "antwoord": 8.62,
+    "eenheid": "",
+    "marge": 0.02,
+    "uitwerking": "81/21 + 81/179 + 81/21 + 81/179 = 8,6"
+   }
+  },
+  {
+   "id": "cel-q178",
+   "les_nr": 12,
+   "onderwerp": "Onafhankelijkheidstoets",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "cel-c24",
+   "vraag": "Formuleer de conclusie en geef aan wat je wel en niet mag zeggen.",
+   "waarom": "χ²(1) = 8,6 > 3,84 (p ≈ 0,003). Er is een verband, maar dit is een observationele vergelijking van twee afdelingen.",
+   "kern": [
+    "χ² = 8,6 > 3,84: <b>H₀ verwerpen</b>; afdeling en infectie hangen samen (χ²(1) = 8,6; p < 0,05).",
+    "Op afdeling 1 zijn <b>minder infecties dan verwacht</b> (12 tegen 21).",
+    "Je mag <b>geen oorzaak-gevolg</b> concluderen: de afdelingen kunnen ook in andere opzichten verschillen (patiënten, personeel)."
+   ]
+  },
+  {
+   "id": "cel-q179",
+   "les_nr": 12,
+   "onderwerp": "Onafhankelijkheidstoets",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "cel-c24",
+   "vraag": "Hoeveel vrijheidsgraden heeft deze toets?",
+   "waarom": "df = (rijen − 1)(kolommen − 1) = (2 − 1)(2 − 1) = 1. Totaalrijen en -kolommen tel je niet mee.",
+   "opties": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q180",
+   "les_nr": 12,
+   "onderwerp": "Bufferwerking",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "cel-c25",
+   "vraag": "Wat is de pH van de buffer?",
+   "waarom": "De hoeveelheden zuur en base zijn gelijk, dus log 1 = 0 en pH = pKa = 7,21.",
+   "reken": {
+    "antwoord": 7.21,
+    "eenheid": "",
+    "marge": 0.01,
+    "uitwerking": "pH = 7,21 + log(0,050/0,050) = 7,21"
+   }
+  },
+  {
+   "id": "cel-q181",
+   "les_nr": 12,
+   "onderwerp": "Bufferwerking",
+   "niveau": "toepassen",
+   "punten": 3,
+   "casus": "cel-c25",
+   "vraag": "Bereken de pH na toevoegen van 0,010 mol NaOH.",
+   "waarom": "OH⁻ reageert met H₂PO₄⁻: zuur 0,050 − 0,010 = 0,040 mol, base 0,050 + 0,010 = 0,060 mol. pH = 7,21 + log(0,060/0,040) = 7,39.",
+   "reken": {
+    "antwoord": 7.39,
+    "eenheid": "",
+    "marge": 0.01,
+    "uitwerking": "pH = 7,21 + log(0,060 / 0,040) = 7,21 + 0,18 = 7,39"
+   }
+  },
+  {
+   "id": "cel-q182",
+   "les_nr": 12,
+   "onderwerp": "Bufferwerking",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "cel-c25",
+   "vraag": "Welk punt in de titratiecurve komt overeen met de situatie in deze buffer, waar evenveel zwak zuur als geconjugeerde base aanwezig is?",
+   "waarom": "Halverwege het equivalentiepunt is de helft van het zuur omgezet: [A⁻] = [HA] en pH = pKa (punt B, het vlakke bufferdeel).",
+   "aanwijs": {
+    "afbeelding": {
+     "src": "img/toets/de-cel/titratiecurve.svg",
+     "alt": "Titratiecurve van azijnzuur met natronloog met de punten A, B, C en D"
+    },
+    "gebieden": [
+     {
+      "id": "A",
+      "x": 7,
+      "y": 62,
+      "w": 10,
+      "h": 16,
+      "label": "punt A"
+     },
+     {
+      "id": "B",
+      "x": 32,
+      "y": 52,
+      "w": 10,
+      "h": 16,
+      "label": "punt B"
+     },
+     {
+      "id": "C",
+      "x": 57,
+      "y": 30,
+      "w": 10,
+      "h": 18,
+      "label": "punt C"
+     },
+     {
+      "id": "D",
+      "x": 77,
+      "y": 12,
+      "w": 10,
+      "h": 16,
+      "label": "punt D"
+     }
+    ],
+    "correct": "B"
+   }
+  },
+  {
+   "id": "cel-q183",
+   "les_nr": 12,
+   "onderwerp": "Bufferwerking",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "cel-c25",
+   "vraag": "Waarom verandert de pH na toevoegen van een kleine hoeveelheid NaOH veel minder dan in zuiver water?",
+   "waarom": "De buffer vangt OH⁻ op met het zwakke zuur.",
+   "kern": [
+    "Het toegevoegde OH⁻ reageert <b>volledig met het zwakke zuur</b> H₂PO₄⁻ tot HPO₄²⁻ en water.",
+    "Alleen de <b>verhouding base/zuur</b> verandert een beetje, en de pH hangt af van de logaritme van die verhouding."
+   ]
+  },
+  {
+   "id": "cel-q184",
+   "les_nr": 12,
+   "onderwerp": "Onafhankelijkheidstoets",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Wat is het verschil tussen een goodness-of-fit-toets en een onafhankelijkheidstoets?",
+   "waarom": "Beide gebruiken χ² = Σ(O − E)²/E, maar de vraag en de berekening van E verschillen.",
+   "kern": [
+    "Goodness of fit: één categorische variabele, vergeleken met een <b>verwachte verdeling</b> (bv. normaal bloedbeeld).",
+    "Onafhankelijkheid: <b>twee categorische variabelen</b> in een kruistabel; E volgt uit rij- en kolomtotalen."
+   ]
+  },
+  {
+   "id": "cel-q185",
+   "les_nr": 12,
+   "onderwerp": "Onafhankelijkheidstoets",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Hoeveel vrijheidsgraden heeft een kruistabel met 3 rijen en 4 kolommen?",
+   "waarom": "df = (3 − 1)(4 − 1) = 6.",
+   "reken": {
+    "antwoord": 6,
+    "eenheid": "",
+    "marge": 0,
+    "uitwerking": "(3 − 1) × (4 − 1) = 6"
+   }
+  },
+  {
+   "id": "cel-q186",
+   "les_nr": 12,
+   "onderwerp": "Onafhankelijkheidstoets",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Beoordeel de beweringen over de onafhankelijkheidstoets.",
+   "waarom": "Een gestandaardiseerd residu ver van 0 (groter dan ongeveer 2) wijst aan waar het verband zit; een significante uitkomst bewijst geen causaliteit.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "E = rijtotaal × kolomtotaal / totaal.",
+      0
+     ],
+     [
+      "Een p-waarde < 0,05 bewijst dat de ene variabele de andere veroorzaakt.",
+      1
+     ],
+     [
+      "Een gestandaardiseerd residu van +3 betekent dat die cel veel meer waarnemingen heeft dan verwacht.",
+      0
+     ],
+     [
+      "Je mag percentages invullen als de totalen gelijk zijn.",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cel-q187",
+   "les_nr": 12,
+   "onderwerp": "Onafhankelijkheidstoets",
+   "niveau": "onthouden",
+   "punten": 1,
+   "vraag": "Welke Excel-functie geeft de p-waarde bij een berekende χ² en een aantal vrijheidsgraden?",
+   "waarom": "CHIKW.VERD.RECHTS geeft de rechteroverschrijdingskans; CHIKW.VERD (cumulatief) geeft 1 − p.",
+   "opties": [
+    "CHIKW.VERD.RECHTS(χ²; df)",
+    "CHIKW.VERD(χ²; df; WAAR)",
+    "CHIKW.INV(χ²; df)",
+    "T.TOETS(χ²; df)"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q188",
+   "les_nr": 12,
+   "onderwerp": "Bufferwerking",
+   "niveau": "toepassen",
+   "punten": 3,
+   "vraag": "Een buffer bevat 0,20 mol azijnzuur en 0,20 mol natriumacetaat (pKa 4,74). Bereken de pH na toevoegen van 0,050 mol HCl.",
+   "waarom": "H⁺ + Ac⁻ → HAc: zuur 0,25 mol, base 0,15 mol. pH = 4,74 + log(0,15/0,25) = 4,52.",
+   "reken": {
+    "antwoord": 4.52,
+    "eenheid": "",
+    "marge": 0.01,
+    "uitwerking": "pH = 4,74 + log(0,15 / 0,25) = 4,74 − 0,22 = 4,52"
+   }
+  },
+  {
+   "id": "cel-q189",
+   "les_nr": 12,
+   "onderwerp": "Bufferwerking",
+   "niveau": "onthouden",
+   "punten": 2,
+   "vraag": "Zet de stappen voor het berekenen van de pH na toevoegen van een sterk zuur aan een buffer in de goede volgorde.",
+   "waarom": "Eerst de aflopende reactie in mol, dan pas Henderson-Hasselbalch.",
+   "volgorde": [
+    "Aantal mol zwak zuur en geconjugeerde base in de buffer berekenen",
+    "Reactievergelijking van het sterke zuur met de base opschrijven",
+    "Start–reactie–eindtabel in mol invullen",
+    "pH = pKa + log(n(base)/n(zuur)) berekenen"
+   ]
+  },
+  {
+   "id": "cel-q190",
+   "les_nr": 12,
+   "onderwerp": "Monod",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Wat gebeurt er volgens de Monod-vergelijking met μ als de substraatconcentratie verdubbelt terwijl S ≫ Ks?",
+   "waarom": "Bij S ≫ Ks is μ ≈ μmax: verdubbelen van S verandert μ nauwelijks.",
+   "opties": [
+    "μ blijft vrijwel gelijk aan μmax.",
+    "μ verdubbelt.",
+    "μ halveert.",
+    "μ wordt nul."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q191",
+   "les_nr": 13,
+   "onderwerp": "Buffer maken",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "cel-c26",
+   "vraag": "Welke verhouding [acetaat] / [azijnzuur] is nodig?",
+   "waarom": "log(A⁻/HA) = 5,00 − 4,74 = 0,26 → verhouding = 10^0,26 = 1,82.",
+   "reken": {
+    "antwoord": 1.82,
+    "eenheid": "",
+    "marge": 0.02,
+    "uitwerking": "10^(5,00 − 4,74) = 10^0,26 = 1,82"
+   }
+  },
+  {
+   "id": "cel-q192",
+   "les_nr": 13,
+   "onderwerp": "Buffer maken",
+   "niveau": "toepassen",
+   "punten": 3,
+   "casus": "cel-c26",
+   "vraag": "Hoeveel gram natriumacetaat los je op in 500 ml 0,10 M azijnzuur?",
+   "waarom": "n(HA) = 0,050 mol; n(A⁻) = 1,82 × 0,050 = 0,091 mol; m = 0,091 × 82,0 = 7,5 g.",
+   "reken": {
+    "antwoord": 7.46,
+    "eenheid": "g",
+    "marge": 0.03,
+    "uitwerking": "n(acetaat) = 1,82 × 0,500 L × 0,10 M = 0,091 mol; m = 0,091 × 82,0 = 7,5 g"
+   }
+  },
+  {
+   "id": "cel-q193",
+   "les_nr": 13,
+   "onderwerp": "Buffer maken",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "cel-c26",
+   "vraag": "Een collega stelt voor in plaats daarvan NaOH toe te voegen aan het azijnzuur. Kan dat, en wat gebeurt er dan?",
+   "waarom": "Door een deel van het zwakke zuur te neutraliseren ontstaat de geconjugeerde base in de oplossing zelf.",
+   "kern": [
+    "Ja: NaOH reageert <b>volledig</b> met een deel van het azijnzuur tot acetaat (CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O).",
+    "Je mag <b>minder NaOH</b> toevoegen dan er azijnzuur is, anders blijft er geen zwak zuur over en heb je geen buffer."
+   ]
+  },
+  {
+   "id": "cel-q194",
+   "les_nr": 13,
+   "onderwerp": "Buffer kiezen",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "cel-c26",
+   "vraag": "Waarom is acetaat geen goede keuze voor een buffer van pH 7,4?",
+   "waarom": "Een buffer werkt goed binnen pKa ± 1; 7,4 ligt ver buiten 3,74–5,74. Kies bijvoorbeeld fosfaat (pKa 7,21).",
+   "opties": [
+    "pH 7,4 ligt buiten het bereik pKa ± 1 van azijnzuur.",
+    "Acetaat is giftig voor enzymen.",
+    "Acetaat is een sterk zuur.",
+    "Bij pH 7,4 ontleedt azijnzuur."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q195",
+   "les_nr": 13,
+   "onderwerp": "Betrouwbaarheidsinterval",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "cel-c27",
+   "vraag": "Bereken de standaardfout van het gemiddelde.",
+   "waarom": "SE = s / √n = 0,60 / 3 = 0,20 mmol/L.",
+   "reken": {
+    "antwoord": 0.2,
+    "eenheid": "mmol/L",
+    "marge": 0.02,
+    "uitwerking": "SE = 0,60 / √9 = 0,20"
+   }
+  },
+  {
+   "id": "cel-q196",
+   "les_nr": 13,
+   "onderwerp": "Betrouwbaarheidsinterval",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "cel-c27",
+   "vraag": "Bereken de halve breedte van het 95%-betrouwbaarheidsinterval (de ±-waarde).",
+   "waarom": "s is geschat en n is klein: gebruik t* = 2,306. 2,306 × 0,20 = 0,46 mmol/L; BI = [4,34; 5,26].",
+   "valkuil": "z* = 1,96 gebruiken bij een kleine steekproef met geschatte s.",
+   "reken": {
+    "antwoord": 0.461,
+    "eenheid": "mmol/L",
+    "marge": 0.03,
+    "uitwerking": "t* × SE = 2,306 × 0,20 = 0,46 mmol/L"
+   }
+  },
+  {
+   "id": "cel-q197",
+   "les_nr": 13,
+   "onderwerp": "Betrouwbaarheidsinterval",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "cel-c27",
+   "vraag": "De echte waarde van het controlemonster is 5,50 mmol/L. Wat concludeer je over de meter?",
+   "waarom": "5,50 ligt buiten [4,34; 5,26]; de meter meet waarschijnlijk systematisch te laag.",
+   "kern": [
+    "5,50 ligt <b>buiten</b> het 95%-interval [4,34; 5,26].",
+    "De meter meet waarschijnlijk <b>systematisch te laag</b> (een afwijking in juistheid, niet alleen toeval)."
+   ]
+  },
+  {
+   "id": "cel-q198",
+   "les_nr": 13,
+   "onderwerp": "Betrouwbaarheidsinterval",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "cel-c27",
+   "vraag": "Hoeveel metingen zou het lab moeten doen om de standaardfout te halveren?",
+   "waarom": "SE = s/√n; halveren vraagt √n twee keer zo groot, dus n vier keer zo groot: 36 metingen.",
+   "opties": [
+    "36",
+    "18",
+    "81",
+    "12"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q199",
+   "les_nr": 13,
+   "onderwerp": "Buffer maken",
+   "niveau": "toepassen",
+   "punten": 3,
+   "vraag": "Je mengt 0,30 mol HCOOH met 0,10 mol NaOH (pKa HCOOH = 3,74). Bereken de pH.",
+   "waarom": "Na reactie: 0,20 mol HCOOH en 0,10 mol HCOO⁻. pH = 3,74 + log(0,10/0,20) = 3,44.",
+   "reken": {
+    "antwoord": 3.44,
+    "eenheid": "",
+    "marge": 0.01,
+    "uitwerking": "pH = 3,74 + log(0,10 / 0,20) = 3,74 − 0,30 = 3,44"
+   }
+  },
+  {
+   "id": "cel-q200",
+   "les_nr": 13,
+   "onderwerp": "Buffer maken",
+   "niveau": "toepassen",
+   "punten": 3,
+   "vraag": "Je mengt 0,50 mol NH₃ met 0,20 mol HCl (pKa NH₄⁺ = 9,25). Bereken de pH.",
+   "waarom": "Na reactie: 0,30 mol NH₃ en 0,20 mol NH₄⁺. pH = 9,25 + log(0,30/0,20) = 9,43.",
+   "valkuil": "De pKb van NH₃ (4,75) invullen in plaats van de pKa van NH₄⁺.",
+   "reken": {
+    "antwoord": 9.43,
+    "eenheid": "",
+    "marge": 0.01,
+    "uitwerking": "pH = 9,25 + log(0,30 / 0,20) = 9,43"
+   }
+  },
+  {
+   "id": "cel-q201",
+   "les_nr": 13,
+   "onderwerp": "Buffer maken",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Welke combinatie levert een buffer op?",
+   "waarom": "0,20 mol NaOH is minder dan 0,50 mol azijnzuur: er blijft zuur over én er ontstaat acetaat.",
+   "opties": [
+    "0,50 mol azijnzuur + 0,20 mol NaOH",
+    "0,50 mol azijnzuur + 0,50 mol NaOH",
+    "0,50 mol HCl + 0,20 mol NaCl",
+    "0,20 mol NH₃ + 0,50 mol HCl"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q202",
+   "les_nr": 13,
+   "onderwerp": "Buffer kiezen",
+   "niveau": "toepassen",
+   "punten": 3,
+   "vraag": "Koppel de gewenste pH aan het meest geschikte bufferpaar.",
+   "waarom": "Kies het paar waarvan de pKa het dichtst bij de gewenste pH ligt.",
+   "paren": [
+    {
+     "term": "pH 4,8",
+     "oms": "azijnzuur / acetaat (pKa 4,74)"
+    },
+    {
+     "term": "pH 7,2",
+     "oms": "H₂PO₄⁻ / HPO₄²⁻ (pKa 7,21)"
+    },
+    {
+     "term": "pH 9,3",
+     "oms": "NH₄⁺ / NH₃ (pKa 9,25)"
+    }
+   ]
+  },
+  {
+   "id": "cel-q203",
+   "les_nr": 13,
+   "onderwerp": "Betrouwbaarheidsinterval",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Beoordeel de beweringen.",
+   "waarom": "De t-verdeling heeft dikkere staarten; bij grote n nadert t* 1,96; SD beschrijft spreiding van metingen, SE die van het gemiddelde.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "Bij een kleine steekproef is t* groter dan 1,96.",
+      0
+     ],
+     [
+      "De standaardfout wordt groter naarmate n groter wordt.",
+      1
+     ],
+     [
+      "Een 99%-interval is breder dan een 95%-interval.",
+      0
+     ],
+     [
+      "De standaarddeviatie en de standaardfout zijn hetzelfde.",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cel-q204",
+   "les_nr": 13,
+   "onderwerp": "Betrouwbaarheidsinterval",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Bij n = 100, x̄ = 50,0 en σ = 10 bereken je het 95%-BI. Wat is de bovengrens?",
+   "waarom": "SE = 10/10 = 1,0; 50,0 + 1,96 × 1,0 = 51,96.",
+   "reken": {
+    "antwoord": 51.96,
+    "eenheid": "",
+    "marge": 0.005,
+    "uitwerking": "50,0 + 1,96 × 10/√100 = 51,96"
+   }
+  },
+  {
+   "id": "cel-q205",
+   "les_nr": 13,
+   "onderwerp": "Bufferwerking",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Bij welk punt van de titratiecurve is de oplossing uitgewerkt als buffer en is al het zwakke zuur omgezet?",
+   "waarom": "Op het equivalentiepunt (C) is al het azijnzuur omgezet in acetaat; de pH springt daar omhoog.",
+   "aanwijs": {
+    "afbeelding": {
+     "src": "img/toets/de-cel/titratiecurve.svg",
+     "alt": "Titratiecurve van azijnzuur met natronloog met de punten A, B, C en D"
+    },
+    "gebieden": [
+     {
+      "id": "A",
+      "x": 7,
+      "y": 62,
+      "w": 10,
+      "h": 16,
+      "label": "punt A"
+     },
+     {
+      "id": "B",
+      "x": 32,
+      "y": 52,
+      "w": 10,
+      "h": 16,
+      "label": "punt B"
+     },
+     {
+      "id": "C",
+      "x": 57,
+      "y": 30,
+      "w": 10,
+      "h": 18,
+      "label": "punt C"
+     },
+     {
+      "id": "D",
+      "x": 77,
+      "y": 12,
+      "w": 10,
+      "h": 16,
+      "label": "punt D"
+     }
+    ],
+    "correct": "C"
+   }
+  },
+  {
+   "id": "cel-q206",
+   "les_nr": 14,
+   "onderwerp": "Verdunnen",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "cel-c28",
+   "vraag": "Hoeveel ml Tris-stock heb je nodig?",
+   "waarom": "V₁ = C₂ · V₂ / C₁ = 0,050 M × 200 ml / 1,0 M = 10 ml.",
+   "reken": {
+    "antwoord": 10,
+    "eenheid": "ml",
+    "marge": 0.01,
+    "uitwerking": "V₁ = 0,050 × 200 / 1,0 = 10 ml"
+   }
+  },
+  {
+   "id": "cel-q207",
+   "les_nr": 14,
+   "onderwerp": "Verdunnen",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "cel-c28",
+   "vraag": "Hoeveel ml EDTA-stock heb je nodig?",
+   "waarom": "V₁ = 0,010 × 200 / 0,50 = 4,0 ml. Let op: 10 mM = 0,010 M.",
+   "reken": {
+    "antwoord": 4,
+    "eenheid": "ml",
+    "marge": 0.01,
+    "uitwerking": "V₁ = 0,010 M × 200 ml / 0,50 M = 4,0 ml"
+   }
+  },
+  {
+   "id": "cel-q208",
+   "les_nr": 14,
+   "onderwerp": "Verdunnen",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "cel-c28",
+   "vraag": "Hoeveel ml demiwater voeg je toe als de NaCl-stock 4,0 ml en de SDS-stock 10 ml is?",
+   "waarom": "Totaal stocks: 10 + 4,0 + 4,0 + 10 = 28 ml. Water: 200 − 28 = 172 ml.",
+   "reken": {
+    "antwoord": 172,
+    "eenheid": "ml",
+    "marge": 0.01,
+    "uitwerking": "200 − (10 + 4,0 + 4,0 + 10) = 172 ml"
+   }
+  },
+  {
+   "id": "cel-q209",
+   "les_nr": 14,
+   "onderwerp": "Verdunnen",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "cel-c28",
+   "vraag": "Een medestudent rekent voor EDTA: V₁ = 10 × 200 / 0,50 = 4000 ml. Wat gaat er mis?",
+   "waarom": "Hij gebruikt mM (10) en M (0,50) door elkaar. Links en rechts moeten dezelfde eenheid hebben.",
+   "opties": [
+    "Hij gebruikt verschillende eenheden (mM en M) voor C₁ en C₂.",
+    "Hij had C₁ en C₂ moeten omdraaien.",
+    "C₁V₁ = C₂V₂ geldt niet voor EDTA.",
+    "Hij moet het volume in liters invullen."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q210",
+   "les_nr": 14,
+   "onderwerp": "Beschrijvende statistiek",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "cel-c29",
+   "vraag": "Bereken het gemiddelde.",
+   "waarom": "(62 + 70 + 68 + 90 + 70) / 5 = 360 / 5 = 72.",
+   "reken": {
+    "antwoord": 72,
+    "eenheid": "slagen/min",
+    "marge": 0,
+    "uitwerking": "360 / 5 = 72"
+   }
+  },
+  {
+   "id": "cel-q211",
+   "les_nr": 14,
+   "onderwerp": "Beschrijvende statistiek",
+   "niveau": "toepassen",
+   "punten": 3,
+   "casus": "cel-c29",
+   "vraag": "Bereken de steekproefstandaarddeviatie.",
+   "waarom": "Afwijkingen: −10, −2, −4, 18, −2. Kwadraten: 100, 4, 16, 324, 4 = 448. s² = 448 / 4 = 112; s = 10,6.",
+   "valkuil": "Delen door n (5) in plaats van n − 1 (4).",
+   "reken": {
+    "antwoord": 10.58,
+    "eenheid": "slagen/min",
+    "marge": 0.02,
+    "uitwerking": "Σ(x − x̄)² = 448; s = √(448/4) = 10,6"
+   }
+  },
+  {
+   "id": "cel-q212",
+   "les_nr": 14,
+   "onderwerp": "Beschrijvende statistiek",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "cel-c29",
+   "vraag": "Welke maat voor het centrum beschrijft deze data het best, en waarom?",
+   "waarom": "De waarde 90 is een uitschieter die het gemiddelde omhoog trekt; de mediaan (70) is robuust.",
+   "kern": [
+    "De <b>mediaan (70)</b> beschrijft het centrum het best.",
+    "De waarde <b>90 is een uitschieter</b> die het gemiddelde (72) omhoog trekt; de mediaan is daar ongevoelig voor."
+   ]
+  },
+  {
+   "id": "cel-q213",
+   "les_nr": 14,
+   "onderwerp": "Beschrijvende statistiek",
+   "niveau": "onthouden",
+   "punten": 1,
+   "casus": "cel-c29",
+   "vraag": "Wat is de modus van deze data?",
+   "waarom": "70 komt twee keer voor.",
+   "opties": [
+    "70",
+    "72",
+    "68",
+    "90"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q214",
+   "les_nr": 14,
+   "onderwerp": "VSEPR",
+   "niveau": "toepassen",
+   "punten": 4,
+   "vraag": "Koppel elk molecuul aan zijn molecuulvorm.",
+   "waarom": "Tel domeinen en vrije paren rond het centrale atoom.",
+   "paren": [
+    {
+     "term": "CH₄",
+     "oms": "tetraëdrisch"
+    },
+    {
+     "term": "NH₃",
+     "oms": "trigonaal piramidaal"
+    },
+    {
+     "term": "H₂O",
+     "oms": "gebogen"
+    },
+    {
+     "term": "CO₂",
+     "oms": "lineair"
+    }
+   ]
+  },
+  {
+   "id": "cel-q215",
+   "les_nr": 14,
+   "onderwerp": "VSEPR",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Waarom is CO₂ apolair, terwijl de C=O-bindingen polair zijn?",
+   "waarom": "Polariteit van een molecuul hangt af van bindingen én vorm.",
+   "kern": [
+    "CO₂ is <b>lineair</b> (180°).",
+    "De twee bindingsdipolen zijn even groot en tegengesteld en <b>heffen elkaar op</b>."
+   ]
+  },
+  {
+   "id": "cel-q216",
+   "les_nr": 14,
+   "onderwerp": "VSEPR",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Hoeveel elektronendomeinen heeft het centrale atoom in H₂O, en wat is de elektronengeometrie?",
+   "waarom": "Twee bindingen en twee vrije paren: vier domeinen, tetraëdrische elektronengeometrie, gebogen molecuulvorm.",
+   "opties": [
+    "4 domeinen, tetraëdrisch",
+    "2 domeinen, lineair",
+    "3 domeinen, trigonaal vlak",
+    "4 domeinen, vlak vierkant"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q217",
+   "les_nr": 14,
+   "onderwerp": "Beschrijvende statistiek",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Beoordeel de beweringen.",
+   "waarom": "De SD heeft dezelfde eenheid als de data; bij een steekproef deel je door n − 1; de mediaan is robuust.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "De standaarddeviatie heeft dezelfde eenheid als de metingen.",
+      0
+     ],
+     [
+      "De som van alle afwijkingen tot het gemiddelde is altijd 0.",
+      0
+     ],
+     [
+      "Het gemiddelde is minder gevoelig voor uitschieters dan de mediaan.",
+      1
+     ],
+     [
+      "Bij een steekproef deel je de kwadratensom door n − 1.",
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cel-q218",
+   "les_nr": 14,
+   "onderwerp": "Verdunnen",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Je verdunt een monster eerst 1:10 en daarna nog 1:50. Wat is de totale verdunningsfactor?",
+   "waarom": "Factoren vermenigvuldigen: 10 × 50 = 500.",
+   "reken": {
+    "antwoord": 500,
+    "eenheid": "",
+    "marge": 0,
+    "uitwerking": "10 × 50 = 500"
+   }
+  },
+  {
+   "id": "cel-q219",
+   "les_nr": 14,
+   "onderwerp": "Variabelen",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Je meet de ademhaling van kiemende erwten bij 10, 20 en 30 °C. Koppel.",
+   "waarom": "De temperatuur stel je in; de ademhaling meet je.",
+   "paren": [
+    {
+     "term": "Onafhankelijke variabele",
+     "oms": "temperatuur"
+    },
+    {
+     "term": "Afhankelijke variabele",
+     "oms": "zuurstofverbruik per minuut"
+    }
+   ]
+  },
+  {
+   "id": "cel-q220",
+   "les_nr": 14,
+   "onderwerp": "Onderzoekscyclus",
+   "niveau": "onthouden",
+   "punten": 2,
+   "vraag": "Zet de stappen van de klassieke onderzoeksopzet in de goede volgorde.",
+   "waarom": "Observatie → hypothese → ontwerp → uitvoering → analyse → conclusie.",
+   "volgorde": [
+    "Observatie van een verschijnsel",
+    "Hypothese opstellen",
+    "Experiment ontwerpen",
+    "Experiment uitvoeren",
+    "Data analyseren",
+    "Conclusie trekken"
+   ]
+  },
+  {
+   "id": "cel-q221",
+   "les_nr": 14,
+   "onderwerp": "Verdunnen",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Hoeveel µl van een stock van 10 mg/ml heb je nodig voor 500 µl oplossing van 0,20 mg/ml?",
+   "waarom": "V₁ = 0,20 × 500 / 10 = 10 µl; aanvullen met 490 µl oplosmiddel.",
+   "reken": {
+    "antwoord": 10,
+    "eenheid": "µl",
+    "marge": 0.01,
+    "uitwerking": "V₁ = 0,20 mg/ml × 500 µl / 10 mg/ml = 10 µl"
+   }
+  },
+  {
+   "id": "cel-q901",
+   "les_nr": 1,
+   "onderwerp": "Gramkleuring",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Hoe beschrijf je de bacteriën op deze foto van een Gramkleuring (1000×, olie-immersie)?",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/gram-s-aureus.jpg",
+     "alt": "Microscopisch beeld van een Gramkleuring: paarse bolletjes in trosjes",
+     "bijschrift": "Foto: Dr Graham Beards, CC BY-SA 4.0, Wikimedia Commons."
+    }
+   ],
+   "waarom": "Paarse (Gram-positieve) bolletjes (kokken) die in trosjes liggen: het beeld van stafylokokken.",
+   "opties": [
+    "Gram-positieve kokken in trosjes",
+    "Gram-negatieve staven in ketens",
+    "Gram-positieve staven met sporen",
+    "Gram-negatieve kokken in paren"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q902",
+   "les_nr": 1,
+   "onderwerp": "Voedingsbodems",
+   "niveau": "analyseren",
+   "punten": 2,
+   "vraag": "Op deze MacConkey-plaat groeien twee soorten kolonies: roze-rode en kleurloze. Wat zegt dat over de twee bacteriën?",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/macconkey-lf-nlf.jpg",
+     "alt": "MacConkey-agarplaat met roze en kleurloze kolonies",
+     "bijschrift": "Foto: Ajay Kumar Chaurasiya, CC BY-SA 4.0, Wikimedia Commons."
+    }
+   ],
+   "waarom": "MacConkey bevat lactose en neutraalrood. Fermenteerders maken zuur en kleuren roze-rood; niet-fermenteerders blijven kleurloos. Dat beide groeien, past bij Gram-negatieve staven.",
+   "kern": [
+    "De roze-rode kolonies <b>fermenteren lactose</b>: het zuur kleurt de indicator neutraalrood.",
+    "De kleurloze kolonies <b>fermenteren geen lactose</b>.",
+    "Beide <b>groeien</b> ondanks de galzouten: waarschijnlijk Gram-negatieve bacteriën."
+   ]
+  },
+  {
+   "id": "cel-q903",
+   "les_nr": 1,
+   "onderwerp": "Voedingsbodems",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Op deze mannitol-zoutagar zijn <i>S. aureus</i> en een coagulase-negatieve stafylokok (CoNS) uitgeënt. Rond de ene groeit het medium geel, rond de andere blijft het rood. Verklaar dit verschil en zeg welke bacterie het medium geel kleurt.",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/mza-staph.jpg",
+     "alt": "Mannitol-zoutagar met een gele en een rode helft",
+     "bijschrift": "Foto: Ajay Kumar Chaurasiya, CC BY-SA 4.0, Wikimedia Commons."
+    }
+   ],
+   "waarom": "Beide groeien bij 7,5% NaCl, maar alleen <i>S. aureus</i> fermenteert mannitol; het zuur kleurt fenolrood geel.",
+   "kern": [
+    "Beide stafylokokken zijn <b>zouttolerant</b> en groeien.",
+    "<i>S. aureus</i> <b>fermenteert mannitol</b> tot zuur: fenolrood wordt geel; de andere niet, het medium blijft rood."
+   ]
+  },
+  {
+   "id": "cel-q904",
+   "les_nr": 1,
+   "onderwerp": "Voedingsbodems",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Welke vorm van hemolyse zie je rond deze kolonies van <i>Streptococcus pyogenes</i>?",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/bloedagar-beta.jpg",
+     "alt": "Kleine kolonies op bloedagar met heldere zones eromheen",
+     "bijschrift": "Foto: Pavel Dušek, vyfotografováno s laskavým svolením zaměstnanců Ústavu imunologie a mikrobiologie 1. LF UK, CC BY 3.0, Wikimedia Commons."
+    }
+   ],
+   "waarom": "Heldere, doorzichtige zones zijn β-hemolyse: de rode bloedcellen zijn volledig afgebroken.",
+   "opties": [
+    "β-hemolyse",
+    "α-hemolyse",
+    "γ-hemolyse",
+    "Geen hemolyse maar een antibioticumremming"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q905",
+   "les_nr": 2,
+   "onderwerp": "Determinatie",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Hoe kom je met deze API 20E-strip tot een identificatie?",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/api20e-ecoli.jpg",
+     "alt": "API 20E-strip met een rij buisjes in verschillende kleuren",
+     "bijschrift": "Foto: A doubt, CC BY-SA 4.0, Wikimedia Commons."
+    }
+   ],
+   "waarom": "Elk buisje bevat een gedroogd substraat; de kleuromslagen worden in groepjes van drie omgezet in een cijfercode die je in de database opzoekt.",
+   "kern": [
+    "Je leest per buisje af of de reactie <b>positief of negatief</b> is (kleuromslag).",
+    "De uitslagen worden omgezet in een <b>cijferprofiel</b> dat je opzoekt in een <b>database</b>."
+   ]
+  },
+  {
+   "id": "cel-q906",
+   "les_nr": 3,
+   "onderwerp": "Leukocyten",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Welke witte bloedcel staat in het midden van dit uitstrijkje?",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/neutrofiel.jpg",
+     "alt": "Gekleurd bloeduitstrijkje met in het midden een witte bloedcel met een gelobde kern tussen rode bloedcellen",
+     "bijschrift": "Foto: Segmented_neutrophils.jpg: hematologist; derivative work: patient-doc (talk), CC BY-SA 3.0, Wikimedia Commons."
+    }
+   ],
+   "waarom": "Een kern met meerdere lobben en fijne lichte korrels: een neutrofiele granulocyt.",
+   "opties": [
+    "Neutrofiele granulocyt",
+    "Lymfocyt",
+    "Monocyt",
+    "Basofiele granulocyt"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q907",
+   "les_nr": 3,
+   "onderwerp": "Organellen",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Welke organellen zijn de groene korrels in deze bladcellen van waterpest?",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/elodea-chloroplasten.jpg",
+     "alt": "Bladcellen van waterpest met veel groene korrels langs de celwanden",
+     "bijschrift": "Foto: Juan Carlos Fonseca Mata, CC BY-SA 4.0, Wikimedia Commons."
+    }
+   ],
+   "waarom": "Chloroplasten bevatten chlorofyl en zijn bij 400× als groene korrels zichtbaar.",
+   "opties": [
+    "Chloroplasten",
+    "Mitochondriën",
+    "Lysosomen",
+    "Ribosomen"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "cel-q908",
+   "les_nr": 4,
+   "onderwerp": "Osmose en tonie",
+   "niveau": "analyseren",
+   "punten": 2,
+   "vraag": "Deze rode uiencellen hebben een tijd in een zoutoplossing gelegen. Wat zie je, en was de oplossing hypo-, iso- of hypertoon?",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/plasmolyse-ui.jpg",
+     "alt": "Rode uiencellen waarin de gekleurde inhoud is losgekomen van de celwand",
+     "bijschrift": "Foto: Trương Minh Khải, CC BY 4.0, Wikimedia Commons."
+    }
+   ],
+   "waarom": "De celinhoud is van de wand losgekomen: plasmolyse. Water is de cel uit gegaan, dus de oplossing was hypertoon.",
+   "kern": [
+    "Je ziet <b>plasmolyse</b>: het plasmamembraan met de gekleurde inhoud laat los van de celwand.",
+    "Water is de cel uit gegaan, dus de oplossing was <b>hypertoon</b>."
+   ]
+  },
+  {
+   "id": "cel-q909",
+   "les_nr": 5,
+   "onderwerp": "Mitose",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "In dit beeld van een uienworteltop zijn de meeste cellen in interfase. Waarom, en hoe gebruik je zo'n beeld om de mitotische index te bepalen?",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/uienwortel-mitose.jpg",
+     "alt": "Microscopisch beeld van uienworteltopcellen in verschillende stadia van de celcyclus",
+     "bijschrift": "Foto: Catfaster, CC BY-SA 4.0, Wikimedia Commons."
+    }
+   ],
+   "waarom": "Interfase duurt veel langer dan de mitose, dus de meeste cellen zitten daarin. Mitotische index = cellen in profase t/m telofase / totaal × 100%.",
+   "kern": [
+    "De <b>interfase duurt veel langer</b> dan de mitose, dus de meeste cellen zijn op een willekeurig moment in interfase.",
+    "Tel alle cellen en de cellen in <b>profase t/m telofase</b>; mitotische index = delende cellen / totaal × 100%."
+   ]
+  },
+  {
+   "id": "cel-q910",
+   "les_nr": 6,
+   "onderwerp": "Lichtreacties",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/elodea-chloroplasten.jpg",
+     "alt": "Bladcellen van waterpest met veel groene korrels langs de celwanden",
+     "bijschrift": "Foto: Juan Carlos Fonseca Mata, CC BY-SA 4.0, Wikimedia Commons."
+    }
+   ],
+   "vraag": "In de bladcellen van waterpest zie je veel groene korrels. Waar in die korrels vinden de lichtreacties plaats?",
+   "opties": [
+    "In de thylakoïdmembranen van de chloroplasten",
+    "In het stroma van de chloroplasten",
+    "In de matrix van de mitochondriën",
+    "In het cytoplasma rond de chloroplasten"
+   ],
+   "correct": 0,
+   "waarom": "Fotosysteem I en II, de elektronentransportketen en ATP-synthase zitten in de thylakoïdmembraan; de Calvincyclus vindt plaats in het stroma."
+  },
+  {
+   "id": "cel-q911",
+   "les_nr": 7,
+   "onderwerp": "Fermentatie",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/gisting-ballon.jpg",
+     "alt": "Flesjes met suikerwater en gist waarop opgeblazen ballonnen zitten",
+     "bijschrift": "Foto: Tess Watson, CC BY 2.0, Wikimedia Commons."
+    }
+   ],
+   "vraag": "Op flesjes met suikerwater en gist zijn ballonnen geschoven. Na een tijdje blazen de ballonnen op. Verklaar dit.",
+   "kern": [
+    "De gist vergist (alcoholische gisting) de suiker zonder zuurstof",
+    "Daarbij ontstaan ethanol en CO₂; het CO₂-gas blaast de ballon op"
+   ],
+   "waarom": "Glucose → 2 ethanol + 2 CO₂ (+ 2 ATP). In de afgesloten fles raakt de zuurstof snel op."
+  },
+  {
+   "id": "cel-q912",
+   "les_nr": 8,
+   "onderwerp": "Le Châtelier",
+   "niveau": "analyseren",
+   "punten": 2,
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/no2-temperatuur.jpg",
+     "alt": "Vijf dichtgesmolten ampullen met hetzelfde gas, van links naar rechts van kleurloos naar donker roodbruin",
+     "bijschrift": "Foto: Eframgoldberg, CC BY-SA 3.0, Wikimedia Commons. Dezelfde ampul NO₂/N₂O₄ bij −196, 0, 23, 35 en 50 °C."
+    }
+   ],
+   "vraag": "In elke ampul stelt zich het evenwicht N₂O₄ (kleurloos) ⇌ 2 NO₂ (bruin) in. Hoe warmer, hoe bruiner. Wat concludeer je?",
+   "opties": [
+    "De reactie naar rechts is endotherm: bij verwarmen verschuift het evenwicht naar NO₂",
+    "De reactie naar rechts is exotherm: bij verwarmen verschuift het evenwicht naar NO₂",
+    "Temperatuur verandert alleen de reactiesnelheid, niet de ligging van het evenwicht",
+    "Bij hogere temperatuur ontleedt NO₂ in N₂ en O₂"
+   ],
+   "correct": 0,
+   "waarom": "Volgens Le Châtelier vangt het systeem toegevoerde warmte op door de endotherme kant op te schuiven. Ook K verandert met de temperatuur."
+  },
+  {
+   "id": "cel-q913",
+   "les_nr": 9,
+   "onderwerp": "pH",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/ph-papier.jpg",
+     "alt": "Stukjes pH-papier in verschillende kleuren naast een koker met een kleurschaal van pH 0 tot 12",
+     "bijschrift": "Foto: AgrisR, CC BY-SA 4.0, Wikimedia Commons."
+    }
+   ],
+   "vraag": "Beoordeel de beweringen over het meten van de pH met pH-papier.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "Je vergelijkt de kleur van het papier met de kleurschaal op de koker",
+      0
+     ],
+     [
+      "pH-papier geeft de pH ongeveer op hele eenheden nauwkeurig",
+      0
+     ],
+     [
+      "Rood papier wijst op een basische oplossing",
+      1
+     ],
+     [
+      "Voor een buffer die je precies op pH 7,40 moet zetten gebruik je beter een pH-meter",
+      0
+     ]
+    ]
+   },
+   "waarom": "pH-papier is snel maar grof; rood = zuur, blauw/paars = basisch."
+  },
+  {
+   "id": "cel-q914",
+   "les_nr": 10,
+   "onderwerp": "Zwakke zuren",
+   "niveau": "toepassen",
+   "punten": 1,
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/buret.jpg",
+     "alt": "Buret boven een erlenmeyer met gele oplossing",
+     "bijschrift": "Foto: Spellcheck (Engelstalige Wikipedia), publiek domein, Wikimedia Commons."
+    }
+   ],
+   "vraag": "Je titreert azijn met natronloog uit een buret. Hoe lees je de buret goed af?",
+   "opties": [
+    "Met je oog op gelijke hoogte, aan de onderkant van de meniscus, tot op 0,01 ml geschat",
+    "Van bovenaf kijkend, aan de bovenkant van de meniscus",
+    "Alleen de hele milliliters, want de buret is niet nauwkeuriger",
+    "Pas als de buret helemaal leeg is"
+   ],
+   "correct": 0,
+   "waarom": "Op ooghoogte voorkom je een parallaxfout. Je noteert het verschil tussen begin- en eindstand."
+  },
+  {
+   "id": "cel-q915",
+   "les_nr": 11,
+   "onderwerp": "Groeisnelheid",
+   "niveau": "toepassen",
+   "punten": 1,
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/salmonella-xld.jpg",
+     "alt": "Roze XLD-agarplaat met kolonies met een zwart centrum",
+     "bijschrift": "Foto: Nathan Reading, CC BY 2.0, Wikimedia Commons."
+    }
+   ],
+   "casus": "cel-c22",
+   "vraag": "Het lab zaait een monster van de salade uit op XLD-agar. Wat betekent het zwarte centrum van de kolonies?",
+   "opties": [
+    "De bacteriën vormen H₂S, een kenmerk van Salmonella",
+    "De kolonies zijn dood",
+    "De bacteriën fermenteren lactose sterk",
+    "De plaat is te lang geïncubeerd en uitgedroogd"
+   ],
+   "correct": 0,
+   "waarom": "H₂S reageert met ijzerzouten in de bodem tot zwart ijzersulfide."
+  },
+  {
+   "id": "cel-q916",
+   "les_nr": 12,
+   "onderwerp": "Onafhankelijkheidstoets",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/handalcohol.jpg",
+     "alt": "Dispenser met handalcohol aan een muur",
+     "bijschrift": "Foto: Sergei S. Scurfield, CC BY-SA 3.0, Wikimedia Commons."
+    }
+   ],
+   "casus": "cel-c24",
+   "vraag": "Waarom werkt handalcohol (60–80 % ethanol) goed tegen de meeste bacteriën op de handen, maar niet tegen bacteriesporen?",
+   "opties": [
+    "Alcohol denatureert eiwitten en verstoort membranen, maar dringt niet door de dikke sporenmantel",
+    "Alcohol werkt alleen tegen Gram-negatieve bacteriën",
+    "Sporen worden juist sneller gedood door alcohol dan levende cellen",
+    "Handalcohol bevat te weinig water om bacteriën te bereiken"
+   ],
+   "correct": 0,
+   "waarom": "Daarom is bij sporenvormers (bijvoorbeeld Clostridioides difficile) handen wassen met water en zeep nodig."
+  },
+  {
+   "id": "cel-q917",
+   "les_nr": 13,
+   "onderwerp": "Betrouwbaarheidsinterval",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/glucosemeting.jpg",
+     "alt": "Glucosemeter met een teststrip en een vinger met een druppel bloed",
+     "bijschrift": "Foto: David-i98, CC BY-SA 3.0, Wikimedia Commons."
+    }
+   ],
+   "casus": "cel-c27",
+   "vraag": "Waarom meet het lab hetzelfde controlemonster negen keer in plaats van één keer?",
+   "opties": [
+    "Om de toevallige meetfout (spreiding) te schatten en een betrouwbaarheidsinterval te kunnen maken",
+    "Om een systematische fout weg te werken",
+    "Omdat de meter pas na negen metingen opgewarmd is",
+    "Om de glucose in het monster op te maken"
+   ],
+   "correct": 0,
+   "waarom": "Met n metingen bereken je s en het BI; een systematische fout (bias) vind je alleen door te vergelijken met een monster met bekende waarde."
+  },
+  {
+   "id": "cel-q918",
+   "les_nr": 14,
+   "onderwerp": "Verdunnen",
+   "niveau": "toepassen",
+   "punten": 1,
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/micropipet.jpg",
+     "alt": "Twee verstelbare micropipetten naast elkaar",
+     "bijschrift": "Foto: Microrao, CC BY-SA 4.0, Wikimedia Commons."
+    }
+   ],
+   "casus": "cel-c28",
+   "vraag": "Je moet 75 µl afmeten. Welke micropipet kies je?",
+   "opties": [
+    "P200 (20–200 µl)",
+    "P20 (2–20 µl)",
+    "P1000 (100–1000 µl)",
+    "P10 (0,5–10 µl)"
+   ],
+   "correct": 0,
+   "waarom": "Kies de kleinste pipet waarvan het bereik het volume bevat; dan is de relatieve fout het kleinst."
+  }
+ ]
+}

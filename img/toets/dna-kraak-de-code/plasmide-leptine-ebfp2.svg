@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 440" width="520" height="440" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="520" height="440" fill="#f7fbfc"/>
+<circle cx="250" cy="230" r="150" fill="none" stroke="#4a6572" stroke-width="3"/>
+<path d="M 263.1 80.6 A 150 150 0 0 1 379.9 155.0" fill="none" stroke="#1f6fb4" stroke-width="14" stroke-linecap="butt"/>
+<text x="346.7139295024283" y="82.18953975368058" font-size="12" text-anchor="middle" fill="#1f6fb4" font-weight="bold">His6-tag</text>
+<path d="M 382.4 159.6 A 150 150 0 0 1 396.7 198.8" fill="none" stroke="#b07d1a" stroke-width="14" stroke-linecap="butt"/>
+<text x="419.1446717414635" y="172.43637420137964" font-size="12" text-anchor="middle" fill="#b07d1a" font-weight="bold">TEV</text>
+<path d="M 398.5 209.1 A 150 150 0 0 1 301.3 371.0" fill="none" stroke="#2e8b57" stroke-width="14" stroke-linecap="butt"/>
+<text x="404.2901141263802" y="326.70685348380977" font-size="12" text-anchor="middle" fill="#2e8b57" font-weight="bold">leptine-CDS</text>
+<path d="M 293.9 373.4 A 150 150 0 0 1 143.9 336.1" fill="none" stroke="#8e44ad" stroke-width="14" stroke-linecap="butt"/>
+<text x="206.4540587920598" y="408.65323072967936" font-size="12" text-anchor="middle" fill="#8e44ad" font-weight="bold">EBFP2</text>
+<path d="M 131.8 322.3 A 150 150 0 0 1 102.3 204.0" fill="none" stroke="#c0392b" stroke-width="14" stroke-linecap="butt"/>
+<text x="75.34676927032064" y="277.5459412079402" font-size="12" text-anchor="middle" fill="#c0392b" font-weight="bold">ampR</text>
+<path d="M 105.8 188.7 A 150 150 0 0 1 175.0 100.1" fill="none" stroke="#4a6572" stroke-width="14" stroke-linecap="butt"/>
+<text x="108.15806435079003" y="123.18093444138152" font-size="12" text-anchor="middle" fill="#4a6572" font-weight="bold">ori</text>
+<path d="M 193.8 90.9 A 150 150 0 0 1 244.8 80.1" fill="none" stroke="#2b7a78" stroke-width="14" stroke-linecap="butt"/>
+<text x="212.57589565280324" y="57.933431867915004" font-size="12" text-anchor="middle" fill="#2b7a78" font-weight="bold">araBAD-promotor</text>
+<line x1="383.9" y1="206.4" x2="411.5" y2="201.5" stroke="#1b2b34" stroke-width="2"/>
+<text x="452.8703971205149" y="198.22847540061235" font-size="11" text-anchor="middle" fill="#1b2b34" font-weight="normal">XhoI</text>
+<line x1="294.3" y1="358.6" x2="303.4" y2="385.1" stroke="#1b2b34" stroke-width="2"/>
+<text x="317.0670398181743" y="428.7768265734593" font-size="11" text-anchor="middle" fill="#1b2b34" font-weight="normal">XhoI</text>
+<text x="250" y="224" font-size="14" text-anchor="middle" fill="#1b2b34" font-weight="bold">pBAD-EBFP2</text>
+<text x="250" y="244" font-size="12" text-anchor="middle" fill="#1b2b34" font-weight="normal">met leptine-insert</text>
+<text x="20" y="30" font-size="13" text-anchor="start" fill="#1b2b34" font-weight="bold">Expressieconstruct His6::TEV::leptine::EBFP2</text>
+<text x="20" y="426" font-size="11" text-anchor="start" fill="#1b2b34" font-weight="normal">De pijlrichting van alle elementen is met de klok mee. Twee XhoI-sites flankeren de insert.</text>
+</svg>

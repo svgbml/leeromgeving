@@ -31,7 +31,9 @@ export function normaliseProg(raw) {
       ...(h.punten !== undefined ? { punten: num(h.punten) } : {}), ...(h.maxPunten !== undefined ? { maxPunten: num(h.maxPunten) } : {}) }));
   if (isObj(raw.newDay) && typeof raw.newDay.day === "string") p.newDay = { day: raw.newDay.day, n: num(raw.newDay.n) };
   if (isObj(raw.antwoorden)) for (const [id, l] of Object.entries(raw.antwoorden)) {
-    if (Array.isArray(l)) p.antwoorden[id] = l.filter(a => isObj(a) && typeof a.d === "string").slice(-3);
+    if (Array.isArray(l)) p.antwoorden[id] = l.filter(a => isObj(a) && typeof a.d === "string").slice(-3)
+      // p en max komen ongeëscapet in de toets ("eerder p/max"): als getal afdwingen.
+      .map(a => ({ ...a, ...(a.p !== undefined ? { p: num(a.p) } : {}), ...(a.max !== undefined ? { max: num(a.max) } : {}) }));
   }
   if (isObj(raw.types)) for (const [k, t] of Object.entries(raw.types)) {
     if (isObj(t)) p.types[k] = { n: num(t.n), p: num(t.p), m: num(t.m) };

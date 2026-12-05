@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 350" width="560" height="350" font-family="Arial, Helvetica, sans-serif" font-size="13" role="img" aria-label="Absorptiespectrum met een maximum rond 620 nm">
+<rect width="560" height="350" fill="#f7fbfc"/>
+<line x1="80.0" y1="290.0" x2="520.0" y2="290.0" stroke="#1b2b34" stroke-width="1.5"/>
+<line x1="80.0" y1="50.0" x2="80.0" y2="290.0" stroke="#1b2b34" stroke-width="1.5"/>
+<line x1="80.0" y1="290.0" x2="80.0" y2="295.0" stroke="#1b2b34" stroke-width="1.5"/>
+<text x="80.0" y="309.0" font-size="11" text-anchor="middle" fill="#1b2b34">400</text>
+<line x1="153.3" y1="290.0" x2="153.3" y2="295.0" stroke="#1b2b34" stroke-width="1.5"/>
+<text x="153.3" y="309.0" font-size="11" text-anchor="middle" fill="#1b2b34">450</text>
+<line x1="226.7" y1="290.0" x2="226.7" y2="295.0" stroke="#1b2b34" stroke-width="1.5"/>
+<text x="226.7" y="309.0" font-size="11" text-anchor="middle" fill="#1b2b34">500</text>
+<line x1="300.0" y1="290.0" x2="300.0" y2="295.0" stroke="#1b2b34" stroke-width="1.5"/>
+<text x="300.0" y="309.0" font-size="11" text-anchor="middle" fill="#1b2b34">550</text>
+<line x1="373.3" y1="290.0" x2="373.3" y2="295.0" stroke="#1b2b34" stroke-width="1.5"/>
+<text x="373.3" y="309.0" font-size="11" text-anchor="middle" fill="#1b2b34">600</text>
+<line x1="446.7" y1="290.0" x2="446.7" y2="295.0" stroke="#1b2b34" stroke-width="1.5"/>
+<text x="446.7" y="309.0" font-size="11" text-anchor="middle" fill="#1b2b34">650</text>
+<line x1="520.0" y1="290.0" x2="520.0" y2="295.0" stroke="#1b2b34" stroke-width="1.5"/>
+<text x="520.0" y="309.0" font-size="11" text-anchor="middle" fill="#1b2b34">700</text>
+<line x1="75.0" y1="290.0" x2="80.0" y2="290.0" stroke="#1b2b34" stroke-width="1.5"/>
+<text x="72.0" y="294.0" font-size="11" text-anchor="end" fill="#1b2b34">0,0</text>
+<line x1="80.0" y1="290.0" x2="520.0" y2="290.0" stroke="#dbe4e8" stroke-width="1"/>
+<line x1="75.0" y1="242.0" x2="80.0" y2="242.0" stroke="#1b2b34" stroke-width="1.5"/>
+<text x="72.0" y="246.0" font-size="11" text-anchor="end" fill="#1b2b34">0,2</text>
+<line x1="80.0" y1="242.0" x2="520.0" y2="242.0" stroke="#dbe4e8" stroke-width="1"/>
+<line x1="75.0" y1="194.0" x2="80.0" y2="194.0" stroke="#1b2b34" stroke-width="1.5"/>
+<text x="72.0" y="198.0" font-size="11" text-anchor="end" fill="#1b2b34">0,4</text>
+<line x1="80.0" y1="194.0" x2="520.0" y2="194.0" stroke="#dbe4e8" stroke-width="1"/>
+<line x1="75.0" y1="146.0" x2="80.0" y2="146.0" stroke="#1b2b34" stroke-width="1.5"/>
+<text x="72.0" y="150.0" font-size="11" text-anchor="end" fill="#1b2b34">0,6</text>
+<line x1="80.0" y1="146.0" x2="520.0" y2="146.0" stroke="#dbe4e8" stroke-width="1"/>
+<line x1="75.0" y1="98.0" x2="80.0" y2="98.0" stroke="#1b2b34" stroke-width="1.5"/>
+<text x="72.0" y="102.0" font-size="11" text-anchor="end" fill="#1b2b34">0,8</text>
+<line x1="80.0" y1="98.0" x2="520.0" y2="98.0" stroke="#dbe4e8" stroke-width="1"/>
+<line x1="75.0" y1="50.0" x2="80.0" y2="50.0" stroke="#1b2b34" stroke-width="1.5"/>
+<text x="72.0" y="54.0" font-size="11" text-anchor="end" fill="#1b2b34">1,0</text>
+<line x1="80.0" y1="50.0" x2="520.0" y2="50.0" stroke="#dbe4e8" stroke-width="1"/>
+<text x="300.0" y="328.0" font-size="12" text-anchor="middle" fill="#1b2b34">golflengte (nm)</text>
+<text x="32.0" y="170.0" font-size="12" text-anchor="middle" fill="#1b2b34" transform="rotate(-90 32 170.0)">extinctie</text>
+<path d="M80.0,280.4 C82.4,280.4 89.8,280.4 94.7,280.4 C99.6,280.4 104.4,280.4 109.3,280.4 C114.2,280.4 119.1,280.4 124.0,280.4 C128.9,280.4 133.8,280.4 138.7,280.4 C143.6,280.4 148.4,280.4 153.3,280.4 C158.2,280.4 163.1,280.4 168.0,280.4 C172.9,280.3 177.8,280.3 182.7,280.2 C187.6,280.2 192.4,280.1 197.3,279.9 C202.2,279.8 207.1,279.6 212.0,279.2 C216.9,278.9 221.8,278.4 226.7,277.7 C231.6,277.0 236.4,276.1 241.3,274.9 C246.2,273.6 251.1,272.2 256.0,270.2 C260.9,268.3 265.8,266.0 270.7,263.3 C275.6,260.6 280.4,257.5 285.3,253.8 C290.2,250.1 295.1,246.0 300.0,241.2 C304.9,236.4 309.8,231.1 314.7,224.8 C319.6,218.5 324.4,211.4 329.3,203.4 C334.2,195.4 339.1,186.2 344.0,176.8 C348.9,167.3 353.8,156.5 358.7,146.7 C363.6,136.9 368.4,126.2 373.3,117.9 C378.2,109.7 383.1,101.7 388.0,97.2 C392.9,92.6 397.8,90.0 402.7,90.7 C407.6,91.3 412.4,95.2 417.3,101.1 C422.2,107.0 427.1,116.5 432.0,126.3 C436.9,136.2 441.8,148.7 446.7,160.2 C451.6,171.7 456.4,184.5 461.3,195.4 C466.2,206.4 471.1,217.0 476.0,225.9 C480.9,234.8 485.8,242.5 490.7,248.8 C495.6,255.1 500.4,259.8 505.3,263.7 C510.2,267.7 517.6,271.0 520.0,272.5" fill="none" stroke="#1f6f8b" stroke-width="2.5"/>
+<line x1="402.7" y1="290.0" x2="402.7" y2="86.0" stroke="#b5532f" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="402.7" y="78.8" font-size="12" text-anchor="middle" fill="#b5532f" font-weight="bold">λmax</text>
+<text x="20.0" y="30.0" font-size="14" text-anchor="start" fill="#1b2b34" font-weight="bold">Absorptiespectrum van een blauwe oplossing (cuvet 1,00 cm)</text>
+</svg>

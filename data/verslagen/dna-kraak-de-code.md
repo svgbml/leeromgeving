@@ -2,7 +2,7 @@
 
 Module DNA toolbox, kraak de code · LU1 · rooster DNA\_208 · Biologie en Medisch Laboratoriumonderzoek, Avans Breda
 
-*Laatst bijgewerkt: 13 november 2026 — compleet: alle 13 lessen met slides (1 t/m 9 en 11 t/m 14), op lesnummer gesorteerd en nagelopen op feitelijke fouten.*
+*Laatst bijgewerkt: 5 december 2026 — alle 13 lessen met slides (1 t/m 9 en 11 t/m 14) plus les 10. Deze ronde verwerkt: de toetsmededeling van 27 november (DNA technologie I kans 1 gaat over les 2 t/m 5), de verplichte ethiekpresentatie in les 10, het gastcollege bio-informatica, de periode-2-versies van de slides van les 4, 5 en 7, de extra constructieopdracht van week 3 bij les 5, en per les een lijstje veelgemaakte fouten.*
 
 Dit document groeit mee met de module. Elke week komt de nieuwe les er onderaan bij, met dezelfde opbouw: kernbegrippen, uitgewerkte theorie, rekenvoorbeelden, de voorbereidingsvragen en de bronnen van die les. Het lesoverzicht hieronder houdt bij wat al verwerkt is.
 
@@ -11,16 +11,16 @@ Dit document groeit mee met de module. Elke week komt de nieuwe les er onderaan 
 |  |  |  |  |
 | :-: | :-: | :-: | :-: |
 | \*\*Les\*\* | \*\*Onderwerp\*\* | \*\*Toetsonderdeel\*\* | \*\*Verwerkt\*\* |
-| 1 | Voorkennis DNA | Toets deel 1 | Ja — 12 nov 2026 |
+| 1 | Voorkennis DNA | Basiskennis, niet apart getoetst | Ja — 5 dec 2026 |
 | 2 | Plasmiden | Toets deel 1 | Ja — 12 nov 2026 |
 | 3 | PCR en primer design | Toets deel 1 | Ja — 12 nov 2026 |
-| 4 | Kloneringsstrategieën I | Toets deel 1 | Ja — 12 nov 2026 |
-| 5 | Kloneringsstrategieën II | Toets deel 1 | Ja — 12 nov 2026 |
+| 4 | Kloneringsstrategieën I | Toets deel 1 | Ja — 5 dec 2026 |
+| 5 | Kloneringsstrategieën II | Toets deel 1 | Ja — 5 dec 2026 |
 | 6 | Sanger-sequencing | Toets deel 2 | Ja — 12 nov 2026 |
-| 7 | Hybridisatie | Toets deel 2 | Ja — 12 nov 2026 |
+| 7 | Hybridisatie | Toets deel 2 | Ja — 5 dec 2026 |
 | 8 | Real-time PCR | Toets deel 2 | Ja — 12 nov 2026 |
 | 9 | NGS-sequencing | Toets deel 2 | Ja — 12 nov 2026 |
-| 10 | Ethiek (eigen presentatie) | Presentatie | Geen slides |
+| 10 | Ethiek (eigen presentatie) | Verplichte presentatie | Ja — 5 dec 2026, geen slides |
 | 11 | Databases | Eindopdracht | Ja — 12 nov 2026 |
 | 12 | BLAST en alignment | Eindopdracht | Ja — 12 nov 2026 |
 | 13 | Fylogenie | Eindopdracht | Ja — 12 nov 2026 |
@@ -53,6 +53,15 @@ Twee schriftelijke Remindo-toetsen, in **week 4 en week 7**, met open en geslote
   - **Remindo LU1 toets DNA technologie I** — individueel, beoordeeld met een cijfer
   - **Remindo LU1 toets DNA technologie II** — individueel, beoordeeld met een cijfer
   - **Eindopdracht bio-informatica** — individueel, beoordeeld met NVD of VLD
+
+#### **Wat de eerste toets dekt, en hoe de oefentoets werkt**
+
+Dit staat zo in de mededeling van het docententeam van 27 november 2026, en die is leidend boven oudere overzichten.
+
+  - **DNA technologie I, kans 1 gaat over de stof van les 2 tot en met les 5.** Les 1 wordt niet apart getoetst; die stof geldt als basiskennis die verondersteld wordt
+  - Je hebt **100 minuten** van het begin tot het eind van de toets. Diezelfde 100 minuten gelden voor de formatieve oefentoets in Remindo
+  - De oefentoets **kijk je zelf na** en je mag hem **vijf keer** maken. Hij stond open van 29 november 12:00 uur tot 4 december 9:00 uur; de toets zelf was op vrijdagmiddag 4 december
+  - Praktische tip van het docententeam: vul elk vakje in, ook met een streepje als je het antwoord niet weet. Lege vakjes geven fouten bij het nakijken, en dan kun je soms geen nieuwe poging meer doen. Laat de oefentoets ook niet open staan terwijl je laptop in stand-by gaat
 
 ### **Welke les bij welk toetsonderdeel hoort**
 
@@ -120,6 +129,34 @@ Je presenteert in een groepje van 3 tot 4 personen één onderwerp. Per docent m
   - Deel feiten aan het begin, geef daarna voor- en nadelen, en eindig met je eigen mening
 
 **De acht onderwerpen:** genetische modificatie; bio-robots en cyborgdieren; DNA-profiling, databank en genetisch paspoort; biohacking of do-it-yourself biology; reproductief kloneren; kloneren en xenotransplantatie; voorspellen van genetische ziekten en exoom-sequencing; pre-implantatiediagnostiek en eugenetica.
+
+**Wat erover is aangekondigd (november en december 2026):**
+
+  - De presentatie is een **verplichte opdracht** voor alle studenten van LU1, en hij vindt plaats in **les 10**. In het rooster staat die bijeenkomst niet als theorieles DNA technologie en analyse, maar als presentatie ethiek
+  - Je vormt zelf een groepje en levert **drie voorkeursonderwerpen** in vóór de opgegeven deadline, via het invulformulier bij les 10 of per mail aan het docententeam. Geef je niets door, dan word je ingedeeld: onderwerp en groepje worden dan voor je gekozen
+  - De indeling per groep en onderwerp wordt onder les 10 gepubliceerd
+  - Dit maakt ook de oude onduidelijkheid op de slides overbodig: er wordt gepresenteerd in **les 10**, niet in les 14
+
+#### **Hoe je zo'n presentatie opbouwt**
+
+De eisen hierboven zijn de harde kant. Wat een presentatie goed maakt, is dat hij verder komt dan een rij voor- en nadelen:
+
+1.  Leg de techniek kort uit. Dit is de aanloop, niet het doel
+2.  Stel **één scherpe wenselijkheidsvraag**, bijvoorbeeld: mag een forensische DNA-databank ook gebruikt worden om familieleden van een gezochte persoon op te sporen?
+3.  Benoem de belanghebbenden: wie wint, wie draagt het risico, wie beslist?
+4.  Orden de argumenten en noem per argument de waarde eronder: veiligheid, privacy, rechtvaardigheid, autonomie
+5.  Neem een positie in en zeg onder welke voorwaarden die positie verandert
+
+Een presentatie die alleen risico's opsomt, blijft hangen in de mogelijkheidsvraag. De stap naar wenselijkheid is precies wat deze opdracht toetst.
+
+### **Veelgemaakte fouten in Les 1**
+
+  - Normen en waarden als synoniemen gebruiken. Een norm is een gedragsregel, een waarde het achterliggende goed
+  - "Het kan" gebruiken als argument voor "het mag", dus mogelijkheid en wenselijkheid door elkaar halen
+  - SMN1, SMN2 en SMN door elkaar gebruiken. De eerste twee zijn genen, de derde is het eiwit
+  - Zolgensma een adenovirustherapie noemen. Het is een AAV9-vector, een andere virusfamilie
+  - Denken dat een somatische gentherapie het herhalingsrisico in de familie verlaagt. Dat doet alleen een ingreep in de germline
+  - Het stopcodon vergeten bij het omrekenen van aminozuren naar nucleotiden
 
 ### **Toets jezelf**
 
@@ -489,6 +526,16 @@ Chemische transformatie met CaCl₂ en hitteschok, en elektroporatie met een ele
 
 De verwerkingsopdrachten staan in LearningApps, in de map Les 2 Plasmiden onder Na de les op Brightspace. De plasmidebestanden om te analyseren zijn 3xIRS-plasmid.gbk en pBluescript KS(-).dna. Open ze in Photo51 en herken de elementen: verschillende promotors, reportergen luciferase, MCS, lac-operon, leesrichtingen en terminatorregio.
 
+### **Veelgemaakte fouten in Les 2**
+
+  - Een plaat met antibioticum zien als bewijs dat het gen tot expressie komt. Die plaat selecteert alleen op het resistentiegen van de vector
+  - „Induceerbaar” gelijkstellen aan „met IPTG”. Het gaat om het mechanisme, niet om de stof: lac is negatief induceerbaar, het arabinosesysteem werkt via activator AraC
+  - Leesramen op het oog bepalen. Schrijf de codons van drie uit vanaf het gekozen beginpunt
+  - Een ORF aannemen zonder stopcodon in hétzelfde leesraam; start en stop moeten in één frame liggen
+  - Bij RNA-isolatie de pH vergeten. Op pH 4,5 gaat DNA naar de interfase; bij neutrale pH komt het mee in je RNA
+  - Transformatie, transfectie, transductie en conjugatie door elkaar gebruiken
+  - Bij een fragmentberekening vergeten dat het fragment over positie 1 heen kan lopen. De som van alle fragmenten moet de plasmidegrootte zijn
+
 ### **Toets jezelf**
 
 Beantwoord deze eerst zonder de slides erbij. Wat je niet in eigen woorden kunt uitleggen, gaat terug in de herhaling.
@@ -677,6 +724,16 @@ De vier reacties zijn: 1 met cDNA, 2 met RNA (controle op DNA-contaminatie), 3 d
 Zie je een bandje in de negative template control (NTC), dan zijn dat waarschijnlijk primer-dimeren: de primers kunnen niet aan de template binden, want die is er niet, en binden dan aan elkaar wanneer ze voldoende complementair zijn.
 
 Let op de grootte: primer-dimeren lopen laag op de gel, rond twee keer de primerlengte. Zie je een band ter grootte van je amplicon, dan is er eerder sprake van contaminatie.
+
+### **Veelgemaakte fouten in Les 3**
+
+  - De reverseprimer als complement opschrijven zonder hem om te keren. Schrijf elke primer van 5' naar 3'
+  - Een Tm-verschil van meer dan ongeveer 5 °C tussen de twee primers laten staan
+  - De spacer en de restrictiesite meerekenen in de Tm. Die binden in de eerste cycli nog niet aan het doel
+  - Drie of meer G's en C's aan het 3'-eind zetten: de primer plakt dan ook op bijna-passende plaatsen
+  - Het template aan de mastermix toevoegen. Dan kun je geen negatieve controle meer meenemen
+  - Een band in de negatieve controle wegwuiven en de rest van de gel toch rapporteren
+  - Bij de mastermix eerst per reactie rekenen en pas daarna de marge optellen; reken het eindvolume inclusief marge en daarna elk component
 
 ### **Toets jezelf**
 
@@ -878,6 +935,25 @@ VB4.3 — Bij een digestie van een plasmide die fragmenten van 1500, 1500, 1500,
 
 VB4.4 — Single of double digest: een single digest is eenvoudiger maar geeft zelfligatie en een willekeurige oriëntatie van de insert; een double digest met twee niet-compatibele enzymen geeft directionele klonering en voorkomt zelfligatie, maar vraagt twee geschikte restrictiesites die niet in je insert voorkomen en soms een compromis in bufferkeuze.
 
+### **De periode-2-versie van de slides**
+
+Sinds eind november staat er een nieuwe docentenversie van deze les klaar (periode 2 in plaats van periode 1). Inhoudelijk is er niets geschrapt; wat opvalt:
+
+  - De voorbeelden met de TEV-site zijn iets ruimer geformuleerd: \[promotor\]; \[CDS met of zonder startcodon en zonder stopcodon\]; \[TEV\]; \[HIS-tag met stopcodon\]. Of het voorste onderdeel een eigen startcodon heeft, hangt af van wat er vóór staat; het stopcodon moet er in elk geval af
+  - Bij de eukaryote IRES-slide staat in de nieuwe versie per ongeluk dat eukaryoten monocistronische mRNA's maken die "meerdere eiwitten" coderen. Dat is een typefout: monocistronisch is één eiwit, en juist daarom heb je een IRES nodig voor een tweede ORF
+  - De docentinstructies maken de tijdsverdeling expliciet: ongeveer 45 minuten bouwen met blokjes, 90 minuten restrictie-enzymen en de klassieke strategie, en 15 minuten primerworkshop als er tijd over is
+  - De uitwerking van VB4.3 blijft: twee banden, 1500 en 2000 bp, waarbij de band van 1500 bp de sterkste is omdat hij vier fragmenten vertegenwoordigt
+
+### **Veelgemaakte fouten in Les 4**
+
+  - Bij een translationele fusie het stopcodon van het voorste onderdeel laten staan. Dan stopt de translatie vóór de reporter
+  - Een transcriptionele fusie gebruiken voor de vraag waar het eiwit zít, of een translationele fusie voor de vraag waar het gen getranscribeerd wordt
+  - Vergeten te controleren of het gekozen restrictie-enzym ook in de insert knipt
+  - Twee enzymen kiezen die compatibele uiteinden maken; dan is de klonering alsnog niet directioneel
+  - Denken dat een 3'-overhang aangevuld kan worden. Die kan alleen weggeknipt worden
+  - Bij blauw-wit screening een plaat zonder IPTG en X-Gal interpreteren. Zonder inductor en substraat is er geen kleuring
+  - Een gedefosforyleerde vector afkeuren omdat er minder kolonies staan. Minder kolonies is hier het verwachte gedrag
+
 ### **Toets jezelf**
 
 1.  Wanneer kies je een translationele fusie en wanneer een transcriptionele fusie?
@@ -913,6 +989,8 @@ TOPO TA cloning berust op het vermogen van de complementaire basenparen adenine 
   - PCR-inserts gemaakt met sommige polymerasen, zoals Taq, hebben al een A-overhang
   - De meeste high-fidelity polymerasen, die je gebruikt om foutloze inserts te maken, voegen die A níét toe; ze leveren blunt ends
   - Je voegt de A alsnog toe met een mengsel van Taq-polymerase, dATPs en Taq-buffer
+
+Let op een fout in de periode-2-slides: daar staat dat de vector een **5'-T-overhang** heeft. Dat kan niet kloppen met een 3'-A aan de insert, want dan liggen de A en de T niet tegenover elkaar. De T-overhang van de TOPO-vector zit aan het **3'-uiteinde**. Dezelfde slides noemen bovendien dat topoisomerase I de uiteinden na het knippen weer religeert; dat is precies de ligase-functie die de techniek bruikbaar maakt.
 
 #### **Fidelity van DNA-polymerasen**
 
@@ -1053,6 +1131,51 @@ In de Cas9-FOXO-oefening blijkt na de LR-reactie dat Cas9 en FOXO níét gefusee
   - Het stopcodon van FOXO is verplicht bij een N-terminale fusie, anders eindigt het fusie-eiwit niet. Neem het endogene stopcodon dus mee in het primerontwerp
   - Het startcodon van FOXO is idealiter aanwezig, maar mag weggelaten worden: het startcodon van het fusie-eiwit is namelijk dat van Cas9
 
+### **De constructieopdracht van week 3: His6::TEV::leptine::EBFP2 in pBAD-EBFP2**
+
+Bij les 5 staat sinds eind november een extra opdracht met drie sequentiebestanden: de vector pBAD-EBFP2 (Addgene 14891), het leptine-insert en een slideset met de uitwerking. Het is dezelfde casus als hierboven, maar nu helemaal uitgeschreven als kloneerprotocol. Daarmee is het de beste oefening voor een toetsvraag over leesramen.
+
+**De opdracht.** Breng menselijk leptine in E. coli tot expressie als leptine-EBFP2-fusie-eiwit met een N-terminale His-tag en een TEV-knipplaats, dus His6::TEV::leptine::EBFP2.
+
+**Wat de vector meebrengt:**
+
+  - Transcriptie staat onder de **araBAD-promotor**, die je induceert met arabinose
+  - **ampR** is de selectiemarker
+  - Er zit één **unieke XhoI-site** tussen de TEV-knipplaats en het EBFP2-leesraam; daar gaat de insert in
+  - Vóór de 6×His-tag ligt al een ATG in frame, stroomafwaarts van de RBS
+
+**Waarom de insert zonder ATG en zonder stopcodon wordt geamplificeerd:**
+
+  - Het startcodon van het fusie-eiwit zit al vóór de His-tag, dus de forwardprimer hoeft het ATG van leptine niet mee te nemen
+  - Het leesraam moet doorlopen in EBFP2, dus het stopcodon van leptine moet eruit. Dat doet de reverseprimer
+
+**Het leesraam rond de XhoI-site.** In de vector leest het ORF daar AG GGC / TCG AGC, dus de aminozuren G-S-S. Het leptine-ORF zonder ATG begint met GAC CAG ACA, dus D-Q-T. Plak je die achter elkaar, dan krijg je G-S-S-D-Q-T en loopt het frame door. Aan de achterkant leest leptine zonder stopcodon GAC CTC AGC CCT GGG TGC (D-L-S-P-G-C) en vervolgt de vector met TCG AGC ATG (S-S-M).
+
+**De primers uit deze opdracht:** FW 5'-AGGGCTCGAGCGACCAGACACTGGCAGTC-3' en RV 5'-CATGCTCGAGCACCCAGGGCTGAGGTC-3'. De vier nucleotiden vóór de XhoI-site zijn de spacer, die het restrictie-enzym ruimte geeft om te binden. **Alleen het deel dat aan de template bindt telt mee in de Tm-berekening**, dus niet de spacer en niet de site.
+
+Let op het verschil met de uitwerking in de les zelf: daar staat tussen de XhoI-site en het eerste leptine-codon nog een extra nucleotide (FW 5'-AATTGA CTCGAG A ATG…), omdat daar met een iets andere aansluiting en een langere spacer wordt gewerkt. Welke variant je ook volgt, de controle is dezelfde: tel na of het aantal nucleotiden tussen het ATG vóór de His-tag en het eerste insertcodon een veelvoud van drie is, en controleer dat er tot het stopcodon van EBFP2 geen stopcodon in frame staat.
+
+**De klonering in stappen:**
+
+1.  PCR op leptine-cDNA met de XhoI-primers. Door 1 tot 6% DMSO toe te voegen loopt de reactie op dit GC-rijke doel beter
+2.  Het PCR-product knippen met XhoI. Dat maakt de sticky ends én levert het 5'-fosfaat dat een PCR-product van zichzelf niet heeft
+3.  De vector pBAD-EBFP2 knippen met XhoI en **5'-defosforyleren met shrimp alkaline phosphatase**, want met één enzym passen de vectoruiteinden op elkaar en zou de vector zichzelf sluiten
+4.  Insert en vector ligeren
+5.  **Elektroporatie naar E. coli DH5-alfa** en selecteren op ampicilline
+6.  Controleren of het open reading frame doorloopt van het ATG via de His-tag en de TEV-site tot het stopcodon van EBFP2
+
+**Wat de opdracht zelf over de primers zegt:** de belangrijkste zorgen waren de XhoI-site en het behouden van het leesraam. Daardoor zijn de 3'-uiteinden iets te GC-rijk en kan de forwardprimer een korte interne hairpin vormen. Verdere zelfcomplementariteit is er niet, en het Tm-verschil van ongeveer 5 °C los je op door de laatste C van de reverseprimer weg te laten. Dat is een nuttig voorbeeld van een afweging: aan een kloneringsprimer mag je niet alle eisen van een gewone PCR-primer opleggen, want de site en het frame liggen vast.
+
+### **Veelgemaakte fouten in Les 5**
+
+  - De T-overhang van de TOPO-vector aan het 5'-uiteinde plaatsen. Alleen een 3'-T staat tegenover de 3'-A van de insert
+  - Een high-fidelity polymerase gebruiken voor TA-cloning zonder de A alsnog toe te voegen
+  - Fidelity verwarren met snelheid of processiviteit. Fidelity gaat alleen over inbouwfouten per basenpaar
+  - Fragmenten onder ongeveer 200 bp in een Gibson-reactie stoppen; de exonuclease kan ze helemaal wegknabbelen
+  - Xis ook aan de BP-reactie toekennen. Int en IHF doen mee aan BP én LR, Xis alleen aan LR
+  - Een vector met intacte Gateway-cassette in DH5-alfa willen vermeerderen. Het ccdB-product doodt die cellen
+  - Bij een fusie het leesraam niet natellen. Tel het aantal nucleotiden tussen het ATG en het eerste codon van de insert; dat moet een veelvoud van drie zijn
+
 ### **Toets jezelf**
 
 1.  Waarom kun je een high-fidelity polymerase niet zonder meer gebruiken voor TOPO TA cloning, en hoe los je dat op?
@@ -1161,6 +1284,15 @@ VB6.1 — Je hebt een recombinante bacterie gemaakt en gescreend op LacZ-express
 VB6.2 — Het verschil tussen de twee weergaven. De streepjesmethode is de oude methode, waarbij radioactief gelabeld ddATP, ddGTP, ddCTP of ddTTP in vier aparte reacties werd gebruikt. De piekenmethode is de moderne variant, waarbij fluorescent gelabelde ddNTPs in één reactie worden gebruikt.
 
 VB6.2 vervolg — Je kunt per run ongeveer 500 bp aflezen, maar je fragment is 3000 bp lang. Oplossing: meerdere runs met verschillende primers, zo gekozen dat het hele gebied gedekt wordt en de stukken elkaar deels overlappen, zodat je de sequentie kunt bevestigen.
+
+### **Veelgemaakte fouten in Les 6**
+
+  - Een Sanger-reactie zien als een gewone PCR. Er is één primer, dus de amplificatie is lineair
+  - De eerste tientallen basen van een read als mislukt beschouwen. Dat gebied is standaard rommelig; je trimt het weg
+  - Een dubbele piek op één positie direct als artefact afdoen, of direct als variant rapporteren zonder de tegenoverliggende streng te sequencen
+  - De ddNTP-verhouding uit het oog verliezen: te veel terminator geeft alleen korte fragmenten, te weinig een zwak signaal aan het begin
+  - Een variant van enkele procenten met Sanger willen aantonen. De praktische grens ligt rond 15 tot 20 procent
+  - Een sequentiegel in de verkeerde richting lezen
 
 ### **Toets jezelf**
 
@@ -1289,12 +1421,21 @@ Hoe de transformatie zelf gaat, zoals in Figuur 4: het gen van interesse wordt i
 
 Nuttig om te weten, zodat je niet gaat twijfelen aan je eigen antwoord:
 
-  - 8,6 kb in de vraag tegenover 6,8 kb in het antwoord — een verwisseling van cijfers
+  - 8,6 kb in de vraag tegenover 6,8 kb in het antwoord — een verwisseling van cijfers. **In de periode-2-versie van de opgave (eind november 2026) is dit gecorrigeerd: daar staat zowel in de vraag als in het antwoord 6,8 kb.** Houd die versie aan
   - Het nummer Figuur 3 wordt twee keer gebruikt: eerst voor het schema van de crossing-over, daarna voor de Cry1A(b)-blot
   - Het antwoord bij de extra signalen verwijst naar Figuur 4B, maar bedoelt het schema van de gesplitste cassette
   - Cheng et al. wordt één keer als 1989 geciteerd; het artikel is uit 1998
   - De laantjesnummering in de figuurlegenda's overlapt (6 t/m 9 en dan 9 en 10) en is op één plek onafgemaakt
   - GUS staat gespeld als β-gluceronidase; het is β-glucuronidase
+
+### **Veelgemaakte fouten in Les 7**
+
+  - Vergeten dat het DNA gedenatureerd moet zijn voordat een enkelstrengs probe kan binden
+  - Een enzym kiezen dat aan beide zijden büiten het transgen knipt als je het aantal integraties wilt weten. Dan hebben alle integraties dezelfde bandgrootte
+  - Een Southern blot gebruiken voor een vraag over hoeveelheid of expressie. Daarvoor heb je real-time PCR, Western blot of ELISA nodig
+  - De controle met ongetransformeerd materiaal overslaan. Zonder die laan weet je niet of de probe aspecifiek bindt
+  - Een gesplitste, niet-functionele cassette niet verwachten op de blot. De probe bindt nog steeds aan het achtergebleven stuk
+  - De wasstringentie negeren: bij te mild wassen blijft de probe ook op bijna-passende sequenties zitten
 
 ### **Toets jezelf**
 
@@ -1603,6 +1744,16 @@ VB8.2 vraagt wat het plateau-effect veroorzaakt. Het antwoord is de lijst met ze
   - De markering EXTRA, geen onderdeel van de toets staat op één HRM-slide, niet op het hele HRM-blok
   - Dynamic range tot 10^10 staat op de slide geschreven als 1010; dat is een exponent, geen getal
 
+### **Veelgemaakte fouten in Les 8**
+
+  - Eindfluorescentie gebruiken in plaats van de Cq. Alleen de exponentiële fase is kwantitatief
+  - Het teken van de slope of de richting van ΔΔCq kwijtraken. Een lágere Cq betekent méér startmateriaal
+  - Cq-waarden uit assays met verschillende efficiëntie zonder correctie vergelijken
+  - De smeltcurve-analyse bij SYBR Green overslaan, of de Cq van een reactie met twee smeltpieken toch rapporteren
+  - De no template control of de controle zonder reverse transcriptase weglaten
+  - Ct of Cp schrijven. MIQE schrijft de neutrale term Cq voor
+  - Een efficiëntie boven 110 procent als „extra goed” lezen; dat wijst eerder op inhibitie of een pipetteerfout in de reeks
+
 ### **Toets jezelf**
 
 1.  Waarom is eindpunt-PCR niet kwantitatief?
@@ -1908,6 +2059,15 @@ VB9.3 — lees Hu et al., 2021 en geef per platform de maximale fragmentgrootte,
   - In de PacBio-kolom staan nauwkeurigheid en readaantal door elkaar: bedoeld is een nauwkeurigheid van meer dan 99 procent voor HiFi reads, en tot 5 miljoen reads
   - De les verwijst voor de opdracht tijdens de les naar een paper van Reynoso 2018, dat op Brightspace staat onder Tijdens de les en niet in de slides zelf
 
+### **Veelgemaakte fouten in Les 9**
+
+  - Q-scores als een lineair percentage lezen. Tien punten erbij is tien keer minder fouten
+  - Coverage als garantie per positie zien. Het is een gemiddelde; een gemiddelde van 50× kan stukken met 5× bevatten
+  - Illumina kiezen voor een assembly met lange repeats, of een derdegeneratieplatform kiezen waar juist nauwkeurigheid per base nodig is
+  - Vergeten dat Ion Torrent en nanopore juist in homopolymeren inserties en deleties maken
+  - De index of barcode uit de library prep weglaten en toch willen multiplexen
+  - NGS-analyse als één stap behandelen. Een fout bij het trimmen valt pas op bij de variant calling
+
 ### **Toets jezelf**
 
 1.  Noem de vier aanpassingen die nodig waren om van eerste naar tweede generatie sequencing te komen.
@@ -1952,11 +2112,68 @@ Bronnen die op de slides worden aangehaald: Hu T. et al., 2021, Next-generation 
 
 De opdracht tijdens de les gebruikt een paper van Reynoso (2018), dat via Brightspace wordt verstrekt en niet in de slides is opgenomen.
 
+## **Les 10 – Ethiekpresentatie**
+
+### **Waar de les over gaat**
+
+Les 10 heeft geen slides en geen nieuwe techniek: het is de bijeenkomst waarin alle studenten hun ethiekpresentatie geven. Het is een **verplichte opdracht** binnen leeruitkomst 1. In het rooster staat die bijeenkomst niet als theorieles DNA technologie en analyse, maar als presentatie ethiek, dus kijk niet naar het vak maar naar de dag.
+
+De eisen, de acht onderwerpen en de manier waarop je de presentatie opbouwt staan bij Les 1, onder "De ethiekpresentatie (Les 10)". Hieronder staat wat daar nog bijkomt.
+
+### **Ethiek en wetenschappelijke integriteit**
+
+Bij deze les hoort een aparte presentatie over ethiek en wetenschappelijke integriteit, met vijf vragen die je voor jezelf moet kunnen beantwoorden:
+
+  - Wat zijn normen en waarden?
+  - Wat is ethiek, en wat is toegepaste ethiek?
+  - Wat is wetenschappelijke integriteit?
+  - Wat doe je als er in een lab met data gerommeld wordt?
+  - Wat doe je als iemand jouw data voor zijn of haar eigen belang gebruikt?
+
+De laatste twee zijn geen retorische vragen. Een werkbare lijn:
+
+  - **Selectief rapporteren is het probleem, niet het weglaten zelf.** Een meting uitsluiten mag, maar alleen op een criterium dat je vooraf hebt vastgelegd, bijvoorbeeld een mislukte controle. Je rapporteert dan het criterium én het aantal uitgesloten metingen
+  - **Bewaar de ruwe data.** Wat niet navolgbaar is, kan niemand verdedigen, ook jij niet
+  - **Spreek het eerst zelf aan**, en meld het bij je docent of begeleider als het niet wordt opgelost
+  - **Bij hergebruik van andermans data** geldt dezelfde regel als bij bronnen: vermelden wie het heeft gemaakt. Zonder vermelding is het geen samenwerking meer
+
+### **Hoe je de twee vragen scheidt in je eigen onderwerp**
+
+Bij elk van de acht onderwerpen kun je twee soorten bezwaren onderscheiden, en dat onderscheid maakt een presentatie sterk:
+
+  - **Een bezwaar tegen de techniek zelf.** Dat verdwijnt niet als de techniek beter wordt; het vraagt een principiële afweging. Voorbeeld bij pre-implantatiediagnostiek: er worden embryo's geselecteerd en niet-gekozen embryo's gaan verloren
+  - **Een bezwaar tegen de gevolgen van brede toepassing.** Dat hangt af van hoe en waarvoor je de techniek inzet; het vraagt regulering en toezicht. Voorbeeld: een glijdende schaal naar selectie op niet-medische kenmerken, of maatschappelijke druk op ouders om te testen
+
+Wie die twee door elkaar haalt, praat langs de ander heen: de een wil een principe bespreken, de ander een regel.
+
+### **Veelgemaakte fouten in Les 10**
+
+  - De presentatie vullen met techniek en de ethische vraag in één slide afdoen
+  - Voor- en nadelen opsommen zonder te zeggen welke waarde eronder zit
+  - Geen positie innemen, of een positie innemen zonder voorwaarden en zonder te zeggen wat die zou doen kantelen
+  - Alleen risico's behandelen. Risico's horen bij de mogelijkheidsvraag; de opdracht gaat over wenselijkheid
+  - Vergeten dat deelname verplicht is, of de deadline voor de drie voorkeursonderwerpen missen en ingedeeld worden
+
+### **Toets jezelf**
+
+1.  Wat is het verschil tussen ethiek en moraal, en wat voegt "toegepaste" toe aan toegepaste ethiek?
+2.  Noem drie eisen waaraan jouw presentatie moet voldoen.
+3.  Formuleer voor je eigen onderwerp één concrete wenselijkheidsvraag.
+4.  Wie draagt bij jouw onderwerp het risico, en wie beslist?
+5.  Een groepsgenoot laat een meetpunt weg omdat de reeks dan mooier wordt. Wat is hier precies fout, en wat doe je?
+6.  Wanneer mag je een meting wél uitsluiten, en wat rapporteer je dan?
+
+### **Bronnen bij Les 10**
+
+Geen slides van een theorieles. De informatie komt uit de opdrachtbeschrijving bij Les 1 en Les 10 in de digitale leeromgeving, uit de aparte presentatie over ethiek en wetenschappelijke integriteit die bij deze les hoort, en uit de aankondigingen van het docententeam van 20 november en 1 december 2026 over de deadline, de indeling en de plaats in het rooster.
+
 ## **Les 11 – Biologische databases**
 
 ### **Waar de les over gaat**
 
 Leren werken met NCBI, Ensembl en BLAST. Deze les is de eerste van twee over databases; Les 12 gaat dieper op BLAST in.
+
+**Gastcollege bio-informatica.** In week 5 (25 november 2026) was er voor alle LU1-studenten een verplicht gastcollege van bio-informatici uit twee expertisecentra van de hogeschool, over wat je met bio-informatica kunt bij het analyseren van grote datasets uit DNA- en ander macromoleculenonderzoek. Dat sluit direct aan op deze les en op de eindopdracht: de databases en tools uit les 11 tot en met 14 zijn precies het gereedschap waarmee zo'n analyse begint. Gastcolleges zijn verplicht om bij te zijn.
 
 ### **De vragen waarmee de les opent**
 
@@ -2204,6 +2421,14 @@ Een sequence alignment is een arrangement van twee of meer sequenties dat hun ov
 In een BLAST-alignment zie je twee soorten verschillen: een mismatch, waar twee verschillende basen tegenover elkaar staan, en een gap, waar in één van de twee sequenties een streepje staat.
 
 Waarom alignment noodzakelijk is: er zijn gewoonlijk gaps, veroorzaakt door mutaties die nucleotiden deleteren of inserteren. Zonder eerst te aligneren vergelijk je de verkeerde posities en zou je veel te veel mutaties afleiden. Één insertie van drie basen aan het begin zou zonder alignment de hele rest van de sequentie laten verschuiven, en dan lijkt alles een mismatch.
+
+### **Veelgemaakte fouten in Les 11**
+
+  - GenBank en RefSeq door elkaar gebruiken. GenBank is een archief van inzendingen, RefSeq een gecureerde selectie met één record per molecuul
+  - Orthologen en paralogen verwisselen: orthologen scheiden bij soortvorming, paralogen bij genduplicatie
+  - Hoge sequentie-identiteit automatisch homologie noemen, zeker bij korte stukken
+  - In een rapport een willekeurig transcript citeren in plaats van het transcript dat als referentie is afgesproken
+  - Een nucleotide-BLAST doen waar een eiwit-BLAST hoort, bijvoorbeeld bij verre verwantschap
 
 ### **Toets jezelf**
 
@@ -2462,6 +2687,15 @@ Die eerste twee toepassingen zijn elkaars spiegelbeeld en zijn een klassieke toe
   - Op één slide staat dat het verwisselen van aminozuren met dezelfde eigenschappen expensive is; dat is omgekeerd en spreekt de omringende slides tegen
   - In de kansberekening staat (1/4)^4 geschreven als 1:44; bedoeld is 1 gedeeld door 4 tot de macht 4, dus 1/256
 
+### **Veelgemaakte fouten in Les 12**
+
+  - Een lage E-value lezen als „veel overeenkomst”. Het is de verwachte hoeveelheid toevallige treffers van die score
+  - Raw scores tussen zoekopdrachten vergelijken. Daarvoor zijn bit-scores genormaliseerd
+  - Vergeten dat de E-value stijgt als de database groter wordt, bij dezelfde alignment
+  - Bij een korte query verwachten dat de E-value even laag wordt als bij een lange
+  - Alleen naar de bovenste treffer kijken en de query cover en identiteit negeren
+  - Local en global alignment verwisselen: BLAST werkt local, dus hij vindt ook het passende stúk van een lange sequentie
+
 ### **Toets jezelf**
 
 1.  Geef de definitie van de E-value.
@@ -2677,6 +2911,14 @@ De logica van die eerste boom in stap 3 is het aardigste deel van deze pijplijn:
   - Bij de outgroup staat without waar within bedoeld is: de outgroup moet buiten je studiegroep vallen
   - De slidetekst noemt drie uitkomsten na genduplicatie, de bijbehorende figuur vier; subfunctionalisatie ontbreekt in de tekst
   - De stappenlabels van de boombouwpijplijn lopen niet gelijk met de figuurlegenda: de slide geeft vier stappen, de legenda vijf
+
+### **Veelgemaakte fouten in Les 13**
+
+  - Een bootstrapwaarde lezen als de kans dat de boom juist is. Het is de steun van de data voor die ene groepering
+  - Takken op het oog groeperen omdat ze in de weergave naast elkaar staan. Alleen de topologie telt; rotatie om een knoop verandert niets
+  - De outgroup vergeten of willekeurig kiezen. Zonder outgroup ligt de wortel niet vast
+  - Een lange tak als „meer verwant” lezen. Een lange tak betekent veel verandering, niet nabijheid
+  - Takafstanden negeren bij een boom die alleen de topologie laat zien
 
 ### **Toets jezelf**
 
@@ -2934,6 +3176,15 @@ Belangrijk: IVS is géén officiële HGVS-nomenclatuur, vanwege verwarring in de
   - De deletie en duplicatie staan in de typenlijst als c.123delA en c.123dupA, met basenletter, terwijl de opgaven verderop de huidige notatie zonder letter gebruiken
   - Splice receptor site is de term in de slides; de gangbare term is acceptor splice site
   - Het leerdoel over het voorspellen van functionele domeinen komt in de slides niet aan de orde; dat zit in hoofdstuk 4 van het digitale boek
+
+### **Veelgemaakte fouten in Les 14**
+
+  - Een c.-notatie geven zonder de referentie waarop hij betrokken is. Dezelfde variant krijgt bij een ander transcript een ander nummer
+  - p. opschrijven als vaststelling. Tussen haakjes betekent het een voorspelling, zolang het eiwit niet gemeten is
+  - Transitie en transversie verwisselen. Een transitie blijft binnen de purines of binnen de pyrimidines
+  - Bij een deletie of duplicatie de 3'-regel vergeten: bij meerdere gelijkwaardige notaties kies je de meest 3'-gelegen
+  - Elke SNP een mutatie noemen. Een variant die vaak voorkomt in de populatie is daarmee niet ziekmakend
+  - Een variant beoordelen zonder te kijken of hij in een functioneel domein of een splice site valt
 
 ### **Toets jezelf**
 

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="640" height="360" fill="#f7fbfc"/>
+<text x="20" y="30" font-size="13" text-anchor="start" fill="#1b2b34" font-weight="bold">Boom van Legionella-isolaten uit vijf koeltorens (500 bootstrapreplicaten)</text>
+<text x="438" y="74" font-size="12" text-anchor="start" fill="#1b2b34" font-weight="normal">isolaat K1 (koeltoren 1)</text>
+<text x="438" y="114" font-size="12" text-anchor="start" fill="#1b2b34" font-weight="normal">isolaat K2 (koeltoren 2)</text>
+<text x="438" y="164" font-size="12" text-anchor="start" fill="#1b2b34" font-weight="normal">isolaat K3 (koeltoren 3)</text>
+<text x="438" y="214" font-size="12" text-anchor="start" fill="#1b2b34" font-weight="normal">isolaat K4 (koeltoren 4)</text>
+<text x="438" y="254" font-size="12" text-anchor="start" fill="#1b2b34" font-weight="normal">isolaat K5 (koeltoren 5)</text>
+<text x="438" y="304" font-size="12" text-anchor="start" fill="#1b2b34" font-weight="normal">isolaat O (andere soort)</text>
+<line x1="360" y1="210" x2="430" y2="210" stroke="#1b2b34" stroke-width="2"/>
+<line x1="360" y1="250" x2="430" y2="250" stroke="#1b2b34" stroke-width="2"/>
+<line x1="330" y1="70" x2="430" y2="70" stroke="#1b2b34" stroke-width="2"/>
+<line x1="330" y1="110" x2="430" y2="110" stroke="#1b2b34" stroke-width="2"/>
+<line x1="290" y1="160" x2="430" y2="160" stroke="#1b2b34" stroke-width="2"/>
+<line x1="360" y1="210" x2="360" y2="250" stroke="#1b2b34" stroke-width="2"/>
+<line x1="290" y1="230.0" x2="360" y2="230.0" stroke="#1b2b34" stroke-width="2"/>
+<line x1="330" y1="70" x2="330" y2="110" stroke="#1b2b34" stroke-width="2"/>
+<line x1="200" y1="90" x2="330" y2="90" stroke="#1b2b34" stroke-width="2"/>
+<line x1="290" y1="160" x2="290" y2="230.0" stroke="#1b2b34" stroke-width="2"/>
+<line x1="200" y1="195.0" x2="290" y2="195.0" stroke="#1b2b34" stroke-width="2"/>
+<line x1="200" y1="90" x2="200" y2="195.0" stroke="#1b2b34" stroke-width="2"/>
+<line x1="120" y1="142.5" x2="200" y2="142.5" stroke="#1b2b34" stroke-width="2"/>
+<line x1="120" y1="300" x2="430" y2="300" stroke="#1b2b34" stroke-width="2"/>
+<line x1="120" y1="142.5" x2="120" y2="300" stroke="#1b2b34" stroke-width="2"/>
+<line x1="90" y1="221.25" x2="120" y2="221.25" stroke="#1b2b34" stroke-width="2"/>
+<text x="325" y="84" font-size="12" text-anchor="end" fill="#1f6fb4" font-weight="bold">97</text>
+<text x="285" y="189.0" font-size="12" text-anchor="end" fill="#1f6fb4" font-weight="bold">88</text>
+<text x="355" y="224.0" font-size="12" text-anchor="end" fill="#1f6fb4" font-weight="bold">42</text>
+<text x="195" y="136.5" font-size="12" text-anchor="end" fill="#1f6fb4" font-weight="bold">100</text>
+<line x1="40" y1="335" x2="90" y2="335" stroke="#1b2b34" stroke-width="2"/>
+<text x="96" y="339" font-size="11" text-anchor="start" fill="#1b2b34" font-weight="normal">0,01 substituties per site</text>
+</svg>

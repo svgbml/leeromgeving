@@ -250,13 +250,14 @@ export function createQuizGenerator({ data, weightOf = () => 1, random = Math.ra
     return Object.values(buckets).filter(v => v.length >= 2);
   };
   function casusGroepen(p) {
-    if (Array.isArray(data.casussen) && data.casussen.length) {
-      return mix(data.casussen
-        .map(c => ({ id: c.id ?? null, titel: c.titel, tekst: c.tekst, achtergrond: c.achtergrond || [], afbeelding: c.afbeelding || null,
-                     afbeeldingen: c.afbeeldingen || [], bron: c.bron || "", items: c.vragen.map(byId).filter(b => b && p.includes(b)) }))
-        .filter(c => c.items.length >= 2));
-    }
-    return mix(bucketsVan(p)).map(v => {
+    // Uitgeschreven casussen uit de moduledata gaan voor; daarna de automatische uit kaarten met
+    // dezelfde les en hetzelfde onderwerp, zodat een module met een paar casussen niet alleen die krijgt.
+    const echt = Array.isArray(data.casussen) ? mix(data.casussen
+      .map(c => ({ id: c.id ?? null, titel: c.titel, tekst: c.tekst, achtergrond: c.achtergrond || [], afbeelding: c.afbeelding || null,
+                   afbeeldingen: c.afbeeldingen || [], bron: c.bron || "", items: (c.vragen || []).map(byId).filter(b => b && p.includes(b)) }))
+      .filter(c => c.items.length >= 2)) : [];
+    const inEcht = new Set(echt.flatMap(c => c.items));
+    return [...echt, ...mix(bucketsVan(p.filter(b => !inEcht.has(b)))).map(v => {
       const items = mix(v).slice(0, Math.min(4, v.length));
       const b = items[0];
       const lesTitel = (b.les || "").replace(/^Les\s*\d+\s*[–-]\s*/, "").trim();
@@ -271,7 +272,7 @@ export function createQuizGenerator({ data, weightOf = () => 1, random = Math.ra
         bron: b.bron_bestand || "",
         items
       };
-    });
+    })];
   }
 
   // Stelt een toets samen van n vragen uit pool p met verdeling mIn (gewichten per type, zie MIX_STD).

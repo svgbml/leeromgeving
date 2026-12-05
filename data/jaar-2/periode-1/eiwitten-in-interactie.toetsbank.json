@@ -1,0 +1,3350 @@
+{
+ "versie": 1,
+ "module": "eiwitten-in-interactie",
+ "toelichting": "Eigen oefenvragen, gemaakt bij de lessen van deze module. Deeltoets 1 (Biochemie 0–4) = les 1, 4 (zonder enzymkinetiek), 5 en 6; deeltoets 2 = enzymkinetiek (les 4) en microbiologie theorie (les 7). Les 2 en 3 zijn LU2-stof, les 7 praktijk en les 8 het LU3-project.",
+ "casussen": [
+  {
+   "id": "eiw2-c01",
+   "titel": "Vetrijke ontlasting en een vitaminetekort",
+   "lessen": [
+    1
+   ],
+   "tekst": "<p>Een vrouw van 45 heeft sinds maanden last van glimmende, slecht doorspoelbare ontlasting en ze valt af. Bij onderzoek blijkt dat haar pancreas te weinig verteringssap afgeeft. Het lab meet:</p><table><caption>Labuitslagen</caption><thead><tr><th>Bepaling</th><th>Patiënt</th><th>Referentie</th></tr></thead><tbody><tr><td>Vet in ontlasting (per 24 uur)</td><td>28 g</td><td>&lt; 7 g</td></tr><tr><td>Elastase in ontlasting</td><td>80 µg/g</td><td>&gt; 200 µg/g</td></tr><tr><td>Vitamine D in bloed</td><td>25 nmol/L</td><td>&gt; 50 nmol/L</td></tr><tr><td>Vitamine C in bloed</td><td>normaal</td><td>normaal</td></tr></tbody></table>",
+   "gegeven": [
+    "Elastase is een protease van de pancreas; een lage waarde in de ontlasting wijst op een slecht werkende pancreas."
+   ]
+  },
+  {
+   "id": "eiw2-c02",
+   "titel": "Glucose en insuline na een maaltijd",
+   "lessen": [
+    1
+   ],
+   "tekst": "<p>Een gezonde student eet om 8.00 uur een broodmaaltijd. Daarna worden bloedglucose en insuline gevolgd.</p><table><caption>Bloedwaarden na de maaltijd</caption><thead><tr><th>Tijd na maaltijd</th><th>Glucose (mmol/L)</th><th>Insuline (mU/L)</th></tr></thead><tbody><tr><td>0 uur</td><td>5,0</td><td>6</td></tr><tr><td>0,5 uur</td><td>7,8</td><td>50</td></tr><tr><td>1 uur</td><td>7,0</td><td>40</td></tr><tr><td>2 uur</td><td>5,6</td><td>15</td></tr><tr><td>4 uur</td><td>4,8</td><td>5</td></tr></tbody></table>",
+   "gegeven": [
+    "Insuline en glucagon komen allebei uit de eilandjes van Langerhans in de pancreas."
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/eiwitten-in-interactie/eilandje.jpg",
+     "alt": "Microscopisch beeld van een eilandje van Langerhans in de pancreas: blauw gekleurde cellen in het midden, rood gekleurde cellen vooral aan de rand, eromheen lichtroze exocrien weefsel.",
+     "bijschrift": "Eilandje van Langerhans van de mens met dubbele immuunkleuring. Foto: Afferent, CC BY-SA 3.0, Wikimedia Commons."
+    }
+   ]
+  },
+  {
+   "id": "eiw2-c03",
+   "titel": "Een zuiveringstabel invullen",
+   "lessen": [
+    2
+   ],
+   "tekst": "<p>Een projectgroep zuivert enolase uit een celextract. Na elke stap meten ze het totale eiwit (Bradford) en de enolase-activiteit.</p><table><caption>Zuivering van enolase</caption><thead><tr><th>Stap</th><th>Totaal eiwit (mg)</th><th>Activiteit (U)</th><th>Specifieke activiteit (U/mg)</th><th>Opbrengst (%)</th></tr></thead><tbody><tr><td>Lysaat</td><td>400</td><td>800</td><td>2,0</td><td>100</td></tr><tr><td>ASP-pellet (40–60%)</td><td>120</td><td>640</td><td>5,3</td><td>80</td></tr><tr><td>IEC-pool (Q-kolom)</td><td>15</td><td>480</td><td>?</td><td>?</td></tr></tbody></table>",
+   "gegeven": [
+    "Specifieke activiteit = activiteit ÷ totaal eiwit; zuiveringsfactor = specifieke activiteit van de stap ÷ die van het lysaat."
+   ]
+  },
+  {
+   "id": "eiw2-c04",
+   "titel": "Drie eiwitten op een anionwisselaar",
+   "lessen": [
+    2
+   ],
+   "tekst": "<p>Een mengsel van drie eiwitten wordt bij pH 7,5 op een Q-kolom (anionwisselaar) gebracht. Na het wassen start bij fractie 12 een oplopende NaCl-gradiënt. Per fractie wordt de A280 gemeten.</p><table><caption>Eigenschappen van de eiwitten</caption><thead><tr><th>Eiwit</th><th>Molecuulgewicht (kDa)</th><th>pI</th></tr></thead><tbody><tr><td>X</td><td>30</td><td>4,8</td></tr><tr><td>Y</td><td>60</td><td>6,5</td></tr><tr><td>Z</td><td>15</td><td>9,5</td></tr></tbody></table>",
+   "gegeven": [
+    "Een anionwisselaar is zelf positief geladen en bindt negatief geladen eiwitten."
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/eiwitten-in-interactie/iec-chromatogram.svg",
+     "alt": "Chromatogram met A280 per fractie: piek 1 rond fractie 5 vóór de zoutgradiënt, piek 2 rond fractie 19 en piek 3 rond fractie 29 tijdens de oplopende zoutgradiënt.",
+     "bijschrift": "A280 (blauw) en de NaCl-concentratie (groene stippellijn) per fractie."
+    }
+   ]
+  },
+  {
+   "id": "eiw2-c05",
+   "titel": "Zuiveringsfracties op gel en blot",
+   "lessen": [
+    3
+   ],
+   "tekst": "<p>De fracties van een enolasezuivering worden op twee identieke SDS-PAGE-gels geladen. De ene gel wordt met Coomassie gekleurd, de andere wordt geblot en ontwikkeld met een anti-enolase-antilichaam.</p><table><caption>Laanindeling</caption><thead><tr><th>Laan</th><th>Monster</th></tr></thead><tbody><tr><td>M</td><td>Marker (kDa)</td></tr><tr><td>1</td><td>Lysaat</td></tr><tr><td>2</td><td>ASP-pellet</td></tr><tr><td>3</td><td>IEC-pool</td></tr><tr><td>4</td><td>Doorloop van de IEC</td></tr></tbody></table>",
+   "gegeven": [
+    "Een enolase-subeenheid weegt ongeveer 47 kDa."
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/eiwitten-in-interactie/gel-en-blot.svg",
+     "alt": "Links een Coomassie-gel met veel banden in het lysaat, minder in de ASP-pellet en een sterke band rond 47 kDa met twee zwakke banden in de IEC-pool. Rechts de blot met alleen een band rond 47 kDa in laan 1 tot en met 3 en niets in laan 4.",
+     "bijschrift": "Coomassie-gel (links) en western blot met anti-enolase (rechts)."
+    }
+   ]
+  },
+  {
+   "id": "eiw2-c06",
+   "titel": "Drie blots die misgingen",
+   "lessen": [
+    3
+   ],
+   "tekst": "<p>Drie groepen doen dezelfde western blot. Ze noteren wat ze zien:</p><table><caption>Waarnemingen per groep</caption><thead><tr><th>Groep</th><th>Marker op membraan</th><th>Ponceau S</th><th>Na detectie</th></tr></thead><tbody><tr><td>A</td><td>ja</td><td>alle banden</td><td>hele membraan donker</td></tr><tr><td>B</td><td>nee</td><td>niets</td><td>niets; eiwit zit nog in de gel</td></tr><tr><td>C</td><td>ja</td><td>alle banden</td><td>geen signaal</td></tr></tbody></table>",
+   "gegeven": [
+    "Ponceau S kleurt omkeerbaar al het eiwit op het membraan."
+   ]
+  },
+  {
+   "id": "eiw2-c07",
+   "titel": "Hexokinase en ATP",
+   "lessen": [
+    4
+   ],
+   "tekst": "<p>De eerste stap van de glycolyse is de fosforylering van glucose door hexokinase. Gebruik de standaardwaarden hieronder.</p><table><caption>Standaard vrije-energieveranderingen</caption><thead><tr><th>Reactie</th><th>ΔG°' (kJ/mol)</th></tr></thead><tbody><tr><td>Glucose + Pi → glucose-6-fosfaat + H₂O</td><td>+13,8</td></tr><tr><td>ATP + H₂O → ADP + Pi</td><td>−30,5</td></tr></tbody></table>",
+   "gegeven": [
+    "Bij gekoppelde reacties mag je de ΔG-waarden optellen."
+   ]
+  },
+  {
+   "id": "eiw2-c08",
+   "titel": "Michaelis-Menten uit meetdata",
+   "lessen": [
+    4
+   ],
+   "tekst": "<p>Een student meet de beginsnelheid van een enzym bij zes substraatconcentraties, steeds met dezelfde hoeveelheid enzym.</p><table><caption>Meetresultaten</caption><thead><tr><th>[S] (mM)</th><th>0,5</th><th>1</th><th>2</th><th>4</th><th>10</th><th>20</th></tr></thead><tbody><tr><td>v₀ (µM/min)</td><td>16</td><td>27</td><td>40</td><td>53</td><td>67</td><td>73</td></tr></tbody></table>",
+   "gegeven": [
+    "v = Vmax · [S] / (Km + [S])"
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/eiwitten-in-interactie/michaelis-menten.svg",
+     "alt": "Michaelis-Mentencurve met de zes meetpunten; de curve vlakt af naar 80 µM/min en bereikt 40 µM/min bij 2 mM.",
+     "bijschrift": "Beginsnelheid tegen substraatconcentratie."
+    }
+   ]
+  },
+  {
+   "id": "eiw2-c09",
+   "titel": "Welke remmer is R?",
+   "lessen": [
+    4
+   ],
+   "tekst": "<p>Hetzelfde enzym wordt opnieuw gemeten, nu ook in aanwezigheid van een remmer R. De data zijn uitgezet in een Lineweaver-Burkplot.</p><table><caption>Afgelezen waarden</caption><thead><tr><th>Conditie</th><th>Snijpunt y-as (1/Vmax)</th><th>Snijpunt x-as (−1/Km)</th></tr></thead><tbody><tr><td>Zonder remmer</td><td>0,0125 min/µM</td><td>−0,50 mM⁻¹</td></tr><tr><td>Met remmer R</td><td>0,0125 min/µM</td><td>−0,17 mM⁻¹</td></tr></tbody></table>",
+   "gegeven": [
+    "1/v = (Km/Vmax) · 1/[S] + 1/Vmax"
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/eiwitten-in-interactie/lineweaver-burk.svg",
+     "alt": "Lineweaver-Burkplot met een doorgetrokken blauwe lijn zonder remmer en een steilere rode stippellijn met remmer R; beide snijden de y-as in hetzelfde punt.",
+     "bijschrift": "1/v₀ tegen 1/[S], zonder en met remmer R."
+    }
+   ]
+  },
+  {
+   "id": "eiw2-c10",
+   "titel": "Drie stoffen en een mitochondrion",
+   "lessen": [
+    5
+   ],
+   "tekst": "<p>Aan een suspensie van geïsoleerde mitochondriën met pyruvaat, ADP en Pi worden apart drie stoffen toegevoegd. Daarna wordt het zuurstofverbruik en de ATP-productie gemeten.</p><table><caption>Effect op de mitochondriën</caption><thead><tr><th>Stof</th><th>Aangrijpingspunt</th><th>O₂-verbruik</th><th>ATP-productie</th></tr></thead><tbody><tr><td>Cyanide</td><td>complex IV</td><td>?</td><td>?</td></tr><tr><td>DNP</td><td>binnenmembraan (ontkoppelaar)</td><td>stijgt</td><td>daalt sterk</td></tr><tr><td>Oligomycine</td><td>ATP-synthase</td><td>daalt</td><td>daalt sterk</td></tr></tbody></table>",
+   "gegeven": [
+    "Bij een ontkoppelaar komt de energie van de elektronenoverdracht vrij als warmte."
+   ]
+  },
+  {
+   "id": "eiw2-c11",
+   "titel": "De ATP-balans van één glucose",
+   "lessen": [
+    5
+   ],
+   "tekst": "<p>Je maakt de rekening op voor de volledige aerobe afbraak van één glucosemolecuul.</p><table><caption>Opbrengst per fase (per glucose)</caption><thead><tr><th>Fase</th><th>Plaats</th><th>NADH</th><th>FADH₂</th><th>ATP direct</th><th>CO₂</th></tr></thead><tbody><tr><td>Glycolyse</td><td>cytosol</td><td>2</td><td>0</td><td>2</td><td>0</td></tr><tr><td>Pyruvaat → acetyl-CoA</td><td>matrix</td><td>2</td><td>0</td><td>0</td><td>2</td></tr><tr><td>Citroenzuurcyclus (2×)</td><td>matrix</td><td>6</td><td>2</td><td>2</td><td>4</td></tr></tbody></table>",
+   "gegeven": [
+    "Vuistregel: 2,5 ATP per NADH en 1,5 ATP per FADH₂."
+   ]
+  },
+  {
+   "id": "eiw2-c12",
+   "titel": "Gist met en zonder zuurstof",
+   "lessen": [
+    6
+   ],
+   "tekst": "<p>In een bioreactor groeit bakkersgist op glucose. Eerst wordt er lucht doorgeblazen, daarna stikstof. Per uur wordt gemeten:</p><table><caption>Metingen per gram gist per uur</caption><thead><tr><th>Conditie</th><th>Glucoseverbruik (mmol)</th><th>Ethanol (mmol)</th><th>CO₂ (mmol)</th></tr></thead><tbody><tr><td>Met zuurstof</td><td>1,0</td><td>0</td><td>6</td></tr><tr><td>Zonder zuurstof</td><td>16</td><td>32</td><td>32</td></tr></tbody></table>",
+   "gegeven": [
+    "Alcoholische gisting: glucose → 2 ethanol + 2 CO₂."
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/eiwitten-in-interactie/gist.jpg",
+     "alt": "Microscopisch beeld van ovale gistcellen, sommige met een knop.",
+     "bijschrift": "Bakkersgist (Saccharomyces cerevisiae) onder de microscoop, DIC. Foto: Masur, publiek domein, Wikimedia Commons."
+    }
+   ]
+  },
+  {
+   "id": "eiw2-c13",
+   "titel": "Hemolyse na een bonenmaaltijd",
+   "lessen": [
+    6
+   ],
+   "tekst": "<p>Een man van 24 wordt opgenomen met donkere urine, vermoeidheid en geelzucht, twee dagen nadat hij een grote schaal tuinbonen at. Het lab vindt:</p><table><caption>Labuitslagen</caption><thead><tr><th>Bepaling</th><th>Patiënt</th><th>Referentie</th></tr></thead><tbody><tr><td>Hemoglobine</td><td>6,0 mmol/L</td><td>8,5–11,0 mmol/L</td></tr><tr><td>LDH</td><td>720 U/L</td><td>&lt; 250 U/L</td></tr><tr><td>G6PD-activiteit in rode bloedcellen</td><td>sterk verlaagd</td><td>normaal</td></tr></tbody></table>",
+   "gegeven": [
+    "NADPH houdt glutathion gereduceerd; gereduceerd glutathion ruimt waterstofperoxide op."
+   ]
+  },
+  {
+   "id": "eiw2-c14",
+   "titel": "Een groeicurve lezen",
+   "lessen": [
+    7
+   ],
+   "tekst": "<p>Een vloeibare kweek van een bacterie wordt elk uur uitgeplaat om het aantal levende cellen te tellen.</p><table><caption>Levende cellen in de kweek</caption><thead><tr><th>Tijd (uur)</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>7</th><th>9</th><th>11</th></tr></thead><tbody><tr><td>KVE/mL</td><td>1,0 × 10⁴</td><td>1,0 × 10⁴</td><td>4,0 × 10⁴</td><td>1,6 × 10⁵</td><td>6,4 × 10⁵</td><td>2,6 × 10⁶</td><td>6 × 10⁶</td><td>6 × 10⁶</td><td>1,5 × 10⁶</td></tr></tbody></table>",
+   "gegeven": [
+    "N = N₀ × 2ⁿ, met n het aantal generaties."
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/eiwitten-in-interactie/groeicurve.svg",
+     "alt": "Groeicurve op logaritmische schaal: vlak tot 1 uur (A), rechte stijging tot 5 uur (B), plateau van 6 tot 9 uur (C) en daarna een daling (D).",
+     "bijschrift": "Levende cellen (log-schaal) tegen de tijd, met de fasen A tot en met D."
+    },
+    {
+     "src": "img/toets/eiwitten-in-interactie/kolonies.jpg",
+     "alt": "Agarplaat met gele uitstrijken en losse ronde kolonies aan het eind van de strijk.",
+     "bijschrift": "Kolonies op een agarplaat. Foto: onbekende maker, publiek domein, Wikimedia Commons."
+    }
+   ]
+  },
+  {
+   "id": "eiw2-c15",
+   "titel": "Antibiogram van een urinestam",
+   "lessen": [
+    7
+   ],
+   "tekst": "<p>Uit de urine van een patiënt wordt een E. coli gekweekt. Met de diskdiffusiemethode wordt een antibiogram gemaakt; een ATCC-controlestam valt binnen zijn verwachte bereik. Voor deze oefening gebruik je de fictieve grenswaarden in de tabel.</p><table><caption>Zonediameters en grenswaarden (fictief)</caption><thead><tr><th>Middel</th><th>Zone (mm)</th><th>Gevoelig bij ≥</th><th>Resistent bij &lt;</th></tr></thead><tbody><tr><td>Ampicilline (AMP)</td><td>6</td><td>14</td><td>14</td></tr><tr><td>Amoxicilline + clavulaanzuur (AMC)</td><td>20</td><td>19</td><td>19</td></tr><tr><td>Ciprofloxacine (CIP)</td><td>28</td><td>25</td><td>22</td></tr><tr><td>Gentamicine (GEN)</td><td>19</td><td>17</td><td>17</td></tr></tbody></table>",
+   "gegeven": [
+    "Een zone van 6 mm is het schijfje zelf: geen remming."
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/eiwitten-in-interactie/antibiogram.svg",
+     "alt": "Agarplaat met vier schijfjes: rond AMP geen remmingszone, rond AMC 20 mm, rond CIP 28 mm en rond GEN 19 mm.",
+     "bijschrift": "Remmingszones na een nacht incuberen."
+    },
+    {
+     "src": "img/toets/eiwitten-in-interactie/diskdiffusie.jpg",
+     "alt": "Stapel Mueller-Hintonplaten met antibioticaschijfjes; rond een deel van de schijfjes zijn heldere remmingszones te zien.",
+     "bijschrift": "Platen van een diskdiffusietest. Foto: Microrao, CC BY-SA 4.0, Wikimedia Commons."
+    }
+   ]
+  },
+  {
+   "id": "eiw2-c16",
+   "titel": "Determinatie van een onbekende staaf",
+   "lessen": [
+    7
+   ],
+   "tekst": "<p>Een groep krijgt een onbekende stam uit een feces-monster en voert de eerste determinatietesten uit.</p><table><caption>Resultaten</caption><thead><tr><th>Test</th><th>Resultaat</th></tr></thead><tbody><tr><td>Gramkleuring</td><td>roze staven</td></tr><tr><td>Groei op MacConkey</td><td>ja, roze kolonies</td></tr><tr><td>Oxidase</td><td>negatief</td></tr><tr><td>Katalase</td><td>positief</td></tr><tr><td>Indol</td><td>positief</td></tr></tbody></table>",
+   "gegeven": [
+    "Determineren gaat volgens een schema: eerst gramkleuring en morfologie, dan losse testen, dan een API-strip."
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/eiwitten-in-interactie/macconkey.jpg",
+     "alt": "MacConkey-agar: links roze uitstrijken van een lactosevergister, rechts kleurloze kolonies op geelachtig medium van een niet-lactosevergister.",
+     "bijschrift": "MacConkey-agar met twee stammen. Foto: Medimicro, publiek domein, Wikimedia Commons."
+    }
+   ]
+  },
+  {
+   "id": "eiw2-c17",
+   "titel": "Enolase in de liquor van de patiënt",
+   "lessen": [
+    8
+   ],
+   "tekst": "<p>Bij de jongen met bacteriële meningitis wordt liquor afgenomen bij binnenkomst en na 48 uur behandeling met antibiotica en een ontstekingsremmer. Jouw groep meet:</p><table><caption>Liquoronderzoek</caption><thead><tr><th>Monster</th><th>Totaal eiwit (g/L)</th><th>Enolase-activiteit (U/L)</th><th>Band 47 kDa op blot (anti-enolase-γ)</th></tr></thead><tbody><tr><td>Bij binnenkomst</td><td>1,8</td><td>24</td><td>sterk</td></tr><tr><td>Na 48 uur</td><td>0,9</td><td>9</td><td>zwak</td></tr></tbody></table>",
+   "gegeven": [
+    "Neuronspecifiek enolase (enolase-γ, ENO2) komt vrij als neuronen beschadigd raken."
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/eiwitten-in-interactie/enolase.jpg",
+     "alt": "Lintmodel van enolase uit gist: twee subeenheden, elk met een tonvormig gebied van bètastrengen en alfahelices.",
+     "bijschrift": "Kristalstructuur van gistenolase (PDB 1ONE). Foto: Larsen, Wedekind, Rayment e.a. (PDB 1ONE), CC BY-SA 4.0, Wikimedia Commons."
+    }
+   ]
+  },
+  {
+   "id": "eiw2-c18",
+   "titel": "Troubleshooting: waar is de activiteit gebleven?",
+   "lessen": [
+    8
+   ],
+   "tekst": "<p>Een groep zuivert enolase en loopt tegen twee problemen aan. Ze noteren:</p><table><caption>Logboek van de groep</caption><thead><tr><th>Stap</th><th>Waarneming</th></tr></thead><tbody><tr><td>IEC, Q-kolom, pH 6,0</td><td>alle activiteit in de doorloop</td></tr><tr><td>Na herhaling bij andere pH</td><td>enolase bindt en elueert netjes</td></tr><tr><td>Activiteitsmeting van de pool</td><td>band op de blot, maar activiteit 0 U/L</td></tr><tr><td>Samenstelling elutiebuffer</td><td>20 mM Tris, 0,3 M NaCl, 5 mM EDTA</td></tr></tbody></table>",
+   "gegeven": [
+    "Het eiwit in deze oefening heeft een pI van 6,8 (fictieve waarde)."
+   ]
+  }
+ ],
+ "vragen": [
+  {
+   "id": "eiw2-q001",
+   "les_nr": 1,
+   "onderwerp": "Pancreasinsufficiëntie",
+   "niveau": "analyseren",
+   "punten": 4,
+   "casus": "eiw2-c01",
+   "vraag": "Welke verteringsprocessen vallen uit als de pancreas te weinig verteringssap afgeeft?",
+   "kern": [
+    "De <b>eiwitvertering</b> in het duodenum: trypsine en chymotrypsine ontbreken, alleen pepsine uit de maag heeft dan gewerkt.",
+    "De <b>vetvertering</b>: zonder pancreaslipase worden triglyceriden nauwelijks gesplitst.",
+    "De <b>zetmeelvertering</b>: pancreasamylase ontbreekt, alleen speekselamylase heeft kort gewerkt.",
+    "De <b>neutralisatie</b> van de zure chymus, omdat het bicarbonaat uit de pancreas ontbreekt."
+   ],
+   "waarom": "De pancreas levert dus voor alle drie de macronutriënten een sleutelenzym; dat maakt uitval zo ingrijpend."
+  },
+  {
+   "id": "eiw2-q002",
+   "les_nr": 1,
+   "onderwerp": "Pancreasinsufficiëntie",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c01",
+   "vraag": "Waarom krijgt een patiënt met slechte vetvertering eerder een tekort aan vitamine A en D dan aan vitamine C?",
+   "kern": [
+    "Vitamine A, D, E en K zijn <b>vetoplosbaar</b>: ze worden samen met de vetten opgenomen en via chylomicronen afgevoerd.",
+    "Worden vetten slecht verteerd, dan verlaten ze grotendeels onverteerd het lichaam, en de vetoplosbare vitamines gaan mee.",
+    "Vitamine C (en de B-groep) is <b>wateroplosbaar</b> en wordt onafhankelijk van vet opgenomen."
+   ],
+   "waarom": "Vetrijke, glimmende ontlasting (steatorroe) is het zichtbare teken van slechte vetvertering."
+  },
+  {
+   "id": "eiw2-q003",
+   "les_nr": 1,
+   "onderwerp": "Pancreasinsufficiëntie",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c01",
+   "vraag": "Waarom krijgt een patiënt pancreasenzymen als capsule met een maagsapbestendig omhulsel bij de maaltijd?",
+   "kern": [
+    "De enzymen zijn <b>eiwitten</b>: in de maag (pH ongeveer 2) zouden ze denatureren en door pepsine worden afgebroken.",
+    "Het omhulsel lost pas op bij de hogere pH van het <b>duodenum</b>, waar de enzymen moeten werken.",
+    "Ze moeten er zijn op het moment dat er voedsel is: daarom bij de maaltijd."
+   ],
+   "waarom": "Hetzelfde principe zie je bij het lichaam zelf: de pancreas geeft de proteasen inactief af, zodat ze pas in het lumen actief worden."
+  },
+  {
+   "id": "eiw2-q004",
+   "les_nr": 1,
+   "onderwerp": "Glucosehomeostase",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c02",
+   "vraag": "Wat doet de lever in het eerste uur na een koolhydraatrijke maaltijd?",
+   "kern": [
+    "De bloedglucose stijgt, de β-cellen van de pancreas geven <b>insuline</b> af.",
+    "Insuline zet de lever (en spieren) aan om glucose op te nemen en op te slaan als <b>glycogeen</b>.",
+    "Het overschot dat niet als glycogeen past, wordt omgezet in vet."
+   ],
+   "waarom": "Het resultaat is dat de bloedglucose binnen enkele uren weer naar de normaalwaarde zakt."
+  },
+  {
+   "id": "eiw2-q005",
+   "les_nr": 1,
+   "onderwerp": "Glucosehomeostase",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c02",
+   "vraag": "Hoe houdt het lichaam de bloedglucose op peil vier uur na de laatste maaltijd?",
+   "kern": [
+    "De bloedglucose zakt; de α-cellen van de pancreas geven <b>glucagon</b> af.",
+    "Glucagon zet de lever aan tot <b>afbraak van glycogeen</b> (glycogenolyse); de lever geeft glucose af aan het bloed.",
+    "Zo werken insuline en glucagon als tegenspelers in een negatieve terugkoppeling."
+   ],
+   "waarom": "Spierglycogeen levert geen glucose aan het bloed: dat gebruikt de spier zelf."
+  },
+  {
+   "id": "eiw2-q006",
+   "les_nr": 1,
+   "onderwerp": "Glucosehomeostase",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c02",
+   "vraag": "Waarom gaat bloed uit de darm eerst via de poortader naar de lever?",
+   "kern": [
+    "Zo komt alle opgenomen glucose eerst langs het orgaan dat de <b>glucosehomeostase</b> regelt.",
+    "De lever kan pieken afvlakken door glucose op te slaan en dalen opvangen door glucose af te geven.",
+    "Daarnaast ontgift de lever stoffen uit de darm voordat ze de rest van het lichaam bereiken."
+   ],
+   "waarom": "Vet gaat juist niet via de poortader, maar als chylomicronen via de lymfe."
+  },
+  {
+   "id": "eiw2-q007",
+   "les_nr": 1,
+   "onderwerp": "Vertering",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wat houdt <b>Pepsinogeen</b> in? Noem de kernpunten.",
+   "kern": [
+    "De <b>inactieve voorloper</b> van pepsine, uitgescheiden door de hoofdcellen van de maag.",
+    "In het maaglumen knipt het zoutzuur er een stuk af, waardoor actief pepsine ontstaat; pepsine activeert daarna zelf meer pepsinogeen.",
+    "Zo verteert de maag zijn eigen cellen niet."
+   ],
+   "waarom": "Dezelfde truc zie je bij trypsinogeen uit de pancreas, dat pas in het duodenum actief wordt."
+  },
+  {
+   "id": "eiw2-q008",
+   "les_nr": 1,
+   "onderwerp": "Vertering",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wat houdt <b>Galzouten bij de vetvertering</b> in? Noem de kernpunten.",
+   "kern": [
+    "Gal wordt in de lever gemaakt en in de galblaas opgeslagen; het bevat <b>geen verteringsenzymen</b>.",
+    "Galzouten <b>emulgeren</b> vet: ze breken grote vetdruppels op in kleine, waardoor het oppervlak voor lipase veel groter wordt.",
+    "Pancreaslipase splitst daarna de triglyceriden in vetzuren en monoglyceriden."
+   ],
+   "waarom": "Veelgemaakte fout: gal 'verteert' vet. Het maakt vertering mogelijk, maar knipt zelf geen bindingen."
+  },
+  {
+   "id": "eiw2-q009",
+   "les_nr": 1,
+   "onderwerp": "Vertering",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wat houdt <b>Zetmeelvertering van mond tot darmwand</b> in? Noem de kernpunten.",
+   "kern": [
+    "In de mond begint <b>speekselamylase</b> zetmeel te knippen tot kleinere suikers.",
+    "In het duodenum gaat <b>pancreasamylase</b> verder tot maltose en andere disachariden.",
+    "Enzymen in de <b>borstelzoom</b> van de darmwand (disacharidasen zoals maltase) knippen die tot glucose, dat wordt opgenomen."
+   ],
+   "waarom": "In de maag stopt speekselamylase, omdat het daar bij pH 2 denatureert."
+  },
+  {
+   "id": "eiw2-q010",
+   "les_nr": 1,
+   "onderwerp": "Energieopslag",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wat houdt <b>Energie-inhoud van vet, koolhydraat en eiwit</b> in? Noem de kernpunten.",
+   "kern": [
+    "Vet levert ongeveer <b>9 kcal (38 kJ) per gram</b>.",
+    "Koolhydraat en eiwit leveren elk ongeveer <b>4 kcal (17 kJ) per gram</b>.",
+    "Rekenvoorbeeld: 10 g vet + 30 g koolhydraat = 90 + 120 = 210 kcal."
+   ],
+   "waarom": "Daarom is vet de compactste vorm van energieopslag."
+  },
+  {
+   "id": "eiw2-q011",
+   "les_nr": 1,
+   "onderwerp": "Zelfstudie Biochemie 0",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wat houdt <b>Basaal metabolisme (BMR)</b> in? Noem de kernpunten.",
+   "kern": [
+    "Het energieverbruik van een <b>endotherm</b> dier in rust: nuchter, niet gestrest en bij een temperatuur waarbij het geen energie aan opwarmen of afkoelen hoeft te besteden.",
+    "Bij een <b>ectotherm</b> dier heet het standaardmetabolisme (SMR), gemeten bij een vaste temperatuur.",
+    "Per kilogram lichaamsgewicht hebben kleine dieren een hoger metabolisme dan grote."
+   ],
+   "waarom": "Campbell 40.4 hoort bij de zelfstudie Biochemie 0, die meetelt voor deeltoets 1."
+  },
+  {
+   "id": "eiw2-q012",
+   "les_nr": 1,
+   "onderwerp": "Zelfstudie Biochemie 0",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wat houdt <b>Negatieve en positieve terugkoppeling</b> in? Noem de kernpunten.",
+   "kern": [
+    "<b>Negatieve terugkoppeling</b> dempt een verandering en brengt een waarde terug naar het instelpunt, zoals bij lichaamstemperatuur en bloedglucose.",
+    "<b>Positieve terugkoppeling</b> versterkt een verandering, zoals bij de bevalling of de activering van pepsinogeen door pepsine.",
+    "Homeostase berust vooral op negatieve terugkoppeling."
+   ],
+   "waarom": "Een instelpunt kan wel verschuiven, bijvoorbeeld bij koorts."
+  },
+  {
+   "id": "eiw2-q013",
+   "les_nr": 1,
+   "onderwerp": "Vertering",
+   "niveau": "onthouden",
+   "punten": 2,
+   "vraag": "Koppel elk verteringsenzym aan het orgaan dat het afgeeft.",
+   "paren": [
+    {
+     "term": "Pepsine",
+     "oms": "maag (hoofdcellen, als pepsinogeen)"
+    },
+    {
+     "term": "Trypsine",
+     "oms": "pancreas"
+    },
+    {
+     "term": "Speekselamylase",
+     "oms": "speekselklieren"
+    },
+    {
+     "term": "Maltase",
+     "oms": "borstelzoom van de dunne darm"
+    },
+    {
+     "term": "Galzouten (geen enzym)",
+     "oms": "lever, opgeslagen in de galblaas"
+    }
+   ],
+   "waarom": "Proteasen uit maag en pancreas worden inactief afgegeven; disacharidasen zitten vast in de borstelzoom; gal emulgeert alleen."
+  },
+  {
+   "id": "eiw2-q014",
+   "les_nr": 1,
+   "onderwerp": "Vertering",
+   "niveau": "onthouden",
+   "punten": 2,
+   "vraag": "Zet de route van een stuk brood door het spijsverteringskanaal in de goede volgorde.",
+   "volgorde": [
+    "mond",
+    "farynx en slokdarm",
+    "maag",
+    "duodenum",
+    "jejunum en ileum",
+    "dikke darm"
+   ],
+   "waarom": "De dunne darm bestaat uit duodenum, jejunum en ileum; in het duodenum komen de sappen van pancreas en lever erbij."
+  },
+  {
+   "id": "eiw2-q015",
+   "les_nr": 1,
+   "onderwerp": "Vertering",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Geef bij elke bewering aan of ze juist of onjuist is.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "Vetten worden als chylomicronen via de lymfe afgevoerd.",
+      0
+     ],
+     [
+      "Gal bevat lipase.",
+      1
+     ],
+     [
+      "De meeste enzymatische vertering gebeurt in het duodenum.",
+      0
+     ],
+     [
+      "Pepsine werkt optimaal bij pH 7.",
+      1
+     ],
+     [
+      "Het colon wint vooral water terug.",
+      0
+     ]
+    ]
+   },
+   "waarom": "Gal emulgeert alleen; pepsine werkt bij pH rond 2."
+  },
+  {
+   "id": "eiw2-q016",
+   "les_nr": 1,
+   "onderwerp": "Energieopslag",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Een snack bevat 12 g vet, 20 g koolhydraat en 5 g eiwit. Hoeveel kcal levert de snack ongeveer? Gebruik 9 kcal/g voor vet en 4 kcal/g voor koolhydraat en eiwit.",
+   "reken": {
+    "antwoord": 208,
+    "eenheid": "kcal",
+    "marge": 0.02,
+    "uitwerking": "12 × 9 + (20 + 5) × 4 = 108 + 100 = 208 kcal"
+   },
+   "waarom": "Vet levert per gram ruim twee keer zoveel energie als koolhydraat of eiwit."
+  },
+  {
+   "id": "eiw2-q017",
+   "les_nr": 1,
+   "onderwerp": "Energieopslag",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Welk hormoon zet de lever aan tot afbraak van glycogeen als de bloedglucose daalt?",
+   "opties": [
+    "Insuline",
+    "Glucagon",
+    "Pepsine",
+    "Secretine"
+   ],
+   "correct": 1,
+   "waarom": "Glucagon uit de α-cellen van de pancreas stimuleert de glycogenolyse in de lever.",
+   "valkuil": "Insuline doet juist het omgekeerde: opslag als glycogeen."
+  },
+  {
+   "id": "eiw2-q018",
+   "les_nr": 1,
+   "onderwerp": "Voeding",
+   "niveau": "onthouden",
+   "punten": 1,
+   "vraag": "Welke vitamine is wateroplosbaar?",
+   "opties": [
+    "Vitamine A",
+    "Vitamine D",
+    "Vitamine C",
+    "Vitamine K"
+   ],
+   "correct": 2,
+   "waarom": "Vitamine B en C zijn wateroplosbaar; A, D, E en K zijn vetoplosbaar."
+  },
+  {
+   "id": "eiw2-q019",
+   "les_nr": 2,
+   "onderwerp": "Zuiveringstabel",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c03",
+   "vraag": "Na een IEC-stap heb je 15 mg eiwit met 480 U enolase-activiteit; het lysaat had 400 mg met 800 U. Bereken de specifieke activiteit en de zuiveringsfactor.",
+   "kern": [
+    "Specifieke activiteit na IEC = 480 U ÷ 15 mg = <b>32 U/mg</b>.",
+    "Specifieke activiteit van het lysaat = 800 U ÷ 400 mg = 2 U/mg.",
+    "Zuiveringsfactor = 32 ÷ 2 = <b>16 keer</b> zuiverder."
+   ],
+   "waarom": "Let op de eenheden: activiteit in U, eiwit in mg, specifieke activiteit in U/mg."
+  },
+  {
+   "id": "eiw2-q020",
+   "les_nr": 2,
+   "onderwerp": "Zuiveringstabel",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c03",
+   "vraag": "Waarom daalt de opbrengst van een zuivering bij elke stap terwijl de specifieke activiteit stijgt?",
+   "kern": [
+    "Bij elke stap verlies je ook een deel van je <b>enzym</b> (in andere fracties, door denaturatie of door wat in de kolom achterblijft): de opbrengst daalt, hier van 100% naar 60%.",
+    "Je verliest naar verhouding veel <b>meer ander eiwit</b>: daardoor stijgt de activiteit per mg.",
+    "Een goede stap verliest weinig activiteit en veel ander eiwit."
+   ],
+   "waarom": "Opbrengst = activiteit na de stap ÷ activiteit in het lysaat × 100%."
+  },
+  {
+   "id": "eiw2-q021",
+   "les_nr": 2,
+   "onderwerp": "Zuiveringstabel",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c03",
+   "vraag": "Je brengt de opgeloste ASP-pellet direct op een ionwisselaar en vindt het meeste enzym in de doorloop. Wat is de meest waarschijnlijke oorzaak?",
+   "kern": [
+    "Na de precipitatie zit er nog veel <b>ammoniumsulfaat</b> in het monster: de ionsterkte is hoog.",
+    "Bij hoog zout concurreren de zoutionen met het eiwit om de geladen groepen van de kolom; het eiwit bindt dan niet en loopt door.",
+    "Oplossing: eerst <b>ontzouten</b> (dialyse of een ontzoutkolom) in de bindingsbuffer met laag zout."
+   ],
+   "waarom": "Hetzelfde zout dat je in de vorige stap nodig had, stoort in de volgende: bij elke overgang tussen technieken kijk je naar de buffer."
+  },
+  {
+   "id": "eiw2-q022",
+   "les_nr": 2,
+   "onderwerp": "Ionwisseling",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c04",
+   "vraag": "Een mengsel van eiwit X (pI 4,8), Y (pI 6,5) en Z (pI 9,5) gaat bij pH 7,5 op een anionwisselaar (Q-kolom). Welke eiwitten binden?",
+   "kern": [
+    "Bij pH 7,5 zijn X en Y <b>negatief</b> geladen (pH boven hun pI): zij binden aan de positieve Q-kolom.",
+    "Z is bij pH 7,5 <b>positief</b> geladen (pH onder pI 9,5): dat bindt niet en zit in de doorloop.",
+    "De doorloop is daarom de eerste piek in het chromatogram, nog vóór de zoutgradiënt begint."
+   ],
+   "waarom": "Vuistregel: pH boven pI geeft een negatief eiwit, pH onder pI een positief eiwit."
+  },
+  {
+   "id": "eiw2-q023",
+   "les_nr": 2,
+   "onderwerp": "Ionwisseling",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c04",
+   "vraag": "In welke volgorde elueren X (pI 4,8) en Y (pI 6,5) van een Q-kolom bij pH 7,5 met een oplopende zoutgradiënt?",
+   "kern": [
+    "Y ligt met pI 6,5 maar één pH-eenheid onder de buffer-pH: het is <b>zwak negatief</b> en laat bij lage zoutconcentratie al los.",
+    "X ligt bijna drie pH-eenheden onder de buffer-pH: het is <b>sterk negatief</b> en elueert pas bij hoog zout.",
+    "Volgorde: Z (doorloop), dan Y (piek 2), dan X (piek 3)."
+   ],
+   "waarom": "Hoe groter de netto lading, hoe sterker de binding en hoe meer zout er nodig is om het eiwit los te maken."
+  },
+  {
+   "id": "eiw2-q024",
+   "les_nr": 2,
+   "onderwerp": "Ionwisseling",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c04",
+   "vraag": "Je wilt eiwit Z (pI 9,5) juist laten binden. Welke kolom en welke pH kies je?",
+   "kern": [
+    "Een <b>kationwisselaar</b> (S-kolom): die is zelf negatief en bindt positief geladen eiwitten.",
+    "Een buffer ongeveer <b>één pH-eenheid onder de pI</b>, dus rond pH 8,5: Z is dan positief.",
+    "X en Y zijn bij pH 8,5 negatief en lopen door; Z elueer je daarna met oplopend zout."
+   ],
+   "waarom": "Te ver van de pI af werken kan een eiwit denatureren; één eenheid is genoeg lading om te binden."
+  },
+  {
+   "id": "eiw2-q025",
+   "les_nr": 2,
+   "onderwerp": "Eiwitkwantificatie",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Bradford-ijklijn: A595 = 0,050 per µg/mL. Een 5 keer verdund monster meet A595 = 0,450 na aftrek van de blanco. Wat is de eiwitconcentratie van het onverdunde monster?",
+   "kern": [
+    "Concentratie in de cuvet: 0,450 ÷ 0,050 = <b>9,0 µg/mL</b>.",
+    "Vermenigvuldig met de verdunningsfactor: 9,0 × 5 = <b>45 µg/mL</b>.",
+    "Controleer dat de gemeten absorptie binnen het bereik van de ijklijn valt; anders verdun je opnieuw."
+   ],
+   "waarom": "Veelgemaakte fout: de verdunningsfactor vergeten, of buiten de ijklijn extrapoleren."
+  },
+  {
+   "id": "eiw2-q026",
+   "les_nr": 2,
+   "onderwerp": "Eiwitkwantificatie",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wanneer kies je een A280-meting en wanneer de Bradford-methode?",
+   "kern": [
+    "<b>A280</b>: snel, zonder reagens en het monster blijft bruikbaar; maar het signaal hangt af van tryptofaan en tyrosine, en DNA (dat bij 260 nm piekt) stoort.",
+    "<b>Bradford</b>: gevoeliger en goedkoop, maar de respons verschilt per eiwit, het monster is daarna niet meer bruikbaar en detergentia zoals SDS storen.",
+    "In een ruw lysaat met veel DNA is A280 daarom onbetrouwbaar."
+   ],
+   "waarom": "Gebruik bij Bradford een ijklijn van een standaardeiwit (bijvoorbeeld BSA) en vermeld welke standaard je gebruikte."
+  },
+  {
+   "id": "eiw2-q027",
+   "les_nr": 2,
+   "onderwerp": "Eiwitisolatie",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wat houdt <b>Lysozym bij celdisruptie</b> in? Noem de kernpunten.",
+   "kern": [
+    "Een enzym dat het <b>peptidoglycaan</b> van de bacteriële celwand afbreekt: een voorzichtige, enzymatische lysismethode.",
+    "Bij grampositieve bacteriën ligt het peptidoglycaan aan de buitenkant en is het goed bereikbaar.",
+    "Bij gramnegatieve bacteriën schermt de buitenmembraan het af; daar helpt EDTA, dat de buitenmembraan destabiliseert."
+   ],
+   "waarom": "Vaak combineer je lysozym met een korte sonificatie om het DNA te breken en de viscositeit te verlagen."
+  },
+  {
+   "id": "eiw2-q028",
+   "les_nr": 2,
+   "onderwerp": "Ammoniumsulfaatprecipitatie",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wat houdt <b>Ionsterkte van een zoutoplossing (I = ½ Σ c·z²)</b> in? Noem de kernpunten.",
+   "kern": [
+    "Je telt voor elk ion de concentratie maal het kwadraat van de lading op en halveert het geheel.",
+    "1 M NaCl: ½ × (1 × 1² + 1 × 1²) = <b>1 M</b>.",
+    "1 M (NH₄)₂SO₄: ½ × (2 × 1² + 1 × 2²) = <b>3 M</b>: het tweewaardige sulfaation telt zwaar mee."
+   ],
+   "waarom": "Daarom is ammoniumsulfaat zo effectief bij het uitzouten: per mol geeft het een hoge ionsterkte."
+  },
+  {
+   "id": "eiw2-q029",
+   "les_nr": 2,
+   "onderwerp": "Iso-elektrische focussering",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Waar stopt een eiwit met pI 7,0 op een IEF-gel met een pH-gradiënt van 3 tot 10?",
+   "kern": [
+    "Op de plek in de gel waar de <b>pH 7,0</b> is.",
+    "Daar is de netto lading <b>nul</b>, dus trekt het elektrische veld er niet meer aan.",
+    "Komt het eiwit in een zuurder gebied, dan wordt het positief en loopt het terug naar de kathode; in een basischer gebied gebeurt het omgekeerde."
+   ],
+   "waarom": "Daardoor focust elk eiwit in een scherpe band, ongeacht waar het op de gel begon."
+  },
+  {
+   "id": "eiw2-q030",
+   "les_nr": 2,
+   "onderwerp": "Eiwitisolatie",
+   "niveau": "onthouden",
+   "punten": 2,
+   "vraag": "Koppel elke lysismethode aan het type monster waarvoor ze vooral wordt gebruikt.",
+   "paren": [
+    {
+     "term": "French press",
+     "oms": "micro-organismen met een celwand"
+    },
+    {
+     "term": "Osmotische lysis",
+     "oms": "gekweekte dierlijke cellen in suspensie"
+    },
+    {
+     "term": "Vijzel en mortier in vloeibare stikstof",
+     "oms": "vast weefsel"
+    },
+    {
+     "term": "Lysozym",
+     "oms": "bacteriën"
+    },
+    {
+     "term": "Cellulase en pectinase",
+     "oms": "plantencellen"
+    }
+   ],
+   "waarom": "Krachtige mechanische methoden zijn nodig bij een celwand of stevig weefsel; dierlijke cellen zonder wand barsten al in een hypotone oplossing."
+  },
+  {
+   "id": "eiw2-q031",
+   "les_nr": 2,
+   "onderwerp": "Ionwisselingschromatografie",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Zet de stappen van een IEC-scheiding in de goede volgorde.",
+   "volgorde": [
+    "kolom equilibreren in bindingsbuffer met laag zout",
+    "monster opbrengen bij een pH waarbij het eiwit geladen is",
+    "wassen: niet-gebonden eiwit loopt door",
+    "elueren met een oplopende zoutgradiënt",
+    "fracties opvangen en A280 en activiteit meten"
+   ],
+   "waarom": "Binden gebeurt bij laag zout; de zoutionen verdringen het eiwit pas tijdens de elutie."
+  },
+  {
+   "id": "eiw2-q032",
+   "les_nr": 2,
+   "onderwerp": "Ionwisselingschromatografie",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Een eiwit heeft pI 5,5. Geef voor elke situatie aan of het eiwit bindt.",
+   "matrix": {
+    "kolommen": [
+     "bindt",
+     "bindt niet"
+    ],
+    "rijen": [
+     [
+      "Q-kolom (anionwisselaar), pH 7,0, laag zout",
+      0
+     ],
+     [
+      "S-kolom (kationwisselaar), pH 7,0, laag zout",
+      1
+     ],
+     [
+      "S-kolom, pH 4,5, laag zout",
+      0
+     ],
+     [
+      "Q-kolom, pH 7,0, 1 M NaCl",
+      1
+     ]
+    ]
+   },
+   "waarom": "Boven de pI is het eiwit negatief en bindt het aan een Q-kolom, onder de pI positief en bindt het aan een S-kolom; bij hoog zout bindt niets.",
+   "valkuil": "Bij 1 M NaCl concurreren de zoutionen; het eiwit loopt door."
+  },
+  {
+   "id": "eiw2-q033",
+   "les_nr": 2,
+   "onderwerp": "Eiwitkwantificatie",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "De ijklijn van een Bradford-test is A595 = 0,040 × c (c in µg/mL). Een monster dat 10 keer verdund is, geeft A595 = 0,320 na aftrek van de blanco. Wat is de eiwitconcentratie van het onverdunde monster in µg/mL?",
+   "reken": {
+    "antwoord": 80,
+    "eenheid": "µg/mL",
+    "marge": 0.02,
+    "uitwerking": "0,320 ÷ 0,040 = 8,0 µg/mL in de cuvet; × 10 = 80 µg/mL"
+   },
+   "waarom": "Eerst de concentratie in de meetoplossing berekenen, dan terugrekenen met de verdunningsfactor."
+  },
+  {
+   "id": "eiw2-q034",
+   "les_nr": 2,
+   "onderwerp": "Zuiveringstabel",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "eiw2-c03",
+   "vraag": "Bereken de opbrengst (in %) van de IEC-pool ten opzichte van het lysaat.",
+   "reken": {
+    "antwoord": 60,
+    "eenheid": "%",
+    "marge": 0.01,
+    "uitwerking": "480 U ÷ 800 U × 100% = 60%"
+   },
+   "waarom": "Opbrengst rekent altijd met activiteit, niet met totaal eiwit."
+  },
+  {
+   "id": "eiw2-q035",
+   "les_nr": 2,
+   "onderwerp": "Ammoniumsulfaatprecipitatie",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Eiwit A slaat neer bij 30% ammoniumsulfaat, eiwit B pas bij 70%. Wat zegt dat?",
+   "opties": [
+    "A is hydrofieler dan B",
+    "A is hydrofober dan B",
+    "A heeft een hogere pI dan B",
+    "A is groter dan B"
+   ],
+   "correct": 1,
+   "waarom": "Hoe minder zout nodig is om een eiwit neer te slaan, hoe hydrofober het oppervlak."
+  },
+  {
+   "id": "eiw2-q036",
+   "les_nr": 2,
+   "onderwerp": "Iso-elektrisch punt",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Wat is de netto lading van een eiwit met pI 8,0 in een buffer van pH 6,0?",
+   "opties": [
+    "positief",
+    "negatief",
+    "nul",
+    "dat hangt af van de grootte"
+   ],
+   "correct": 0,
+   "waarom": "Onder de pI neemt het eiwit protonen op en is het netto positief."
+  },
+  {
+   "id": "eiw2-q037",
+   "les_nr": 2,
+   "onderwerp": "Ionwisselingschromatografie",
+   "niveau": "analyseren",
+   "punten": 1,
+   "casus": "eiw2-c04",
+   "vraag": "Wijs in het chromatogram de piek aan waarin eiwit X (pI 4,8) zit.",
+   "aanwijs": {
+    "afbeelding": {
+     "src": "img/toets/eiwitten-in-interactie/iec-chromatogram.svg",
+     "alt": "Chromatogram met drie pieken en een zoutgradiënt"
+    },
+    "gebieden": [
+     {
+      "id": "p1",
+      "x": 15,
+      "y": 18,
+      "w": 10,
+      "h": 60,
+      "label": "piek 1"
+     },
+     {
+      "id": "p2",
+      "x": 43,
+      "y": 40,
+      "w": 10,
+      "h": 38,
+      "label": "piek 2"
+     },
+     {
+      "id": "p3",
+      "x": 63,
+      "y": 26,
+      "w": 10,
+      "h": 52,
+      "label": "piek 3"
+     }
+    ],
+    "correct": "p3"
+   },
+   "waarom": "X is bij pH 7,5 het sterkst negatief geladen en elueert dus bij het hoogste zout: piek 3."
+  },
+  {
+   "id": "eiw2-q038",
+   "les_nr": 3,
+   "onderwerp": "Gel en blot",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c05",
+   "vraag": "Op een SDS-PAGE-gel loopt de sterkste band van de IEC-pool tussen de markerbanden van 55 en 35 kDa, iets dichter bij 55. Past dat bij enolase?",
+   "kern": [
+    "Ja: een enolase-subeenheid weegt ongeveer <b>47 kDa</b>, en die ligt tussen 55 en 35 kDa, dichter bij 55 (de schaal is logaritmisch).",
+    "SDS-PAGE meet het molecuulgewicht van de <b>gedenatureerde keten</b>, dus van één subeenheid.",
+    "Zekerheid dat het enolase is, geeft de gel niet: daarvoor heb je de western blot nodig."
+   ],
+   "waarom": "Het molecuulgewicht lees je af via de ijklijn log(MW) tegen de looplengte van de marker."
+  },
+  {
+   "id": "eiw2-q039",
+   "les_nr": 3,
+   "onderwerp": "Gel en blot",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c05",
+   "vraag": "Waarom laat de Coomassie-gel in de IEC-pool nog drie banden zien en de western blot maar één?",
+   "kern": [
+    "<b>Coomassie</b> kleurt aspecifiek: elk eiwit in de laan wordt zichtbaar, dus ook de verontreinigingen.",
+    "Het <b>anti-enolase-antilichaam</b> bindt alleen aan enolase: op de blot zie je alleen die band.",
+    "De pool is dus verrijkt maar nog niet zuiver; een extra stap op een ander principe (HIC of gelfiltratie) kan de rest verwijderen."
+   ],
+   "waarom": "Gel en blot vullen elkaar aan: de gel zegt hoe zuiver, de blot zegt wélke band je eiwit is."
+  },
+  {
+   "id": "eiw2-q040",
+   "les_nr": 3,
+   "onderwerp": "Gel en blot",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c05",
+   "vraag": "Waarom elueert enolase bij gelfiltratie alsof het ongeveer 90 kDa is, terwijl SDS-PAGE 47 kDa geeft?",
+   "kern": [
+    "Enolase komt in de cel voor als <b>dimeer</b>: twee subeenheden van elk ongeveer 47 kDa.",
+    "Gelfiltratie werkt onder <b>natieve</b> omstandigheden: het dimeer blijft intact en gedraagt zich als een deeltje van ruim 90 kDa.",
+    "SDS en hitte verbreken het dimeer: op SDS-PAGE zie je alleen de losse subeenheid."
+   ],
+   "waarom": "Gelfiltratie zegt dus iets over de quaternaire structuur, SDS-PAGE over de lengte van één keten."
+  },
+  {
+   "id": "eiw2-q041",
+   "les_nr": 3,
+   "onderwerp": "Western blot",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c06",
+   "vraag": "De hele blot kleurt donker en je ziet je band nauwelijks. Noem twee oorzaken.",
+   "kern": [
+    "<b>Onvoldoende geblokt</b>: lege plekken op het membraan binden de antilichamen aspecifiek.",
+    "<b>Te weinig gewassen</b> of een te hoge concentratie primair of secundair antilichaam.",
+    "Te lang ontwikkeld met het detectiesubstraat kan ook een donkere achtergrond geven."
+   ],
+   "waarom": "Pas één ding tegelijk aan, anders weet je niet wat het probleem oploste."
+  },
+  {
+   "id": "eiw2-q042",
+   "les_nr": 3,
+   "onderwerp": "Western blot",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c06",
+   "vraag": "Na het blotten zie je de marker niet op het membraan, maar na Coomassie-kleuring zitten alle eiwitten nog in de gel. Wat ging er mis?",
+   "kern": [
+    "De <b>transfer</b> is mislukt: de eiwitten zijn de gel niet uit gekomen.",
+    "Waarschijnlijk zat het membraan aan de verkeerde kant van de gel (aan de kant van de kathode), of zat er een luchtbel tussen gel en membraan.",
+    "Juiste volgorde: kathode (−), filterpapier, gel, membraan, filterpapier, anode (+); de negatieve eiwitten lopen naar de anode."
+   ],
+   "waarom": "Een voorgekleurde marker is daarom een snelle controle direct na de transfer."
+  },
+  {
+   "id": "eiw2-q043",
+   "les_nr": 3,
+   "onderwerp": "Western blot",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c06",
+   "vraag": "Ponceau S laat alle banden op het membraan zien, maar na de detectie is er geen enkel signaal. Noem mogelijke oorzaken.",
+   "kern": [
+    "Het <b>secundaire antilichaam</b> past niet bij het primaire, bijvoorbeeld anti-konijn bij een primair antilichaam uit de muis.",
+    "Het primaire antilichaam is vergeten, te sterk verdund of herkent het (gedenatureerde) eiwit niet.",
+    "Het detectiesubstraat voor HRP is verlopen of het enzym is geremd."
+   ],
+   "waarom": "Ponceau bewijst dat de transfer goed ging; het probleem zit dan in de immunodetectie."
+  },
+  {
+   "id": "eiw2-q044",
+   "les_nr": 3,
+   "onderwerp": "Gelfiltratie",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "In welke volgorde komen eiwitten van 150, 47 en 12 kDa van een gelfiltratiekolom?",
+   "kern": [
+    "<b>150 kDa eerst</b>: past niet in de poriën en loopt er snel omheen.",
+    "Daarna 47 kDa, dat deels de poriën in gaat.",
+    "<b>12 kDa als laatste</b>: dringt het diepst de poriën in en legt de langste weg af."
+   ],
+   "waarom": "Bij SDS-PAGE is het precies andersom: daar loopt het kleinste eiwit het verst."
+  },
+  {
+   "id": "eiw2-q045",
+   "les_nr": 3,
+   "onderwerp": "SDS-PAGE",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Markereiwitten van 70 en 35 kDa lopen 2,0 en 4,0 cm. Een onbekend eiwit loopt 3,0 cm. Schat het molecuulgewicht.",
+   "kern": [
+    "Op SDS-PAGE is <b>log(MW)</b> lineair met de looplengte.",
+    "log 70 = 1,845 en log 35 = 1,544; halverwege (3,0 cm) ligt log MW = 1,695.",
+    "MW = 10<sup>1,695</sup> ≈ <b>50 kDa</b>, en dus niet het rekenkundige gemiddelde van 52,5 kDa."
+   ],
+   "waarom": "Gebruik altijd markers aan beide kanten van je onbekende band en extrapoleer niet buiten de marker."
+  },
+  {
+   "id": "eiw2-q046",
+   "les_nr": 3,
+   "onderwerp": "Affiniteitschromatografie",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Waarom bevat de bindingsbuffer bij een his-tag-zuivering een beetje imidazool en de elutiebuffer veel?",
+   "kern": [
+    "Imidazool lijkt op de zijketen van histidine en <b>concurreert</b> om het nikkel op de kolom.",
+    "Een lage concentratie in de bindingsbuffer voorkomt dat eigen eiwitten van de gastheer met een paar histidines blijven plakken.",
+    "Een hoge concentratie in de elutiebuffer verdringt ook de his-tag zelf, zodat je eiwit loslaat."
+   ],
+   "waarom": "Te veel imidazool in de bindingsbuffer laat ook je eigen eiwit doorlopen."
+  },
+  {
+   "id": "eiw2-q047",
+   "les_nr": 3,
+   "onderwerp": "Hydrofobe-interactiechromatografie",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Waarom breng je een monster bij HIC op in hoog zout en elueer je met afnemend zout?",
+   "kern": [
+    "Veel zout trekt water weg van het eiwitoppervlak, waardoor <b>hydrofobe gebieden</b> aan de octyl- of fenylgroepen van de kolom binden.",
+    "Door het zout te verlagen worden de hydrofobe interacties zwakker en laten de eiwitten los.",
+    "De meest hydrofobe eiwitten laten het laatst los, bij het laagste zout."
+   ],
+   "waarom": "HIC sluit daardoor mooi aan op een ammoniumsulfaatstap: het monster bevat al veel zout."
+  },
+  {
+   "id": "eiw2-q048",
+   "les_nr": 3,
+   "onderwerp": "SDS-PAGE",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wat houdt <b>Verschil tussen native PAGE en SDS-PAGE</b> in? Noem de kernpunten.",
+   "kern": [
+    "<b>SDS-PAGE</b>: denaturerend; alle eiwitten krijgen dezelfde lading per massa en scheiden alleen op ketenlengte.",
+    "<b>Native PAGE</b>: zonder SDS en reductans; het eiwit houdt zijn vouwing en subeenheden, en scheidt op lading, grootte en vorm samen.",
+    "Na native PAGE kan een enzym nog actief zijn, zodat je een activiteitskleuring in de gel kunt doen."
+   ],
+   "waarom": "Wil je het molecuulgewicht van een keten weten, dan kies je SDS-PAGE."
+  },
+  {
+   "id": "eiw2-q049",
+   "les_nr": 3,
+   "onderwerp": "Chromatografie",
+   "niveau": "onthouden",
+   "punten": 2,
+   "vraag": "Koppel elke techniek aan de eigenschap waarop ze scheidt.",
+   "paren": [
+    {
+     "term": "Ionwisselingschromatografie",
+     "oms": "netto lading"
+    },
+    {
+     "term": "Hydrofobe-interactiechromatografie",
+     "oms": "hydrofobe oppervlakken"
+    },
+    {
+     "term": "Gelfiltratie",
+     "oms": "grootte en vorm (natief)"
+    },
+    {
+     "term": "Affiniteitschromatografie",
+     "oms": "specifieke binding aan een ligand"
+    },
+    {
+     "term": "SDS-PAGE",
+     "oms": "lengte van de gedenatureerde keten"
+    },
+    {
+     "term": "IEF",
+     "oms": "iso-elektrisch punt"
+    }
+   ],
+   "waarom": "Een goede zuivering combineert technieken die op verschillende eigenschappen scheiden."
+  },
+  {
+   "id": "eiw2-q050",
+   "les_nr": 3,
+   "onderwerp": "Western blot",
+   "niveau": "onthouden",
+   "punten": 2,
+   "vraag": "Zet de stappen van een western blot in de goede volgorde.",
+   "volgorde": [
+    "SDS-PAGE",
+    "eiwitten overbrengen naar het membraan",
+    "transfer controleren met Ponceau S",
+    "blokkeren met BSA of melkpoeder",
+    "incuberen met het primaire antilichaam en wassen",
+    "incuberen met het gelabelde secundaire antilichaam en wassen",
+    "detectie"
+   ],
+   "waarom": "Blokkeren gebeurt vóór de antilichamen, anders binden die aspecifiek aan het lege membraan."
+  },
+  {
+   "id": "eiw2-q051",
+   "les_nr": 3,
+   "onderwerp": "SDS-PAGE",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Geef aan of elke bewering over SDS-PAGE juist of onjuist is.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "SDS geeft alle eiwitten ongeveer dezelfde lading per massa.",
+      0
+     ],
+     [
+      "β-mercapto-ethanol verbreekt waterstofbruggen.",
+      1
+     ],
+     [
+      "Glycerol in de monsterbuffer laat het monster in het slotje zakken.",
+      0
+     ],
+     [
+      "In de stackinggel worden de eiwitten op grootte gescheiden.",
+      1
+     ],
+     [
+      "TEMED wordt als laatste aan de gel toegevoegd.",
+      0
+     ]
+    ]
+   },
+   "waarom": "β-mercapto-ethanol (of DTT) verbreekt disulfidebruggen; de stackinggel concentreert, de runninggel scheidt."
+  },
+  {
+   "id": "eiw2-q052",
+   "les_nr": 3,
+   "onderwerp": "SDS-PAGE",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Markers van 100 en 25 kDa lopen 1,0 en 5,0 cm. Een onbekend eiwit loopt 3,0 cm. Bereken het molecuulgewicht in kDa (log MW is lineair met de looplengte).",
+   "reken": {
+    "antwoord": 50,
+    "eenheid": "kDa",
+    "marge": 0.03,
+    "uitwerking": "log 100 = 2,000; log 25 = 1,398; halverwege: 1,699 → 10^1,699 = 50 kDa"
+   },
+   "waarom": "Halverwege in afstand is halverwege in log(MW): het meetkundig gemiddelde √(100 × 25) = 50 kDa.",
+   "valkuil": "Het rekenkundige gemiddelde (62,5 kDa) is fout."
+  },
+  {
+   "id": "eiw2-q053",
+   "les_nr": 3,
+   "onderwerp": "Gelfiltratie",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Welk molecuul komt als eerste van een gelfiltratiekolom?",
+   "opties": [
+    "een zout ion",
+    "een eiwit van 15 kDa",
+    "een eiwit van 47 kDa",
+    "een eiwitcomplex van 400 kDa"
+   ],
+   "correct": 3,
+   "waarom": "Grote moleculen passen niet in de poriën en nemen de kortste weg.",
+   "valkuil": "Bij SDS-PAGE is het omgekeerd."
+  },
+  {
+   "id": "eiw2-q054",
+   "les_nr": 3,
+   "onderwerp": "2D-elektroforese",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "In een 2D-gel lopen eiwit P (40 kDa, pI 5) en Q (40 kDa, pI 8). Hoe liggen hun spots ten opzichte van elkaar?",
+   "opties": [
+    "op dezelfde hoogte, naast elkaar",
+    "boven elkaar, op dezelfde horizontale positie",
+    "op dezelfde plek",
+    "diagonaal, want beide eigenschappen verschillen"
+   ],
+   "correct": 0,
+   "waarom": "Gelijke massa geeft dezelfde hoogte (SDS-dimensie); verschillende pI geeft een andere horizontale positie (IEF-dimensie)."
+  },
+  {
+   "id": "eiw2-q055",
+   "les_nr": 3,
+   "onderwerp": "Western blot",
+   "niveau": "analyseren",
+   "punten": 1,
+   "casus": "eiw2-c05",
+   "vraag": "Wijs op de Coomassie-gel de laan aan met de doorloop van de IEC: die bevat wel eiwit maar geen enolase.",
+   "aanwijs": {
+    "afbeelding": {
+     "src": "img/toets/eiwitten-in-interactie/gel-en-blot.svg",
+     "alt": "Coomassie-gel en western blot met vijf lanen"
+    },
+    "gebieden": [
+     {
+      "id": "l1",
+      "x": 14.2,
+      "y": 11,
+      "w": 7.7,
+      "h": 78,
+      "label": "laan 1"
+     },
+     {
+      "id": "l2",
+      "x": 21.9,
+      "y": 11,
+      "w": 7.7,
+      "h": 78,
+      "label": "laan 2"
+     },
+     {
+      "id": "l3",
+      "x": 29.7,
+      "y": 11,
+      "w": 7.7,
+      "h": 78,
+      "label": "laan 3"
+     },
+     {
+      "id": "l4",
+      "x": 37.4,
+      "y": 11,
+      "w": 7.7,
+      "h": 78,
+      "label": "laan 4"
+     }
+    ],
+    "correct": "l4"
+   },
+   "waarom": "Laan 4 toont banden op de gel maar niets op de blot: enolase heeft aan de kolom gebonden."
+  },
+  {
+   "id": "eiw2-q056",
+   "les_nr": 4,
+   "onderwerp": "Energiekoppeling",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c07",
+   "vraag": "Glucose + Pi → glucose-6-fosfaat heeft ΔG°' = +13,8 kJ/mol. Verloopt deze reactie spontaan?",
+   "kern": [
+    "Nee: ΔG is <b>positief</b>, de reactie is <b>endergoon</b>.",
+    "De producten hebben meer vrije energie dan de uitgangsstoffen; er moet energie bij.",
+    "Zonder koppeling zou het evenwicht ver aan de kant van glucose en fosfaat liggen."
+   ],
+   "waarom": "Spontaan betekent ΔG &lt; 0; het zegt niets over de snelheid."
+  },
+  {
+   "id": "eiw2-q057",
+   "les_nr": 4,
+   "onderwerp": "Energiekoppeling",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c07",
+   "vraag": "Hexokinase koppelt de fosforylering van glucose (+13,8 kJ/mol) aan ATP-hydrolyse (−30,5 kJ/mol). Bereken de ΔG van de gekoppelde reactie.",
+   "kern": [
+    "Bij koppeling tel je de ΔG-waarden op: +13,8 + (−30,5) = <b>−16,7 kJ/mol</b>.",
+    "De gekoppelde reactie glucose + ATP → glucose-6-fosfaat + ADP is daarmee <b>exergoon</b>.",
+    "Het fosfaat gaat rechtstreeks van ATP naar glucose: een gefosforyleerd tussenproduct."
+   ],
+   "waarom": "Dat is energiekoppeling: een exergoon proces drijft een endergoon proces aan."
+  },
+  {
+   "id": "eiw2-q058",
+   "les_nr": 4,
+   "onderwerp": "Energiekoppeling",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c07",
+   "vraag": "Verandert hexokinase de ΔG van de reactie die het katalyseert?",
+   "kern": [
+    "Nee: een enzym verlaagt alleen de <b>activeringsenergie</b> (EA).",
+    "De ΔG hangt af van begin- en eindtoestand, en die zijn met en zonder enzym gelijk.",
+    "Het enzym zorgt dat de reactie sneller het evenwicht bereikt, niet dat het evenwicht verschuift."
+   ],
+   "waarom": "Wat het enzym hier wel mogelijk maakt, is de koppeling met ATP in één actieve plaats."
+  },
+  {
+   "id": "eiw2-q059",
+   "les_nr": 4,
+   "onderwerp": "ATP",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Waarom levert ATP-hydrolyse in de cel meer energie dan de standaardwaarde?",
+   "kern": [
+    "De standaardwaarde (ongeveer −30,5 kJ/mol, −7,3 kcal/mol) geldt bij 1 M van alle stoffen.",
+    "In de cel is de verhouding ATP tot ADP veel <b>hoger</b> dan bij evenwicht: de reactie staat ver van evenwicht.",
+    "Daardoor is ΔG in de cel ongeveer −50 kJ/mol (circa −13 kcal/mol)."
+   ],
+   "waarom": "De werkelijke ΔG hangt dus af van de concentraties, niet alleen van de stoffen zelf."
+  },
+  {
+   "id": "eiw2-q060",
+   "les_nr": 4,
+   "onderwerp": "Enzymen",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wat houdt <b>Irreversibele remming</b> in? Noem de kernpunten.",
+   "kern": [
+    "De remmer bindt <b>covalent</b> aan het enzym, meestal in de actieve plaats, en laat niet meer los.",
+    "Extra substraat helpt niet; de cel moet nieuw enzym maken.",
+    "Voorbeelden: zenuwgassen zoals sarin op acetylcholinesterase, en penicilline op het enzym dat de bacteriële celwand bouwt."
+   ],
+   "waarom": "Competitieve en niet-competitieve remming zijn juist omkeerbaar: de remmer bindt met zwakke interacties."
+  },
+  {
+   "id": "eiw2-q061",
+   "les_nr": 4,
+   "onderwerp": "Enzymen",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wat houdt <b>Ethanol als tegengif bij methanolvergiftiging</b> in? Noem de kernpunten.",
+   "kern": [
+    "Methanol wordt door <b>alcoholdehydrogenase</b> omgezet in giftige producten (formaldehyde en mierenzuur).",
+    "Ethanol is een substraat van hetzelfde enzym en <b>concurreert</b> om de actieve plaats: een competitieve remming.",
+    "Zo wordt methanol trager omgezet en kan het lichaam het onveranderd uitscheiden."
+   ],
+   "waarom": "Hoe meer ethanol ten opzichte van methanol, hoe sterker de bescherming: typisch voor competitie."
+  },
+  {
+   "id": "eiw2-q062",
+   "les_nr": 4,
+   "onderwerp": "Enzymkinetiek",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c08",
+   "vraag": "Een enzym geeft bij oplopende [S] de snelheden 16, 27, 40, 53, 67 en 73 µM/min (bij 0,5; 1; 2; 4; 10 en 20 mM). Schat Vmax en Km.",
+   "kern": [
+    "De curve vlakt af naar ongeveer <b>80 µM/min</b>: dat is Vmax (de hoogste meting, 73, ligt er nog net onder).",
+    "De helft van Vmax is 40 µM/min; die snelheid hoort bij [S] = <b>2 mM</b>, dus Km ≈ 2 mM.",
+    "Vmax lees je uit een Michaelis-Mentencurve nooit exact af: het is een asymptoot."
+   ],
+   "waarom": "Daarom gebruik je voor een nauwkeurige waarde een Lineweaver-Burkplot."
+  },
+  {
+   "id": "eiw2-q063",
+   "les_nr": 4,
+   "onderwerp": "Enzymkinetiek",
+   "niveau": "toepassen",
+   "punten": 3,
+   "casus": "eiw2-c08",
+   "vraag": "Bereken met Vmax = 80 µM/min en Km = 2 mM de beginsnelheid bij [S] = 6 mM.",
+   "kern": [
+    "Michaelis-Menten: v = Vmax · [S] / (Km + [S]).",
+    "v = 80 × 6 / (2 + 6) = 480 / 8 = <b>60 µM/min</b>.",
+    "Check: [S] is drie keer Km, dus v is driekwart van Vmax."
+   ],
+   "waarom": "Handig om te onthouden: bij [S] = Km is v = ½ Vmax, bij [S] = 3 Km is v = ¾ Vmax, bij [S] = 9 Km is v = 0,9 Vmax."
+  },
+  {
+   "id": "eiw2-q064",
+   "les_nr": 4,
+   "onderwerp": "Enzymkinetiek",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c08",
+   "vraag": "Waarom zet je enzymkinetiekdata vaak uit in een Lineweaver-Burkplot?",
+   "kern": [
+    "Door 1/v tegen 1/[S] uit te zetten wordt de hyperbool een <b>rechte lijn</b>: 1/v = (Km/Vmax)·(1/[S]) + 1/Vmax.",
+    "Het <b>snijpunt met de y-as</b> is 1/Vmax en het <b>snijpunt met de x-as</b> is −1/Km; de helling is Km/Vmax.",
+    "Zo bepaal je Vmax en Km zonder een asymptoot te hoeven schatten, en zie je meteen het type remming."
+   ],
+   "waarom": "Nadeel: de metingen bij lage [S] (grote 1/[S]) wegen zwaar en zijn vaak het minst nauwkeurig."
+  },
+  {
+   "id": "eiw2-q065",
+   "les_nr": 4,
+   "onderwerp": "Remming",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c09",
+   "vraag": "In een Lineweaver-Burkplot snijden de lijnen met en zonder remmer R elkaar op de y-as; met R is de lijn steiler. Welk type remming is dit?",
+   "kern": [
+    "Zelfde snijpunt met de y-as betekent <b>dezelfde Vmax</b>.",
+    "Een steilere lijn met een x-snijpunt dichter bij nul betekent een <b>hogere Km</b>.",
+    "Dat past bij <b>competitieve remming</b>: de remmer concurreert met het substraat om de actieve plaats."
+   ],
+   "waarom": "Hier stijgt Km van 2 naar 6 mM terwijl Vmax 80 µM/min blijft."
+  },
+  {
+   "id": "eiw2-q066",
+   "les_nr": 4,
+   "onderwerp": "Remming",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c09",
+   "vraag": "Kun je de remming door een competitieve remmer opheffen met extra substraat?",
+   "kern": [
+    "Ja: bij een hoge substraatconcentratie wint het substraat de concurrentie om de actieve plaats.",
+    "Daarom blijft <b>Vmax gelijk</b>: bij oneindig veel substraat haal je dezelfde maximale snelheid.",
+    "Alleen heb je meer substraat nodig om de halve maximale snelheid te halen: de schijnbare Km stijgt."
+   ],
+   "waarom": "Bij niet-competitieve remming helpt extra substraat niet, want de remmer zit niet in de actieve plaats."
+  },
+  {
+   "id": "eiw2-q067",
+   "les_nr": 4,
+   "onderwerp": "Remming",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c09",
+   "vraag": "Hoe ziet een Lineweaver-Burkplot eruit bij niet-competitieve remming?",
+   "kern": [
+    "De lijnen met en zonder remmer snijden elkaar op de <b>x-as</b>: Km blijft gelijk.",
+    "De lijn met remmer snijdt de y-as <b>hoger</b>: 1/Vmax wordt groter, dus Vmax daalt.",
+    "In de Michaelis-Mentencurve zie je een lager plateau bij dezelfde Km."
+   ],
+   "waarom": "Een deel van de enzymmoleculen is als het ware uitgeschakeld; de rest werkt normaal."
+  },
+  {
+   "id": "eiw2-q068",
+   "les_nr": 4,
+   "onderwerp": "Enzymkinetiek",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wat houdt <b>Km als maat voor affiniteit</b> in? Noem de kernpunten.",
+   "kern": [
+    "Km is de substraatconcentratie waarbij de reactiesnelheid <b>de helft van Vmax</b> is.",
+    "Een <b>lage Km</b> betekent dat het enzym al bij weinig substraat half verzadigd is: <b>hoge affiniteit</b>.",
+    "Km heeft de eenheid van een concentratie (bijvoorbeeld mM) en ligt bij de meeste enzymen tussen 0,1 µM en 0,1 M."
+   ],
+   "waarom": "Strikt is Km = (k₂ + k₃)/k₁; alleen als k₃ veel kleiner is dan k₂ is Km een zuivere dissociatieconstante."
+  },
+  {
+   "id": "eiw2-q069",
+   "les_nr": 4,
+   "onderwerp": "Enzymkinetiek",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wat gebeurt er met Km en Vmax als je vier keer zoveel enzym gebruikt?",
+   "kern": [
+    "<b>Vmax wordt vier keer zo groot</b>: Vmax = k₃ · [E]totaal, dus evenredig met de hoeveelheid enzym.",
+    "<b>Km blijft gelijk</b>: de affiniteit van één enzymmolecuul voor het substraat verandert niet.",
+    "Bij elke [S] wordt v daardoor vier keer zo groot."
+   ],
+   "waarom": "Daarom vergelijk je enzymen op Km, en preparaten op Vmax per mg eiwit (specifieke activiteit)."
+  },
+  {
+   "id": "eiw2-q070",
+   "les_nr": 4,
+   "onderwerp": "Enzymkinetiek",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wat houdt <b>Eén unit (U) enzymactiviteit</b> in? Noem de kernpunten.",
+   "kern": [
+    "De hoeveelheid enzym die <b>1 µmol substraat per minuut</b> omzet onder vastgelegde condities (temperatuur, pH, substraatconcentratie).",
+    "Klinische waarden staan in U/L; 1 U/L komt overeen met 1 µM/min.",
+    "Activiteit per mg eiwit (U/mg) is de specifieke activiteit."
+   ],
+   "waarom": "Vermeld altijd bij welke temperatuur gemeten is: dezelfde serumwaarde is bij 37 °C hoger dan bij 25 °C."
+  },
+  {
+   "id": "eiw2-q071",
+   "les_nr": 4,
+   "onderwerp": "Enzymkinetiek",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wat houdt <b>Activiteit van alkalisch fosfatase meten met p-nitrofenylfosfaat</b> in? Noem de kernpunten.",
+   "kern": [
+    "Het enzym splitst het kunstmatige, kleurloze substraat in fosfaat en <b>4-nitrofenol</b>.",
+    "Na een vaste incubatietijd stop je met <b>NaOH</b>: dat denatureert de enzymen en zet 4-nitrofenol om in geel 4-nitrofenolaat.",
+    "Het geel meet je rond 400 nm en reken je met een ijklijn van het product om naar µmol."
+   ],
+   "waarom": "Het enzym werkt alleen bij basische pH: vandaar de naam alkalisch fosfatase."
+  },
+  {
+   "id": "eiw2-q072",
+   "les_nr": 4,
+   "onderwerp": "Enzymkinetiek",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wat houdt <b>Activiteit van lactaatdehydrogenase (LDH) meten bij 340 nm</b> in? Noem de kernpunten.",
+   "kern": [
+    "LDH zet pyruvaat om in lactaat en oxideert daarbij <b>NADH tot NAD⁺</b>.",
+    "NADH absorbeert bij 340 nm en NAD⁺ niet: de <b>daling van de extinctie per minuut</b> is een maat voor de activiteit.",
+    "Je meet de beginsnelheid, het lineaire begin van de curve."
+   ],
+   "waarom": "Een verhoogde LDH in bloed wijst op weefselschade, maar zegt niet welk weefsel."
+  },
+  {
+   "id": "eiw2-q073",
+   "les_nr": 4,
+   "onderwerp": "Enzymkinetiek",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Koppel elke verandering aan het effect op Km en Vmax.",
+   "paren": [
+    {
+     "term": "Competitieve remmer",
+     "oms": "Km hoger, Vmax gelijk"
+    },
+    {
+     "term": "Niet-competitieve remmer",
+     "oms": "Km gelijk, Vmax lager"
+    },
+    {
+     "term": "Vier keer zoveel enzym",
+     "oms": "Km gelijk, Vmax vier keer zo hoog"
+    },
+    {
+     "term": "Variant met hogere affiniteit",
+     "oms": "Km lager"
+    }
+   ],
+   "waarom": "Km hangt af van de affiniteit van één enzymmolecuul, Vmax van het aantal werkende enzymmoleculen."
+  },
+  {
+   "id": "eiw2-q074",
+   "les_nr": 4,
+   "onderwerp": "Enzymen",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Zet de stappen van de katalytische cyclus van een enzym in de goede volgorde.",
+   "volgorde": [
+    "substraat bindt in de actieve plaats",
+    "het enzym past zich om het substraat aan (induced fit)",
+    "het enzym-substraatcomplex verlaagt de activeringsenergie",
+    "het substraat wordt omgezet in product",
+    "het product komt vrij en de actieve plaats is weer beschikbaar"
+   ],
+   "waarom": "Het enzym komt onveranderd uit de reactie en kan opnieuw."
+  },
+  {
+   "id": "eiw2-q075",
+   "les_nr": 4,
+   "onderwerp": "Vrije energie",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Geef aan of elke bewering juist of onjuist is.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "Een reactie met negatieve ΔG verloopt altijd snel.",
+      1
+     ],
+     [
+      "Een enzym verandert de ΔG van een reactie niet.",
+      0
+     ],
+     [
+      "Bij evenwicht is ΔG nul.",
+      0
+     ],
+     [
+      "Een endergone reactie kan verlopen als ze aan ATP-hydrolyse is gekoppeld.",
+      0
+     ],
+     [
+      "Anabole routes geven netto vrije energie af.",
+      1
+     ]
+    ]
+   },
+   "waarom": "Spontaan zegt niets over snelheid; anabole routes kosten energie."
+  },
+  {
+   "id": "eiw2-q076",
+   "les_nr": 4,
+   "onderwerp": "Vrije energie",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Voor een reactie geldt ΔH⁰ = −20 kJ/mol en ΔS⁰ = −0,10 kJ/(mol·K). Bereken ΔG⁰ bij 298 K.",
+   "reken": {
+    "antwoord": 9.8,
+    "eenheid": "kJ/mol",
+    "marge": 0.02,
+    "uitwerking": "ΔG⁰ = ΔH⁰ − TΔS⁰ = −20 − 298 × (−0,10) = −20 + 29,8 = +9,8 kJ/mol"
+   },
+   "waarom": "De entropie neemt af; bij 298 K weegt dat zwaarder dan de vrijkomende warmte, dus de reactie is niet spontaan.",
+   "valkuil": "Het minteken bij −TΔS vergeten."
+  },
+  {
+   "id": "eiw2-q077",
+   "les_nr": 4,
+   "onderwerp": "Enzymkinetiek",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Een enzym heeft Vmax = 120 µM/min en Km = 1,5 mM. Bereken de beginsnelheid bij [S] = 0,5 mM.",
+   "reken": {
+    "antwoord": 30,
+    "eenheid": "µM/min",
+    "marge": 0.02,
+    "uitwerking": "v = 120 × 0,5 / (1,5 + 0,5) = 60 / 2 = 30 µM/min"
+   },
+   "waarom": "Michaelis-Menten: v = Vmax · [S] / (Km + [S])."
+  },
+  {
+   "id": "eiw2-q078",
+   "les_nr": 4,
+   "onderwerp": "Enzymkinetiek",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "In een Lineweaver-Burkplot snijdt de lijn de y-as bij 0,020 min/µM en de x-as bij −0,25 mM⁻¹. Bereken Km in mM.",
+   "reken": {
+    "antwoord": 4,
+    "eenheid": "mM",
+    "marge": 0.02,
+    "uitwerking": "x-snijpunt = −1/Km → Km = 1 ÷ 0,25 = 4 mM (en Vmax = 1 ÷ 0,020 = 50 µM/min)"
+   },
+   "waarom": "Het x-snijpunt is −1/Km, het y-snijpunt 1/Vmax."
+  },
+  {
+   "id": "eiw2-q079",
+   "les_nr": 4,
+   "onderwerp": "Enzymkinetiek",
+   "niveau": "analyseren",
+   "punten": 1,
+   "casus": "eiw2-c08",
+   "vraag": "Wijs in de grafiek het meetpunt aan waarbij [S] gelijk is aan Km.",
+   "aanwijs": {
+    "afbeelding": {
+     "src": "img/toets/eiwitten-in-interactie/michaelis-menten.svg",
+     "alt": "Michaelis-Mentencurve met meetpunten"
+    },
+    "gebieden": [
+     {
+      "id": "s2",
+      "x": 18.5,
+      "y": 49,
+      "w": 4,
+      "h": 8,
+      "label": "2 mM"
+     },
+     {
+      "id": "s4",
+      "x": 26.6,
+      "y": 39.4,
+      "w": 4,
+      "h": 8,
+      "label": "4 mM"
+     },
+     {
+      "id": "s10",
+      "x": 50.7,
+      "y": 29,
+      "w": 4,
+      "h": 8,
+      "label": "10 mM"
+     },
+     {
+      "id": "s20",
+      "x": 90.5,
+      "y": 24.7,
+      "w": 4,
+      "h": 8,
+      "label": "20 mM"
+     }
+    ],
+    "correct": "s2"
+   },
+   "waarom": "Bij [S] = Km is v precies de helft van Vmax: 40 van 80 µM/min, bij 2 mM."
+  },
+  {
+   "id": "eiw2-q080",
+   "les_nr": 4,
+   "onderwerp": "Regulatie",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Het eindproduct van een route bindt aan het eerste enzym van die route en remt het. Hoe heet dit?",
+   "opties": [
+    "coöperativiteit",
+    "feedbackremming",
+    "competitieve activering",
+    "substraatniveaufosforylering"
+   ],
+   "correct": 1,
+   "waarom": "Zo voorkomt de cel dat ze meer product maakt dan nodig."
+  },
+  {
+   "id": "eiw2-q081",
+   "les_nr": 5,
+   "onderwerp": "Remmers van de ademhalingsketen",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c10",
+   "vraag": "Cyanide blokkeert complex IV van de elektronentransportketen. Wat gebeurt er met het zuurstofverbruik en de ATP-productie?",
+   "kern": [
+    "Complex IV geeft de elektronen aan zuurstof; geblokkeerd betekent dat het <b>zuurstofverbruik stopt</b>.",
+    "De hele keten loopt vast: NADH en FADH₂ kunnen hun elektronen niet kwijt en er worden geen protonen meer gepompt.",
+    "Zonder protonengradiënt maakt ATP-synthase geen ATP meer; alleen de glycolyse (met gisting) levert nog een beetje ATP."
+   ],
+   "waarom": "Koolmonoxide grijpt op dezelfde plek aan."
+  },
+  {
+   "id": "eiw2-q082",
+   "les_nr": 5,
+   "onderwerp": "Remmers van de ademhalingsketen",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c10",
+   "vraag": "Een ontkoppelaar zoals DNP verhoogt het zuurstofverbruik, terwijl de ATP-productie daalt en de lichaamstemperatuur stijgt. Verklaar dit.",
+   "kern": [
+    "DNP maakt de binnenmembraan <b>lek voor protonen</b>: de gradiënt loopt weg zonder door ATP-synthase te gaan.",
+    "De keten blijft protonen pompen en elektronen aan O₂ geven, zelfs sneller: het <b>O₂-verbruik stijgt</b>.",
+    "De energie wordt niet in ATP vastgelegd maar komt vrij als <b>warmte</b>."
+   ],
+   "waarom": "DNP is ooit als afslankmiddel gebruikt en dat liep soms dodelijk af door oververhitting."
+  },
+  {
+   "id": "eiw2-q083",
+   "les_nr": 5,
+   "onderwerp": "Remmers van de ademhalingsketen",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c10",
+   "vraag": "Oligomycine blokkeert ATP-synthase. Waarom daalt dan ook het zuurstofverbruik, terwijl de keten zelf niet geremd is?",
+   "kern": [
+    "Zonder ATP-synthase kunnen de protonen niet terugstromen: de <b>gradiënt wordt steeds groter</b>.",
+    "Pompen tegen een te steile gradiënt kost meer energie dan de elektronenoverdracht levert; de keten <b>remt zichzelf af</b>.",
+    "Daardoor daalt ook de overdracht van elektronen naar O₂ en dus het zuurstofverbruik."
+   ],
+   "waarom": "Dat laat zien dat elektronentransport en ATP-synthese normaal strak gekoppeld zijn."
+  },
+  {
+   "id": "eiw2-q084",
+   "les_nr": 5,
+   "onderwerp": "ATP-balans",
+   "niveau": "toepassen",
+   "punten": 4,
+   "casus": "eiw2-c11",
+   "vraag": "Hoeveel NADH en FADH₂ ontstaan er bij de volledige afbraak van één glucose?",
+   "kern": [
+    "Glycolyse: <b>2 NADH</b>.",
+    "Pyruvaat naar acetyl-CoA: <b>2 NADH</b> (twee pyruvaat).",
+    "Citroenzuurcyclus, twee rondes: <b>6 NADH en 2 FADH₂</b>.",
+    "Totaal: <b>10 NADH en 2 FADH₂</b>."
+   ],
+   "waarom": "Daarnaast 4 ATP direct via substraatniveaufosforylering: 2 uit de glycolyse en 2 uit de citroenzuurcyclus."
+  },
+  {
+   "id": "eiw2-q085",
+   "les_nr": 5,
+   "onderwerp": "ATP-balans",
+   "niveau": "toepassen",
+   "punten": 3,
+   "casus": "eiw2-c11",
+   "vraag": "Bereken de maximale ATP-opbrengst per glucose met 2,5 ATP per NADH en 1,5 ATP per FADH₂.",
+   "kern": [
+    "10 NADH × 2,5 = 25 ATP.",
+    "2 FADH₂ × 1,5 = 3 ATP.",
+    "Plus 4 ATP via substraatniveaufosforylering: 25 + 3 + 4 = <b>32 ATP</b>."
+   ],
+   "waarom": "Van de ongeveer 2870 kJ in glucose komt zo ruwweg een derde in ATP terecht; de rest wordt warmte."
+  },
+  {
+   "id": "eiw2-q086",
+   "les_nr": 5,
+   "onderwerp": "ATP-balans",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c11",
+   "vraag": "Waarom levert één glucose in sommige cellen 30 en in andere 32 ATP op?",
+   "kern": [
+    "Het NADH uit de glycolyse ontstaat in het <b>cytosol</b> en kan de binnenmembraan niet zelf passeren.",
+    "Een <b>shuttle</b> brengt alleen de elektronen naar binnen: via de ene shuttle komen ze op NADH terecht (2,5 ATP), via de andere op FADH₂ (1,5 ATP).",
+    "Gaan beide glycolyse-NADH via FADH₂, dan levert dat 2 ATP minder op: 30 in plaats van 32."
+   ],
+   "waarom": "De opbrengst is dus geen vast getal; daarom spreekt Campbell van ongeveer 30 tot 32 ATP."
+  },
+  {
+   "id": "eiw2-q087",
+   "les_nr": 5,
+   "onderwerp": "Celademhaling",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Waar vinden de fasen van de celademhaling plaats in een eukaryote cel?",
+   "kern": [
+    "Glycolyse: in het <b>cytosol</b>.",
+    "Pyruvaatoxidatie en citroenzuurcyclus: in de <b>mitochondriale matrix</b>.",
+    "Elektronentransportketen en ATP-synthase: in de <b>binnenmembraan</b> van het mitochondrion."
+   ],
+   "waarom": "Bij bacteriën zit de keten in de celmembraan, omdat ze geen mitochondriën hebben."
+  },
+  {
+   "id": "eiw2-q088",
+   "les_nr": 5,
+   "onderwerp": "Citroenzuurcyclus",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Waarom stopt de citroenzuurcyclus zonder zuurstof, terwijl er in de cyclus zelf geen O₂ wordt gebruikt?",
+   "kern": [
+    "De cyclus heeft <b>NAD⁺ en FAD</b> nodig om substraten te oxideren.",
+    "Die worden alleen geregenereerd als de elektronentransportketen NADH en FADH₂ weer oxideert, en die keten heeft O₂ nodig als eindacceptor.",
+    "Zonder O₂ raakt het NAD⁺ op en staat de cyclus stil."
+   ],
+   "waarom": "De glycolyse kan dan via gisting nog doorgaan; de citroenzuurcyclus niet."
+  },
+  {
+   "id": "eiw2-q089",
+   "les_nr": 5,
+   "onderwerp": "Oxidatieve decarboxylering",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Waar komt het CO₂ vandaan dat je uitademt?",
+   "kern": [
+    "Uit de omzetting van <b>pyruvaat naar acetyl-CoA</b>: één CO₂ per pyruvaat.",
+    "Uit de <b>citroenzuurcyclus</b>: twee CO₂ per ronde.",
+    "Per glucose dus 6 CO₂; in de glycolyse zelf komt geen CO₂ vrij."
+   ],
+   "waarom": "De zuurstof die je inademt komt terug in water, niet in CO₂."
+  },
+  {
+   "id": "eiw2-q090",
+   "les_nr": 5,
+   "onderwerp": "Elektronentransportketen",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wat houdt <b>De twee componenten van de proton motive force</b> in? Noem de kernpunten.",
+   "kern": [
+    "Een <b>concentratieverschil</b> van H⁺: de intermembraanruimte is zuurder dan de matrix.",
+    "Een <b>elektrisch potentiaalverschil</b>: de intermembraanruimte is positief ten opzichte van de matrix.",
+    "Samen drijven ze de protonen via ATP-synthase terug naar de matrix."
+   ],
+   "waarom": "Dezelfde gradiënt drijft ook transport aan, zoals de opname van pyruvaat in het mitochondrion."
+  },
+  {
+   "id": "eiw2-q091",
+   "les_nr": 5,
+   "onderwerp": "Celademhaling",
+   "niveau": "onthouden",
+   "punten": 2,
+   "vraag": "Koppel elke fase aan de plaats in de eukaryote cel.",
+   "paren": [
+    {
+     "term": "Glycolyse",
+     "oms": "cytosol"
+    },
+    {
+     "term": "Pyruvaat → acetyl-CoA",
+     "oms": "mitochondriale matrix"
+    },
+    {
+     "term": "Citroenzuurcyclus",
+     "oms": "mitochondriale matrix"
+    },
+    {
+     "term": "Elektronentransportketen",
+     "oms": "binnenmembraan van het mitochondrion"
+    }
+   ],
+   "waarom": "Alleen de glycolyse gebeurt buiten het mitochondrion."
+  },
+  {
+   "id": "eiw2-q092",
+   "les_nr": 5,
+   "onderwerp": "Celademhaling",
+   "niveau": "onthouden",
+   "punten": 2,
+   "vraag": "Zet de fasen van de aerobe afbraak van glucose in de goede volgorde.",
+   "volgorde": [
+    "glycolyse",
+    "oxidatieve decarboxylering van pyruvaat",
+    "citroenzuurcyclus",
+    "elektronentransportketen",
+    "chemiosmose via ATP-synthase"
+   ],
+   "waarom": "De laatste twee samen heten oxidatieve fosforylering."
+  },
+  {
+   "id": "eiw2-q093",
+   "les_nr": 5,
+   "onderwerp": "Elektronentransportketen",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Geef aan of elke bewering juist of onjuist is.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "Zuurstof is de laatste elektronenacceptor.",
+      0
+     ],
+     [
+      "De meeste ATP ontstaat via substraatniveaufosforylering.",
+      1
+     ],
+     [
+      "FADH₂ levert minder ATP op dan NADH.",
+      0
+     ],
+     [
+      "De protonen worden van de intermembraanruimte naar de matrix gepompt.",
+      1
+     ],
+     [
+      "Een ontkoppelaar verhoogt de warmteproductie.",
+      0
+     ]
+    ]
+   },
+   "waarom": "De keten pompt protonen uit de matrix naar de intermembraanruimte; ze stromen via ATP-synthase terug."
+  },
+  {
+   "id": "eiw2-q094",
+   "les_nr": 5,
+   "onderwerp": "Celademhaling",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Een cel gebruikt de shuttle waarbij het NADH uit de glycolyse als FADH₂ binnenkomt. Hoeveel ATP levert één glucose dan maximaal op (2,5 per NADH, 1,5 per FADH₂)?",
+   "reken": {
+    "antwoord": 30,
+    "eenheid": "ATP",
+    "marge": 0.01,
+    "uitwerking": "8 NADH × 2,5 = 20; (2 + 2) FADH₂ × 1,5 = 6; + 4 ATP direct = 30"
+   },
+   "waarom": "Twee NADH leveren dan elk 1 ATP minder op: 32 − 2 = 30."
+  },
+  {
+   "id": "eiw2-q095",
+   "les_nr": 5,
+   "onderwerp": "Glycolyse",
+   "niveau": "onthouden",
+   "punten": 1,
+   "vraag": "Welke reactie katalyseert enolase?",
+   "opties": [
+    "glucose → glucose-6-fosfaat",
+    "2-fosfoglyceraat → fosfo-enolpyruvaat + H₂O",
+    "pyruvaat → lactaat",
+    "citraat → isocitraat"
+   ],
+   "correct": 1,
+   "waarom": "Enolase splitst water af van 2-fosfoglyceraat: stap 9 van de glycolyse."
+  },
+  {
+   "id": "eiw2-q096",
+   "les_nr": 5,
+   "onderwerp": "Celademhaling",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Welke stof wordt bij de celademhaling gereduceerd?",
+   "opties": [
+    "glucose",
+    "zuurstof",
+    "CO₂",
+    "ATP"
+   ],
+   "correct": 1,
+   "waarom": "Glucose staat elektronen af (oxidatie); zuurstof neemt ze op en wordt water (reductie)."
+  },
+  {
+   "id": "eiw2-q097",
+   "les_nr": 6,
+   "onderwerp": "Gist in een bioreactor",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c12",
+   "vraag": "Waarom verbruikt gist zonder zuurstof veel meer glucose dan met zuurstof?",
+   "kern": [
+    "Zonder zuurstof levert één glucose via de glycolyse en gisting maar <b>2 ATP</b> op.",
+    "Met zuurstof levert dezelfde glucose via de celademhaling ongeveer <b>30 tot 32 ATP</b> op.",
+    "Voor dezelfde hoeveelheid ATP moet de gist anaeroob dus ruim vijftien keer zoveel glucose afbreken."
+   ],
+   "waarom": "Dat de glucoseconsumptie daalt zodra er zuurstof bij komt, heet het Pasteur-effect."
+  },
+  {
+   "id": "eiw2-q098",
+   "les_nr": 6,
+   "onderwerp": "Gist in een bioreactor",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c12",
+   "vraag": "Welke twee stappen zetten pyruvaat om in ethanol, en waarom heeft de gist die stappen nodig?",
+   "kern": [
+    "Eerst splitst <b>pyruvaatdecarboxylase</b> CO₂ af: er ontstaat aceetaldehyde.",
+    "Daarna reduceert <b>alcoholdehydrogenase</b> aceetaldehyde met NADH tot ethanol.",
+    "Het doel is het <b>regenereren van NAD⁺</b>, zodat de glycolyse door kan gaan."
+   ],
+   "waarom": "Ethanol is dus een afvalproduct; de winst zit in het terugwinnen van NAD⁺."
+  },
+  {
+   "id": "eiw2-q099",
+   "les_nr": 6,
+   "onderwerp": "Gist in een bioreactor",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c12",
+   "vraag": "Waarom ontstaat bij alcoholische gisting CO₂ en bij melkzuurgisting niet?",
+   "kern": [
+    "Bij alcoholische gisting wordt pyruvaat eerst <b>gedecarboxyleerd</b>: daar komt het CO₂ vandaan.",
+    "Bij melkzuurgisting wordt pyruvaat <b>rechtstreeks gereduceerd</b> tot lactaat; er wordt geen koolstof afgesplitst.",
+    "Het gas in deeg en in bier komt dus uit de gisting van gist."
+   ],
+   "waarom": "Let op: ook melkzuurgisting gebruikt NADH om NAD⁺ terug te winnen."
+  },
+  {
+   "id": "eiw2-q100",
+   "les_nr": 6,
+   "onderwerp": "G6PD-deficiëntie",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c13",
+   "vraag": "Welk enzym en welke route werken slecht bij G6PD-deficiëntie, en wat ontbreekt daardoor?",
+   "kern": [
+    "Glucose-6-fosfaatdehydrogenase is het <b>eerste enzym van de oxidatieve fase</b> van de pentosefosfaatroute.",
+    "Werkt het slecht, dan maakt de cel te weinig <b>NADPH</b>.",
+    "Met te weinig NADPH kan de cel glutathion niet gereduceerd houden."
+   ],
+   "waarom": "Het is een van de meest voorkomende enzymdefecten wereldwijd, X-gebonden."
+  },
+  {
+   "id": "eiw2-q101",
+   "les_nr": 6,
+   "onderwerp": "G6PD-deficiëntie",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c13",
+   "vraag": "Waarom zijn juist rode bloedcellen kwetsbaar bij een tekort aan NADPH?",
+   "kern": [
+    "Rode bloedcellen hebben <b>geen mitochondriën</b> en geen kern; de pentosefosfaatroute is hun enige bron van NADPH.",
+    "Ze zitten vol zuurstof en ijzer, en lopen dus voortdurend <b>oxidatieve schade</b> op.",
+    "Zonder gereduceerd glutathion beschadigen hemoglobine en membraan, en valt de cel uiteen (hemolyse)."
+   ],
+   "waarom": "Andere cellen hebben extra NADPH-bronnen en merken het defect veel minder."
+  },
+  {
+   "id": "eiw2-q102",
+   "les_nr": 6,
+   "onderwerp": "G6PD-deficiëntie",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c13",
+   "vraag": "Waarom krijgt een patiënt met G6PD-deficiëntie juist een aanval na het eten van tuinbonen of na bepaalde medicijnen?",
+   "kern": [
+    "Die stoffen veroorzaken extra <b>reactieve zuurstofvormen</b> in de rode bloedcellen.",
+    "Een normale cel vangt dat op met glutathion en NADPH; de patiënt heeft te weinig reserve.",
+    "Het gevolg is een plotselinge afbraak van rode bloedcellen: hemolytische anemie."
+   ],
+   "waarom": "Buiten zulke triggers hebben de meeste dragers weinig klachten."
+  },
+  {
+   "id": "eiw2-q103",
+   "les_nr": 6,
+   "onderwerp": "Regulatie van de celademhaling",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wat houdt <b>Fosfofructokinase als regelknop van de glycolyse</b> in? Noem de kernpunten.",
+   "kern": [
+    "Fosfofructokinase katalyseert de eerste onomkeerbare, specifieke stap van de glycolyse en is <b>allosterisch</b> gereguleerd.",
+    "<b>ATP</b> en <b>citraat</b> remmen het enzym: er is energie genoeg en de citroenzuurcyclus loopt vol.",
+    "<b>AMP</b> activeert het enzym: een signaal dat de energievoorraad laag is."
+   ],
+   "waarom": "Zo past de cel de afbraak van glucose aan de vraag naar ATP aan, een vorm van feedbackremming."
+  },
+  {
+   "id": "eiw2-q104",
+   "les_nr": 6,
+   "onderwerp": "Glycogeenmetabolisme",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wat houdt <b>Glycogenese, glycogenolyse en gluconeogenese</b> in? Noem de kernpunten.",
+   "kern": [
+    "<b>Glycogenese</b>: opbouw van glycogeen uit glucose, aangezet door insuline.",
+    "<b>Glycogenolyse</b>: afbraak van glycogeen tot glucose-6-fosfaat, aangezet door glucagon (lever) en adrenaline.",
+    "<b>Gluconeogenese</b>: nieuwvorming van glucose uit niet-koolhydraten zoals lactaat, glycerol en aminozuren, vooral in de lever."
+   ],
+   "waarom": "Alleen de lever kan glucose aan het bloed afgeven; de spier mist het enzym glucose-6-fosfatase."
+  },
+  {
+   "id": "eiw2-q105",
+   "les_nr": 6,
+   "onderwerp": "Gisting",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Waarom maakt een sprintende spier lactaat?",
+   "kern": [
+    "Bij een snelle, zware inspanning komt er te weinig zuurstof bij de spier voor de celademhaling.",
+    "De spier regenereert NAD⁺ door pyruvaat te reduceren tot <b>lactaat</b>, zodat de glycolyse snel ATP blijft leveren.",
+    "Het lactaat gaat via het bloed naar de lever, die er weer glucose van kan maken."
+   ],
+   "waarom": "De spierpijn een dag later komt niet van melkzuur, maar van kleine beschadigingen in het spierweefsel."
+  },
+  {
+   "id": "eiw2-q106",
+   "les_nr": 6,
+   "onderwerp": "Pentosefosfaatroute",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Waarom hebben sneldelende cellen veel pentosefosfaatroute nodig?",
+   "kern": [
+    "Voor elke deling moet het DNA worden verdubbeld: daarvoor zijn veel <b>nucleotiden</b> nodig.",
+    "De route levert <b>ribose-5-fosfaat</b>, de suiker in nucleotiden.",
+    "Daarnaast levert ze NADPH voor de aanmaak van vetzuren en andere bouwstenen van nieuwe membranen."
+   ],
+   "waarom": "Dat geldt voor tumorcellen, maar ook voor cellen van het immuunsysteem tijdens een infectie."
+  },
+  {
+   "id": "eiw2-q107",
+   "les_nr": 6,
+   "onderwerp": "Gisting",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Koppel elk proces aan de laatste elektronenacceptor.",
+   "paren": [
+    {
+     "term": "Aerobe respiratie",
+     "oms": "zuurstof"
+    },
+    {
+     "term": "Anaerobe respiratie",
+     "oms": "een anorganische stof zoals nitraat of sulfaat"
+    },
+    {
+     "term": "Alcoholische gisting",
+     "oms": "aceetaldehyde"
+    },
+    {
+     "term": "Melkzuurgisting",
+     "oms": "pyruvaat"
+    }
+   ],
+   "waarom": "Bij gisting neemt een organisch molecuul uit de eigen afbraak de elektronen van NADH over."
+  },
+  {
+   "id": "eiw2-q108",
+   "les_nr": 6,
+   "onderwerp": "Gisting",
+   "niveau": "onthouden",
+   "punten": 2,
+   "vraag": "Zet de stappen van alcoholische gisting in de goede volgorde.",
+   "volgorde": [
+    "glucose wordt via de glycolyse twee pyruvaat",
+    "pyruvaat wordt gedecarboxyleerd: CO₂ komt vrij",
+    "aceetaldehyde wordt met NADH gereduceerd tot ethanol",
+    "NAD⁺ is terug voor de glycolyse"
+   ],
+   "waarom": "Het doel van de laatste stap is het terugwinnen van NAD⁺."
+  },
+  {
+   "id": "eiw2-q109",
+   "les_nr": 6,
+   "onderwerp": "Pentosefosfaatroute",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Geef aan of elke bewering over de pentosefosfaatroute juist of onjuist is.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "De route levert NADPH en ribose-5-fosfaat.",
+      0
+     ],
+     [
+      "De route levert netto veel ATP.",
+      1
+     ],
+     [
+      "De oxidatieve fase is onomkeerbaar.",
+      0
+     ],
+     [
+      "De route speelt zich af in het mitochondrion.",
+      1
+     ],
+     [
+      "G6PD is het eerste enzym van de route.",
+      0
+     ]
+    ]
+   },
+   "waarom": "De route loopt in het cytosol en maakt geen ATP."
+  },
+  {
+   "id": "eiw2-q110",
+   "les_nr": 6,
+   "onderwerp": "Gisting",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "eiw2-c12",
+   "vraag": "Hoeveel keer zoveel glucose verbruikt de gist zonder zuurstof als met zuurstof?",
+   "reken": {
+    "antwoord": 16,
+    "eenheid": "keer",
+    "marge": 0.01,
+    "uitwerking": "16 mmol ÷ 1,0 mmol = 16 keer"
+   },
+   "waarom": "Anaeroob levert één glucose 2 ATP op in plaats van ruim 30."
+  },
+  {
+   "id": "eiw2-q111",
+   "les_nr": 6,
+   "onderwerp": "Regulatie van de celademhaling",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Welke stof activeert fosfofructokinase?",
+   "opties": [
+    "ATP",
+    "citraat",
+    "AMP",
+    "NADPH"
+   ],
+   "correct": 2,
+   "waarom": "AMP signaleert een lage energievoorraad; ATP en citraat remmen het enzym."
+  },
+  {
+   "id": "eiw2-q112",
+   "les_nr": 6,
+   "onderwerp": "Gisting",
+   "niveau": "onthouden",
+   "punten": 1,
+   "vraag": "Hoe heet een organisme dat met en zonder zuurstof kan leven, maar beter groeit met zuurstof?",
+   "opties": [
+    "obligaat aeroob",
+    "obligaat anaeroob",
+    "facultatief anaeroob",
+    "microaerofiel"
+   ],
+   "correct": 2,
+   "waarom": "Een facultatief anaeroob zoals E. coli of gist schakelt tussen respiratie en gisting."
+  },
+  {
+   "id": "eiw2-q113",
+   "les_nr": 7,
+   "onderwerp": "Groeicurve",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c14",
+   "vraag": "Een cultuur groeit van 4 × 10⁴ naar 6,4 × 10⁵ KVE/mL in twee uur exponentiële groei. Bereken de generatietijd.",
+   "kern": [
+    "Toename: 6,4 × 10⁵ ÷ 4 × 10⁴ = <b>16 keer</b> = 2⁴, dus n = 4 generaties.",
+    "Generatietijd: 120 min ÷ 4 = <b>30 minuten</b>.",
+    "Algemeen: n = (log N − log N₀) ÷ log 2, en generatietijd = t ÷ n."
+   ],
+   "waarom": "Werk altijd met de logfase; in de lagfase delen de cellen nog niet."
+  },
+  {
+   "id": "eiw2-q114",
+   "les_nr": 7,
+   "onderwerp": "Groeicurve",
+   "niveau": "toepassen",
+   "punten": 3,
+   "casus": "eiw2-c14",
+   "vraag": "Hoeveel KVE/mL bevat een cultuur van 6,4 × 10⁵ KVE/mL na nog twee uur exponentiële groei met een generatietijd van 30 minuten?",
+   "kern": [
+    "Twee uur is 4 generaties: N = N₀ × 2⁴.",
+    "N = 6,4 × 10⁵ × 16 ≈ <b>1,0 × 10⁷ KVE/mL</b>.",
+    "Dit klopt alleen zolang de cultuur in de logfase blijft."
+   ],
+   "waarom": "Formule: N = N₀ × 2ⁿ."
+  },
+  {
+   "id": "eiw2-q115",
+   "les_nr": 7,
+   "onderwerp": "Groeicurve",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c14",
+   "vraag": "Waarom gaat een batchcultuur na de logfase over in de stationaire fase?",
+   "kern": [
+    "De <b>voedingsstoffen raken op</b> en er hopen zich afvalstoffen op, zoals zuren.",
+    "Het aantal cellen dat erbij komt is gelijk aan het aantal dat sterft: de levende populatie blijft constant.",
+    "Daarna volgt de sterftefase, waarin het aantal levende cellen daalt."
+   ],
+   "waarom": "In een gesloten kweek (batch) is er geen aanvoer; daarom krijg je deze vier fasen: lag, log, stationair en sterfte."
+  },
+  {
+   "id": "eiw2-q116",
+   "les_nr": 7,
+   "onderwerp": "Antibiogram",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c15",
+   "vraag": "Waarom werkt amoxicilline met clavulaanzuur wel tegen een stam die resistent is voor ampicilline?",
+   "kern": [
+    "De stam maakt een <b>β-lactamase</b>: dat enzym hydrolyseert de β-lactamring van penicillines zoals ampicilline.",
+    "<b>Clavulaanzuur</b> is een β-lactamaseremmer: het bindt het enzym, zodat amoxicilline intact blijft.",
+    "Amoxicilline kan dan weer de celwandsynthese remmen."
+   ],
+   "waarom": "Tegen ESBL-producerende stammen werkt deze combinatie vaak niet meer."
+  },
+  {
+   "id": "eiw2-q117",
+   "les_nr": 7,
+   "onderwerp": "Antibiogram",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c15",
+   "vraag": "Hoe verspreidt resistentie door β-lactamasen zich tussen bacteriën?",
+   "kern": [
+    "Het gen voor het β-lactamase ligt vaak op een <b>plasmide</b>.",
+    "Via <b>horizontale genoverdracht</b> (vooral conjugatie) kan dat plasmide naar andere bacteriën, ook van een andere soort.",
+    "Antibioticagebruik selecteert daarna de bacteriën die het plasmide hebben."
+   ],
+   "waarom": "Daarom is gericht behandelen op basis van een antibiogram zo belangrijk."
+  },
+  {
+   "id": "eiw2-q118",
+   "les_nr": 7,
+   "onderwerp": "Antibiogram",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c15",
+   "vraag": "Waarom zet je bij een antibiogram een ATCC-controlestam in?",
+   "kern": [
+    "Van een ATCC-referentiestam zijn de <b>verwachte zonediameters</b> bekend.",
+    "Valt de controle binnen dat bereik, dan weet je dat medium, inoculumdichtheid, schijfjes en incubatie in orde waren.",
+    "Pas dan mag je de zones van de patiëntstam betrouwbaar interpreteren."
+   ],
+   "waarom": "Valt de controle erbuiten, dan herhaal je de test voordat je iets rapporteert."
+  },
+  {
+   "id": "eiw2-q119",
+   "les_nr": 7,
+   "onderwerp": "Determinatie",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c16",
+   "vraag": "Wat betekenen roze kolonies op MacConkey-agar?",
+   "kern": [
+    "MacConkey is <b>selectief</b>: galzouten en kristalviolet remmen grampositieve bacteriën.",
+    "Het is ook <b>differentieel</b>: lactosefermenterende stammen maken zuur en kleuren door de pH-indicator roze.",
+    "Roze kolonies zijn dus gramnegatieve lactosefermenteerders, zoals E. coli en Klebsiella."
+   ],
+   "waarom": "Niet-lactosefermenteerders (zoals Proteus of Salmonella) blijven kleurloos."
+  },
+  {
+   "id": "eiw2-q120",
+   "les_nr": 7,
+   "onderwerp": "Determinatie",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c16",
+   "vraag": "Waarom doe je bij een gramnegatieve staaf eerst een oxidasetest voordat je een API-strip kiest?",
+   "kern": [
+    "De oxidasetest splitst de gramnegatieve staven in twee groepen.",
+    "<b>Oxidase-negatief</b> past bij de darmbacteriën (Enterobacterales): daarvoor gebruik je API 20E.",
+    "<b>Oxidase-positief</b> past bij niet-fermenterende staven zoals Pseudomonas: daarvoor gebruik je API 20NE."
+   ],
+   "waarom": "Elke determinatie volgt zo een schema: van grove kenmerken naar steeds specifiekere testen."
+  },
+  {
+   "id": "eiw2-q121",
+   "les_nr": 7,
+   "onderwerp": "Determinatie",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c16",
+   "vraag": "Een gramnegatieve staaf is oxidase-negatief, katalase-positief, lactose-positief op MacConkey en indol-positief. Welke soort is het meest waarschijnlijk?",
+   "kern": [
+    "Gramnegatief, oxidase-negatief en lactose-positief wijst op een <b>darmbacterie</b> uit de Enterobacterales.",
+    "<b>Indol-positief</b> past bij <b>Escherichia coli</b>; Klebsiella pneumoniae is meestal indol-negatief.",
+    "Bevestig met een API 20E, die een volledig biochemisch profiel geeft."
+   ],
+   "waarom": "Determinatie is altijd een optelsom van testen; één test is nooit genoeg."
+  },
+  {
+   "id": "eiw2-q122",
+   "les_nr": 7,
+   "onderwerp": "Microbiologie theorie",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wat houdt <b>Opbouw van de celwand bij grampositieve en gramnegatieve bacteriën</b> in? Noem de kernpunten.",
+   "kern": [
+    "<b>Grampositief</b>: dikke laag peptidoglycaan (het grootste deel van de wand) met teichoïnezuren; geen buitenmembraan.",
+    "<b>Gramnegatief</b>: dunne laag peptidoglycaan met daarbuiten een <b>buitenmembraan</b> met lipopolysacharide (LPS).",
+    "Bij de gramkleuring houdt de dikke wand het kristalviolet vast (paars); de gramnegatieve cel verliest het met alcohol en kleurt roze door de tegenkleuring."
+   ],
+   "waarom": "Vorm en gramkleuring hangen niet vast aan elkaar: er zijn grampositieve en gramnegatieve staven én kokken."
+  },
+  {
+   "id": "eiw2-q123",
+   "les_nr": 7,
+   "onderwerp": "Microbiologie theorie",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wat houdt <b>Lipopolysacharide (LPS)</b> in? Noem de kernpunten.",
+   "kern": [
+    "Een molecuul in de buitenmembraan van gramnegatieve bacteriën, opgebouwd uit lipide A, een kern-polysacharide en de O-keten.",
+    "<b>Lipide A</b> werkt als endotoxine: het veroorzaakt koorts en ontsteking als de bacterie uiteenvalt.",
+    "De <b>O-keten</b> verschilt per stam en wordt door antistoffen herkend (het O-antigeen); daarmee onderscheid je serotypen."
+   ],
+   "waarom": "Grampositieve bacteriën hebben geen LPS; lipoteichoïnezuur vervult daar een vergelijkbare rol."
+  },
+  {
+   "id": "eiw2-q124",
+   "les_nr": 7,
+   "onderwerp": "Microbiologie theorie",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wat houdt <b>Endosporen</b> in? Noem de kernpunten.",
+   "kern": [
+    "Een rustvorm die sommige <b>grampositieve</b> staven maken (zoals Bacillus en Clostridium) als de omstandigheden slecht worden.",
+    "Endosporen zijn bestand tegen hitte, uitdroging, straling en veel desinfectantia.",
+    "Daarom steriliseer je met de autoclaaf (121 °C onder druk): koken alleen doodt sporen niet betrouwbaar."
+   ],
+   "waarom": "Uit een spore groeit weer een gewone, delende cel als de omstandigheden gunstig worden."
+  },
+  {
+   "id": "eiw2-q125",
+   "les_nr": 7,
+   "onderwerp": "Microbiologie theorie",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wat houdt <b>Groepstranslocatie (fosfotransferasesysteem)</b> in? Noem de kernpunten.",
+   "kern": [
+    "Een vorm van transport waarbij het substraat tijdens de opname <b>chemisch wordt veranderd</b>.",
+    "Bij glucose levert <b>fosfo-enolpyruvaat (PEP)</b> de fosfaatgroep: glucose komt binnen als glucose-6-fosfaat.",
+    "Zo kost het transport geen ATP en kan de glucose de cel niet meer uit."
+   ],
+   "waarom": "PEP is het product van enolase: de glycolyse levert dus zelf de energie voor de opname van nieuwe glucose."
+  },
+  {
+   "id": "eiw2-q126",
+   "les_nr": 7,
+   "onderwerp": "Microbiologie theorie",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wat houdt <b>Bacteriostatisch, bactericide en bacteriolytisch</b> in? Noem de kernpunten.",
+   "kern": [
+    "<b>Bacteriostatisch</b>: remt de vermenigvuldiging, maar doodt niet; het afweersysteem ruimt de bacteriën op (bijvoorbeeld tetracycline).",
+    "<b>Bactericide</b>: doodt de bacterie (bijvoorbeeld penicilline, dat de celwand verzwakt).",
+    "<b>Bacteriolytisch</b>: doodt door de cel te laten openbarsten (lysis)."
+   ],
+   "waarom": "Bij een patiënt met een zwak afweersysteem heeft een bactericide middel de voorkeur."
+  },
+  {
+   "id": "eiw2-q127",
+   "les_nr": 7,
+   "onderwerp": "Microbiologie theorie",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wat houdt <b>Resistentie van MRSA</b> in? Noem de kernpunten.",
+   "kern": [
+    "MRSA draagt het <b>mecA-gen</b>, dat codeert voor een gewijzigd penicillinebindend eiwit: <b>PBP2a</b>.",
+    "β-lactamantibiotica binden slecht aan PBP2a, dus de celwandsynthese gaat gewoon door.",
+    "Aantonen: PCR op mecA of een gevoeligheidsbepaling (bijvoorbeeld met cefoxitine)."
+   ],
+   "waarom": "Dit is resistentie door een veranderd aangrijpingspunt, niet door afbraak van het antibioticum."
+  },
+  {
+   "id": "eiw2-q128",
+   "les_nr": 7,
+   "onderwerp": "Microbiologie theorie",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wat houdt <b>Chemolithoautotroof</b> in? Noem de kernpunten.",
+   "kern": [
+    "<b>Chemo</b>: de energie komt uit een chemische reactie, niet uit licht.",
+    "<b>Litho</b>: de elektronen komen uit een anorganische stof, zoals Fe²⁺, H₂, NH₃ of H₂S.",
+    "<b>Autotroof</b>: de koolstof komt uit CO₂."
+   ],
+   "waarom": "IJzeroxiderende bacteriën zijn een voorbeeld; E. coli is juist chemo-organoheterotroof."
+  },
+  {
+   "id": "eiw2-q129",
+   "les_nr": 7,
+   "onderwerp": "Microbiologie theorie",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wat houdt <b>Sterilisatie en desinfectie</b> in? Noem de kernpunten.",
+   "kern": [
+    "<b>Sterilisatie</b>: alle levende micro-organismen, inclusief sporen, worden gedood of verwijderd (bijvoorbeeld autoclaaf, filtratie, straling).",
+    "<b>Desinfectie</b>: de ziekteverwekkers worden verwijderd of gedood; niet per se alles.",
+    "<b>Decontaminatie</b>: een object of werkoppervlak wordt veilig gemaakt om mee te werken."
+   ],
+   "waarom": "Inhibitie betekent alleen dat de groei wordt beperkt."
+  },
+  {
+   "id": "eiw2-q130",
+   "les_nr": 7,
+   "onderwerp": "Microbiologie theorie",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wat houdt <b>Metabolic engineering en metabolic steering</b> in? Noem de kernpunten.",
+   "kern": [
+    "<b>Metabolic steering</b>: je stuurt het metabolisme met de groeiomstandigheden, zoals temperatuur, pH, koolstofbron of zuurstof.",
+    "<b>Metabolic engineering</b>: je past de bacterie genetisch aan, bijvoorbeeld door genen voor een nieuwe route in te bouwen.",
+    "Voorbeeld: E. coli met de genen phaA, phaB en phaC maakt de bioplastic PHB uit acetyl-CoA."
+   ],
+   "waarom": "Laat je de laatste stap weg en voeg je een thioesterase toe, dan scheidt de bacterie het losse 3-hydroxybutyraat uit; dat is veel makkelijker te zuiveren."
+  },
+  {
+   "id": "eiw2-q131",
+   "les_nr": 7,
+   "onderwerp": "Microbiologie theorie",
+   "niveau": "onthouden",
+   "punten": 2,
+   "vraag": "Koppel elke bacteriële structuur aan haar functie.",
+   "paren": [
+    {
+     "term": "Flagel",
+     "oms": "beweging en chemotaxis"
+    },
+    {
+     "term": "Fimbriae",
+     "oms": "hechten aan cellen en oppervlakken"
+    },
+    {
+     "term": "Sekspilus",
+     "oms": "overdracht van DNA bij conjugatie"
+    },
+    {
+     "term": "Kapsel",
+     "oms": "bescherming tegen uitdroging en fagocytose"
+    },
+    {
+     "term": "Endospore",
+     "oms": "overleven onder extreme omstandigheden"
+    }
+   ],
+   "waarom": "Kapsel en fimbriae zijn belangrijke virulentiefactoren."
+  },
+  {
+   "id": "eiw2-q132",
+   "les_nr": 7,
+   "onderwerp": "Microbiologie theorie",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Koppel elke bacterie aan haar trofie.",
+   "paren": [
+    {
+     "term": "Cyanobacterie",
+     "oms": "foto-litho-autotroof"
+    },
+    {
+     "term": "Escherichia coli",
+     "oms": "chemo-organo-heterotroof"
+    },
+    {
+     "term": "IJzeroxiderende bacterie",
+     "oms": "chemo-litho-autotroof"
+    },
+    {
+     "term": "Purperen niet-zwavelbacterie op organisch medium",
+     "oms": "foto-organo-heterotroof"
+    }
+   ],
+   "waarom": "Energie (foto/chemo), elektronen (litho/organo) en koolstof (auto/hetero) worden apart benoemd."
+  },
+  {
+   "id": "eiw2-q133",
+   "les_nr": 7,
+   "onderwerp": "Microbiologie praktijk",
+   "niveau": "onthouden",
+   "punten": 2,
+   "vraag": "Zet de stappen van de gramkleuring in de goede volgorde.",
+   "volgorde": [
+    "uitstrijk maken en fixeren",
+    "kristalviolet",
+    "lugol (jodium) als beitsmiddel",
+    "ontkleuren met alcohol",
+    "tegenkleuren met safranine of fuchsine"
+   ],
+   "waarom": "Na het ontkleuren zijn gramnegatieven kleurloos; de tegenkleuring maakt ze roze."
+  },
+  {
+   "id": "eiw2-q134",
+   "les_nr": 7,
+   "onderwerp": "Microbiologie theorie",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Geef aan of elke bewering juist of onjuist is.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "Gramnegatieve bacteriën hebben een buitenmembraan met LPS.",
+      0
+     ],
+     [
+      "Alle kokken zijn grampositief.",
+      1
+     ],
+     [
+      "Endosporen worden betrouwbaar gedood door koken.",
+      1
+     ],
+     [
+      "Tetracycline is bacteriostatisch.",
+      0
+     ],
+     [
+      "Sterolen zoals cholesterol komen in de meeste bacteriemembranen voor.",
+      1
+     ]
+    ]
+   },
+   "waarom": "Neisseria is een gramnegatieve kok; sporen vragen om de autoclaaf; alleen Mycoplasma heeft sterolen, veel bacteriën gebruiken hopanoïden."
+  },
+  {
+   "id": "eiw2-q135",
+   "les_nr": 7,
+   "onderwerp": "Groei",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Een bacterie met een generatietijd van 20 minuten begint met 500 cellen. Hoeveel cellen zijn er na 2 uur exponentiële groei?",
+   "reken": {
+    "antwoord": 32000,
+    "eenheid": "cellen",
+    "marge": 0.01,
+    "uitwerking": "2 uur = 6 generaties; N = 500 × 2⁶ = 500 × 64 = 32 000"
+   },
+   "waarom": "N = N₀ × 2ⁿ met n = tijd ÷ generatietijd."
+  },
+  {
+   "id": "eiw2-q136",
+   "les_nr": 7,
+   "onderwerp": "Groei",
+   "niveau": "analyseren",
+   "punten": 1,
+   "casus": "eiw2-c14",
+   "vraag": "Wijs in de groeicurve de fase aan waarin je de generatietijd bepaalt.",
+   "aanwijs": {
+    "afbeelding": {
+     "src": "img/toets/eiwitten-in-interactie/groeicurve.svg",
+     "alt": "Groeicurve met fasen A tot en met D"
+    },
+    "gebieden": [
+     {
+      "id": "A",
+      "x": 11.8,
+      "y": 58,
+      "w": 8,
+      "h": 12,
+      "label": "A"
+     },
+     {
+      "id": "B",
+      "x": 28.6,
+      "y": 46,
+      "w": 8,
+      "h": 12,
+      "label": "B"
+     },
+     {
+      "id": "C",
+      "x": 58.7,
+      "y": 30,
+      "w": 8,
+      "h": 12,
+      "label": "C"
+     },
+     {
+      "id": "D",
+      "x": 78.8,
+      "y": 34.5,
+      "w": 8,
+      "h": 12,
+      "label": "D"
+     }
+    ],
+    "correct": "B"
+   },
+   "waarom": "Alleen in de exponentiële (log)fase delen alle cellen met een constante snelheid."
+  },
+  {
+   "id": "eiw2-q137",
+   "les_nr": 7,
+   "onderwerp": "Antibiogram",
+   "niveau": "analyseren",
+   "punten": 1,
+   "casus": "eiw2-c15",
+   "vraag": "Wijs het schijfje aan van het middel waarvoor de stam resistent is.",
+   "aanwijs": {
+    "afbeelding": {
+     "src": "img/toets/eiwitten-in-interactie/antibiogram.svg",
+     "alt": "Agarplaat met vier antibioticumschijfjes"
+    },
+    "gebieden": [
+     {
+      "id": "amp",
+      "x": 43,
+      "y": 19,
+      "w": 14,
+      "h": 14,
+      "label": "AMP"
+     },
+     {
+      "id": "amc",
+      "x": 65.6,
+      "y": 41.8,
+      "w": 14,
+      "h": 14,
+      "label": "AMC"
+     },
+     {
+      "id": "cip",
+      "x": 43,
+      "y": 64.4,
+      "w": 14,
+      "h": 14,
+      "label": "CIP"
+     },
+     {
+      "id": "gen",
+      "x": 20.4,
+      "y": 41.8,
+      "w": 14,
+      "h": 14,
+      "label": "GEN"
+     }
+    ],
+    "correct": "amp"
+   },
+   "waarom": "Rond ampicilline is geen remmingszone: 6 mm is het schijfje zelf."
+  },
+  {
+   "id": "eiw2-q138",
+   "les_nr": 7,
+   "onderwerp": "Microbiologie theorie",
+   "niveau": "onthouden",
+   "punten": 1,
+   "vraag": "Waarop grijpen β-lactamantibiotica zoals penicilline aan?",
+   "opties": [
+    "de synthese van het peptidoglycaan in de celwand",
+    "de 30S-subeenheid van het ribosoom",
+    "DNA-gyrase",
+    "de foliumzuursynthese"
+   ],
+   "correct": 0,
+   "waarom": "Ze binden aan penicillinebindende eiwitten die de celwand bouwen."
+  },
+  {
+   "id": "eiw2-q139",
+   "les_nr": 7,
+   "onderwerp": "Microbiologie theorie",
+   "niveau": "onthouden",
+   "punten": 1,
+   "vraag": "Een organisme heeft 15–30% NaCl nodig om te groeien. Hoe heet het?",
+   "opties": [
+    "halotolerant",
+    "extreem halofiel",
+    "acidofiel",
+    "psychrofiel"
+   ],
+   "correct": 1,
+   "waarom": "Halotolerant verdraagt zout maar groeit het best zonder."
+  },
+  {
+   "id": "eiw2-q140",
+   "les_nr": 8,
+   "onderwerp": "Enolase in liquor",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c17",
+   "vraag": "Na 48 uur behandeling daalt de enolase-activiteit in de liquor van 24 naar 9 U/L en wordt de band van 47 kDa op de blot zwakker. Wat concludeer je?",
+   "kern": [
+    "Er komt <b>minder neuronspecifiek enolase</b> vrij in de liquor: er gaan minder neuronen kapot dan bij binnenkomst.",
+    "Dat past bij de hypothese dat de hersenschade na de behandeling <b>niet verder toeneemt</b>.",
+    "Het is een algemene maat voor schade; welke hersenfuncties getroffen zijn, zegt het niet."
+   ],
+   "waarom": "Eén meting zegt weinig: het verloop tussen twee of meer tijdstippen is wat telt."
+  },
+  {
+   "id": "eiw2-q141",
+   "les_nr": 8,
+   "onderwerp": "Enolase in liquor",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c17",
+   "vraag": "Het totale eiwit in de liquor daalt van 1,8 naar 0,9 g/L en de enolase-activiteit van 24 naar 9 U/L. Bereken de activiteit per gram eiwit en interpreteer.",
+   "kern": [
+    "Voor: 24 ÷ 1,8 = <b>13 U per g eiwit</b>.",
+    "Na: 9 ÷ 0,9 = <b>10 U per g eiwit</b>.",
+    "Enolase daalt dus sterker dan het totale eiwit: het aandeel enolase in de liquor neemt af, niet alleen doordat er minder eiwit is (de ontsteking neemt ook af)."
+   ],
+   "waarom": "Normaal bevat liquor maar weinig eiwit; een verhoogd totaal eiwit past bij de ontsteking zelf."
+  },
+  {
+   "id": "eiw2-q142",
+   "les_nr": 8,
+   "onderwerp": "Enolase in liquor",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c17",
+   "vraag": "Waarom is een activiteitsmeting alleen niet genoeg om neuronale schade aan te tonen, en hoe helpt de western blot?",
+   "kern": [
+    "De activiteitstest meet <b>alle enolase</b>: ook enolase-α uit ontstekingscellen en zelfs enolase van de <b>bacteriën</b> zelf.",
+    "Een western blot met een antilichaam tegen <b>enolase-γ</b> laat zien hoeveel van de neuronale vorm aanwezig is.",
+    "Samen geven ze hoeveelheid én activiteit van de juiste isovorm."
+   ],
+   "waarom": "Bacteriën hebben ook enolase nodig voor hun glycolyse; in een bacteriële meningitis is dat een echte bron van verwarring."
+  },
+  {
+   "id": "eiw2-q143",
+   "les_nr": 8,
+   "onderwerp": "Troubleshooting",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c18",
+   "vraag": "Bij een IEC op een Q-kolom bij pH 6,0 zit al je enzym in de doorloop. Het eiwit heeft een pI van 6,8. Wat ging er mis en wat pas je aan?",
+   "kern": [
+    "Bij pH 6,0 ligt de buffer <b>onder de pI</b>: het eiwit is positief geladen en bindt niet aan de positieve Q-kolom.",
+    "Oplossing 1: verhoog de pH tot ongeveer 7,8, zodat het eiwit negatief is en wel bindt.",
+    "Oplossing 2: houd pH 6,0 en gebruik een <b>S-kolom</b> (kationwisselaar)."
+   ],
+   "waarom": "Controleer ook of het zout uit een eerdere stap is verwijderd: hoog zout geeft hetzelfde beeld."
+  },
+  {
+   "id": "eiw2-q144",
+   "les_nr": 8,
+   "onderwerp": "Troubleshooting",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c18",
+   "vraag": "Na de zuivering zie je enolase op de blot, maar de activiteit is nul. De buffer bevat 5 mM EDTA. Wat is een waarschijnlijke verklaring?",
+   "kern": [
+    "Enolase heeft <b>Mg²⁺</b> nodig als cofactor in de actieve plaats.",
+    "<b>EDTA</b> bindt tweewaardige metaalionen: het haalt het magnesium weg en het enzym valt stil.",
+    "Test dit door de assay te herhalen zonder EDTA, of met een overmaat Mg²⁺."
+   ],
+   "waarom": "Andere mogelijke oorzaken: denaturatie door warmte of een verkeerde pH. Pas één factor tegelijk aan."
+  },
+  {
+   "id": "eiw2-q145",
+   "les_nr": 8,
+   "onderwerp": "Troubleshooting",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "eiw2-c18",
+   "vraag": "Hoe zet je een troubleshoot-experiment goed op?",
+   "kern": [
+    "Verander <b>één variabele tegelijk</b>, zodat je weet welke aanpassing het effect geeft.",
+    "Neem een <b>positieve controle</b> mee (bijvoorbeeld commercieel enolase) en een <b>negatieve controle</b> (bijvoorbeeld zonder enzym of zonder substraat).",
+    "Doe metingen in <b>meervoud</b>, zodat je toeval van een echt effect kunt onderscheiden."
+   ],
+   "waarom": "Schrijf vooraf op wat je verwacht te zien als je verklaring klopt: dat is je hypothese."
+  },
+  {
+   "id": "eiw2-q146",
+   "les_nr": 8,
+   "onderwerp": "Enolase",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Waarom geeft hemolyse een vals verhoogde NSE-uitslag?",
+   "kern": [
+    "<b>Rode bloedcellen en bloedplaatjes</b> bevatten zelf neuronspecifiek enolase.",
+    "Gaan ze kapot bij de afname of verwerking, dan komt dat enolase in het serum of de liquor terecht.",
+    "De uitslag lijkt dan op neuronale schade, terwijl het om een afnamefout gaat."
+   ],
+   "waarom": "Daarom beoordeel je een monster altijd eerst op hemolyse (rode verkleuring) voordat je NSE interpreteert."
+  },
+  {
+   "id": "eiw2-q147",
+   "les_nr": 8,
+   "onderwerp": "Opzet LU3",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wat houdt <b>De drie thema's van het enolaseproject</b> in? Noem de kernpunten.",
+   "kern": [
+    "<b>Oncologie</b>: enolase-1 (ENO1) bij een patiënte met een glioblastoom, in serum vóór en na 16 weken immuuntherapie.",
+    "<b>Infectieziekten</b>: neuronspecifiek enolase (ENO2) in liquor bij een jongen met bacteriële meningitis, bij binnenkomst en na 48 uur behandeling.",
+    "<b>Forensisch</b>: ENO2 in serum bij een man met traumatisch hersenletsel, 24 en 72 uur na het trauma."
+   ],
+   "waarom": "In alle thema's meet je hetzelfde: de hoeveelheid en de activiteit van enolase, op twee tijdstippen."
+  },
+  {
+   "id": "eiw2-q148",
+   "les_nr": 8,
+   "onderwerp": "Enolase",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wat houdt <b>ENO1 in tumoren</b> in? Noem de kernpunten.",
+   "kern": [
+    "Veel tumoren maken <b>meer enolase-1</b> dan gezond weefsel; een hoge expressie hangt samen met tumorprogressie.",
+    "ENO1 is betrokken bij de <b>proliferatie, migratie en invasie</b> van tumorcellen.",
+    "Daardoor kan ENO1 dienen om het effect van een behandeling te volgen."
+   ],
+   "waarom": "Tumorcellen draaien sterk op glycolyse, ook als er zuurstof is: het Warburg-effect."
+  },
+  {
+   "id": "eiw2-q149",
+   "les_nr": 8,
+   "onderwerp": "Enolase",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Wat houdt <b>Het Warburg-effect</b> in? Noem de kernpunten.",
+   "kern": [
+    "Cellen breken glucose vooral via de <b>glycolyse tot lactaat</b> af, ook als er genoeg zuurstof is (aerobe glycolyse).",
+    "Dat levert per glucose weinig ATP, maar wel snel, en de tussenproducten zijn bouwstenen voor nieuwe cellen.",
+    "Het treedt op in tumorcellen, maar ook in afweercellen en in cellen die door bacteriën zijn geïnfecteerd."
+   ],
+   "waarom": "Glycolyse-enzymen zoals enolase zijn in zulke cellen vaak verhoogd."
+  },
+  {
+   "id": "eiw2-q150",
+   "les_nr": 8,
+   "onderwerp": "Enolase",
+   "niveau": "onthouden",
+   "punten": 2,
+   "vraag": "Koppel elke isovorm van enolase aan waar ze vooral voorkomt.",
+   "paren": [
+    {
+     "term": "Enolase-α (ENO1)",
+     "oms": "vrijwel alle weefsels, verhoogd in veel tumoren"
+    },
+    {
+     "term": "Enolase-γ (ENO2, NSE)",
+     "oms": "neuronen"
+    },
+    {
+     "term": "Enolase-β (ENO3)",
+     "oms": "spierweefsel"
+    }
+   ],
+   "waarom": "Juist de weefselspecificiteit maakt enolase-γ bruikbaar als maat voor neuronale schade."
+  },
+  {
+   "id": "eiw2-q151",
+   "les_nr": 8,
+   "onderwerp": "Project",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Zet de onderzoeksstappen van het project infectieziekte in een logische volgorde.",
+   "volgorde": [
+    "liquor afnemen bij binnenkomst en na 48 uur behandeling",
+    "bacterie determineren en een antibiogram inzetten",
+    "eiwitten opzuiveren met ASP en IEC",
+    "fracties analyseren met SDS-PAGE en western blot",
+    "enolase-activiteit en specifieke activiteit bepalen",
+    "conclusie trekken over hersenschade en behandelplan"
+   ],
+   "waarom": "Determinatie en eiwitanalyse lopen in de praktijk deels parallel; de conclusie combineert beide."
+  },
+  {
+   "id": "eiw2-q152",
+   "les_nr": 8,
+   "onderwerp": "Project",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Geef aan of elke bewering juist of onjuist is.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "Een stijgende NSE in liquor wijst op toenemende neuronale schade.",
+      0
+     ],
+     [
+      "Coomassie-kleuring bewijst dat een band enolase is.",
+      1
+     ],
+     [
+      "Hemolyse kan een NSE-uitslag vals verhogen.",
+      0
+     ],
+     [
+      "Bacteriën bevatten geen enolase.",
+      1
+     ],
+     [
+      "EDTA kan de enolase-activiteit remmen.",
+      0
+     ]
+    ]
+   },
+   "waarom": "Coomassie kleurt alle eiwitten; bacteriën gebruiken enolase in hun eigen glycolyse; enolase heeft Mg²⁺ nodig."
+  },
+  {
+   "id": "eiw2-q153",
+   "les_nr": 8,
+   "onderwerp": "Project",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "eiw2-c17",
+   "vraag": "Met hoeveel procent is de enolase-activiteit in de liquor gedaald na 48 uur?",
+   "reken": {
+    "antwoord": 62.5,
+    "eenheid": "%",
+    "marge": 0.02,
+    "uitwerking": "(24 − 9) ÷ 24 × 100% = 62,5%"
+   },
+   "waarom": "Een relatieve daling vergelijk je altijd met de beginwaarde."
+  },
+  {
+   "id": "eiw2-q154",
+   "les_nr": 8,
+   "onderwerp": "Meningitis",
+   "niveau": "onthouden",
+   "punten": 1,
+   "vraag": "Welke bacterie hoort niet bij de drie meest voorkomende verwekkers van bacteriële meningitis bij volwassenen?",
+   "opties": [
+    "Streptococcus pneumoniae",
+    "Neisseria meningitidis",
+    "Haemophilus influenzae",
+    "Lactobacillus acidophilus"
+   ],
+   "correct": 3,
+   "waarom": "Lactobacillus is een onschuldige melkzuurbacterie."
+  },
+  {
+   "id": "eiw2-q155",
+   "les_nr": 8,
+   "onderwerp": "Project",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Waarom krijgt de patiënt meteen een breedspectrumantibioticum, nog voordat de verwekker bekend is?",
+   "opties": [
+    "omdat een antibiogram niet betrouwbaar is",
+    "omdat bacteriële meningitis snel ernstige schade geeft en wachten te gevaarlijk is",
+    "omdat smalspectrummiddelen niet in de liquor komen",
+    "omdat de verwekker altijd hetzelfde is"
+   ],
+   "correct": 1,
+   "waarom": "Snel behandelen is cruciaal; na de determinatie en het antibiogram kan gericht worden bijgestuurd."
+  },
+  {
+   "id": "eiw2-q156",
+   "les_nr": 7,
+   "onderwerp": "Determinatie",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "eiw2-c16",
+   "vraag": "Welke van de twee gramkleuringen past bij de onbekende stam uit de casus?",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/eiwitten-in-interactie/ecoli-gram.jpg",
+     "alt": "Gramkleuring met roze staafjes, los en in kleine groepjes, schaalbalk 10 µm.",
+     "bijschrift": "Foto 1: gramkleuring, 1000× vergroot. Foto: Y. Tambe, CC BY-SA 3.0, Wikimedia Commons."
+    },
+    {
+     "src": "img/toets/eiwitten-in-interactie/saureus-gram.jpg",
+     "alt": "Gramkleuring met paarse bolletjes in trosjes, schaalbalk 10 µm.",
+     "bijschrift": "Foto 2: gramkleuring, 1000× vergroot. Foto: Y. Tambe, CC BY-SA 3.0, Wikimedia Commons."
+    }
+   ],
+   "opties": [
+    "Foto 1: roze staafjes (gramnegatief)",
+    "Foto 2: paarse coccen in trossen (grampositief)",
+    "Allebei",
+    "Geen van beide; een gramkleuring zegt niets over de vorm"
+   ],
+   "correct": 0,
+   "waarom": "De casus noemt roze staven. Roze betekent dat het kristalviolet bij het ontkleuren is uitgespoeld: gramnegatief. Foto 2 toont grampositieve stafylococcen."
+  },
+  {
+   "id": "eiw2-q157",
+   "les_nr": 7,
+   "onderwerp": "Determinatie",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "eiw2-c16",
+   "vraag": "Wijs op de MacConkey-plaat de kant aan waar de bacterie groeit die op de onbekende stam uit de casus lijkt.",
+   "aanwijs": {
+    "afbeelding": {
+     "src": "img/toets/eiwitten-in-interactie/macconkey.jpg",
+     "alt": "MacConkey-agar met links roze groei en rechts kleurloze groei"
+    },
+    "gebieden": [
+     {
+      "id": "links",
+      "x": 3,
+      "y": 10,
+      "w": 44,
+      "h": 80,
+      "label": "linkerhelft, roze"
+     },
+     {
+      "id": "rechts",
+      "x": 53,
+      "y": 10,
+      "w": 42,
+      "h": 80,
+      "label": "rechterhelft, kleurloos"
+     }
+    ],
+    "correct": "links"
+   },
+   "waarom": "De onbekende stam vormt roze kolonies: hij vergist lactose, het zuur kleurt de indicator roze. Kleurloze kolonies op een gelig medium zijn niet-lactosevergisters, zoals Salmonella of Shigella."
+  },
+  {
+   "id": "eiw2-q158",
+   "les_nr": 7,
+   "onderwerp": "Determinatie",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "eiw2-c16",
+   "vraag": "De foto toont een positieve oxidasetest: het celmateriaal op het filtreerpapier kleurt binnen enkele seconden paars. Wat zou je bij de onbekende stam uit de casus zien, en wat betekent dat?",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/eiwitten-in-interactie/oxidase.jpg",
+     "alt": "Rond filtreerpapiertje op een objectglaasje met een paarse vlek waar celmateriaal is opgebracht.",
+     "bijschrift": "Positieve oxidasetest. Foto: Ajay Kumar Chaurasiya, CC BY-SA 4.0, Wikimedia Commons."
+    }
+   ],
+   "opties": [
+    "Een paarse vlek: de stam heeft cytochroom-c-oxidase, net als Pseudomonas.",
+    "Geen paarse kleur: de stam mist cytochroom-c-oxidase, wat past bij een enterobacterie zoals E. coli.",
+    "Gasbellen: de stam heeft katalase.",
+    "Een roze kleur: de stam vergist lactose."
+   ],
+   "correct": 1,
+   "waarom": "De stam is oxidase-negatief. Enterobacteriën missen cytochroom c-oxidase; een paarse kleur (geoxideerd reagens) past bij bijvoorbeeld Pseudomonas."
+  },
+  {
+   "id": "eiw2-q159",
+   "les_nr": 7,
+   "onderwerp": "Antibiogram",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "eiw2-c15",
+   "vraag": "Op de foto zijn de zones rond de schijfjes verschillend groot. Noem twee redenen waarom je een zonediameter alleen kunt vergelijken met een grenswaarde als de test volgens een vaste methode is uitgevoerd.",
+   "kern": [
+    "De zone hangt af van de dichtheid van het inoculum: te veel bacteriën geeft kleinere zones.",
+    "Ook de agardikte, het medium en de incubatietijd en -temperatuur bepalen hoe ver het middel diffundeert en hoe snel de bacterie groeit."
+   ],
+   "waarom": "Grenswaarden gelden alleen voor de gestandaardiseerde methode (bijvoorbeeld 0,5 McFarland op Mueller-Hinton). Daarom draai je ook een ATCC-controlestam mee."
+  },
+  {
+   "id": "eiw2-q160",
+   "les_nr": 7,
+   "onderwerp": "Groeicurve",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "eiw2-c14",
+   "vraag": "De aantallen in de casus zijn bepaald door verdunningen uit te platen en kolonies te tellen. Waarom geef je het resultaat in KVE/mL en niet in 'cellen/mL'?",
+   "opties": [
+    "Omdat een kolonie ook kan ontstaan uit een klompje of keten van cellen, dus één kolonie is niet altijd één cel.",
+    "Omdat dode cellen ook kolonies vormen.",
+    "Omdat KVE een eenheid voor volume is.",
+    "Omdat je kolonies alleen op vloeibaar medium kunt tellen."
+   ],
+   "correct": 0,
+   "waarom": "KVE = kolonievormende eenheid. Op de foto zie je losse kolonies; je weet niet of elk daarvan uit één cel komt. Dode cellen vormen juist geen kolonie."
+  },
+  {
+   "id": "eiw2-q161",
+   "les_nr": 7,
+   "onderwerp": "Microbiologie praktijk",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "De foto toont Streptococcus pyogenes op bloedagar, tegen het licht gehouden. Welk type hemolyse zie je?",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/eiwitten-in-interactie/bloedagar.jpg",
+     "alt": "Bloedagarplaat tegen het licht met kleine kolonies; rondom de groei is de rode agar opgehelderd.",
+     "bijschrift": "Streptococcus pyogenes op bloedagar. Foto: Pavel Dušek, CC BY 3.0, Wikimedia Commons."
+    }
+   ],
+   "opties": [
+    "Alfa-hemolyse: groene verkleuring",
+    "Bèta-hemolyse: heldere zones door volledige lysis van rode bloedcellen",
+    "Gamma-hemolyse: geen verandering",
+    "Dit is geen hemolyse maar zuurvorming"
+   ],
+   "correct": 1,
+   "waarom": "S. pyogenes maakt hemolysinen (streptolysinen) die rode bloedcellen volledig kapotmaken; tegen het licht zie je doorzichtige zones."
+  },
+  {
+   "id": "eiw2-q162",
+   "les_nr": 1,
+   "onderwerp": "Bloedglucose",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "eiw2-c02",
+   "vraag": "Op de foto is het eilandje gekleurd met een antilichaam tegen insuline (blauw) en tegen glucagon (rood). Welke cellen worden op tijdstip 0,5 uur in de casus het sterkst gestimuleerd?",
+   "opties": [
+    "De rode cellen: alfacellen die glucagon maken",
+    "De blauwe cellen: bètacellen die insuline maken",
+    "Het lichtroze weefsel eromheen: acinaire cellen",
+    "Alle cellen evenveel"
+   ],
+   "correct": 1,
+   "waarom": "Na de maaltijd is de glucose hoog (7,8 mmol/L) en de insuline piekt. Insuline komt uit de bètacellen, die hier blauw kleuren en het grootste deel van het eilandje vormen."
+  },
+  {
+   "id": "eiw2-q163",
+   "les_nr": 6,
+   "onderwerp": "Gist in een bioreactor",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "eiw2-c12",
+   "vraag": "Op de foto zie je gistcellen met knoppen. Waarom groeit (deelt) gist zonder zuurstof veel langzamer, terwijl hij dan meer glucose verbruikt?",
+   "opties": [
+    "Zonder zuurstof levert één glucose maar 2 ATP in plaats van ongeveer 30, dus er is minder energie voor groei.",
+    "Zonder zuurstof kan gist geen glucose opnemen.",
+    "Ethanol is een betere energiebron dan glucose.",
+    "Zonder zuurstof maakt gist geen CO₂."
+   ],
+   "correct": 0,
+   "waarom": "Gisting levert per glucose veel minder ATP dan de celademhaling. Daarom verbruikt de gist meer glucose én groeit hij langzamer."
+  },
+  {
+   "id": "eiw2-q164",
+   "les_nr": 3,
+   "onderwerp": "SDS-PAGE",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "De foto toont een stuk van een SDS-PAGE-gel na Coomassie-kleuring. Leg uit waarom je na het kleuren nog moet ontkleuren, en waarom een dikke band niet altijd meer moleculen betekent dan een dunne band van een ander eiwit.",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/eiwitten-in-interactie/coomassie-gel.jpg",
+     "alt": "Uitsnede van een polyacrylamidegel met drie lanen; in alle lanen een sterke blauwe band en daaronder enkele zwakkere banden.",
+     "bijschrift": "Eiwitten op een polyacrylamidegel, gekleurd met Coomassie blauw. Foto: GrahamColm, CC BY-SA 3.0, Wikimedia Commons."
+    }
+   ],
+   "kern": [
+    "Coomassie kleurt eerst de hele gel; ontkleuren haalt de kleurstof uit de gel zodat alleen de eiwitbanden blauw blijven.",
+    "Coomassie bindt vooral aan basische en aromatische aminozuren, en de kleuring hangt van de massa af: een groot eiwit of een eiwit met veel arginine en lysine kleurt per molecuul sterker."
+   ],
+   "waarom": "De kleuring is ongeveer evenredig met de hoeveelheid eiwit in µg, niet met het aantal moleculen, en verschilt per eiwit."
+  },
+  {
+   "id": "eiw2-q165",
+   "les_nr": 3,
+   "onderwerp": "Western blot",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Na de transfer ligt het membraan in een bakje en zie je roze banden in alle lanen en een gekleurde marker. Wat is hier gedaan, en wat is de volgende stap?",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/eiwitten-in-interactie/westernblot.jpg",
+     "alt": "Membraan in een doorzichtig bakje met roze gekleurde eiwitbanden in meerdere lanen en een gekleurde marker aan de rand.",
+     "bijschrift": "Blotmembraan na de transfer. Foto: Ekaterina Fomenko, CC BY 4.0, Wikimedia Commons."
+    }
+   ],
+   "opties": [
+    "Het membraan is met Ponceau S gekleurd om de transfer te controleren; daarna ontkleuren en blokkeren.",
+    "De blot is al met het secundaire antilichaam ontwikkeld; de proef is klaar.",
+    "De gel is met Coomassie gekleurd; nu de gel drogen.",
+    "Het membraan is geblokkeerd met melk; nu ontkleuren."
+   ],
+   "correct": 0,
+   "waarom": "Ponceau S kleurt alle eiwitten reversibel roze. Zie je in elke laan banden, dan is de transfer gelukt en ga je door met blokkeren en het primaire antilichaam."
+  },
+  {
+   "id": "eiw2-q166",
+   "les_nr": 2,
+   "onderwerp": "Chromatografie",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Op de foto staat een chromatografiesysteem dat voor gelfiltratie wordt gebruikt. Wat doet zo'n systeem tijdens een run, naast het pompen van buffer?",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/eiwitten-in-interactie/akta.jpg",
+     "alt": "Een chromatografiesysteem in een kast, met pompen, kleppen, bufferflessen en buisjes.",
+     "bijschrift": "Chromatografiesysteem voor eiwitzuivering. Foto: TheBartgry, CC0, Wikimedia Commons."
+    }
+   ],
+   "opties": [
+    "Het meet de A280 van wat van de kolom komt en vangt dat op in fracties",
+    "Het kleurt de eiwitten met Coomassie",
+    "Het verhit de monsters tot 95 °C",
+    "Het bepaalt de pI van elk eiwit"
+   ],
+   "correct": 0,
+   "waarom": "Een UV-detector meet continu de A280 (het chromatogram) en een fractiecollector verdeelt de eluaat in buisjes. Daarna meet je de activiteit per fractie."
+  },
+  {
+   "id": "eiw2-q167",
+   "les_nr": 5,
+   "onderwerp": "Celademhaling",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "De elektronenmicroscopische foto toont mitochondriën uit longweefsel. Benoem de plooien van het binnenmembraan en leg uit welke fase van de celademhaling daar plaatsvindt.",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/eiwitten-in-interactie/mitochondrion.jpg",
+     "alt": "Elektronenmicroscopische foto van twee mitochondriën met een glad buitenmembraan en dwarse plooien van het binnenmembraan.",
+     "bijschrift": "Mitochondriën in longweefsel van een zoogdier, TEM. Foto: Louisa Howard, publiek domein, Wikimedia Commons."
+    }
+   ],
+   "kern": [
+    "De plooien heten cristae.",
+    "In het binnenmembraan zitten de elektronentransportketen en ATP-synthase: daar vindt de oxidatieve fosforylering plaats."
+   ],
+   "waarom": "De citroenzuurcyclus speelt zich af in de matrix, de oxidatieve fosforylering in en aan het binnenmembraan."
+  },
+  {
+   "id": "eiw2-q168",
+   "les_nr": 8,
+   "onderwerp": "Enolase",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "eiw2-c17",
+   "vraag": "De structuur in de casus bestaat uit twee identieke subeenheden. De band op de blot zit bij 47 kDa. Wat verwacht je bij gelfiltratie onder niet-denaturerende omstandigheden?",
+   "opties": [
+    "Een piek bij ongeveer 47 kDa",
+    "Een piek bij ongeveer 94 kDa, omdat het actieve enzym een dimeer is",
+    "Twee pieken van 23,5 kDa",
+    "Geen piek, want enolase bindt aan de kolom"
+   ],
+   "correct": 1,
+   "waarom": "SDS-PAGE meet de losse subeenheid. Bij gelfiltratie blijft de natieve vorm intact; enolase is een dimeer van 2 × 47 kDa."
+  }
+ ]
+}

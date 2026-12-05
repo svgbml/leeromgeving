@@ -65,12 +65,15 @@ for (const m of modules()) {
   // de tabel van de opleiding loopt over LU1, LU2 en LU3 heen.
   const dl = m.bestand.replace(".json", ".deadlines.json");
   if (existsSync(dl)) schrijf(dl, JSON.stringify(JSON.parse(readFileSync(dl, "utf8"))));
+  // De eigen oefenvragen van deze module (de oefentoets put daaruit; zie src/domain/examentoets.js).
+  const tb = m.bestand.replace(".json", ".toetsbank.json");
+  if (existsSync(tb)) schrijf(tb, JSON.stringify(JSON.parse(readFileSync(tb, "utf8"))));
 }
 schrijf("data/index.json", JSON.stringify(index));
 
 // index.html met bijgewerkte modulepreload-lijst (#77): alles wat het eerste scherm nodig heeft.
 const voorladen = [...bestanden("src/core", [".js"]), ...bestanden("src/domain", [".js"]), ...bestanden("src/ui", [".js"]), "src/views/vandaag.js"]
-  .filter(p => !/sync|pwa|sneltoetsen|swipe|mindmap|toetsmaker/.test(p));
+  .filter(p => !/sync|pwa|sneltoetsen|swipe|mindmap/.test(p));
 let html = readFileSync("index.html", "utf8");
 html = html.replace(/<!-- modulepreload:start -->[\s\S]*?<!-- modulepreload:eind -->/,
   `<!-- modulepreload:start -->\n${voorladen.map(p => `<link rel="modulepreload" href="${p}">`).join("\n")}\n<!-- modulepreload:eind -->`);
