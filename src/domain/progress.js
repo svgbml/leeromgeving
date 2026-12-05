@@ -25,7 +25,10 @@ export function normaliseProg(raw) {
     if (!isObj(q)) continue;
     p.quiz[id] = { ok: num(q.ok), no: num(q.no), ...(q.p !== undefined ? { p: num(q.p), m: num(q.m) } : {}) };
   }
-  if (Array.isArray(raw.history)) p.history = raw.history.filter(h => isObj(h) && typeof h.date === "string" && isObj(h.per)).slice(-200);
+  if (Array.isArray(raw.history)) p.history = raw.history.filter(h => isObj(h) && typeof h.date === "string" && isObj(h.per)).slice(-200)
+    // Getallen afdwingen: deze velden komen ongeëscapet in de uitslag, en via sync of import kan er van alles in staan.
+    .map(h => ({ ...h, ok: num(h.ok), n: num(h.n),
+      ...(h.punten !== undefined ? { punten: num(h.punten) } : {}), ...(h.maxPunten !== undefined ? { maxPunten: num(h.maxPunten) } : {}) }));
   if (isObj(raw.newDay) && typeof raw.newDay.day === "string") p.newDay = { day: raw.newDay.day, n: num(raw.newDay.n) };
   if (isObj(raw.antwoorden)) for (const [id, l] of Object.entries(raw.antwoorden)) {
     if (Array.isArray(l)) p.antwoorden[id] = l.filter(a => isObj(a) && typeof a.d === "string").slice(-3);

@@ -8,7 +8,7 @@ export const rustig = () => typeof document === "undefined" || document.document
 
 // Koppelt de keuze onder in de pagina (Zoals het systeem / Aan / Uit).
 export function setupBeweging(select, melden = () => {}) {
-  if (!select) return;
+  if (!select) { mq?.addEventListener?.("change", () => { if (!bewegingKeuze()) zetBeweging(""); }); return; }
   let keuze = ""; try { keuze = localStorage.getItem(SLEUTEL) || ""; } catch {}
   select.value = keuze === "aan" || keuze === "uit" ? keuze : "";
   const pas = () => {
@@ -20,6 +20,13 @@ export function setupBeweging(select, melden = () => {}) {
     pas(); melden(document.documentElement.dataset.beweging === "aan" ? "Animaties aan" : "Animaties uit");
   });
   mq?.addEventListener?.("change", () => { if (!select.value) pas(); });
+}
+
+// De eigen keuze ("" = zoals het systeem, "aan", "uit") lezen en zetten, vanuit Instellingen.
+export function bewegingKeuze() { try { const k = localStorage.getItem(SLEUTEL); return k === "aan" || k === "uit" ? k : ""; } catch { return ""; } }
+export function zetBeweging(k) {
+  try { k ? localStorage.setItem(SLEUTEL, k) : localStorage.removeItem(SLEUTEL); } catch {}
+  document.documentElement.dataset.beweging = k || (mq && mq.matches ? "uit" : "aan");
 }
 
 // Paginawissel met de View Transitions API (Chrome, Edge, Safari 18+); anders direct.

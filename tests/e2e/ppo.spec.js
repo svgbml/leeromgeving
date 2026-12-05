@@ -40,9 +40,9 @@ test("Eisen toont de fase van het gekozen jaar en de vier pijlers", async ({ pag
   // Van jaar wisselen zet het jaar in de URL, zodat je de pagina kunt delen of terugvinden.
   await page.locator("select[data-invoer=jaar]").selectOption("4");
   await expect(page).toHaveURL(/jaar=4/);
-  await expect(page.locator(".sub")).toContainText("jaar 4");
+  await expect(page.locator(".ppo-sub")).toContainText("jaar 4");
   // De bron twijfelt zelf over de studiepunten van jaar 4; dat moet op het scherm staan.
-  await expect(page.locator(".waarschuwing")).toContainText(/vraagteken/);
+  await expect(page.locator(".ppo-warn-top")).toContainText(/vraagteken/);
 });
 
 test("Eisen zegt dat geen studiepunten niet hetzelfde is als nul", async ({ page }) => {
@@ -52,7 +52,7 @@ test("Eisen zegt dat geen studiepunten niet hetzelfde is als nul", async ({ page
 
 test("een jaar dat de bron niet kent valt terug op het eerste", async ({ page }) => {
   await page.goto("/#/ppo/eisen?jaar=9");
-  await expect(page.locator(".sub")).toContainText("jaar 1");
+  await expect(page.locator(".ppo-sub")).toContainText("jaar 1");
 });
 
 test("Bewijsstukken toont standaard alleen werk dat de deur uit is", async ({ page }) => {
@@ -62,11 +62,13 @@ test("Bewijsstukken toont standaard alleen werk dat de deur uit is", async ({ pa
   // Eén stuk staat op ingeleverd; de rest staat achter de knop. Zonder die grens zou elke pijler
   // tientallen regels tonen.
   await expect(page.locator("main")).toContainText("alleen wat al is ingeleverd of beoordeeld");
-  await expect(page.locator(".kernlijst li")).toHaveCount(1);
+  // Eén regel werk in de tabel; de kopregel per module telt niet mee.
+  const werk = page.locator(".ppo-werk tbody tr:not(.ppo-modrij)");
+  await expect(werk).toHaveCount(1);
 
   await page.getByRole("button", { name: "Toon al mijn werk" }).click();
-  await expect(page.locator(".kernlijst li").first()).toBeVisible();
-  expect(await page.locator(".kernlijst li").count()).toBeGreaterThan(1);
+  await expect(werk.first()).toBeVisible();
+  expect(await werk.count()).toBeGreaterThan(1);
 });
 
 test("je hangt werk aan een pijler en de stand loopt mee", async ({ page }) => {
@@ -110,7 +112,7 @@ test("een koppeling naar verdwenen werk wordt niet verzwegen", async ({ page }) 
     localStorage.setItem("leeromgeving:ppobewijs", JSON.stringify({ ik: { "eiwitten-in-interactie:weggehaald": true } }));
   });
   await page.goto("/#/ppo/bewijs");
-  await expect(page.locator("#ppoportfolio .waarschuwing")).toContainText("niet meer in de data staat");
+  await expect(page.locator("#ppoportfolio .ppo-warn")).toContainText(/niet meer\s+in de data staat/);
 });
 
 test("de status uit de projectvleugel vinkt het bewijs automatisch af (4.3)", async ({ page }) => {
@@ -144,7 +146,8 @@ test("Deadlines verzint geen datums", async ({ page }) => {
   await expect(page.locator("main")).toContainText("geen datum geraden");
   // Wat de bron wél zegt: per jaar wanneer er beoordeeld wordt.
   await expect(page.getByRole("heading", { level: 2, name: "Wanneer er beoordeeld wordt" })).toBeVisible();
-  await expect(page.locator("ol.feiten > li")).toHaveCount(4);
+  const momenten = page.locator("section", { has: page.getByRole("heading", { level: 2, name: "Wanneer er beoordeeld wordt" }) });
+  await expect(momenten.locator("tbody tr")).toHaveCount(4);
 });
 
 test("PPO gaat niet onderuit op lege data", async ({ page }) => {
@@ -175,7 +178,7 @@ test("Eisen toont per periode wat PPO in jaar 2 vraagt", async ({ page }) => {
   await expect(page.getByRole("heading", { level: 2, name: "Per periode" })).toBeVisible();
   await expect(page.locator("main")).toContainText("Week van de Student");
   await expect(page.locator("main")).toContainText("ppo-assessment");
-  const periodes = page.locator(".card", { has: page.getByRole("heading", { name: "Per periode" }) }).locator("li");
+  const periodes = page.locator("section", { has: page.getByRole("heading", { name: "Per periode" }) }).locator("tbody tr");
   await expect(periodes).toHaveCount(4);
 });
 

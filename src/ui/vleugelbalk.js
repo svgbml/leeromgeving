@@ -21,12 +21,20 @@ const ICOON = {
   deadlines: '<rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 11h16"/>'
 };
 
+// Iconen in de zijbalk, per vleugel (ontwerp 41).
+const VLEUGEL_ICOON = {
+  theorie: '<path d="M2 3h12M2 8h12M2 13h8" stroke="currentColor" stroke-width="1.6"/>',
+  lab: '<path d="M6 1h4M7 1v5l-4 8h10l-4-8V1" fill="none" stroke="currentColor" stroke-width="1.6"/>',
+  project: '<rect x="2" y="3" width="12" height="10" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2 7h12" stroke="currentColor" stroke-width="1.6"/>',
+  ppo: '<path d="M3 2h10v12H3z M6 6h4M6 9h4" fill="none" stroke="currentColor" stroke-width="1.6"/>'
+};
+
 export function tekenVleugelkiezer(huidige) {
   const vak = $("#vleugelkiezer");
   if (!vak) return;
   vak.innerHTML = Object.entries(VLEUGELS).map(([id, v]) =>
     `<a class="vleugel" href="#/${esc(routeVan(id, tabsVan(id)[0].id))}" data-vleugel="${esc(id)}"${
-      id === huidige ? ' aria-current="true"' : ""}>${esc(v.naam)}<span class="vleugel-lu">${esc(v.lu)}</span></a>`).join("");
+      id === huidige ? ' aria-current="true"' : ""}>${VLEUGEL_ICOON[id] ? `<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">${VLEUGEL_ICOON[id]}</svg>` : ""}${esc(v.naam)}<span class="vleugel-lu">${esc(v.lu)}</span></a>`).join("");
 }
 
 let getekend = null;

@@ -252,8 +252,8 @@ export function createQuizGenerator({ data, weightOf = () => 1, random = Math.ra
   function casusGroepen(p) {
     if (Array.isArray(data.casussen) && data.casussen.length) {
       return mix(data.casussen
-        .map(c => ({ titel: c.titel, tekst: c.tekst, achtergrond: c.achtergrond || [], afbeelding: c.afbeelding || null,
-                     bron: c.bron || "", items: c.vragen.map(byId).filter(b => b && p.includes(b)) }))
+        .map(c => ({ id: c.id ?? null, titel: c.titel, tekst: c.tekst, achtergrond: c.achtergrond || [], afbeelding: c.afbeelding || null,
+                     afbeeldingen: c.afbeeldingen || [], bron: c.bron || "", items: c.vragen.map(byId).filter(b => b && p.includes(b)) }))
         .filter(c => c.items.length >= 2));
     }
     return mix(bucketsVan(p)).map(v => {
@@ -311,8 +311,8 @@ export function createQuizGenerator({ data, weightOf = () => 1, random = Math.ra
           gebruikt.add(b.id);
           // Binnen een casus wisselen meerkeuze- en open deelvragen elkaar af.
           const it = i % 2 === 1 ? makeOpen(b) : makeMC(b);
-          it.casus = { gid, titel: g.titel, tekst: g.tekst, achtergrond: g.achtergrond || [], afbeelding: g.afbeelding || null,
-            bron: g.bron || "", letter: LETTERS[i], i: i + 1, n: neem.length };
+          it.casus = { gid, id: g.id ?? null, titel: g.titel, tekst: g.tekst, achtergrond: g.achtergrond || [], afbeelding: g.afbeelding || null,
+            afbeeldingen: g.afbeeldingen || [], bron: g.bron || "", letter: LETTERS[i], i: i + 1, n: neem.length };
           return it;
         });
         const punten = deel.reduce((s, x) => s + x.punten, 0);

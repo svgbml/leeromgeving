@@ -44,8 +44,15 @@ for (const [url, kop] of OUD) {
   test(`bestaande theorie-URL ${url} werkt nog`, async ({ page }) => {
     await page.goto(`/${url}`);
     await expect(page.getByRole("heading", { level: 1, name: kop })).toBeVisible();
-    await expect(page.locator("#vleugelkiezer a[data-vleugel=theorie]")).toHaveAttribute("aria-current", "true");
-    await expect(page.locator("#tabs-theorie")).toBeVisible();
+    if (url === "#/instellingen") {
+      // Instellingen hoort bij geen vleugel: geen vleugel gemarkeerd en geen tabbalk.
+      await expect(page.locator("#vleugelkiezer a[data-vleugel]").first()).toBeVisible();
+      await expect(page.locator("#vleugelkiezer a[aria-current]")).toHaveCount(0);
+      await expect(page.locator("#tabs-theorie")).toBeHidden();
+    } else {
+      await expect(page.locator("#vleugelkiezer a[data-vleugel=theorie]")).toHaveAttribute("aria-current", "true");
+      await expect(page.locator("#tabs-theorie")).toBeVisible();
+    }
     await expect(page.locator("#tabs-vleugel")).toBeHidden();
     expect(page.url()).toContain(url);
   });
@@ -88,10 +95,10 @@ test("PPO is modulevrij: geen modulenaam in de titel", async ({ page }) => {
 
 test("de module blijft staan als je van vleugel wisselt", async ({ page }) => {
   await page.goto("/#/vandaag");
-  const tweede = await page.locator("#module option").nth(1).getAttribute("value");
-  await page.locator("#module").selectOption(tweede);
+  const tweede = await page.locator("#module [data-module]").nth(1).getAttribute("data-module");
+  { await page.locator("#modulekiezer summary").click(); await page.locator(`#module [data-module="${tweede}"]`).click(); }
   await page.locator("#vleugelkiezer a[data-vleugel=project]").click();
-  await expect(page.locator("#module")).toHaveValue(tweede);
+  await expect(page.locator(`#module [data-module="${tweede}"]`)).toHaveAttribute("aria-current", "true");
   await expect(page.locator(".sub")).toContainText("Project");
 });
 

@@ -8,9 +8,10 @@
 // synchronisatie van kaarten en toetsen.
 import { esc } from "../domain/text.js";
 import { projectenVan, kiesProject, keuzeGeldig } from "../domain/project.js";
-import { projectKiezer, projectSub, geenProjecten, herkomst, keuzeActies } from "../ui/projectkeuze.js";
+import { keuzeActies } from "../ui/projectkeuze.js";
+import { kop, laden, fout, dossier, zijpaneel, werk, blok, geenProjecten, telling, icoonInfo } from "../ui/projectdossier.js";
 import { projectSuggestie } from "../domain/doelen.js";
-import { app, laadVleugelData, laadDoelen, projectKeuze, zetProjectKeuze, projectDoel, zetProjectDoel } from "../core/store.js";
+import { app, laadVleugelData, laadDoelen, laadDeadlines, projectKeuze, zetProjectKeuze, projectDoel, zetProjectDoel, opdrachtStatus } from "../core/store.js";
 import { $, acties } from "../core/dom.js";
 import { link } from "../core/router.js";
 
@@ -21,17 +22,18 @@ const HULP = [
   "Welke uitkomst zou je hypothese onderuit halen?"
 ];
 
+const browser = `<span class="pr-mute" style="font-size:.84rem">alleen in deze browser</span>`;
+
 export default {
   async mount({ main, signal }) {
     const m = app.mod;
-    main.innerHTML = `<h1>Doel &amp; hypothese</h1><p class="sub">Project · ${esc(m?.titel || "")}</p>
-      <p class="loading" role="status">Projectgegevens laden…</p>`;
+    main.innerHTML = laden("Doel &amp; hypothese", m);
 
-    let data = null, doelen = null;
-    try { [data, doelen] = await Promise.all([laadVleugelData(m, "project"), laadDoelen(m)]); }
+    let data = null, doelen = null, ddata = null;
+    try { [data, doelen, ddata] = await Promise.all([laadVleugelData(m, "project"), laadDoelen(m), laadDeadlines(m)]); }
     catch {
       $(".loading", main)?.replaceWith(Object.assign(document.createElement("div"), {
-        className: "card", innerHTML: `<p class="m0" role="alert">De projectgegevens konden niet geladen worden.</p>`
+        innerHTML: fout("De projectgegevens konden niet geladen worden.")
       }));
       return;
     }
@@ -43,54 +45,51 @@ export default {
     const teken = () => {
       const gekozen = projectKeuze(m?.id);
       const project = kiesProject(projecten, gekozen);
+      const eigenKeuze = keuzeGeldig(projecten, gekozen) || projecten.length === 1;
       const eigen = projectDoel(m?.id, project?.id || "");
       const sug = projectSuggestie(doelen, project?.id);
+      const t = telling(data, projecten, gekozen, opdrachtStatus(m?.id));
 
-      main.innerHTML = `
-        <h1>Doel &amp; hypothese</h1>
-        <p class="sub">${projectSub(m, project, projecten, gekozen)}</p>
-        ${!projecten.length ? geenProjecten("je doel en hypothese", data) : `
-          ${projectKiezer(projecten, project, gekozen, { open })}
-
-          ${sug ? `<div class="card">
-            <h2>Suggestie voor dit project</h2>
-            <h3>Doel</h3>
-            <p class="m0">${esc(sug.doel)}</p>
-            <h3>Hypothese</h3>
-            <p class="m0">${esc(sug.hypothese)}</p>
-            <h3>Waarom je dat verwacht</h3>
-            <p class="m0">${esc(sug.onderbouwing)}</p>
-            <p class="src">Hier zelf geschreven bij de casus van dit project, als startpunt. Schrijf je
+      const kolom = `
+        ${sug ? `<article class="pr-paper" aria-labelledby="pr-pt">
+          <div class="pr-runhead"><span><b>Suggestie</b> · doel, hypothese en onderbouwing</span><span class="pr-pill b">voorbeeldtekst</span></div>
+          <div class="pr-txt">
+            <h2 id="pr-pt">Suggestie voor dit project</h2>
+            <p class="pr-meta">Bij ${esc(project?.naam || "dit project")}. Een startpunt, geen antwoord.</p>
+            <dl class="pr-dh">
+              <div class="on"><dt>Doel</dt><dd>${esc(sug.doel)}</dd></div>
+              <div><dt>Hypothese</dt><dd>${esc(sug.hypothese)}</dd></div>
+              <div><dt>Waarom je dat verwacht</dt><dd>${esc(sug.onderbouwing)}</dd></div>
+            </dl>
+            <p class="pr-endnote">Hier zelf geschreven bij de casus van dit project, als startpunt. Schrijf je
               eigen doel en hypothese naar je eigen onderzoeksvraag toe: de beoordeling kijkt naar of
               je ze kunt onderbouwen, niet naar of ze mooi geformuleerd zijn.</p>
-          </div>` : ""}
-
-          <div class="card">
-            <h2>Je doel</h2>
-            <label class="field">Wat wil je met dit onderzoek te weten komen?
-              <textarea data-invoer="doel" rows="3" placeholder="Bijvoorbeeld: bepalen of…">${esc(eigen.doel)}</textarea>
-            </label>
           </div>
+        </article>` : ""}
 
-          <div class="card">
-            <h2>Je hypothese</h2>
-            <label class="field">Wat verwacht je, en waarom?
-              <textarea data-invoer="hypothese" rows="4" placeholder="Ik verwacht dat… omdat…">${esc(eigen.hypothese)}</textarea>
-            </label>
-            <p class="src" id="doelstand" role="status">${eigen.doel.trim() || eigen.hypothese.trim()
-              ? "Opgeslagen in deze browser." : "Nog niets opgeschreven."}</p>
-          </div>
+        ${blok("pr-jd", "Je doel", browser, `<label class="pr-field">Wat wil je met dit onderzoek te weten komen?
+          <textarea data-invoer="doel" rows="3" placeholder="Bijvoorbeeld: bepalen of…">${esc(eigen.doel)}</textarea>
+        </label>`)}
 
-          <div class="card">
-            <h2>Hulpvragen</h2>
-            <ul class="feiten">${HULP.map(v => `<li>${esc(v)}</li>`).join("")}</ul>
-            <p class="src">Deze vragen zijn algemeen. De eisen die de opleiding aan je onderzoeksplan
-              stelt staan in de rubric: <a href="${esc(link("project/rubrics"))}">open Rubrics</a>.</p>
-          </div>
+        ${blok("pr-jh", "Je hypothese", browser, `<label class="pr-field">Wat verwacht je, en waarom?
+          <textarea data-invoer="hypothese" rows="4" placeholder="Ik verwacht dat… omdat…">${esc(eigen.hypothese)}</textarea>
+        </label>
+        <p class="pr-stand">${icoonInfo}<span id="doelstand" role="status">${eigen.doel.trim() || eigen.hypothese.trim()
+          ? "Opgeslagen in deze browser." : "Nog niets opgeschreven."}</span></p>`)}
 
-          <p class="src">Je tekst staat in deze browser, per module en per project. Kies je een ander
-            project, dan blijft dit staan en krijg je een leeg vel voor dat project.</p>
-          ${herkomst(data)}`}`;
+        ${blok("pr-hv", "Hulpvragen", "", `<ul class="pr-hv">${HULP.map(v => `<li>${esc(v)}</li>`).join("")}</ul>
+          <p class="pr-note">Deze vragen zijn algemeen. De eisen die de opleiding aan je onderzoeksplan stelt staan in de rubric.</p>
+          <div class="pr-bot in"><a class="btn btn-klein" href="${esc(link("project/rubrics"))}">Open Rubrics</a></div>`)}
+
+        <p class="pr-herk">Je tekst staat in deze browser, per module en per project. Kies je een ander
+          project, dan blijft dit staan en krijg je een leeg vel voor dat project.</p>`;
+
+      main.innerHTML = `<div class="pr">
+        ${kop("Doel &amp; hypothese", m, project, projecten, gekozen)}
+        ${!projecten.length ? geenProjecten("je doel en hypothese", data) : `
+          ${dossier({ m, data, ddata, projecten, project, gekozen, open, t })}
+          ${werk(kolom, zijpaneel({ project, eigen: eigenKeuze, ddata, huidig: "doel" }))}`}
+      </div>`;
     };
 
     const bewaar = velden => {
