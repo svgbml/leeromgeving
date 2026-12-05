@@ -12,13 +12,16 @@
 // koppelingen (Bewijsstukken); die laadt na de rest, zodat de eisen niet op het werk wachten.
 import { esc } from "../domain/text.js";
 import { pijlersVan, fasesVan, portfoliovormenVan, faseVanJaar, beoordelingVan } from "../domain/ppo.js";
-import { laadPPO } from "../core/store.js";
+import { app, laadPPO } from "../core/store.js";
 import { $, acties } from "../core/dom.js";
 import { zetParams, link } from "../core/router.js";
 import { pijlerVak, laadPijlerBewijs, pil, IC } from "../ui/ppo-bord.js";
 
 // Het jaar uit de URL, teruggebracht tot een jaar dat de bron kent.
-const kiesJaar = (ppo, param) => (faseVanJaar(ppo, param) ? Number(param) : fasesVan(ppo)[0]?.jaar ?? null);
+// Jaar uit de URL; zonder jaar in de URL het studiejaar van de actieve module; anders het eerste jaar.
+const kiesJaar = (ppo, param) => faseVanJaar(ppo, param) ? Number(param)
+  : param == null && faseVanJaar(ppo, app.mod?.jaar) ? Number(app.mod.jaar)
+  : fasesVan(ppo)[0]?.jaar ?? null;
 
 const kop = sub => `<div class="ppo-head"><div><h1>Eisen</h1><p class="ppo-sub">${sub}</p></div></div>`;
 

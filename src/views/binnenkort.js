@@ -19,7 +19,7 @@ export default {
       <div class="card">
         <p class="m0">Deze pagina is nog niet ingericht. De navigatie en de data-indeling staan er
         (batch B0); de inhoud volgt in batch ${esc(BATCH[vleugel] || "?")}.</p>
-        <p class="src">Zie OVERHAUL.md voor wat hier komt te staan.</p>
+        <p class="src">Dit onderdeel staat nog niet in de app.</p>
       </div>`;
   }
 };

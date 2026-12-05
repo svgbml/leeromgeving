@@ -53,7 +53,6 @@ export default {
             beoordeeld wordt, maar noemt geen enkele datum. Die staan in Brightspace bij de opdracht
             zelf en in de cursusagenda. Hier wordt er geen datum geraden of uit een periodenummer
             afgeleid: een gemist assessment is een te hoge prijs voor een gokje.</p>
-          <p class="ppo-mute ppo-klein">Zie OVERHAUL.md, batch B4.</p>
         </div></div></div>
       </section>
 

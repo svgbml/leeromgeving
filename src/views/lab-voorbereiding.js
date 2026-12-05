@@ -66,8 +66,8 @@ export default {
             </section>
 
             <section class="lb-box" aria-labelledby="lb-ap">
-              <div class="lb-box-h"><h2 id="lb-ap">Apparatuur</h2>${appar.length ? "" : `<span class="lb-pill lb-x">niets genoemd</span>`}</div>
-              <p class="lb-msg">${appar.length ? appar.map(esc).join(" · ") : "De handleiding van deze sessie noemt geen apparatuur."}</p>
+              <div class="lb-box-h"><h2 id="lb-ap">Apparatuur</h2>${appar.length ? "" : `<span class="lb-pill lb-x">niet uitgelezen</span>`}</div>
+              <p class="lb-msg">${appar.length ? appar.map(esc).join(" · ") : "De apparatuur is nog niet uit de practicumhandleiding gehaald. Kijk in het protocol van deze sessie wat je nodig hebt."}</p>
               <p class="lb-note">${ICOON.info}<span>Wat je aantrekt en hoe je met de stoffen omgaat, staat in de
                 practicumhandleiding en in de veiligheidsanalyse van de opleiding.</span></p>
             </section>
