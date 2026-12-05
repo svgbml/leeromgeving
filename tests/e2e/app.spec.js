@@ -7,7 +7,7 @@ const PLASMIDE_MODULE = "dna-kraak-de-code";
 async function ga(page, route) {
   if (route === "plasmide") {
     await page.goto("/#/vandaag");
-    await page.selectOption("#module", PLASMIDE_MODULE);
+    { await page.locator("#modulekiezer summary").click(); await page.locator(`#module [data-module="${PLASMIDE_MODULE}"]`).click(); }
   }
   await page.goto(`/#/${route}`);
 }
@@ -20,15 +20,27 @@ test.beforeEach(async ({ page }) => {
 });
 test.afterEach(() => expect(fouten, fouten.join("\n")).toEqual([]));
 
-test("Vandaag toont alle modules en het dagdoel", async ({ page }) => {
+test("Vandaag toont de gekozen module en het dagdoel", async ({ page }) => {
+  // Vandaag draait om één module tegelijk (de gekozen module); andere modules komen alleen
+  // terug als melding. Bij een wissel van module wisselt de werklijst mee.
   await page.goto("/#/vandaag");
   await expect(page.getByRole("heading", { level: 1, name: "Vandaag" })).toBeVisible();
-  // Eén kaart per module; het aantal volgt data/modules.json, dus niet vastpinnen op een getal.
-  const modules = await page.locator("#module option").count();
-  expect(modules).toBeGreaterThan(1);
-  await expect(page.locator(".dash-card")).toHaveCount(modules);
-  await expect(page.locator(".dash-card .dash-knoppen").first()).toBeVisible();
+  const modules = page.locator("#module [data-module]");
+  expect(await modules.count()).toBeGreaterThan(1);
+  // De knop is "<titel> <span>code</span>"; alleen de titel staat in de kop.
+  const titel = el => el.evaluate(b => b.firstChild.textContent.trim());
+  const actief = page.locator('#module [data-module][aria-current="true"]');
+  await expect(page.getByRole("heading", { level: 1 })).toContainText(await titel(actief));
+  // De werklijst heeft stappen met een knop om te beginnen.
+  await expect(page.locator("#td-stappen tr").first()).toBeVisible();
+  await expect(page.locator("#td-stappen a.td-btn").first()).toBeVisible();
   await expect(page.getByText("Dagdoel")).toBeVisible();
+
+  const ander = page.locator('#module [data-module]:not([aria-current="true"])').first();
+  const id = await ander.getAttribute("data-module");
+  const naam = await titel(ander);
+  { await page.locator("#modulekiezer summary").click(); await page.locator(`#module [data-module="${id}"]`).click(); }
+  await expect(page.getByRole("heading", { level: 1 })).toContainText(naam);
 });
 
 test("flashcards: omdraaien, beoordelen en ongedaan maken", async ({ page }) => {
@@ -44,38 +56,50 @@ test("flashcards: omdraaien, beoordelen en ongedaan maken", async ({ page }) => 
   expect(opgeslagen).toBe(0);
 });
 
+// Een pagina is een losse vraag of een hele casus met deelvragen onder elkaar; beantwoord elke
+// kaart op de pagina die nog open staat.
+async function beantwoordPagina(page) {
+  const kaarten = page.locator("#vraag [data-qi]:not(.tt-klaar)");
+  for (let k = 0; k < 8 && await kaarten.count(); k++) {
+    const kaart = kaarten.first();
+    const opt = kaart.locator(".tt-opt:not([disabled])").first();
+    if (await opt.count()) await opt.click();
+    else if (await kaart.locator("[data-actie=toonModel]").count()) {
+      await kaart.locator("textarea").fill("Een kort antwoord");
+      await kaart.locator("[data-actie=toonModel]").click();
+      await page.locator("[data-qi] [data-actie=vastleggen]").first().click();
+    } else if (await kaart.locator("[data-actie=controleer]").count()) {
+      if (await kaart.locator("[data-invoer=reken]").count()) await kaart.locator("[data-invoer=reken]").fill("1");
+      await kaart.locator("[data-actie=controleer]").click();
+    } else if (await kaart.locator(".tt-hit:not([disabled])").count()) await kaart.locator(".tt-hit").first().click();
+    else break;
+  }
+}
+
 test("oefentoets: vragen beantwoorden en uitslag met cijfer", async ({ page }) => {
   await page.goto("/#/toets");
-  await page.locator("#qn").selectOption("10");
+  await page.locator("#qn button", { hasText: /^10$/ }).click();
   await page.getByRole("button", { name: "Start toets" }).click();
-  for (let i = 0; i < 10; i++) {
-    await expect(page.locator("#qtext")).toBeVisible();
-    const opt = page.locator(".opt:not([disabled])").first();
-    if (await opt.count()) await opt.click();
-    else if (await page.locator("[data-actie=toonModel]").count()) {
-      await page.locator("#antwoord").fill("Een kort antwoord");
-      await page.locator("[data-actie=toonModel]").click();
-      await page.locator("[data-actie=vastleggen]").click();
-    } else if (await page.locator("[data-actie=controleer]").count()) {
-      if (await page.locator("#reken").count()) await page.locator("#reken").fill("1");
-      await page.locator("[data-actie=controleer]").click();
-    } else if (await page.locator(".hotspot:not([disabled])").count()) await page.locator(".hotspot").first().click();
+  for (let i = 0; i < 10 && !(await page.getByRole("heading", { level: 1, name: "Resultaat" }).count()); i++) {
+    await expect(page.locator("#qnr")).toBeVisible();
+    await beantwoordPagina(page);
     await page.locator("#next").click();
   }
   await expect(page.getByRole("heading", { level: 1, name: "Resultaat" })).toBeVisible();
-  await expect(page.locator(".cijfer span")).toHaveText(/^\d+,\d$/);
+  await expect(page.locator(".tt-cf")).toHaveText(/^\d+,\d$/);
 });
 
 test("examensimulatie: navigeren, markeren en inleveren", async ({ page }) => {
   await page.goto("/#/toets");
-  await page.locator("#qn").selectOption("10");
-  await page.locator("#qexam").check();
+  await page.locator("#qn button", { hasText: /^10$/ }).click();
+  await page.locator("#qexam").click();
   await page.getByRole("button", { name: "Start toets" }).click();
-  await expect(page.locator(".qnav-b")).toHaveCount(10);
+  // Eén knop per vraag; deelvragen van een casus staan samen in een groep.
+  await expect(page.locator(".tt-qn")).toHaveCount(10);
   await page.getByRole("button", { name: "Markeer voor later" }).click();
-  await expect(page.locator(".qnav-b").first()).toHaveClass(/vlag/);
-  await page.locator(".qnav-b").nth(9).click();
-  await expect(page.locator("#qnr")).toHaveText("Vraag 10 van 10");
+  await expect(page.locator(".tt-qn").first()).toHaveClass(/vlag/);
+  await page.locator(".tt-qn").nth(9).click();
+  await expect(page.locator("#qnr")).toHaveText(/Vraag (\d+–)?10 van 10/);
   await page.getByRole("button", { name: "Inleveren" }).click();
   await page.getByRole("button", { name: /Toch inleveren/ }).click();
   // Open vragen kijk je daarna zelf na; anders direct de uitslag.
@@ -89,9 +113,9 @@ test("examensimulatie: navigeren, markeren en inleveren", async ({ page }) => {
 test("lopende toets blijft bewaard na herladen", async ({ page }) => {
   await page.goto("/#/toets");
   await page.getByRole("button", { name: "Start toets" }).click();
-  await expect(page.locator("#qnr")).toHaveText(/Vraag 1 van/);
+  await expect(page.locator("#qnr")).toHaveText(/Vraag 1(–\d+)? van/);
   await page.reload();
-  await expect(page.locator("#qnr")).toHaveText(/Vraag 1 van/);
+  await expect(page.locator("#qnr")).toHaveText(/Vraag 1(–\d+)? van/);
 });
 
 test("begrippen: zoeken staat in de URL, lesinfo verborgen, deeplink werkt", async ({ page }) => {
@@ -114,7 +138,7 @@ test("begrippen: zoeken staat in de URL, lesinfo verborgen, deeplink werkt", asy
 
 test("video-uitleg opent een dialoog met video's", async ({ page }) => {
   await page.goto("/#/begrippen?les=" + encodeURIComponent("Les 3 – DNA-replicatie"));
-  await page.locator("#module").selectOption("dna-ontrafeld");
+  { await page.locator("#modulekiezer summary").click(); await page.locator(`#module [data-module="dna-ontrafeld"]`).click(); }
   await page.goto("/#/begrippen?les=" + encodeURIComponent("Les 3 – DNA-replicatie"));
   await page.locator(".lesblok .btn-video").click();
   await expect(page.getByRole("dialog")).toBeVisible();
@@ -137,8 +161,8 @@ test("slides openen in de app, afgeschermd en zonder Drive-pagina", async ({ pag
 
 test("instellingen: lettergrootte wordt direct toegepast", async ({ page }) => {
   await page.goto("/#/instellingen");
-  await page.getByLabel("Lettergrootte").selectOption("130");
-  await expect(page.locator("html")).toHaveAttribute("style", /font-size: 138\.125%/);
+  await page.getByRole("group", { name: "Lettergrootte" }).getByRole("radio", { name: "Extra groot" }).check();
+  await expect(page.locator("html")).toHaveAttribute("style", /font-size: 130%/);
 });
 
 test("plasmidebouwer: controleert de constructie en hoort bij één module", async ({ page }) => {
@@ -157,7 +181,7 @@ test("plasmidebouwer: controleert de constructie en hoort bij één module", asy
   await expect(page.locator("#pl-u-kop")).toHaveText("Dit plasmide klopt");
   await expect(page.locator(".pl-b-fout")).toHaveCount(0);
   // Bij een andere module verdwijnt de tab en blijf je niet op het scherm staan.
-  await page.selectOption("#module", "dna-ontrafeld");
+  { await page.locator("#modulekiezer summary").click(); await page.locator(`#module [data-module="dna-ontrafeld"]`).click(); }
   await expect(page.locator(".tabs [data-route=plasmide]")).toBeHidden();
   await expect(page.getByRole("heading", { level: 1, name: "Vandaag" })).toBeVisible();
 });
@@ -203,7 +227,7 @@ test("elke toetsvraag is te melden, ook een rekenvraag zonder kaart", async ({ p
 
   await page.goto("/#/toets");
   await page.getByRole("button", { name: /Start|Begin/ }).first().click();
-  const meld = page.locator(".vraag-meld button.meld");
+  const meld = page.locator(".vraag-meld button.meld").first();
   await expect(meld).toBeVisible();
   await meld.click();
   const dlg = page.locator("dialog.dlg-meld");
@@ -216,7 +240,7 @@ test("elke toetsvraag is te melden, ook een rekenvraag zonder kaart", async ({ p
   await expect(dlg).toBeHidden();
 
   await page.goto("/#/instellingen");
-  const kaart = page.locator(".card.instel", { hasText: "Meldingen" }).first();
+  const kaart = page.locator("#ins-meldingen");
   await expect(kaart).toContainText("Het juiste antwoord klopt niet met mijn berekening.");
   // Is er een verzamelpunt ingesteld, dan hoort de melding daar te zijn aangekomen.
   if (verstuurd) await expect(kaart).toContainText("verstuurd");

@@ -47,7 +47,9 @@ function basis(v, extra) {
   return {
     id: v.id, punten: v.punten, behaald: null, answer: null,
     groep: groepVan(v), bron: v.gegenereerd ? "variant" : "officieel",
-    model: modelVan(v), valkuil: v.valkuil || "", ...extra
+    model: modelVan(v), valkuil: v.valkuil || "",
+    ...(v.afbeelding ? { afbeelding: v.afbeelding } : {}), ...(v.afbeeldingen ? { afbeeldingen: v.afbeeldingen } : {}),
+    ...extra
   };
 }
 
@@ -91,9 +93,11 @@ function itemsVan(v, mix) {
 
 // De casus waar een vraag bij hoort, als blok boven de vraag. `gegeven` wordt de achtergrondlijst:
 // dat is wat je op de echte toets aan figuren en tabellen bij je hebt.
+// Optioneel in de bank: `tekst` (de casusbeschrijving) en `afbeelding`/`afbeeldingen` (zie toets-casus.js).
 const casusBlok = (c, items, letter, n) => ({
-  titel: c.titel, tekst: `Lessen ${c.lessen.join(" en ")}. Je krijgt bij deze casus de gegevens hieronder.`,
-  achtergrond: c.gegeven || [], afbeelding: null, bron: "",
+  id: c.id, titel: c.titel,
+  tekst: c.tekst || `Lessen ${(c.lessen || []).join(" en ")}. Je krijgt bij deze casus de gegevens hieronder.`,
+  achtergrond: c.gegeven || [], afbeelding: c.afbeelding || null, afbeeldingen: c.afbeeldingen || [], bron: "",
   punten: items.reduce((s, i) => s + i.punten, 0), letter, n
 });
 

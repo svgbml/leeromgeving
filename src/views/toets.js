@@ -1,19 +1,28 @@
 // Oefentoets. Twee standen: oefenen (direct feedback per vraag) en examensimulatie (#15: pas aan
 // het eind nakijken, vrij navigeren, vragen markeren). Een lopende toets wordt bewaard (#16).
+//
+// Casussen staan op één pagina: bovenaan de casus (tekst en een of meer afbeeldingen), daaronder
+// alle deelvragen onder elkaar. Het datamodel daarvan (optionele velden `casus.id`,
+// `afbeeldingen`, `afbeelding` op een vraag) staat beschreven in src/domain/toets-casus.js.
+// Elke vraag heeft een knop "Meld deze vraag" (zelfde meldsysteem als de flashcards:
+// src/domain/meldingen.js via meldVraagLink).
+//
+// Opmaak: ontwerp T-01 t/m T-09 (huisstijl LIMS), klassen met prefix tt- in style.css (sectie "Pagina: toets").
 import { esc, rich, plain, kort, cijferMetNorm, gokScore, cijferTekst } from "../domain/text.js";
 import { MIX_STD, TYPEN, TYPENAAM, LETTERS, nakijken, kernHints } from "../domain/quiz.js";
 import { fmt } from "../domain/rekenen.js";
 import { nuHerhalen } from "../domain/srs.js";
-import { app, prog, bewaar, instellingen, noteerDag, bewaarToets, weightOf } from "../core/store.js";
+import { app, prog, bewaar, instellingen, noteerDag, bewaarToets, weightOf, laadDeadlines } from "../core/store.js";
 import { $, $$, acties, say, toast } from "../core/dom.js";
 import { link, zetParams } from "../core/router.js";
 import { maakToets } from "../core/toetsmaker.js";
-import { telOp, meters, confetti } from "../ui/motion.js";
-import { laadExtra, sterKnop, wisselSter, kaartVoet, linkTermen, videoKnop, toonVideos, slideLink, bron, meldVraagLink } from "../ui/kaart-extra.js";
-import { SEP, lijst, keuzeVeld, leesKeuze, toonKeuze, wisKeuze } from "../ui/keuzeveld.js";
+import { telOp, confetti } from "../ui/motion.js";
+import { laadExtra, sterKnop, wisselSter, kaartVoet, linkTermen, videoKnop, toonVideos, slideLink, meldVraagLink, dialoog } from "../ui/kaart-extra.js";
+import { SEP, lijst, leesKeuze } from "../ui/keuzeveld.js";
 import { bouwExamenToets, bankTelling } from "../domain/examentoets.js";
 import { haalJson, laadManifest, open as kluisOpen } from "../core/kluis.js";
 import { slotKaart, slotActies } from "../ui/slot.js";
+import { groepeerPerCasus, blokVan, nummers, afbeeldingenVan, toetsSnelkeuzes } from "../domain/toets-casus.js";
 
 const isVraag = () => app.data.kaarttype === "vraag";
 const lesLabel = l => `Les ${l.nr} – ${l.titel}`;
@@ -21,12 +30,44 @@ const pt = n => `${n} ${n === 1 ? "punt" : "punten"}`;
 const kaartVan = it => app.gen.byId(it.id);
 const groepVan = it => it.groep || (k => k ? ((isVraag() && k.les) ? k.les : k.onderwerp) : "Overig")(kaartVan(it));
 const labelVan = it => it.casus ? "Casus" : TYPENAAM[it.kind] || it.kind;
+const typeKlein = it => (TYPENAAM[it.kind] || it.kind || "").toLowerCase();
+const lesKort = s => (/^Les\s*\d+/i.exec(s || "") || [kort(s || "", 24)])[0];
 const HELP = {
   mc: "1 punt; ook BEHALVE en “geen van de andere antwoorden”", open: "1–4 punten, één per kernpunt",
-  casus: "deelvragen A, B, C bij één situatie", koppel: "vier begrippen aan omschrijvingen, 2 punten",
+  casus: "deelvragen bij één situatie, op één pagina", koppel: "vier begrippen aan omschrijvingen, 2 punten",
   volgorde: "stappen van een procedure ordenen, 2 punten", rekenen: "getallen elke keer anders, 2 punten",
-  aanwijs: "klik het juiste deel van een figuur aan, 1 punt"
+  aanwijs: "in een afbeelding, 1 punt"
 };
+const TIJDEN = [[0, "Geen tijdslimiet"], [30, "30 s"], [60, "60 s"], [90, "90 s"], [120, "2 min"]];
+const AANTALLEN = [10, 20, 30, 40, 60];
+
+// Kleine pictogrammen (lijnstijl van het ontwerp).
+const IC = {
+  cb: `<svg class="tt-cb" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x=".5" y=".5" width="15" height="15" rx="2"/><path d="M4 8.3l2.6 2.6L12 5.6" fill="none" stroke-width="2"/></svg>`,
+  chev: `<svg class="tt-chev" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>`,
+  klok: `<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 9v4l3 2M9 3h6" fill="none" stroke="currentColor" stroke-width="2"/></svg>`,
+  vlag: `<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4h11l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="2"/></svg>`,
+  zoom: `<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5L21 21M10.5 7.5v6M7.5 10.5h6" fill="none" stroke="currentColor" stroke-width="2"/></svg>`,
+  info: `<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 11v6M12 7.5v.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>`,
+  slot: `<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="1" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 11V8a4 4 0 018 0v3" fill="none" stroke="currentColor" stroke-width="2"/></svg>`,
+  link: `<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="2"/></svg>`
+};
+const pill = (soort, tekst) => `<span class="tt-pill tt-${soort}">${tekst}</span>`;
+const seg = (id, label, opties, gekozen, actie, num) => `<div class="tt-fld"><span id="${id}-l">${esc(label)}</span>
+  <div class="tt-seg${num ? " tt-seg-num" : ""}" role="group" aria-labelledby="${id}-l" id="${id}">${opties.map(([v, l]) =>
+    `<button type="button" data-actie="${actie}" data-v="${v}" aria-pressed="${String(v) === String(gekozen)}">${esc(l)}</button>`).join("")}</div></div>`;
+const zetSeg = (root, id, v) => $$(`#${id} button`, root).forEach(b => b.setAttribute("aria-pressed", String(b.dataset.v === String(v))));
+
+// Elk scherm (instellen, vragen, uitslag) krijgt een eigen signaal, zodat de klikacties van het
+// vorige scherm niet blijven hangen als je binnen de toets van scherm wisselt.
+let wortel = null, schermCtl = null;
+function nieuwScherm() {
+  schermCtl?.abort();
+  schermCtl = new AbortController();
+  const ctl = schermCtl;
+  wortel?.addEventListener("abort", () => ctl.abort(), { once: true });
+  return ctl.signal;
+}
 
 let timerId = null;
 const stopTimer = () => { clearInterval(timerId); timerId = null; };
@@ -39,6 +80,7 @@ const MENGSELS = [[0.5, "Half officieel, half nieuw"], [1, "Alleen de officiële
 export default {
   async mount({ main, params, signal }) {
     await laadExtra();
+    wortel = signal;
     signal.addEventListener("abort", () => { pauzeer(); stopTimer(); });
     const q0 = app.quiz;
     if (q0 && !q0.klaar) return vraagScherm(main, signal);
@@ -54,83 +96,166 @@ function pauzeer() {
 }
 const resterend = q => q.limit ? Math.max(0, Math.round(q.limit - (q.verstreken || 0) - (q.tStart ? (Date.now() - q.tStart) / 1000 : 0))) : null;
 const mmss = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+const lessenVan = () => (app.data.lessen || []).filter(l => l.aantal > 0);
 
-// ---------- startscherm ----------
+// "les 1–5", "les 2, 3 en 8" of "alle lessen", voor in zinnen.
+function lessenZin(labels) {
+  const nrs = labels.map(l => +(/^Les\s*(\d+)/i.exec(l)?.[1] || NaN)).filter(n => !isNaN(n)).sort((a, b) => a - b);
+  if (!labels.length) return "alle lessen";
+  if (nrs.length !== labels.length) return `${labels.length} ${labels.length === 1 ? "les" : "lessen"}`;
+  if (nrs.length > 2 && nrs.every((n, i) => !i || n === nrs[i - 1] + 1)) return `les ${nrs[0]}–${nrs[nrs.length - 1]}`;
+  return `les ${nrs.length > 1 ? `${nrs.slice(0, -1).join(", ")} en ${nrs[nrs.length - 1]}` : nrs[0]}`;
+}
+
+// ---------- startscherm (T-01) ----------
 function startScherm(main, signal, params) {
+  signal = nieuwScherm();
   const p = prog(), inst = instellingen();
-  const lessen = (app.data.lessen || []).filter(l => l.aantal > 0);
+  const lessen = lessenVan();
   const voorraad = app.gen.typeVoorraad();
-  const onderwerpen = [...new Set(app.gen.toetsbareKaarten.map(b => b.onderwerp))];
+  const kaarten = app.gen.toetsbareKaarten;
+  const onderwerpen = [...new Set(kaarten.map(b => b.onderwerp))];
+  const lesVanOnderwerp = Object.fromEntries(kaarten.map(b => [b.onderwerp, b.les || ""]));
+  const perLes = {}; for (const b of kaarten) perLes[b.les] = (perLes[b.les] || 0) + 1;
   const gedeeld = params.seed ? { seed: +params.seed, n: +params.n || 20, les: lijst(params.les), t: lijst(params.t), tijd: +params.tijd || 0,
     mix: Object.fromEntries((params.mix || "").split(".").map((v, i) => [TYPEN[i], +v || 0])), examen: !!params.examen } : null;
   const m = gedeeld?.mix && Object.values(gedeeld.mix).some(Boolean) ? gedeeld.mix : Object.assign({}, MIX_STD, p.mix || {});
-  const fouten = Object.keys(p.fouten).filter(id => app.gen.toetsbareKaarten.some(b => b.id === id));
+  const fouten = Object.keys(p.fouten).filter(id => kaarten.some(b => b.id === id));
   const instel = gedeeld || { n: 20, les: lijst(params.les), t: lijst(params.t), tijd: 0, examen: inst.examen };
+  const s = { n: AANTALLEN.includes(instel.n) ? instel.n : 20, les: new Set(instel.les), tijd: instel.tijd, examen: !!instel.examen };
+  let snel = [];
 
-  main.innerHTML = `
-    <h1 style="view-transition-name:titel">Oefentoets</h1>
-    <p class="sub"><span style="view-transition-name:mod-${esc(app.mod.id)}">${esc(app.mod.titel)}</span> · opgezet als de officiële toets: punten per vraag, casussen en open vragen met een puntenschaal.</p>
-    ${gedeeld ? `<p class="card gedeeld"><strong>Gedeelde toets.</strong> Iedereen met deze link krijgt dezelfde vragen in dezelfde volgorde.</p>` : ""}
-    ${fouten.length ? `<div class="card foutenboek"><p class="m0"><strong>Foutenboek: ${fouten.length} ${fouten.length === 1 ? "kaart" : "kaarten"}</strong> die je in een toets fout had en nog niet goed hebt beantwoord.</p>
-      <div class="row"><button type="button" class="btn" data-actie="toetsFouten">Toets alleen het foutenboek</button>
-      <button type="button" class="btn" data-actie="foutenNaarFlash">Zet ze in de flashcards van vandaag</button>
-      <details class="menu"><summary class="btn btn-klein">Bekijk</summary><ul class="menu-lijst fouten-lijst">${fouten.slice(0, 40).map(id => `<li><a href="${link("begrippen", { id })}">${esc(kort(app.gen.byId(id).begrip, 70))}</a></li>`).join("")}</ul></details></div></div>` : ""}
-    <section id="examenbank" hidden aria-busy="true"></section>
-    <form id="qs" class="card">
-      <h2>Oefentoets uit de begrippen</h2>
-      <div class="row">
-        <label class="field">Aantal vragen<select id="qn">${[10, 20, 30, 40, 60].map(n => `<option ${n === instel.n ? "selected" : ""}>${n}</option>`).join("")}</select></label>
-        ${lessen.length ? keuzeVeld("ql", "Lessen", lessen.map(lesLabel), instel.les, "Alle lessen", "lessen") : ""}
-        ${keuzeVeld("qt", "Onderwerpen", onderwerpen, instel.t, "Alle onderwerpen", "onderwerpen")}
-        <label class="field">Tijd<select id="qtime">${[[0, "Geen tijdslimiet"], [30, "30 s per vraag"], [60, "60 s per vraag"], [90, "90 s per vraag"], [120, "2 min per vraag"]].map(([v, l]) => `<option value="${v}" ${v === instel.tijd ? "selected" : ""}>${l}</option>`).join("")}</select></label>
-      </div>
-      <p class="src" id="qselinfo" aria-live="polite"></p>
-      <label class="check"><input type="checkbox" id="qexam" ${instel.examen ? "checked" : ""}> <span><strong>Examensimulatie</strong>: geen feedback tot je inlevert, vrij heen en terug, vragen markeren, één totale tijd.</span></label>
-      <label class="check"><input type="checkbox" id="qster"> Alleen gemarkeerde kaarten</label>
-      <fieldset class="mixset">
-        <legend>Verdeling vraagtypes</legend>
-        <div class="mixrow">
-          ${TYPEN.map(k => `
-            <label class="mixitem${voorraad[k] ? "" : " leeg"}">
-              <span class="mixname">${TYPENAAM[k]}</span>
-              <span class="mixhelp">${HELP[k]}${voorraad[k] ? "" : " · <em>niet beschikbaar in deze module</em>"}</span>
-              <input type="range" id="mix-${k}" data-invoer="mix" min="0" max="100" step="5" value="${voorraad[k] ? (m[k] || 0) : 0}" ${voorraad[k] ? "" : "disabled"} aria-describedby="mixout-${k}">
-              <output id="mixout-${k}">0%</output>
-            </label>`).join("")}
+  // Onderwerpen per les gegroepeerd, zoals in het ontwerp.
+  const groepen = {};
+  for (const o of onderwerpen) (groepen[lesVanOnderwerp[o] || ""] ||= []).push(o);
+
+  main.innerHTML = `<div class="tt">
+    <div class="tt-head"><div>
+      <h1 style="view-transition-name:titel">Oefentoets</h1>
+      <p class="tt-mute tt-ondert"><span style="view-transition-name:mod-${esc(app.mod.id)}">${esc(app.mod.titel)}</span>. Opgezet als de officiële toets: punten per vraag, casussen en open vragen met een puntenschaal.</p>
+    </div></div>
+    ${gedeeld ? `<div class="tt-notice tt-notice-info" role="region" aria-label="Gedeelde toets"><p><b>Gedeelde toets.</b> <span class="tt-mute">Iedereen met deze link krijgt dezelfde vragen in dezelfde volgorde.</span></p></div>` : ""}
+    ${fouten.length ? `<div class="tt-notice" role="region" aria-label="Foutenboek">
+      <p><b>Foutenboek: ${fouten.length} ${fouten.length === 1 ? "kaart" : "kaarten"}.</b> <span class="tt-mute">Vragen die je in een toets fout had en nog niet goed hebt beantwoord.</span></p>
+      <div class="tt-acts0">
+        <button type="button" class="btn btn-klein" data-actie="toetsFouten">Toets alleen het foutenboek</button>
+        <button type="button" class="btn btn-klein tt-btn-q" data-actie="foutenNaarFlash">Zet ze in de flashcards van vandaag</button>
+        <details class="tt-menu"><summary class="btn btn-klein tt-btn-q">Bekijk ${IC.chev}</summary>
+          <div class="tt-pop tt-pop-r"><ul class="tt-poplijst">${fouten.slice(0, 40).map(id => `<li><a href="${link("begrippen", { id })}">${esc(kort(app.gen.byId(id).begrip, 70))}</a></li>`).join("")}</ul></div></details>
+      </div></div>` : ""}
+    <form id="qs" class="tt-work">
+      <section class="tt-box tt-m0" aria-labelledby="tt-fbh">
+        <div class="tt-box-h"><h2 id="tt-fbh">Oefentoets uit de begrippen</h2><span class="tt-sub">Stel de toets samen; ${"rechts"} zie je wat je krijgt.</span></div>
+        ${lessen.length ? `<div class="tt-lpick">
+          <div class="tt-lpick-h"><h3 id="tt-lk">Lessen, meerdere tegelijk</h3>
+            <div class="tt-quick" role="group" aria-label="Snelkeuze per toets"><span id="tt-snel" class="tt-quick"></span>
+              <button type="button" class="btn btn-klein tt-btn-q" data-actie="lesAlles">Alles kiezen</button>
+              <button type="button" class="btn btn-klein tt-btn-q" data-actie="lesWis">Wis selectie</button></div></div>
+          <div class="tt-chips" role="group" aria-labelledby="tt-lk">${lessen.map(l => `<button type="button" class="tt-chip" data-actie="les" data-les="${esc(lesLabel(l))}" aria-pressed="${s.les.has(lesLabel(l))}" title="${esc(l.titel)}">${IC.cb}Les ${esc(l.nr)} <span class="tt-id">${perLes[lesLabel(l)] || 0}</span></button>`).join("")}</div>
+        </div>` : ""}
+        <div class="tt-fmeta" role="status"><span id="qselinfo"></span></div>
+        <div class="tt-frow">
+          <div class="tt-fld"><span id="qt-l">Onderwerpen</span>
+            <details class="tt-menu" id="tt-ondmenu"><summary class="btn btn-klein" aria-describedby="qt-l"><span id="qt-uit">Alle onderwerpen</span> ${IC.chev}</summary>
+              <div class="tt-pop" role="group" aria-label="Onderwerpen, meerdere tegelijk">
+                <button type="button" class="btn btn-klein tt-btn-q" data-actie="ondAlles">Alle onderwerpen</button>
+                ${Object.entries(groepen).map(([les, os]) => `${les ? `<p>${esc(lesKort(les))}</p>` : ""}${os.map(o => `<label><input type="checkbox" data-keuze="qt" value="${esc(o)}" ${instel.t.includes(o) ? "checked" : ""}> ${esc(o)}</label>`).join("")}`).join("")}
+              </div></details></div>
+          ${seg("qn", "Aantal vragen", AANTALLEN.map(n => [n, n]), s.n, "aantal", true)}
         </div>
-        <p class="src" id="mixinfo" aria-live="polite"></p>
-        <button type="button" class="btn btn-klein" data-actie="mixreset">Terug naar standaard</button>
-      </fieldset>
-      <p class="src">Normering: ${inst.norm === "cesuur" ? `cesuur ${inst.cesuur}% (een 5,5 bij ${inst.cesuur}% van de punten)` : "lineair, 1 + 9 × score"}${inst.gokcorrectie ? ", met gokcorrectie" : ""}. Aan te passen onder <a href="#/instellingen">Instellingen</a>.</p>
-      <div class="row"><button class="btn btn-primary" type="submit">Start toets</button>
-        <button type="button" class="btn" data-actie="deel">Kopieer link naar deze toets</button></div>
-    </form>`;
+        <div class="tt-frow">${seg("qtime", "Tijd per vraag", TIJDEN, s.tijd, "tijd")}</div>
+        <div class="tt-frow tt-exam">
+          <button type="button" class="tt-sw" role="switch" id="qexam" data-actie="examen" aria-checked="${s.examen}" aria-describedby="tt-exu"><span class="tt-trk" aria-hidden="true"><span class="tt-knob"></span></span>Examensimulatie <span class="tt-st" aria-hidden="true">${s.examen ? "aan" : "uit"}</span></button>
+          <ul id="tt-exu"><li>Geen feedback tot je inlevert</li><li>Vrij heen en terug</li><li>Vragen markeren</li><li>Eén totale tijd</li></ul>
+        </div>
+        <div class="tt-frow"><label class="tt-chk"><input type="checkbox" id="qster"> Alleen gemarkeerde kaarten</label></div>
+        <details class="tt-mixd" open>
+          <summary>${IC.chev}<h3>Verdeling vraagtypes</h3><span class="tt-sum" id="tt-mixsum"></span></summary>
+          <ul class="tt-mix">${TYPEN.map(k => `<li class="${voorraad[k] ? "" : "tt-leeg"}"><label for="mix-${k}">${TYPENAAM[k]}<small>${HELP[k]}${voorraad[k] ? "" : " · niet beschikbaar in deze module"}</small></label>
+            <input type="range" id="mix-${k}" data-invoer="mix" min="0" max="100" step="5" value="${voorraad[k] ? (m[k] || 0) : 0}" ${voorraad[k] ? "" : "disabled"}>
+            <output id="mixout-${k}" for="mix-${k}">0%</output></li>`).join("")}</ul>
+          <div class="tt-mixf"><span id="mixinfo" aria-live="polite"></span><button type="button" class="btn btn-klein tt-btn-q" data-actie="mixreset">Terug naar standaard</button></div>
+        </details>
+      </section>
+      <aside class="tt-box tt-sess tt-m0" aria-labelledby="tt-sumh">
+        <div class="tt-box-h"><h2 id="tt-sumh">Deze toets</h2><span id="tt-moduspil"></span></div>
+        <div id="tt-samen"></div>
+        <div class="tt-go">
+          <button class="btn btn-primary tt-btn-w" type="submit">Start toets</button>
+          <button type="button" class="btn tt-btn-w" data-actie="deel">${IC.link}Kopieer link naar deze toets</button>
+          <p>De link opent deze toets met dezelfde instellingen en dezelfde vragen.</p>
+        </div>
+      </aside>
+    </form>
+    <section id="examenbank" class="tt-box tt-quiet" hidden aria-busy="true"></section>
+  </div>`;
 
   const leesMix = () => Object.fromEntries(TYPEN.map(k => [k, +$(`#mix-${k}`, main).value]));
-  const toonMix = () => {
-    const w = leesMix(), som = Object.values(w).reduce((s, x) => s + x, 0), n = +$("#qn", main).value;
+  const instellingenNu = () => ({ n: s.n, les: [...s.les], t: leesKeuze("qt", main), tijd: s.tijd,
+    examen: s.examen, ster: $("#qster", main).checked, mix: leesMix() });
+
+  function werkBij() {
+    const st = instellingenNu(), w = st.mix, som = Object.values(w).reduce((a, x) => a + x, 0);
+    // Lessen en snelkeuzes
+    $$("[data-actie=les]", main).forEach(b => b.setAttribute("aria-pressed", String(s.les.has(b.dataset.les))));
+    $$("[data-actie=snel]", main).forEach(b => {
+      const want = snel[+b.dataset.k].labels;
+      b.setAttribute("aria-pressed", String(want.length === s.les.size && want.every(l => s.les.has(l))));
+    });
+    // Selectie
+    const sel = kaarten.filter(b => (!st.t.length || st.t.includes(b.onderwerp)) && (!st.les.length || st.les.includes(b.les)) && (!st.ster || p.sterren[b.id]));
+    const lesTitels = lessen.filter(l => s.les.has(lesLabel(l))).map(l => `les ${l.nr} ${l.titel}`);
+    $("#qselinfo", main).innerHTML = `<b>${sel.length}</b> ${sel.length === 1 ? "kaart" : "kaarten"} in ${st.les.length ? `${st.les.length} ${st.les.length === 1 ? "les" : "lessen"}` : "alle lessen"}${lesTitels.length ? ` <span class="tt-mute">(${esc(lesTitels.join(", "))})</span>` : ""}`;
+    $("#qt-uit", main).textContent = !st.t.length ? "Alle onderwerpen" : st.t.length === 1 ? kort(st.t[0], 34) : `${st.t.length} onderwerpen`;
+    // Verdeling
+    const aantal = Object.fromEntries(TYPEN.map(k => [k, som ? Math.round(s.n * w[k] / som) : 0]));
     for (const k of TYPEN) $(`#mixout-${k}`, main).textContent = som ? `${Math.round(w[k] / som * 100)}%` : "0%";
-    $("#mixinfo", main).textContent = som ? `Ongeveer ${TYPEN.filter(k => w[k]).map(k => `${Math.round(n * w[k] / som)} ${TYPENAAM[k].toLowerCase()}`).join(", ")}.` : "Zet minstens één type op meer dan 0.";
-    $("#qs button[type=submit]", main).disabled = !som;
-    return w;
-  };
-  const instellingenNu = () => ({ n: +$("#qn", main).value, les: leesKeuze("ql", main), t: leesKeuze("qt", main), tijd: +$("#qtime", main).value,
-    examen: $("#qexam", main).checked, ster: $("#qster", main).checked, mix: leesMix() });
-  const telSelectie = () => {
-    const s = instellingenNu();
-    const n = app.gen.toetsbareKaarten.filter(b => (!s.t.length || s.t.includes(b.onderwerp)) && (!s.les.length || s.les.includes(b.les)) && (!s.ster || p.sterren[b.id])).length;
-    $("#qselinfo", main).textContent = `${n} ${n === 1 ? "kaart" : "kaarten"} in deze selectie.`;
-  };
-  toonMix();
-  telSelectie();
+    const types = TYPEN.filter(k => w[k]).map(k => `${aantal[k]} ${TYPENAAM[k].toLowerCase()}`);
+    $("#mixinfo", main).textContent = som ? `Ongeveer ${types.join(", ")}.` : "Zet minstens één type op meer dan 0.";
+    $("#tt-mixsum", main).innerHTML = `${TYPEN.filter(k => w[k]).length} types, samen <b>${s.n}</b> vragen`;
+    $("#qs button[type=submit]", main).disabled = !som || !sel.length;
+    // Samenvatting rechts
+    const totaal = s.tijd ? Math.round(s.tijd * s.n / 60) : 0;
+    const snelNaam = snel.find((x, i) => $(`[data-actie=snel][data-k="${i}"]`, main)?.getAttribute("aria-pressed") === "true");
+    $("#tt-moduspil", main).innerHTML = pill("b", s.examen ? "examensimulatie" : "oefenen");
+    $("#tt-samen", main).innerHTML = `
+      <div class="tt-blk"><p class="tt-line">${s.n} vragen uit ${esc(lessenZin(st.les))}${totaal ? `, ~${totaal} min` : ""}, ${s.examen ? "examensimulatie" : "oefenmodus"}</p>
+        ${snelNaam ? `<p class="tt-mute tt-klein0">Zelfde lessen als ${esc(snelNaam.label.replace(/:.*/, ""))}${snelNaam.termijn ? `, ${esc(snelNaam.termijn)}` : ""}.</p>` : ""}</div>
+      <div class="tt-cnt"><div><span>Vragen</span><b>${s.n}</b></div><div><span>Per vraag</span><b>${s.tijd ? (s.tijd < 120 ? `${s.tijd} s` : "2 min") : "–"}</b></div><div><span>Totaal</span><b>${totaal ? `~${totaal} min` : "vrij"}</b></div></div>
+      <dl class="tt-dl">
+        <div><dt>Lessen</dt><dd>${st.les.length ? esc(lessen.filter(l => s.les.has(lesLabel(l))).map(l => l.nr).join(", ")) : "Alle"} <span class="tt-mute">(<span class="tt-mono">${sel.length}</span> kaarten)</span></dd></div>
+        <div><dt>Onderwerpen</dt><dd>${st.t.length ? esc(st.t.join(", ")) : "Alle"}</dd></div>
+        <div><dt>Vraagtypes</dt><dd>${som ? esc(types.join(", ")) : "–"}</dd></div>
+        <div><dt>Feedback</dt><dd>${s.examen ? "Pas na het inleveren" : "Na elke vraag"}</dd></div>
+        <div><dt>Kaarten</dt><dd>${st.ster ? "Alleen gemarkeerd" : "Alle, niet alleen gemarkeerd"}</dd></div>
+        <div><dt>Normering</dt><dd>${inst.norm === "cesuur" ? `cesuur ${inst.cesuur}%` : "lineair, 1 + 9 × score"}${inst.gokcorrectie ? ", gokcorrectie" : ""}. <a href="#/instellingen">Aanpassen</a></dd></div>
+      </dl>`;
+  }
+  werkBij();
+
+  // Snelkeuzes per officiële toets komen uit de deadlines van de module; zonder bestand blijven ze weg.
+  laadDeadlines(app.mod).then(d => {
+    if (signal.aborted) return;
+    snel = toetsSnelkeuzes(d, lessen).map(x => ({ ...x, labels: lessen.filter(l => x.nrs.includes(+l.nr)).map(lesLabel) }));
+    const vak = $("#tt-snel", main); if (!vak) return;
+    vak.innerHTML = snel.map((x, i) => `<button type="button" class="tt-chip tt-tq" data-actie="snel" data-k="${i}" aria-pressed="false">${esc(x.label)}${x.termijn ? ` <span class="tt-id">${esc(x.termijn)}</span>` : ""}</button>`).join("");
+    werkBij();
+  }).catch(() => {});
 
   acties(main, {
-    keuzeAlles: el => { say(wisKeuze(el.dataset.veld, main)); telSelectie(); },
-    mix: () => { p.mix = toonMix(); bewaar(); },
-    mixreset: () => { for (const k of TYPEN) { const i = $(`#mix-${k}`, main); if (!i.disabled) i.value = MIX_STD[k]; } p.mix = toonMix(); bewaar(); say("Verdeling terug op standaard"); },
+    les: el => { const l = el.dataset.les; s.les.has(l) ? s.les.delete(l) : s.les.add(l); werkBij(); },
+    snel: el => { const x = snel[+el.dataset.k]; s.les = new Set(x.labels); werkBij(); say(`${x.label} gekozen`); },
+    lesAlles: () => { s.les = new Set(lessen.map(lesLabel)); werkBij(); say("Alle lessen gekozen"); },
+    lesWis: () => { s.les.clear(); werkBij(); say("Selectie gewist, alle lessen tellen mee"); },
+    ondAlles: () => { $$("input[data-keuze=qt]", main).forEach(i => (i.checked = false)); werkBij(); say("Alle onderwerpen geselecteerd"); },
+    aantal: el => { s.n = +el.dataset.v; zetSeg(main, "qn", s.n); werkBij(); },
+    tijd: el => { s.tijd = +el.dataset.v; zetSeg(main, "qtime", s.tijd); werkBij(); },
+    examen: el => { s.examen = !s.examen; el.setAttribute("aria-checked", String(s.examen)); $(".tt-st", el).textContent = s.examen ? "aan" : "uit"; werkBij(); },
+    mix: () => { p.mix = leesMix(); bewaar(); werkBij(); },
+    mixreset: () => { for (const k of TYPEN) { const i = $(`#mix-${k}`, main); if (!i.disabled) i.value = MIX_STD[k]; } p.mix = leesMix(); bewaar(); werkBij(); say("Verdeling terug op standaard"); },
     deel: async () => {
-      const s = instellingenNu(), seed = gedeeld?.seed || Math.floor(Math.random() * 1e9);
-      const url = `${location.origin}${location.pathname}${link("toets", { seed, n: s.n, les: s.les.join(SEP), t: s.t.join(SEP), tijd: s.tijd, examen: s.examen ? 1 : "", mix: TYPEN.map(k => s.mix[k]).join(".") })}`;
+      const st = instellingenNu(), seed = gedeeld?.seed || Math.floor(Math.random() * 1e9);
+      const url = `${location.origin}${location.pathname}${link("toets", { seed, n: st.n, les: st.les.join(SEP), t: st.t.join(SEP), tijd: st.tijd, examen: st.examen ? 1 : "", mix: TYPEN.map(k => st.mix[k]).join(".") })}`;
       try { await navigator.clipboard.writeText(url); toast("Link gekopieerd. Wie hem opent, krijgt dezelfde vragen."); }
       catch { prompt("Kopieer deze link:", url); }
     },
@@ -141,26 +266,25 @@ function startScherm(main, signal, params) {
       bewaar(); app.flash = null; toast(`${fouten.length} kaarten staan klaar in de flashcards.`);
     }
   }, signal);
-  $("#qn", main).addEventListener("change", toonMix, { signal });
-  $("#qster", main).addEventListener("change", telSelectie, { signal });
-  main.addEventListener("change", e => { const v = e.target.dataset?.keuze; if (v) { toonKeuze(v, main); telSelectie(); } }, { signal });
+  $("#qster", main).addEventListener("change", werkBij, { signal });
+  main.addEventListener("change", e => { if (e.target.dataset?.keuze) werkBij(); }, { signal });
   $("#qs", main).addEventListener("submit", e => { e.preventDefault(); start({ ...instellingenNu(), seed: gedeeld?.seed }); }, { signal });
 
-  async function start(s) {
-    const kiesT = lijst(s.t), kiesL = lijst(s.les);
-    const pool = s.ids || app.gen.toetsbareKaarten.filter(b => (!kiesT.length || kiesT.includes(b.onderwerp)) && (!kiesL.length || kiesL.includes(b.les)) && (!s.ster || p.sterren[b.id])).map(b => b.id);
+  async function start(st) {
+    const kiesT = lijst(st.t), kiesL = lijst(st.les);
+    const pool = st.ids || kaarten.filter(b => (!kiesT.length || kiesT.includes(b.onderwerp)) && (!kiesL.length || kiesL.includes(b.les)) && (!st.ster || p.sterren[b.id])).map(b => b.id);
     if (!pool.length) { say("Geen vragen beschikbaar voor deze selectie"); toast("Geen kaarten in deze selectie."); return; }
     const knop = $("#qs button[type=submit]", main); knop.disabled = true; knop.textContent = "Toets maken…";
-    const gewichten = s.seed ? {} : Object.fromEntries(pool.map(id => [id, weightOf(id)]));
-    const { items, aanpassing } = await maakToets({ moduleId: app.mod.id, data: app.data, ids: pool, n: Math.min(s.n, 200), mix: s.mix, seed: s.seed, gewichten });
+    const gewichten = st.seed ? {} : Object.fromEntries(pool.map(id => [id, weightOf(id)]));
+    const { items, aanpassing } = await maakToets({ moduleId: app.mod.id, data: app.data, ids: pool, n: Math.min(st.n, 200), mix: st.mix, seed: st.seed, gewichten });
     if (!items.length) { knop.disabled = false; knop.textContent = "Start toets"; toast("Geen vragen beschikbaar voor deze selectie."); return; }
-    if (s.seed) zetParams({});
-    begin(items, aanpassing, s);
+    if (st.seed) zetParams({});
+    begin(items, aanpassing, st);
   }
 
-  function begin(items, aanpassing, s) {
-    app.quiz = { items, i: 0, limit: s.tijd ? s.tijd * items.length : 0, verstreken: 0, tStart: 0, klaar: false, aanpassing,
-      examen: s.examen, seed: s.seed || null, instel: { ...s, ids: undefined }, fase: "vragen", begin: new Date().toISOString() };
+  function begin(items, aanpassing, st) {
+    app.quiz = { items, i: 0, limit: st.tijd ? st.tijd * items.length : 0, verstreken: 0, tStart: 0, klaar: false, aanpassing,
+      examen: st.examen, seed: st.seed || null, instel: { ...st, ids: undefined }, fase: "vragen", begin: new Date().toISOString() };
     opslaan();
     vraagScherm(main, signal);
     main.focus({ preventScroll: true });
@@ -179,11 +303,13 @@ async function examenSectie(main, signal, begin) {
   const manifest = await laadManifest();
   if (signal.aborted) return;
   if (!manifest?.bestanden?.[pad]) { vak.remove(); return; }
+  const kop = `<div class="tt-box-h"><h2 id="tt-exh">Gebaseerd op de officiële oefentoets</h2><span class="tt-lock tt-mute">${IC.slot}examenbank, versleuteld</span></div>`;
+  vak.setAttribute("aria-labelledby", "tt-exh");
 
   const teken = async () => {
     if (!await kluisOpen()) {
       vak.hidden = false; vak.removeAttribute("aria-busy");
-      vak.innerHTML = `<h2>Gebaseerd op de officiële oefentoets</h2>${slotKaart("de vragen uit de officiële oefentoets")}`;
+      vak.innerHTML = `${kop}<div class="tt-blk">${slotKaart("de vragen uit de officiële oefentoets")}</div>`;
       slotActies(vak, { signal, klaar: teken });
       return;
     }
@@ -191,207 +317,341 @@ async function examenSectie(main, signal, begin) {
     try { bank = await haalJson(pad); } catch { bank = null; }
     if (signal.aborted) return;
     vak.hidden = false; vak.removeAttribute("aria-busy");
-    if (!bank) { vak.innerHTML = `<div class="card"><p class="m0" role="alert">De examenbank kon niet geladen worden.</p></div>`; return; }
+    if (!bank) { vak.innerHTML = `${kop}<p class="tt-blk m0" role="alert">De examenbank kon niet geladen worden.</p>`; return; }
 
     const telling = bankTelling(bank);
-    vak.innerHTML = `<div class="card examenbank">
-      <h2>Gebaseerd op de officiële oefentoets</h2>
-      <p class="m0">${esc(bank.toets || "")} — ${telling.officieel} vragen uit de officiële oefentoets en
+    const x = { n: 15, aandeel: 0.5, tijd: 0 };
+    vak.innerHTML = `${kop}
+      <p class="tt-uitleg">${esc(bank.toets || "")} — ${telling.officieel} vragen uit de officiële oefentoets en
         ${telling.varianten} nieuwe vragen op hetzelfde patroon. Je krijgt er een mengsel van: de officiële vragen
         laten zien hóe er gevraagd wordt, de nieuwe voorkomen dat je de antwoorden uit je hoofd leert.</p>
-      <div class="row">
-        <label class="field">Aantal opgaven<select id="xn">${[10, 15, 20, 30].map(n => `<option ${n === 15 ? "selected" : ""}>${n}</option>`).join("")}</select></label>
-        <label class="field">Mengsel<select id="xmix">${MENGSELS.map(([v, l]) => `<option value="${v}">${esc(l)}</option>`).join("")}</select></label>
-        <label class="field">Tijd<select id="xtime">${[[0, "Geen tijdslimiet"], [90, "90 s per vraag"], [120, "2 min per vraag"]].map(([v, l]) => `<option value="${v}">${esc(l)}</option>`).join("")}</select></label>
+      <div class="tt-frow">
+        ${seg("xn", "Aantal opgaven", [10, 15, 20, 30].map(n => [n, n]), x.n, "xn", true)}
+        ${seg("xmix", "Mengsel", MENGSELS, x.aandeel, "xmix")}
       </div>
-      <label class="check"><input type="checkbox" id="xexam"> <span><strong>Examensimulatie</strong>: geen feedback tot je inlevert.</span></label>
-      <p class="src">Open vragen kijk je zelf na met het puntenmodel, net als bij de gewone oefentoets.
-        Een matrixvraag staat hier als losse meerkeuzevragen, één per rij — zo wordt hij op de echte toets ook nagekeken. Daardoor telt de toets meer vragen dan het aantal opgaven dat je hier kiest.</p>
-      <div class="row"><button type="button" class="btn btn-primary" data-actie="examenStart">Start examenvragen</button></div>
-    </div>`;
+      <div class="tt-frow">
+        ${seg("xtime", "Tijd per vraag", [[0, "Geen tijdslimiet"], [90, "90 s"], [120, "2 min"]], x.tijd, "xtime")}
+        <label class="tt-chk"><input type="checkbox" id="xexam"> Examensimulatie</label>
+        <button type="button" class="btn tt-ml" data-actie="examenStart">Start examenvragen</button>
+      </div>
+      <p class="tt-uitleg tt-uitleg-v">Open vragen kijk je zelf na met het puntenmodel, net als bij de gewone oefentoets.
+        Een matrixvraag staat hier als losse meerkeuzevragen, één per rij — zo wordt hij op de echte toets ook nagekeken. Daardoor telt de toets meer vragen dan het aantal opgaven dat je hier kiest.</p>`;
 
     acties(vak, {
+      xn: el => { x.n = +el.dataset.v; zetSeg(vak, "xn", x.n); },
+      xmix: el => { x.aandeel = +el.dataset.v; zetSeg(vak, "xmix", x.aandeel); },
+      xtime: el => { x.tijd = +el.dataset.v; zetSeg(vak, "xtime", x.tijd); },
       examenStart: knop => {
-        const s = { n: +$("#xn", vak).value, tijd: +$("#xtime", vak).value, examen: $("#xexam", vak).checked,
-          mix: {}, les: [], t: [], aandeel: +$("#xmix", vak).value, examenbank: true };
+        const st = { n: x.n, tijd: x.tijd, examen: $("#xexam", vak).checked, mix: {}, les: [], t: [], aandeel: x.aandeel, examenbank: true };
         knop.disabled = true; knop.textContent = "Toets maken…";
-        const { items, aanpassing } = bouwExamenToets(bank, { n: s.n, aandeel: s.aandeel });
+        const { items, aanpassing } = bouwExamenToets(bank, { n: st.n, aandeel: st.aandeel });
         if (!items.length) { knop.disabled = false; knop.textContent = "Start examenvragen"; toast("Geen vragen in de bank."); return; }
-        begin(items, aanpassing, s);
+        begin(items, aanpassing, st);
       }
     }, signal);
   };
   await teken();
 }
 
-// ---------- vraagscherm ----------
+// Afbeeldingen bij een casus of vraag, met een knop om te vergroten.
+function figuren(lijstA, nrVan = 1) {
+  if (!lijstA.length) return "";
+  return `<div class="tt-figs">${lijstA.map((a, j) => `<figure class="tt-fig">
+    <div class="tt-fig-img"><img src="${esc(a.src)}" alt="${esc(a.alt)}" loading="lazy"></div>
+    <figcaption><span><b>Afbeelding ${j + nrVan}.</b> ${a.bijschrift ? rich(a.bijschrift) : esc(a.alt)}</span>
+      <button type="button" class="btn btn-klein tt-btn-q" data-actie="vergroot" data-src="${esc(a.src)}" data-alt="${esc(a.alt)}" data-bij="${esc(a.bijschrift || a.alt)}" data-nr="${j + nrVan}" aria-label="Vergroot afbeelding ${j + nrVan}${a.alt ? `, ${esc(a.alt)}` : ""}">${IC.zoom}Vergroot</button></figcaption>
+  </figure>`).join("")}</div>`;
+}
+
+// De ingeklapte balk met de instellingen van de lopende of afgelopen toets (T-03, T-04).
+function instelBox(q) {
+  const st = q.instel || {};
+  const lessen = lessenVan(), gekozen = new Set(st.les || []);
+  const sum = st.examenbank
+    ? `officiële oefentoets, <b>${q.items.length}</b> vragen${st.tijd ? `, <b>${st.tijd} s</b> per vraag` : ""}, ${q.examen ? "examensimulatie" : "oefenmodus"}`
+    : `<b>${q.items.length}</b> vragen, ${esc(lessenZin(st.les || []))}${st.tijd ? `, <b>${st.tijd} s</b> per vraag` : ", geen tijdslimiet"}, ${q.examen ? "examensimulatie" : "oefenmodus (geen examensimulatie)"}`;
+  return `<details class="tt-box tt-filt">
+    <summary>${IC.chev}<h2>Toetsinstellingen</h2><span class="tt-sum">${sum}</span></summary>
+    ${!st.examenbank && lessen.length ? `<div class="tt-lpick"><div class="tt-lpick-h"><h3>Lessen in deze toets</h3></div>
+      <div class="tt-chips">${lessen.map(l => `<span class="tt-chip tt-chip-vast" data-aan="${!gekozen.size || gekozen.has(lesLabel(l))}" title="${esc(l.titel)}">${IC.cb}Les ${esc(l.nr)}</span>`).join("")}</div></div>` : ""}
+    ${st.t?.length ? `<div class="tt-fmeta"><span>Onderwerpen: ${esc(st.t.join(", "))}</span></div>` : ""}
+    <div class="tt-fmeta"><span class="tt-mute">Lessen en instellingen liggen vast zolang de toets loopt. Kies <b>Nieuwe toets</b> op de uitslag om ze te wijzigen.</span></div>
+  </details>`;
+}
+
+// ---------- vraagscherm (T-02, T-03, T-06, T-07, T-09) ----------
 function vraagScherm(main, signal) {
+  signal = nieuwScherm();
   const q = app.quiz;
   q.tStart = Date.now();
   if (q.limit && resterend(q) <= 0) return einde(main, signal, true);
+  const blokken = groepeerPerCasus(q.items);
 
-  main.innerHTML = `
-    <div class="kop-rij"><h1 style="view-transition-name:titel">Oefentoets${q.examen ? ` <span class="tag">examensimulatie</span>` : ""}</h1>
-      <button type="button" class="btn btn-klein" data-actie="focus" aria-pressed="false">Focus</button></div>
-    <div class="qhead"><span id="qnr"></span>${q.limit ? `<span>Resterende tijd: <span class="timer" id="timer">${mmss(resterend(q))}</span></span>` : ""}</div>
-    <div class="meter" data-meter="toets" aria-hidden="true"><span></span></div>
-    ${q.examen ? `<nav class="qnav" aria-label="Vragen" id="qnav"></nav>` : ""}
-    <div id="vraag"></div>
-    <div class="row" id="qknoppen"></div>`;
-  const vak = $("#vraag", main);
+  main.innerHTML = `<div class="tt">
+    <div class="tt-head"><div>
+      <h1 style="view-transition-name:titel">Oefentoets</h1>
+      <p class="tt-mute tt-ondert">${esc(app.mod.titel)}. ${q.examen ? "Examensimulatie" : "Oefenen"}${q.instel?.examenbank ? " met de officiële oefentoets" : ` over ${esc(lessenZin(q.instel?.les || []))}`}, ${q.items.length} vragen.</p>
+    </div>
+      <div class="tt-tools">${q.limit ? `<div class="tt-timer" role="timer" aria-live="off">${IC.klok}${q.examen ? "Nog" : "Resterende tijd"} <b id="timer">${mmss(resterend(q))}</b>${q.examen ? ` <span class="tt-mono">van ${mmss(q.limit)}</span>` : ""}</div>` : ""}
+        <button type="button" class="btn" data-actie="focus" aria-pressed="${document.body.classList.contains("focus")}" aria-keyshortcuts="f">Focus <kbd class="tt-kbd">f</kbd></button></div>
+    </div>
+    ${instelBox(q)}
+    <div class="tt-work tt-work-vraag" id="tt-work">
+      <div id="vraag" class="tt-vraag"></div>
+      <aside class="tt-box tt-sess tt-m0" id="tt-paneel" aria-labelledby="tt-ph"></aside>
+    </div>
+  </div>`;
+  const vak = $("#vraag", main), werk = $("#tt-work", main);
 
-  function tekenVraag() {
-    const it = q.items[q.i], klaar = it.behaald !== null && !q.examen;
-    const toonUitslag = klaar || (q.examen && q.fase === "nakijken" && it.kind === "open");
-    $("#qnr", main).textContent = q.fase === "nakijken" ? `Nakijken: open vraag ${q.nk + 1} van ${q.openIdx.length}` : `Vraag ${q.i + 1} van ${q.items.length}`;
-    $(".meter span", main).style.width = `${(q.fase === "nakijken" ? q.nk / q.openIdx.length : q.i / q.items.length) * 100}%`;
-    meters(main);
-    const k = kaartVan(it), c = it.casus;
-    const casusBlok = c ? `
-      <section class="casus" aria-label="Casusbeschrijving">
-        <p class="casus-t">${esc(c.titel)} <span class="punten">${pt(c.punten)}</span></p>
-        <p class="casus-x">${rich(c.tekst)}</p>
-        ${c.afbeelding ? `<figure class="casus-f"><img src="${esc(c.afbeelding.src)}" alt="${esc(c.afbeelding.alt || "")}" loading="lazy">${c.afbeelding.bijschrift ? `<figcaption>${rich(c.afbeelding.bijschrift)}</figcaption>` : ""}</figure>` : ""}
-        ${c.achtergrond?.length ? `<details class="casus-a" open><summary>Achtergrond uit de lesstof</summary><ul>${c.achtergrond.map(x => `<li>${rich(x)}</li>`).join("")}</ul></details>` : ""}
-        ${c.bron ? `<p class="casus-h">Hulpmiddel: de figuren en schema's bij deze stof staan in ${slideLink(c.bron)}.</p>` : ""}
-        <p class="casus-n">Deelvraag ${c.letter} van ${c.n}. Lees eerst alle deelvragen: ze bouwen op elkaar voort.</p>
-      </section>` : "";
-    const kop = c ? `<span class="letter">${c.letter})</span> ` : "";
-    vak.innerHTML = `${casusBlok}
-      <section class="card ${toonUitslag ? "" : "vraag-in"}" aria-labelledby="qtext">
-        <div class="qtags"><span class="tag">${labelVan(it)}</span>${k ? ` <span class="tag">${esc(k.onderwerp)}</span>` : ""}${k?.les ? ` <span class="tag">${esc(k.les)}</span>` : ""}
-          ${k ? sterKnop(k.id) : ""}${puntBadge(it, toonUitslag)}</div>
-        <h2 id="qtext" class="prompt">${kop}${rich(it.prompt)}</h2>
-        ${it.intro ? `<p class="intro">${rich(it.intro)}</p>` : ""}
-        ${body(it, toonUitslag)}
-        ${toonUitslag ? "" : `<p class="vraag-meld">${meldVraagLink(it, k)}</p>`}
-      </section>`;
-    knoppen();
-    const eerste = vak.querySelector(".opt:not([disabled]), textarea, input, select, [data-actie=controleer]");
-    if (toonUitslag) $("#next", main)?.focus(); else eerste?.focus({ preventScroll: true });
-    if (toonUitslag) linkTermen(vak, it.id);
-    if (q.examen && q.fase !== "nakijken") navigatie();
-    koppelVolgorde(it);
+  // De pagina die nu getoond wordt: een losse vraag of een hele casus. Tijdens het nakijken van
+  // open vragen in de examensimulatie is het één deelvraag tegelijk, met de casus erboven.
+  const pagina = () => q.fase === "nakijken"
+    ? { start: q.i, eind: q.i, idx: [q.i], casus: q.items[q.i].casus || null }
+    : blokVan(blokken, q.i);
+  const uitslagZichtbaar = it => (it.behaald !== null && !q.examen) || (q.examen && q.fase === "nakijken" && it.kind === "open");
+  const itVan = el => q.items[+el.closest("[data-qi]").dataset.qi];
+  const kaartVanIdx = i => q.items[i];
+
+  function tekenVraag(focus) {
+    const b = pagina(), meer = b.idx.length > 1 || !!b.casus;
+    werk.classList.toggle("tt-work-casus", !!b.casus);
+    q.i = b.start;
+    vak.innerHTML = b.casus ? `<div class="tt-cwork">
+        ${casusBlok(b)}
+        <div class="tt-qs">${b.idx.map(i => kaart(i, b)).join("")}<div class="tt-qact tt-qact-los" id="qknoppen"></div></div>
+      </div>` : kaart(b.start, b);
+    knoppen(b);
+    paneel(b);
+    for (const i of b.idx) { if (uitslagZichtbaar(q.items[i])) linkTermen($(`[data-qi="${i}"]`, vak), q.items[i].id); koppelVolgorde(i); }
+    if (focus) { $(focus, vak)?.focus({ preventScroll: true }); return; }
+    const alles = b.idx.every(i => q.items[i].behaald !== null);
+    if (alles && !q.examen || q.fase === "nakijken" && q.items[b.start].behaald !== null) { $("#next", main)?.focus({ preventScroll: true }); return; }
+    if (!meer) vak.querySelector(".tt-opt:not([disabled]), textarea:not([readonly]), input, select, [data-actie=controleer]")?.focus({ preventScroll: true });
   }
 
-  function puntBadge(it, uitslag) {
-    if (!uitslag || it.behaald === null) return `<span class="punten">${pt(it.punten)}</span>`;
-    return `<span class="punten ${it.behaald === it.punten ? "vol" : it.behaald > 0 ? "deels" : "nul"}">${it.behaald}/${pt(it.punten)}</span>`;
+  function casusBlok(b) {
+    const c = b.casus, n = b.idx.length, letters = b.idx.map(i => (q.items[i].casus?.letter || "").toLowerCase());
+    const punten = c.punten ?? b.idx.reduce((s, i) => s + q.items[i].punten, 0);
+    const lesTags = [...new Set(b.idx.map(i => kaartVan(q.items[i])?.les).filter(Boolean).map(lesKort))];
+    const afb = afbeeldingenVan(c);
+    return `<section class="tt-casus" aria-labelledby="tt-ch">
+      <div class="tt-card-h"><div class="tt-tagrow">${lesTags.map(l => `<span class="tt-tag">${esc(l)}</span>`).join("")}${pill("x", "casus")}<span class="tt-mono tt-mute tt-klein">vraag ${nummers(blokVan(blokken, b.start))} van ${q.items.length}</span></div>${pill("b", pt(punten))}</div>
+      <div class="tt-cs-b">
+        <h2 class="tt-ctitle" id="tt-ch">${esc(c.titel)}</h2>
+        <p class="tt-ctext">${rich(c.tekst || "")}</p>
+        ${q.fase === "nakijken" ? "" : `<p class="tt-hint">${IC.info}<span>${n} deelvragen${letters.every(Boolean) && n > 1 ? `, ${letters[0]} tot en met ${letters[n - 1]}` : ""}. Lees eerst alle deelvragen: ze bouwen op elkaar voort.</span></p>`}
+        ${figuren(afb)}
+        ${c.achtergrond?.length ? `<details class="tt-bgl" open><summary>${IC.chev}Achtergrond uit de lesstof</summary><ul>${c.achtergrond.map(x => `<li>${rich(x)}</li>`).join("")}</ul></details>` : ""}
+        ${c.bron ? `<p class="tt-hint tt-hint-z">${IC.info}<span>Hulpmiddel: de figuren en schema's bij deze stof staan in ${slideLink(c.bron)}.</span></p>` : ""}
+      </div>
+    </section>`;
   }
 
-  function body(it, uitslag) {
-    const dis = uitslag ? "disabled" : "";
+  // Eén vraagkaart. Binnen een casus is het een deelvraag ("5a"), anders de hele vraag.
+  function kaart(i, b) {
+    const it = q.items[i], k = kaartVan(it), uit = uitslagZichtbaar(it), inC = !!b.casus;
+    const suf = inC ? `-${i}` : "";
+    const nr = inC ? `${blokVan(blokken, i).start + 1}${(it.casus?.letter || LETTERS[i - b.start] || "").toLowerCase()}` : "";
+    const afb = afbeeldingenVan(it).length ? afbeeldingenVan(it) : afbeeldingenVan(k);
+    const kopTags = inC ? `<span class="tt-dvn">${esc(nr)}</span>${pill("x", typeKlein(it))}`
+      : `${k?.les ? `<span class="tt-tag">${esc(lesKort(k.les))}</span>` : it.groep ? `<span class="tt-tag">${esc(kort(it.groep, 40))}</span>` : ""}${k?.onderwerp ? `<span class="tt-tag">${esc(kort(k.onderwerp, 40))}</span>` : ""}${pill("x", typeKlein(it))}`;
+    const titel = inC ? `<h3 id="qtext${suf}" class="tt-q tt-dq">${rich(it.prompt)}</h3>` : `<h2 id="qtext" class="tt-q">${rich(it.prompt)}</h2>`;
+    return `<section class="tt-card${uit ? " tt-klaar" : ""}" data-qi="${i}" aria-labelledby="qtext${suf}">
+      <div class="tt-card-h"><div class="tt-tagrow">${kopTags}</div>
+        <div class="tt-ctools">${k ? sterKnop(k.id) : ""}${puntPil(it, uit)}</div></div>
+      <div class="tt-card-b">
+        ${inC ? "" : `<p class="tt-qnr">${q.fase === "nakijken" ? `Nakijken: vraag ${i + 1} van ${q.items.length}` : `Vraag ${i + 1} van ${q.items.length}`}</p>`}
+        ${titel}
+        ${it.intro ? `<div class="tt-intro">${rich(it.intro)}</div>` : ""}
+        ${figuren(afb)}
+        ${body(it, uit, suf)}
+      </div>
+      ${it.kind === "open" && uit && it.behaald === null ? rubriek(it, suf) : ""}
+      <p class="tt-meld vraag-meld">${meldVraagLink(it, k)}</p>
+      ${inC ? "" : `<div class="tt-qact" id="qknoppen"></div>`}
+    </section>`;
+  }
+
+  function puntPil(it, uit) {
+    if (!uit || it.behaald === null) return pill("b", pt(it.punten));
+    return pill(it.behaald === it.punten ? "g" : it.behaald > 0 ? "a" : "r", `${it.behaald}/${it.punten}`);
+  }
+
+  function body(it, uit, suf) {
+    const dis = uit ? "disabled" : "";
     switch (it.kind) {
-      case "mc": return `<ul class="opts" role="list">${it.opts.map((o, i) => `<li><button type="button" class="opt ${uitslag ? (o.id === it.correct ? "ok" : o.id === it.answer ? "no" : "") : (o.id === it.answer ? "gekozen" : "")}" data-actie="mc" data-id="${esc(o.id)}" ${dis} aria-pressed="${o.id === it.answer}"><span class="letter" aria-hidden="true">${LETTERS[i]}</span> <span class="opt-t">${rich(o.text)}</span>${uitslag && o.id === it.correct ? `<span class="optpt">${pt(it.punten)}<span class="visually-hidden">, juiste antwoord</span></span>` : ""}</button></li>`).join("")}</ul>
-        ${uitslag ? feedback(it) : ""}`;
-      case "open": {
-        const eerder = (prog().antwoorden[it.id] || []).slice(-1)[0];
-        if (uitslag && it.behaald !== null) return feedback(it);
-        if (uitslag) return rubriek(it);
-        return `<label class="antwoordveld"><span class="modelkop">Jouw antwoord</span>
-          <textarea id="antwoord" rows="5" data-invoer="tekst" placeholder="Typ hier je antwoord.">${esc(it.tekst || "")}</textarea>
-          <span class="telling" id="telling">${telling(it.tekst || "")}</span></label>
-          ${eerder ? `<details class="eerder"><summary>Je vorige antwoord (${new Date(eerder.d).toLocaleDateString("nl-NL", { day: "numeric", month: "short" })}, ${eerder.p}/${eerder.max})</summary><p>${esc(eerder.t) || "<em>leeg gelaten</em>"}</p></details>` : ""}
-          ${q.examen ? "" : `<button type="button" class="btn btn-primary mt" data-actie="toonModel">Toon antwoordmodel</button>`}`;
+      case "mc": {
+        const gekozen = it.opts.findIndex(o => o.id === it.answer);
+        return `<fieldset class="tt-opts"><legend class="tt-opleg">Kies één antwoord.</legend>${it.opts.map((o, j) => {
+          const st = uit ? (o.id === it.correct ? "ok" : o.id === it.answer ? "no" : "dim") : (o.id === it.answer ? "sel" : "");
+          const why = uit ? (o.id === it.correct ? `juist, ${pt(it.punten)}` : o.id === it.answer ? "jouw keuze" : "") : "";
+          return `<button type="button" class="tt-opt ${st}" data-actie="mc" data-id="${esc(o.id)}" ${dis} aria-pressed="${o.id === it.answer}"><span class="tt-lt" aria-hidden="true">${LETTERS[j]}</span><span class="tt-tx">${rich(o.text)}</span>${why ? `<span class="tt-why">${why}</span>` : ""}</button>`;
+        }).join("")}</fieldset>
+        ${uit ? feedback(it) : q.examen && gekozen >= 0 ? `<p class="tt-chosen" role="status"><span>Gekozen: <b>${LETTERS[gekozen]}</b>.</span><span>Je ziet pas na het inleveren of het goed is.</span></p>` : ""}`;
       }
-      case "koppel": return `<ol class="koppel-oms" type="A">${it.opties.map(o => `<li>${rich(o.text)}</li>`).join("")}</ol>
-        <div class="koppel-rij">${it.paren.map(p => {
-          const gekozen = it.antwoord?.[p.id] || "";
-          const goed = uitslag && gekozen === p.id;
-          return `<label class="koppel-paar ${uitslag ? (goed ? "ok" : "no") : ""}"><span class="koppel-term">${esc(p.term)}</span>
-            <select data-wijzig="koppel" data-id="${esc(p.id)}" ${dis}><option value="">kies…</option>${it.opties.map((o, i) => `<option value="${esc(o.id)}" ${o.id === gekozen ? "selected" : ""}>${LETTERS[i]}</option>`).join("")}</select>
-            ${uitslag && !goed ? `<span class="koppel-juist">juist: ${LETTERS[it.opties.findIndex(o => o.id === p.id)]}</span>` : ""}</label>`;
+      case "open": {
+        if (uit && it.behaald !== null) return feedback(it);
+        if (uit) return `<label class="tt-lbl" for="antwoord${suf}"><span>Jouw antwoord</span><span class="tt-mute tt-n">Ingeleverd, alleen-lezen tijdens het nakijken</span></label>
+          <textarea class="tt-ans" id="antwoord${suf}" readonly>${esc(it.tekst || "")}</textarea>${it.tekst ? "" : `<p class="tt-mute tt-klein0">Je liet deze vraag leeg.</p>`}
+          ${modelBlok(it)}`;
+        const eerder = (prog().antwoorden[it.id] || []).slice(-1)[0];
+        return `<label class="tt-lbl" for="antwoord${suf}"><span>Jouw antwoord</span><span class="tt-mute tt-n" id="telling${suf}">${telling(it.tekst || "")}</span></label>
+          <textarea class="tt-ans" id="antwoord${suf}" rows="5" data-invoer="tekst" placeholder="Typ hier je antwoord.">${esc(it.tekst || "")}</textarea>
+          ${eerder ? `<details class="tt-eerder"><summary>${IC.chev}Je vorige antwoord (${new Date(eerder.d).toLocaleDateString("nl-NL", { day: "numeric", month: "short" })}, ${eerder.p}/${eerder.max})</summary><p>${esc(eerder.t) || "<em>leeg gelaten</em>"}</p></details>` : ""}
+          ${q.examen ? "" : `<div class="tt-acts0 tt-mt"><button type="button" class="btn btn-primary" data-actie="toonModel">Toon antwoordmodel</button></div>`}`;
+      }
+      case "koppel": return `<ol class="tt-kop-oms" type="A">${it.opties.map(o => `<li>${rich(o.text)}</li>`).join("")}</ol>
+        <div class="tt-koppel">${it.paren.map(pa => {
+          const gekozen = it.antwoord?.[pa.id] || "", goed = uit && gekozen === pa.id;
+          return `<label class="tt-kpaar ${uit ? (goed ? "ok" : "no") : ""}"><span class="tt-kterm">${esc(pa.term)}</span>
+            <select class="tt-sel" data-wijzig="koppel" data-id="${esc(pa.id)}" ${dis}><option value="">kies…</option>${it.opties.map((o, j) => `<option value="${esc(o.id)}" ${o.id === gekozen ? "selected" : ""}>${LETTERS[j]}</option>`).join("")}</select>
+            ${uit ? `<span class="tt-kjuist">${goed ? "goed" : `juist: ${LETTERS[it.opties.findIndex(o => o.id === pa.id)]}`}</span>` : ""}</label>`;
         }).join("")}</div>
-        ${uitslag ? feedback(it) : q.examen ? "" : `<button type="button" class="btn btn-primary mt" data-actie="controleer">Controleer</button>`}`;
-      case "volgorde": return `<ol class="volgorde" id="volgorde">${it.antwoord.map((k, pos) => `
-          <li class="${uitslag ? (k === pos ? "ok" : "no") : ""}" draggable="${!uitslag}" data-k="${k}">
-            <span class="volg-grip" aria-hidden="true">⋮⋮</span><span class="volg-t">${esc(it.stappen[k])}</span>
-            ${uitslag ? (k === pos ? "" : `<span class="koppel-juist">hoort op plek ${k + 1}</span>`) : `<span class="volg-knoppen">
+        ${uit ? feedback(it) : q.examen ? "" : `<div class="tt-acts0 tt-mt"><button type="button" class="btn btn-primary" data-actie="controleer">Controleer</button></div>`}`;
+      case "volgorde": return `<ol class="tt-volg" id="volgorde${suf}">${it.antwoord.map((kk, pos) => `
+          <li class="${uit ? (kk === pos ? "ok" : "no") : ""}" draggable="${!uit}" data-k="${kk}">
+            <span class="tt-grip" aria-hidden="true">⋮⋮</span><span class="tt-vt">${esc(it.stappen[kk])}</span>
+            ${uit ? (kk === pos ? `<span class="tt-kjuist">goed</span>` : `<span class="tt-kjuist">hoort op plek ${kk + 1}</span>`) : `<span class="tt-vknop">
               <button type="button" class="btn btn-klein" data-actie="op" data-pos="${pos}" ${pos === 0 ? "disabled" : ""} aria-label="Stap omhoog">↑</button>
               <button type="button" class="btn btn-klein" data-actie="neer" data-pos="${pos}" ${pos === it.antwoord.length - 1 ? "disabled" : ""} aria-label="Stap omlaag">↓</button></span>`}
           </li>`).join("")}</ol>
-        ${uitslag ? feedback(it) : `<p class="src">Sleep de stappen of gebruik de pijltjes.</p>${q.examen ? "" : `<button type="button" class="btn btn-primary" data-actie="controleer">Controleer</button>`}`}`;
-      case "rekenen": return `<label class="reken"><span class="modelkop">Jouw antwoord</span>
-          <span class="reken-rij"><input id="reken" inputmode="decimal" autocomplete="off" data-invoer="reken" value="${esc(it.invoer || "")}" ${dis}><span>${esc(it.eenheid)}</span></span>
-          <span class="src">Komma of punt mag; ook 1,5e3 of 1,5 × 10^3. Marge: ${Math.round(it.marge * 100)}%.</span></label>
-        ${uitslag ? feedback(it) : q.examen ? "" : `<button type="button" class="btn btn-primary mt" data-actie="controleer">Controleer</button>`}`;
-      case "aanwijs": return `<figure class="aanwijs">
-          <div class="aanwijs-vlak"><img src="${esc(it.figuur.src)}" alt="${esc(it.figuur.alt)}">
-            ${it.vlakken.map((v, i) => `<button type="button" class="hotspot ${uitslag ? (v.id === it.doel ? "ok" : v.id === it.answer ? "no" : "") : v.id === it.answer ? "gekozen" : ""}" style="left:${v.x}%;top:${v.y}%;width:${v.w}%;height:${v.h}%"
-              data-actie="aanwijs" data-id="${esc(v.id)}" ${dis} aria-label="${uitslag ? esc(v.label) : `Gebied ${i + 1}`}">${uitslag ? `<span>${esc(v.label)}</span>` : ""}</button>`).join("")}
-          </div>${it.figuur.bron ? `<figcaption class="src">${esc(it.figuur.bron)}</figcaption>` : ""}</figure>
-        ${uitslag ? feedback(it) : ""}`;
+        ${uit ? feedback(it) : `<p class="tt-howto">Sleep de stappen of gebruik de pijltjes.</p>${q.examen ? "" : `<div class="tt-acts0"><button type="button" class="btn btn-primary" data-actie="controleer">Controleer</button></div>`}`}`;
+      case "rekenen": return `<label class="tt-lbl" for="reken${suf}"><span>Jouw antwoord</span><span class="tt-mute tt-n">Komma of punt mag; ook 1,5e3 of 1,5 × 10^3. Marge ${Math.round(it.marge * 100)}%.</span></label>
+          <div class="tt-num"><input id="reken${suf}" type="text" inputmode="decimal" autocomplete="off" data-invoer="reken" value="${esc(it.invoer || "")}" ${dis}><span>${esc(it.eenheid)}</span></div>
+        ${uit ? feedback(it) : q.examen ? "" : `<div class="tt-acts0 tt-mt"><button type="button" class="btn btn-primary" data-actie="controleer">Controleer</button></div>`}`;
+      case "aanwijs": return `<figure class="tt-pickfig">
+          <div class="tt-pick"><img src="${esc(it.figuur.src)}" alt="${esc(it.figuur.alt)}">
+            ${it.vlakken.map((v, j) => `<button type="button" class="tt-hit ${uit ? (v.id === it.doel ? "ok" : v.id === it.answer ? "no" : "") : ""}" style="left:${v.x}%;top:${v.y}%;width:${v.w}%;height:${v.h}%"
+              data-actie="aanwijs" data-id="${esc(v.id)}" ${dis} aria-pressed="${v.id === it.answer}" aria-label="${uit ? esc(v.label) : `Gebied ${j + 1}`}">${uit ? `<span class="tt-gk">${esc(v.label)}</span>` : `<span class="tt-gk">gekozen</span>`}</button>`).join("")}
+          </div>${it.figuur.bron ? `<figcaption>${esc(it.figuur.bron)}</figcaption>` : ""}</figure>
+        ${uit ? feedback(it) : `<p class="tt-howto">Klik het gebied in de afbeelding aan. ${q.examen ? "Klik een ander gebied om je keuze te wijzigen." : ""}</p>`}`;
     }
     return "";
   }
 
   function feedback(it) {
     const k = kaartVan(it), vol = it.behaald === it.punten;
-    const kop = `<div class="feedback ${vol ? "ok" : it.behaald > 0 ? "" : "no"}" role="status"><strong>${vol ? "Goed." : it.behaald > 0 ? "Deels goed." : "Fout."}</strong> ${it.behaald} van ${pt(it.punten)}.`;
+    const kop = `<div class="tt-fb" role="status">${pill(vol ? "g" : it.behaald > 0 ? "a" : "r", vol ? "Goed." : it.behaald > 0 ? "Deels goed." : "Fout.")} <span><b class="tt-mono">${it.behaald}</b> van ${pt(it.punten)}.`;
     let uit = "";
-    if (it.kind === "mc") { const j = it.opts.find(o => o.id === it.correct); uit = `${kop} ${vol ? "" : `Het juiste antwoord is: ${rich(kort(j?.text || "", 160))}`}</div>`; }
+    if (it.kind === "mc") { const j = it.opts.find(o => o.id === it.correct); uit = `${kop} ${vol ? "" : `Het juiste antwoord is: ${rich(kort(j?.text || "", 160))}`}</span></div>`; }
     else if (it.kind === "open") {
       const gemist = (it.gemist || []).map(i => it.kern[i]).filter(Boolean);
-      uit = `${kop}</div>${it.tekst ? `<div class="jouw"><p class="modelkop">Jouw antwoord</p><p class="tekst0 pre">${esc(it.tekst)}</p></div>` : ""}
-        ${gemist.length ? `<p class="modelkop mt">Niet genoemd</p><ul class="kernlijst gemist">${gemist.map(x => `<li><span>${rich(x)}</span></li>`).join("")}</ul>` : ""}`;
+      uit = `${kop}</span></div>${it.tekst ? `<div class="tt-jouw"><p class="tt-kop3">Jouw antwoord</p><p class="tt-pre">${esc(it.tekst)}</p></div>` : ""}
+        ${gemist.length ? `<p class="tt-kop3 tt-mt">Niet genoemd</p><ul class="tt-gemist">${gemist.map(x => `<li>${rich(x)}</li>`).join("")}</ul>` : ""}`;
     }
-    else if (it.kind === "rekenen") uit = `${kop} Jij: ${esc(it.invoer || "–")} · juist: <strong>${fmt(it.antwoordGetal, 3)} ${esc(it.eenheid)}</strong></div><p class="uitwerking"><span class="modelkop">Uitwerking</span><br>${rich(it.uitwerking)}</p>`;
-    else if (it.kind === "aanwijs") uit = `${kop} ${vol ? "" : `Het juiste gebied is gemarkeerd.`}</div>${it.uitleg ? `<p class="tekst">${rich(it.uitleg)}</p>` : ""}`;
-    else uit = `${kop}</div>`;
-    if (k && it.kind !== "koppel" && it.variant !== "behalve") uit += `<div class="a mt"><p class="modelkop">${it.kind === "open" ? "Antwoordmodel" : "Uitleg"}</p>
-      ${it.kind === "open" ? "" : `<p class="m0"><strong>${rich(plain(k.begrip))}</strong></p>`}<div class="tekst">${rich(k.uitleg)}</div>
-      ${k.aanvulling ? `<p class="extra"><span class="tag tag-extra">aanvulling</span> ${rich(k.aanvulling)}</p>` : ""}
-      <div class="row kaart-acties">${videoKnop(k)}</div>${kaartVoet(k)}</div>`;
+    else if (it.kind === "rekenen") uit = `${kop} Jij: <span class="tt-mono">${esc(it.invoer || "–")}</span> · juist: <b class="tt-mono">${fmt(it.antwoordGetal, 3)} ${esc(it.eenheid)}</b></span></div><div class="tt-model"><h3>Uitwerking</h3><p>${rich(it.uitwerking)}</p></div>`;
+    else if (it.kind === "aanwijs") uit = `${kop} ${vol ? "" : "Het juiste gebied is gemarkeerd."}</span></div>${it.uitleg ? `<p class="tt-tekst">${rich(it.uitleg)}</p>` : ""}`;
+    else uit = `${kop}</span></div>`;
+    if (k && it.kind !== "koppel" && it.variant !== "behalve") uit += `<div class="tt-model"><h3>${it.kind === "open" ? "Antwoordmodel" : "Uitleg"}</h3>
+      ${it.kind === "open" ? "" : `<p class="tt-m0"><strong>${rich(plain(k.begrip))}</strong></p>`}<div class="tt-tekst">${rich(k.uitleg)}</div>
+      ${k.aanvulling ? `<p class="tt-extra"><span class="tt-tag">aanvulling</span> ${rich(k.aanvulling)}</p>` : ""}
+      <div class="tt-acts0">${videoKnop(k)}</div>${kaartVoet(k)}</div>`;
     // Vragen uit de examenbank horen bij geen kaart; hun antwoordmodel staat in het item zelf.
     else if (!k && it.model) uit += model(it);
     return uit;
   }
 
   // Het antwoordmodel van een vraag uit de examenbank, met de valkuil eronder als die er is.
-  const model = it => `<div class="a mt"><p class="modelkop">${it.kind === "open" ? "Antwoordmodel" : "Uitleg"}</p>
-    <div class="tekst">${rich(it.model)}</div>
-    ${it.valkuil ? `<p class="extra"><span class="tag tag-extra">valkuil</span> ${rich(it.valkuil)}</p>` : ""}</div>`;
+  const model = it => `<div class="tt-model"><h3>${it.kind === "open" ? "Antwoordmodel" : "Uitleg"}</h3>
+    <div class="tt-tekst">${rich(it.model)}</div>
+    ${it.valkuil ? `<p class="tt-extra"><span class="tt-tag">valkuil</span> ${rich(it.valkuil)}</p>` : ""}</div>`;
+  const modelBlok = it => { const k = kaartVan(it); return k ? `<div class="tt-model"><h3>Antwoordmodel</h3><div class="tt-tekst">${rich(k.uitleg)}</div>${k.aanvulling ? `<p class="tt-extra"><span class="tt-tag">aanvulling</span> ${rich(k.aanvulling)}</p>` : ""}${kaartVoet(k)}</div>` : model(it); };
 
-  function rubriek(it) {
-    const hints = kernHints(it.kern, it.tekst || "");
-    const n = it.punten, k = kaartVan(it);
-    return `${it.tekst ? `<div class="jouw"><p class="modelkop">Jouw antwoord</p><p class="tekst0 pre">${esc(it.tekst)}</p></div>` : `<p class="src">Je liet deze vraag leeg.</p>`}
-      ${k ? `<div class="a mt"><p class="modelkop">Antwoordmodel</p><div class="tekst">${rich(k.uitleg)}</div>${k.aanvulling ? `<p class="extra"><span class="tag tag-extra">aanvulling</span> ${rich(k.aanvulling)}</p>` : ""}${kaartVoet(k)}</div>` : model(it)}
-      <fieldset class="rubriek"><legend>Puntenmodel — vink aan wat in jouw antwoord staat</legend>
-        ${it.tekst ? `<p class="src mt0">Vooraf aangevinkt: kernpunten waarvan minstens de helft van de sleutelwoorden in je antwoord staat. Controleer zelf of het klopt.</p>` : ""}
-        <ul class="kernlijst">${it.kern.map((x, i) => `<li><label><input type="checkbox" data-wijzig="kern" data-k="${i}" ${hints[i].voorstel ? "checked" : ""}> <span>${rich(x)}${hints[i].gevonden.length ? `<span class="hint">gevonden: ${hints[i].gevonden.map(esc).join(", ")}</span>` : ""}</span></label><span class="kernpt">1 punt</span></li>`).join("")}</ul>
-        <p class="rscore">Jouw score: <output id="rscore">${hints.filter(h => h.voorstel).length}</output> van ${pt(n)}</p>
-        <button type="button" class="btn btn-primary" data-actie="vastleggen">Punten vastleggen</button>
-      </fieldset>`;
+  function rubriek(it, suf) {
+    const hints = kernHints(it.kern, it.tekst || ""), n = it.punten, aan = hints.filter(h => h.voorstel).length;
+    return `<div class="tt-pm" role="group" aria-labelledby="pmh${suf}">
+      <div class="tt-pm-h"><h3 id="pmh${suf}">Puntenmodel</h3><p>Vink aan wat in jouw antwoord staat. 1 punt per kernpunt, maximaal ${n}.${it.tekst ? " Vooraf aangevinkt: kernpunten waarvan minstens de helft van de sleutelwoorden in je antwoord staat." : ""}</p></div>
+      <ul class="tt-pml">${it.kern.map((x, j) => `<li class="${hints[j].voorstel ? "on" : ""}"><label class="tt-kp"><input type="checkbox" data-wijzig="kern" data-k="${j}" ${hints[j].voorstel ? "checked" : ""}><span class="tt-kt">${rich(x)}</span><span class="tt-pt">1 pt</span>${hints[j].gevonden.length ? `<span class="tt-fd">gevonden: ${hints[j].gevonden.map(g => `<q>${esc(g)}</q>`).join(", ")}</span>` : `<span class="tt-nf">niet gevonden in je antwoord</span>`}</label></li>`).join("")}</ul>
+      <div class="tt-tally"><p><span data-status>${statusPil(aan, n)}</span> <output class="tt-sc" id="rscore${suf}">${aan}</output> van <span class="tt-mono">${n}</span> punten</p>
+        <div class="tt-acts0"><button type="button" class="btn btn-primary" data-actie="vastleggen">Punten vastleggen</button></div></div>
+    </div>`;
   }
+  const statusPil = (a, n) => pill(a >= n ? "g" : a > 0 ? "a" : "r", a >= n ? "Goed." : a > 0 ? "Deels goed." : "Fout.");
 
-  function knoppen() {
-    const it = q.items[q.i], el = $("#qknoppen", main);
-    if (q.fase === "nakijken") { el.innerHTML = it.behaald !== null ? `<button type="button" class="btn btn-primary" id="next" data-actie="volgendeNk">${q.nk + 1 < q.openIdx.length ? "Volgende open vraag" : "Bekijk resultaat"}</button>` : ""; return; }
-    if (q.examen) {
-      el.innerHTML = `<button type="button" class="btn" data-actie="vorige" ${q.i === 0 ? "disabled" : ""}>← Vorige</button>
-        <button type="button" class="btn" data-actie="markeer" aria-pressed="${!!it.gemarkeerd}">${it.gemarkeerd ? "Markering weg" : "Markeer voor later"}</button>
-        ${q.i + 1 < q.items.length ? `<button type="button" class="btn btn-primary" data-actie="volgende">Volgende →</button>` : ""}
-        <span class="grow"></span><button type="button" class="btn ${q.i + 1 === q.items.length ? "btn-primary" : ""}" data-actie="inleveren">Inleveren</button>`;
+  function knoppen(b) {
+    const el = $("#qknoppen", vak); if (!el) return;
+    const its = b.idx.map(kaartVanIdx), laatste = blokken[blokken.length - 1];
+    if (q.fase === "nakijken") {
+      el.innerHTML = its[0].behaald !== null ? `<span></span><button type="button" class="btn btn-primary" id="next" data-actie="volgendeNk">${q.nk + 1 < q.openIdx.length ? "Volgende open vraag" : "Bekijk resultaat"}</button>`
+        : `<p>Vink de kernpunten aan en kies <b>Punten vastleggen</b>.</p>`;
       return;
     }
-    const klaar = it.behaald !== null;
-    el.innerHTML = `${klaar ? `<button type="button" class="btn btn-primary" id="next" data-actie="volgende">${q.i + 1 < q.items.length ? "Volgende vraag" : "Bekijk resultaat"}</button>` : ""}
-      <button type="button" class="btn" data-actie="stop">Stop toets</button>`;
+    const nBeantw = its.filter(beantwoord).length;
+    const status = b.casus ? `<p role="status"><b>${nBeantw}</b> van <b>${its.length}</b> deelvragen beantwoord${nBeantw ? ` (${b.idx.filter(i => beantwoord(q.items[i])).map(i => `${b.start + 1}${(q.items[i].casus?.letter || "").toLowerCase()}`).join(", ")})` : ""}.${q.examen ? " Je ziet pas na het inleveren of het goed is." : ""}</p>` : "";
+    if (q.examen) {
+      const vlag = its.every(it => it.gemarkeerd);
+      el.innerHTML = `${status}<div class="tt-grp">
+          <button type="button" class="btn" data-actie="vorige" ${b.start === 0 ? "disabled" : ""}>← Vorige</button>
+          <button type="button" class="btn" data-actie="markeer" aria-pressed="${vlag}">${IC.vlag}${vlag ? "Markering weg" : "Markeer voor later"}</button>
+          ${b !== laatste ? `<button type="button" class="btn btn-primary" data-actie="volgende">Volgende →</button>` : ""}</div>
+        <button type="button" class="btn tt-btn-d ${b === laatste ? "btn-primary" : ""}" data-actie="inleveren">Inleveren</button>`;
+      return;
+    }
+    const klaar = its.every(it => it.behaald !== null);
+    const st = b.casus ? `<p role="status"><b>${its.filter(it => it.behaald !== null).length}</b> van <b>${its.length}</b> deelvragen nagekeken.</p>` : "";
+    el.innerHTML = `${st}<div class="tt-grp">${klaar ? `<button type="button" class="btn btn-primary" id="next" data-actie="volgende">${b !== laatste ? "Volgende vraag" : "Bekijk resultaat"}</button>` : ""}</div>
+      <button type="button" class="btn tt-btn-q" data-actie="stop">Stop toets</button>`;
   }
 
-  function navigatie() {
-    $("#qnav", main).innerHTML = q.items.map((it, i) => `<button type="button" class="qnav-b ${i === q.i ? "nu" : ""} ${beantwoord(it) ? "gedaan" : ""} ${it.gemarkeerd ? "vlag" : ""}"
-      data-actie="ga" data-i="${i}" aria-current="${i === q.i ? "step" : "false"}" aria-label="Vraag ${i + 1}${beantwoord(it) ? ", beantwoord" : ""}${it.gemarkeerd ? ", gemarkeerd" : ""}">${i + 1}</button>`).join("");
+  // Het paneel naast de vragen: voortgang, tijd, tellers en (examen) de vragennavigatie.
+  function paneel(b) {
+    const el = $("#tt-paneel", main), n = q.items.length;
+    const tijdBlok = q.limit ? `<div class="tt-blk"><p class="tt-m0 tt-k"><span class="tt-mute">Totale tijd</span> <b class="tt-mono">${mmss(q.limit)}</b><span class="tt-mute">, nog</span> <b class="tt-mono" id="tt-nog">${mmss(resterend(q))}</b></p>
+      <div class="tt-bar" role="img" aria-label="Tijd over" id="tt-tijdbar"><span style="width:${Math.round(resterend(q) / q.limit * 100)}%"></span></div></div>` : "";
+    if (q.fase === "nakijken") {
+      const open = q.openIdx.map(i => q.items[i]);
+      el.innerHTML = `<div class="tt-box-h"><h2 id="tt-ph">Nakijken</h2>${pill("b", "open vragen")}</div>
+        <div class="tt-blk"><p class="tt-m0" id="qnr">Nakijken: open vraag ${q.nk + 1} van ${q.openIdx.length}</p>
+          <div class="tt-bar" role="img" aria-label="${q.nk} van ${q.openIdx.length} nagekeken"><span style="width:${q.nk / q.openIdx.length * 100}%"></span></div></div>
+        <ol class="tt-ql">${q.openIdx.map((i, j) => { const it = q.items[i]; return `<li class="${j === q.nk ? "now" : ""}"><span class="tt-ln">${i + 1}</span><span class="tt-qt">${j === q.nk ? "<b>Nu:</b> " : ""}${esc(kort(plain(it.prompt), 60))}</span><span class="tt-ps">${it.behaald !== null ? `${it.behaald}/${it.punten}` : pill("a", "nakijken")}</span></li>`; }).join("")}</ol>
+        <p class="tt-qmore">De andere vragen zijn al nagekeken. ${open.length} open ${open.length === 1 ? "vraag" : "vragen"} kijk je zelf na met het puntenmodel.</p>`;
+      return;
+    }
+    const nrTekst = `<span class="tt-mute">Vraag</span> <span class="tt-big">${nummers(b)}</span> <span class="tt-mute">van</span> <span class="tt-mono">${n}</span>`;
+    const voortgang = `<div class="tt-bar" role="img" aria-label="Vraag ${nummers(b)} van ${n}"><span style="width:${(b.eind + 1) / n * 100}%"></span></div>`;
+    if (q.examen) {
+      const beantw = q.items.filter(beantwoord).length, vlag = q.items.filter(it => it.gemarkeerd).length;
+      const knop = (i, label, extra = "") => { const it = q.items[i], nu = b.idx.includes(i);
+        return `<button type="button" class="tt-qn ${nu ? "now" : ""} ${beantwoord(it) ? "done" : ""} ${it.gemarkeerd ? "vlag" : ""} ${extra}" data-actie="ga" data-i="${i}" ${nu ? `aria-current="step"` : ""} aria-label="Vraag ${label}${nu ? ", huidige pagina" : ""}${beantwoord(it) ? ", beantwoord" : ", open"}${it.gemarkeerd ? ", gemarkeerd" : ""}">${label}</button>`; };
+      el.innerHTML = `<div class="tt-box-h"><h2 id="tt-ph">Vragen</h2>${pill("b", "examensimulatie")}</div>
+        <div class="tt-sess-in"><div class="tt-sess-l">
+          <div class="tt-blk"><p class="tt-m0" id="qnr">${nrTekst}</p>${voortgang}</div>
+          ${tijdBlok}
+          <div class="tt-cnt"><div><span>Beantwoord</span><b>${beantw}</b></div><div><span>Gemarkeerd</span><b>${vlag}</b></div><div><span>Open</span><b>${n - beantw}</b></div></div>
+        </div><div class="tt-sess-r">
+          <div class="tt-qh"><span id="tt-navh">Ga naar vraag</span></div>
+          <ol class="tt-qnav" id="qnav" aria-labelledby="tt-navh">${blokken.map(bl => bl.casus && bl.idx.length > 1
+            ? `<li class="tt-qg${bl === b ? " nu" : ""}"><div class="tt-qg-h">Casus ${nummers(bl)}<span>${pt(bl.casus.punten ?? bl.idx.reduce((s, i) => s + q.items[i].punten, 0))}</span></div>
+                <ol>${bl.idx.map(i => `<li>${knop(i, `${bl.start + 1}${(q.items[i].casus?.letter || "").toLowerCase()}`)}</li>`).join("")}</ol></li>`
+            : bl.idx.map(i => `<li>${knop(i, `${i + 1}`)}</li>`).join("")).join("")}</ol>
+          <ul class="tt-legend" aria-label="Uitleg van de vakjes"><li><span class="tt-sq done" aria-hidden="true"></span>beantwoord</li><li><span class="tt-sq now" aria-hidden="true"></span>huidig</li><li><span class="tt-sq vlag" aria-hidden="true"></span>gemarkeerd</li><li><span class="tt-sq" aria-hidden="true"></span>open</li>${blokken.some(bl => bl.casus && bl.idx.length > 1) ? `<li><span class="tt-sq cg" aria-hidden="true"></span>casus: één pagina, vakje per deelvraag</li>` : ""}</ul>
+          <p class="tt-qmore">Tot je inlevert kun je elk antwoord nog wijzigen.</p>
+        </div></div>`;
+      return;
+    }
+    const gedaan = q.items.filter(it => it.behaald !== null);
+    const pnt = gedaan.reduce((s, it) => s + it.behaald, 0), max = gedaan.reduce((s, it) => s + it.punten, 0);
+    const goed = gedaan.filter(it => it.behaald === it.punten).length, fout = gedaan.filter(it => it.behaald === 0).length;
+    const lijstNu = q.items.map((it, i) => [it, i]).filter(([it, i]) => it.behaald !== null || b.idx.includes(i));
+    el.innerHTML = `<div class="tt-box-h"><h2 id="tt-ph">Toets</h2>${pill("b", "oefenen")}</div>
+      <div class="tt-blk"><p class="tt-m0" id="qnr">${nrTekst}</p>${voortgang}</div>
+      <div class="tt-blk"><p class="tt-m0"><span class="tt-mute">Punten tot nu toe</span></p><p class="tt-m0"><span class="tt-big">${pnt}</span> <span class="tt-mute">van</span> <span class="tt-mono">${max}</span>${max ? ` <span class="tt-mute">(${Math.round(pnt / max * 100)}%)</span>` : ""}</p></div>
+      <div class="tt-cnt"><div><span>Goed</span><b>${goed}</b></div><div><span>Deels</span><b>${gedaan.length - goed - fout}</b></div><div><span>Fout</span><b>${fout}</b></div></div>
+      <div class="tt-blk tt-mute tt-k">${q.instel?.tijd ? `Tijd per vraag: <b class="tt-mono tt-ink">${q.instel.tijd} s</b>. ` : ""}Oefenmodus: feedback na elke vraag.</div>
+      <div class="tt-qh"><span>Gemaakt</span><span class="tt-mono tt-n">${gedaan.length ? `${gedaan.length} van ${n}` : "nog niets"}</span></div>
+      <ol class="tt-ql">${lijstNu.slice(-12).map(([it, i]) => { const nu = it.behaald === null; return `<li class="${b.idx.includes(i) ? "now" : ""}"><span class="tt-ln">${i + 1}</span><span class="tt-qt">${nu ? "<b>Nu:</b> " : ""}${esc(labelVan(it))}${kaartVan(it)?.les ? `, ${esc(lesKort(kaartVan(it).les).toLowerCase())}` : ""}</span><span class="tt-ps">${nu ? pill("x", "bezig") : `${it.behaald}/${it.punten}`}</span></li>`; }).join("")}</ol>
+      <p class="tt-qmore">${n - b.eind - 1 > 0 ? `Daarna nog <span class="tt-mono">${n - b.eind - 1}</span> ${n - b.eind - 1 === 1 ? "vraag" : "vragen"}.` : "Dit is de laatste vraag."}</p>`;
   }
-  const beantwoord = it => it.kind === "mc" || it.kind === "aanwijs" ? it.answer !== null : it.kind === "open" ? !!(it.tekst || "").trim() :
-    it.kind === "koppel" ? Object.keys(it.antwoord || {}).length > 0 : it.kind === "rekenen" ? !!(it.invoer || "").trim() : it.kind === "volgorde" ? !!it.aangeraakt : false;
-  const telling = t => `Aantal woorden: ${t.trim() ? t.trim().split(/\s+/).length : 0}, aantal tekens: ${t.length}`;
+
+  const beantwoord = it => it.kind === "mc" || it.kind === "aanwijs" ? it.answer !== null && it.answer !== undefined : it.kind === "open" ? !!(it.tekst || "").trim() :
+    it.kind === "koppel" ? Object.values(it.antwoord || {}).some(Boolean) : it.kind === "rekenen" ? !!(it.invoer || "").trim() : it.kind === "volgorde" ? !!it.aangeraakt : false;
+  const telling = t => `${t.trim() ? t.trim().split(/\s+/).length : 0} woorden, ${t.length} tekens`;
 
   // Slepen bij volgordevragen.
-  function koppelVolgorde(it) {
-    if (it.kind !== "volgorde" || it.behaald !== null && !q.examen) return;
-    const ol = $("#volgorde", vak); if (!ol) return;
+  function koppelVolgorde(i) {
+    const it = q.items[i];
+    if (it.kind !== "volgorde" || uitslagZichtbaar(it)) return;
+    const ol = $(`[data-qi="${i}"] .tt-volg`, vak); if (!ol) return;
     let sleep = null;
     ol.addEventListener("dragstart", e => { sleep = e.target.closest("li"); sleep?.classList.add("sleept"); });
     ol.addEventListener("dragend", () => sleep?.classList.remove("sleept"));
@@ -427,52 +687,79 @@ function vraagScherm(main, signal) {
     bewaar(); noteerDag({ p: it.behaald, m: it.punten });
     opslaan();
   }
-  const huidige = () => q.items[q.i];
-  function naarVraag(i) { q.i = Math.max(0, Math.min(q.items.length - 1, i)); opslaan(); tekenVraag(); }
+  const sel = (it, extra = "") => `[data-qi="${q.items.indexOf(it)}"] ${extra}`;
+  function naarPagina(i) { q.i = Math.max(0, Math.min(q.items.length - 1, i)); opslaan(); tekenVraag(); scrollTo({ top: 0 }); }
+  const huidigBlok = () => blokVan(blokken, q.i);
 
   acties(main, {
     mc: el => {
-      const it = huidige(); it.answer = el.dataset.id;
-      if (q.examen) { opslaan(); tekenVraag(); return; }
-      scoor(it); tekenVraag(); say(it.behaald ? `Goed, ${pt(it.punten)}` : "Fout, 0 punten");
+      const it = itVan(el); it.answer = el.dataset.id;
+      if (q.examen) { opslaan(); tekenVraag(sel(it, `[data-id="${CSS.escape(el.dataset.id)}"]`)); return; }
+      scoor(it); tekenVraag(huidigBlok().idx.length > 1 ? sel(it, ".tt-fb") : null); say(it.behaald ? `Goed, ${pt(it.punten)}` : "Fout, 0 punten");
     },
     aanwijs: el => {
-      const it = huidige(); it.answer = el.dataset.id;
-      if (q.examen) { opslaan(); tekenVraag(); return; }
-      scoor(it); tekenVraag(); say(it.behaald ? "Goed" : "Fout");
+      const it = itVan(el); it.answer = el.dataset.id;
+      if (q.examen) { opslaan(); tekenVraag(sel(it, `[data-id="${CSS.escape(el.dataset.id)}"]`)); return; }
+      scoor(it); tekenVraag(huidigBlok().idx.length > 1 ? sel(it, ".tt-fb") : null); say(it.behaald ? "Goed" : "Fout");
     },
-    tekst: el => { huidige().tekst = el.value; $("#telling", main).textContent = telling(el.value); if (q.examen) navigatie(); },
-    reken: el => { huidige().invoer = el.value; },
-    koppel: el => { const it = huidige(); (it.antwoord ||= {})[el.dataset.id] = el.value; opslaan(); if (q.examen) navigatie(); },
-    op: el => verplaats(+el.dataset.pos, -1), neer: el => verplaats(+el.dataset.pos, 1),
-    controleer: () => { const it = huidige(); if (it.kind === "rekenen") it.invoer = $("#reken", main)?.value || ""; scoor(it); tekenVraag(); say(`${it.behaald} van ${pt(it.punten)}`); },
-    toonModel: () => { const it = huidige(); it.tekst = $("#antwoord", main)?.value || ""; vak.querySelector(".antwoordveld").outerHTML = rubriek(it); vak.querySelector(".eerder")?.remove(); $("[data-actie=toonModel]", main)?.remove(); vak.querySelector(".kernlijst input")?.focus(); linkTermen(vak, it.id); },
-    kern: () => { $("#rscore", main).textContent = $$(".kernlijst input:checked", vak).length; },
-    vastleggen: () => {
-      const it = huidige(), vakjes = $$(".kernlijst input", vak);
-      scoor(it, vakjes.filter(v => v.checked).length, vakjes.map((v, i) => v.checked ? -1 : i).filter(i => i >= 0));
-      if (q.fase === "nakijken") { knoppen(); vak.querySelector(".rubriek").outerHTML = feedback(it); $("#next", main)?.focus(); return; }
-      tekenVraag(); say(`${it.behaald} van ${pt(it.punten)} toegekend`);
+    tekst: el => { const it = itVan(el); it.tekst = el.value; const t = el.closest("[data-qi]").querySelector("[id^=telling]"); if (t) t.textContent = telling(el.value); if (q.examen) { opslaan(); paneel(huidigBlok()); knoppen(huidigBlok()); } },
+    reken: el => { itVan(el).invoer = el.value; if (q.examen) { opslaan(); paneel(huidigBlok()); knoppen(huidigBlok()); } },
+    koppel: el => { const it = itVan(el); (it.antwoord ||= {})[el.dataset.id] = el.value; opslaan(); if (q.examen) { paneel(huidigBlok()); knoppen(huidigBlok()); } },
+    op: el => verplaats(itVan(el), +el.dataset.pos, -1), neer: el => verplaats(itVan(el), +el.dataset.pos, 1),
+    controleer: el => {
+      const it = itVan(el);
+      if (it.kind === "rekenen") it.invoer = el.closest("[data-qi]").querySelector("[data-invoer=reken]")?.value || "";
+      scoor(it); tekenVraag(huidigBlok().idx.length > 1 ? sel(it, ".tt-fb") : null); say(`${it.behaald} van ${pt(it.punten)}`);
     },
-    volgende: () => { if (q.i + 1 < q.items.length) { naarVraag(q.i + 1); } else einde(main, signal, false); },
-    vorige: () => naarVraag(q.i - 1),
-    ga: el => naarVraag(+el.dataset.i),
-    markeer: () => { const it = huidige(); it.gemarkeerd = !it.gemarkeerd; opslaan(); knoppen(); navigatie(); },
+    toonModel: el => {
+      const kaartEl = el.closest("[data-qi]"), it = itVan(el), i = +kaartEl.dataset.qi, b = huidigBlok();
+      it.tekst = kaartEl.querySelector("textarea")?.value || "";
+      const suf = b.casus ? `-${i}` : "";
+      kaartEl.querySelector(".tt-card-b").innerHTML = `${kaartEl.querySelector(".tt-card-b > .tt-qnr")?.outerHTML || ""}${kaartEl.querySelector(".tt-q").outerHTML}
+        ${it.intro ? `<div class="tt-intro">${rich(it.intro)}</div>` : ""}
+        <label class="tt-lbl" for="antwoord${suf}"><span>Jouw antwoord</span></label><textarea class="tt-ans" id="antwoord${suf}" readonly>${esc(it.tekst)}</textarea>${modelBlok(it)}`;
+      kaartEl.querySelector(".tt-card-b").insertAdjacentHTML("afterend", rubriek(it, suf));
+      kaartEl.querySelector(".tt-pml input")?.focus();
+      linkTermen(kaartEl, it.id);
+    },
+    kern: el => {
+      const pm = el.closest(".tt-pm"), n = $$(".tt-pml input", pm).length, a = $$(".tt-pml input:checked", pm).length;
+      el.closest("li").classList.toggle("on", el.checked);
+      pm.querySelector("output").textContent = a; pm.querySelector("[data-status]").innerHTML = statusPil(a, n);
+    },
+    vastleggen: el => {
+      const kaartEl = el.closest("[data-qi]"), it = itVan(el), vakjes = $$(".tt-pml input", kaartEl);
+      scoor(it, vakjes.filter(v => v.checked).length, vakjes.map((v, j) => v.checked ? -1 : j).filter(j => j >= 0));
+      tekenVraag(q.fase !== "nakijken" && huidigBlok().idx.length > 1 ? sel(it, ".tt-fb") : null); say(`${it.behaald} van ${pt(it.punten)} toegekend`);
+    },
+    volgende: () => { const b = huidigBlok(); if (b.eind + 1 < q.items.length) naarPagina(b.eind + 1); else einde(main, signal, false); },
+    vorige: () => { const b = huidigBlok(); if (b.start > 0) naarPagina(blokVan(blokken, b.start - 1).start); },
+    ga: el => { const i = +el.dataset.i, b = blokVan(blokken, i); naarPagina(b.start); if (b.idx.length > 1) $(`[data-qi="${i}"]`, vak)?.scrollIntoView({ block: "start" }); },
+    markeer: () => { const its = huidigBlok().idx.map(kaartVanIdx), aan = !its.every(it => it.gemarkeerd); its.forEach(it => (it.gemarkeerd = aan)); opslaan(); knoppen(huidigBlok()); paneel(huidigBlok()); $("[data-actie=markeer]", vak)?.focus(); say(aan ? "Gemarkeerd voor later" : "Markering weg"); },
     inleveren: el => {
       const open = q.items.filter(it => !beantwoord(it)).length, vlag = q.items.filter(it => it.gemarkeerd).length;
       if ((open || vlag) && !el.dataset.zeker) { el.dataset.zeker = "1"; el.textContent = `Toch inleveren? (${open} open, ${vlag} gemarkeerd)`; return; }
       inleveren();
     },
-    volgendeNk: () => { if (q.nk + 1 < q.openIdx.length) { q.nk++; q.i = q.openIdx[q.nk]; opslaan(); tekenVraag(); } else einde(main, signal, false); },
+    volgendeNk: () => { if (q.nk + 1 < q.openIdx.length) { q.nk++; q.i = q.openIdx[q.nk]; opslaan(); tekenVraag(); scrollTo({ top: 0 }); } else einde(main, signal, false); },
     stop: () => einde(main, signal, false, true),
     ster: el => wisselSter(el.dataset.id, el),
     videos: el => toonVideos(app.gen.byId(el.dataset.id)),
+    vergroot: el => dialoog(`<figure class="tt-zoom"><img src="${esc(el.dataset.src)}" alt="${esc(el.dataset.alt)}"><figcaption><b>Afbeelding ${esc(el.dataset.nr)}.</b> ${esc(el.dataset.bij)}</figcaption></figure>`, { klasse: "tt-dlg" }),
     focus: el => { const aan = document.body.classList.toggle("focus"); el.setAttribute("aria-pressed", String(aan)); }
   }, signal);
-  function verplaats(pos, d) {
-    const it = huidige(), a = it.antwoord, n = pos + d;
+  // Sneltoets f: focusmodus (zoals bij de flashcards); Esc zet hem uit.
+  document.addEventListener("keydown", e => {
+    if (e.ctrlKey || e.metaKey || e.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) || e.target.isContentEditable) return;
+    if (e.key === "f" || (e.key === "Escape" && document.body.classList.contains("focus") && !document.querySelector("dialog[open]"))) {
+      const aan = e.key === "f" ? document.body.classList.toggle("focus") : (document.body.classList.remove("focus"), false);
+      $("[data-actie=focus]", main)?.setAttribute("aria-pressed", String(aan));
+    }
+  }, { signal });
+  function verplaats(it, pos, d) {
+    const a = it.antwoord, n = pos + d;
     [a[pos], a[n]] = [a[n], a[pos]]; it.aangeraakt = true; opslaan(); tekenVraag();
-    vak.querySelectorAll(`[data-actie=${d < 0 ? "op" : "neer"}]`)[n]?.focus();
+    $$(`${sel(it)} [data-actie=${d < 0 ? "op" : "neer"}]`, vak)[n]?.focus();
   }
   function inleveren() {
     // Alles behalve open vragen wordt nu nagekeken; open vragen kijk je daarna zelf na met het puntenmodel.
@@ -481,16 +768,17 @@ function vraagScherm(main, signal) {
     if (!q.openIdx.length) return einde(main, signal, false);
     q.fase = "nakijken"; q.nk = 0; q.i = q.openIdx[0];
     stopTimer(); pauzeer(); q.limit = 0; opslaan();
-    $("#timer", main)?.parentElement.remove();
-    $("#qnav", main)?.remove();
-    tekenVraag();
+    $(".tt-timer", main)?.remove();
+    tekenVraag(); scrollTo({ top: 0 });
   }
 
   stopTimer();
   if (q.limit) timerId = setInterval(() => {
     if (!app.quiz || app.quiz.klaar || app.route !== "toets") return stopTimer();
     const r = resterend(q), el = $("#timer", main);
-    if (el) { el.textContent = mmss(r); el.classList.toggle("bijna", r <= 10); }
+    if (el) { el.textContent = mmss(r); el.closest(".tt-timer")?.classList.toggle("bijna", r <= 10); }
+    const nog = $("#tt-nog", main); if (nog) nog.textContent = mmss(r);
+    const bar = $("#tt-tijdbar span", main); if (bar) bar.style.width = `${Math.round(r / q.limit * 100)}%`;
     if (r === 60 || r === 10) say(`Nog ${r} seconden`);
     if (r % 10 === 0) { pauzeer(); q.tStart = Date.now(); }
     if (r <= 0) { if (q.examen) inleveren(); else einde(main, signal, true); }
@@ -498,7 +786,7 @@ function vraagScherm(main, signal) {
   tekenVraag();
 }
 
-// ---------- einde en uitslag ----------
+// ---------- einde en uitslag (T-04) ----------
 function einde(main, signal, tijdOm, gestopt) {
   stopTimer(); pauzeer();
   const q = app.quiz; q.klaar = true; q.tijdOm = tijdOm;
@@ -514,44 +802,116 @@ function einde(main, signal, tijdOm, gestopt) {
   if (app.route === "toets") { uitslag(main, signal); scrollTo(0, 0); main.focus({ preventScroll: true }); }
 }
 
+// Wat er in de tabel "Nog eens bekijken" staat als jouw antwoord en als het juiste.
+function jouwAntwoord(it) {
+  switch (it.kind) {
+    case "mc": { const j = it.opts.findIndex(o => o.id === it.answer); return j < 0 ? "niet beantwoord" : `${LETTERS[j]}. ${rich(kort(plain(it.opts[j].text), 140))}`; }
+    case "open": return it.tekst ? `${it.behaald} van ${it.punten} kernpunten aangevinkt` : "leeg gelaten";
+    case "rekenen": return it.invoer ? `<span class="tt-mono">${esc(it.invoer)}</span> ${esc(it.eenheid || "")}` : "niet ingevuld";
+    case "koppel": return `${it.paren.filter(p => it.antwoord?.[p.id] === p.id).length} van ${it.paren.length} goed gekoppeld`;
+    case "volgorde": return `${it.antwoord.filter((k, pos) => k === pos).length} van ${it.antwoord.length} stappen op de goede plek`;
+    case "aanwijs": return esc(it.vlakken.find(v => v.id === it.answer)?.label || "niets aangeklikt");
+  }
+  return "–";
+}
+function juistAntwoord(it) {
+  const k = kaartVan(it);
+  switch (it.kind) {
+    case "mc": { const j = it.opts.findIndex(o => o.id === it.correct); return j < 0 ? "–" : `${LETTERS[j]}. ${rich(kort(plain(it.opts[j].text), 160))}`; }
+    case "open": return k ? esc(kort(plain(k.uitleg), 220)) : esc(kort(plain((it.kern || []).join("; ")), 220));
+    case "rekenen": return `<b class="tt-mono">${fmt(it.antwoordGetal, 3)} ${esc(it.eenheid || "")}</b>`;
+    case "koppel": return esc(kort(it.paren.map(p => `${p.term}: ${plain(it.opties.find(o => o.id === p.id)?.text || "")}`).join("; "), 220));
+    case "volgorde": return esc(kort(it.stappen.join(" → "), 220));
+    case "aanwijs": return esc(it.vlakken.find(v => v.id === it.doel)?.label || "–");
+  }
+  return "–";
+}
+
 function uitslag(main, signal) {
+  signal = nieuwScherm();
   const q = app.quiz, inst = instellingen();
   const behaald = q.items.reduce((s, i) => s + (i.behaald || 0), 0), max = q.items.reduce((s, i) => s + i.punten, 0);
   const gok = q.items.filter(i => i.kind === "mc").reduce((s, i) => s + 1 / i.opts.length, 0);
   const pEff = inst.gokcorrectie ? gokScore(behaald, max, gok) : behaald;
   const c = cijferMetNorm(pEff, max, { soort: inst.norm, cesuur: inst.cesuur });
+  const vold = c >= 5.5, pct = Math.round(behaald / (max || 1) * 100);
   const perOnderdeel = {}, perType = {};
   for (const it of q.items) {
-    const g = groepVan(it); (perOnderdeel[g] ||= { p: 0, m: 0 }); perOnderdeel[g].p += it.behaald || 0; perOnderdeel[g].m += it.punten;
-    const t = labelVan(it); (perType[t] ||= { p: 0, m: 0 }); perType[t].p += it.behaald || 0; perType[t].m += it.punten;
+    const g = groepVan(it); (perOnderdeel[g] ||= { p: 0, m: 0, n: 0 }); perOnderdeel[g].p += it.behaald || 0; perOnderdeel[g].m += it.punten; perOnderdeel[g].n++;
+    const t = labelVan(it); (perType[t] ||= { p: 0, m: 0, n: 0 }); perType[t].p += it.behaald || 0; perType[t].m += it.punten; perType[t].n++;
   }
-  const tabel = (titel, kop, obj) => `<h2>${titel}</h2><div class="tabelwrap" tabindex="0" role="region" aria-label="${esc(titel)}"><table><thead><tr><th scope="col">${kop}</th><th scope="col">Punten</th><th scope="col">Max</th><th scope="col">%</th></tr></thead>
-    <tbody>${Object.entries(obj).sort((a, b) => a[1].p / a[1].m - b[1].p / b[1].m).map(([t, v]) => `<tr><th scope="row">${esc(t)}</th><td class="num">${v.p}</td><td class="num">${v.m}</td><td class="num">${Math.round(v.p / v.m * 100)}%</td></tr>`).join("")}</tbody></table></div>`;
+  const goed = q.items.filter(i => i.behaald === i.punten).length, nul = q.items.filter(i => !i.behaald).length;
+  const balk = v => { const x = Math.round(v.p / (v.m || 1) * 100); return `<td class="tt-pc"><div class="tt-pcw"><div class="tt-bar ${x >= 70 ? "hi" : x >= 55 ? "md" : "lo"}" aria-hidden="true"><span style="width:${x}%"></span></div><span class="tt-v">${x}%</span></div></td>`; };
+  const tabel = (id, titel, sub, kop, obj, metN) => `<section class="tt-box tt-m0" aria-labelledby="${id}">
+    <div class="tt-box-h"><h2 id="${id}">${titel}</h2><span class="tt-mute tt-k">${sub}</span></div>
+    <div class="tabelwrap tt-tw"><table class="tt-tabel"><thead><tr><th scope="col">${kop}</th>${metN ? `<th scope="col" class="tt-rr">Vragen</th>` : ""}<th scope="col" class="tt-rr">Punten</th><th scope="col" class="tt-rr">Max</th><th scope="col">%</th></tr></thead>
+    <tbody>${Object.entries(obj).sort((a, b) => a[1].p / a[1].m - b[1].p / b[1].m).map(([t, v]) => `<tr><td>${esc(t)}</td>${metN ? `<td class="tt-rr" data-l="Vragen">${v.n}</td>` : ""}<td class="tt-rr" data-l="Punten">${v.p}</td><td class="tt-rr" data-l="Max">${v.m}</td>${balk(v)}</tr>`).join("")}</tbody>
+    <tfoot><tr><td>Totaal</td>${metN ? `<td class="tt-rr" data-l="Vragen">${q.items.length}</td>` : ""}<td class="tt-rr" data-l="Punten">${behaald}</td><td class="tt-rr" data-l="Max">${max}</td><td class="tt-pc"><span class="tt-v tt-mono">${pct}%</span></td></tr></tfoot></table></div></section>`;
   const fout = q.items.filter(i => i.behaald < i.punten && kaartVan(i));
+  const nogEens = q.items.filter(i => i.behaald < i.punten);
   const zwakkeLes = Object.entries(perOnderdeel).filter(([, v]) => v.p / v.m < 0.55).map(([g]) => g);
   const lesKaart = zwakkeLes.map(g => app.gen.toetsbareKaarten.find(b => b.les === g || b.onderwerp === g)).filter(Boolean).slice(0, 3);
-  main.innerHTML = `
-    <h1 style="view-transition-name:titel">Resultaat</h1>
-    ${q.tijdOm ? `<p class="feedback no" role="alert">De tijd is om. Onbeantwoorde vragen tellen als 0 punten.</p>` : ""}
-    ${q.aanpassing?.length ? `<p class="src">De verdeling is aangepast: ${q.aanpassing.map(esc).join(" en ")}.</p>` : ""}
-    <div class="card uitslag">
-      <div><p class="uit-p"><strong>${behaald}</strong> van ${pt(max)}</p><p class="src m0">${Math.round(behaald / (max || 1) * 100)}% van de punten${inst.gokcorrectie ? ` · na gokcorrectie ${Math.round(pEff / (max || 1) * 100)}%` : ""}</p></div>
-      <div class="cijfer ${c >= 5.5 ? "voldoende" : "onvoldoende"}"><span>${cijferTekst(c)}</span><small>${c >= 5.5 ? "Voldoende" : "Onvoldoende"}</small></div>
+  const st = q.instel || {};
+  const datum = new Date(q.begin || Date.now()).toLocaleDateString("nl-NL", { weekday: "short", day: "numeric", month: "long" });
+  const rij = (it, verborgen) => { const k = kaartVan(it), pP = it.behaald === 0 ? "r" : "a";
+    return `<tr${verborgen ? ` class="tt-meer" hidden` : ""}>
+      <td class="tt-vq">${rich(kort(plain(it.prompt), 160))}<span class="tt-kk">${esc(labelVan(it))}${it.casus ? `, ${esc(it.casus.titel)}` : ""}</span></td>
+      <td data-l="Jouw antwoord" class="tt-yours${it.behaald > 0 ? " part" : ""}">${jouwAntwoord(it)}</td>
+      <td data-l="Juist antwoord" class="tt-right">${juistAntwoord(it)}</td>
+      <td>${k?.les ? `<span class="tt-tag">${esc(lesKort(k.les))}</span> ` : ""}${k?.onderwerp ? `<span class="tt-tag">${esc(kort(k.onderwerp, 30))}</span>` : it.groep ? `<span class="tt-tag">${esc(kort(it.groep, 30))}</span>` : ""}</td>
+      <td data-l="Punten">${pill(pP, `${it.behaald}/${it.punten}`)}</td>
+      <td>${k ? sterKnop(k.id) : ""}</td></tr>`; };
+
+  main.innerHTML = `<div class="tt">
+    <div class="tt-head"><div>
+      <h1 style="view-transition-name:titel">Resultaat</h1>
+      <p class="tt-mute tt-ondert">Oefentoets ${esc(app.mod.titel)}. Opgezet als de officiële toets: punten per vraag, casussen en open vragen met een puntenschaal.</p>
+    </div></div>
+    ${q.tijdOm ? `<div class="tt-notice" role="alert"><p><b>De tijd is om.</b> <span class="tt-mute">Onbeantwoorde vragen tellen als 0 punten.</span></p></div>` : ""}
+    ${q.aanpassing?.length ? `<p class="tt-mute tt-k">De verdeling is aangepast: ${q.aanpassing.map(esc).join(" en ")}.</p>` : ""}
+    ${instelBox(q)}
+    <section class="tt-box tt-rep" aria-labelledby="tt-rh">
+      <div class="tt-box-h"><h2 id="tt-rh">Uitslag oefentoets</h2>${pill(q.tijdOm ? "a" : "g", q.tijdOm ? "tijd om" : "ingeleverd")}</div>
+      <dl class="tt-meta">
+        <div><dt>Module</dt><dd>${esc(app.mod.titel)}</dd></div>
+        <div><dt>Toets</dt><dd>${st.examenbank ? "Officiële oefentoets" : esc(lessenZin(st.les || []))}</dd></div>
+        <div><dt>Vragen</dt><dd class="tt-mono">${q.items.length}</dd></div>
+        <div><dt>Modus</dt><dd>${q.examen ? "Examensimulatie" : "Oefenen"}</dd></div>
+        <div><dt>Tijd</dt><dd class="tt-mono">${st.tijd ? `${st.tijd} s per vraag` : "geen limiet"}</dd></div>
+        <div><dt>Datum</dt><dd>${esc(datum)}</dd></div>
+      </dl>
+      <div class="tt-res">
+        <div class="tt-grade${vold ? "" : " onv"}"><p class="tt-lb">Cijfer</p><span class="tt-cf">${cijferTekst(c)}</span><span class="tt-vd">${vold ? "Voldoende" : "Onvoldoende"}</span></div>
+        <div class="tt-score">
+          <p class="tt-pts"><b>${behaald}</b> <span class="tt-mute">van</span> <span class="tt-mono">${max}</span> punten <span class="tt-mute">(${pct}%${inst.gokcorrectie ? `, na gokcorrectie ${Math.round(pEff / (max || 1) * 100)}%` : ""})</span></p>
+          <div class="tt-bar tt-bar-big${vold ? "" : " lo"}" role="img" aria-label="${behaald} van ${max} punten, ${pct} procent"><span style="width:${pct}%"></span></div>
+          <div class="tt-cnt tt-cnt-r"><div><span>Goed</span><b>${goed}</b></div><div><span>Deels goed</span><b>${q.items.length - goed - nul}</b></div><div><span>Fout</span><b>${nul}</b></div></div>
+          <p class="tt-norm">${inst.norm === "cesuur" ? `Cesuur ${inst.cesuur}%: bij ${inst.cesuur}% van de punten een 5,5.` : "Cijfer = 1 + 9 × (punten / maximum)."} De officiële toets kan een andere norm gebruiken.</p>
+        </div>
+      </div>
+      <div class="tt-acts">
+        <button type="button" class="btn btn-primary" data-actie="nieuw">Nieuwe toets</button>
+        <button type="button" class="btn" data-actie="opnieuw">Zelfde vragen opnieuw</button>
+        ${fout.length ? `<button type="button" class="btn" data-actie="foutFlash">Fouten naar flashcards (${fout.length})</button>` : ""}
+        <a class="btn tt-btn-q" href="#/voortgang">Naar voortgang</a>
+      </div>
+    </section>
+    ${lesKaart.length ? `<section class="tt-box" aria-label="Video's"><div class="tt-box-h"><h2>Nog eens uitleg nodig?</h2><span class="tt-mute tt-k">Video's bij je zwakste onderdelen</span></div><div class="tt-acts">${lesKaart.map(b => videoKnop(b, { klein: false }).replace("Video-uitleg", `Video's: ${esc(kort(b.les || b.onderwerp, 40))}`)).join("")}</div></section>` : ""}
+    <div class="tt-grid2">
+      ${tabel("tt-lh", isVraag() ? "Per les" : "Per onderdeel", st.examenbank ? "officiële oefentoets" : esc(lessenZin(st.les || [])), isVraag() ? "Les" : "Onderdeel", perOnderdeel)}
+      ${tabel("tt-th", "Per vraagtype", `<span class="tt-mono">${q.items.length}</span> vragen`, "Vraagtype", perType, true)}
     </div>
-    <p class="src">${inst.norm === "cesuur" ? `Cesuur ${inst.cesuur}%: bij ${inst.cesuur}% van de punten een 5,5.` : "Cijfer = 1 + 9 × (punten / maximum)."} De officiële toets kan een andere norm gebruiken.</p>
-    <div class="row">
-      <button type="button" class="btn btn-primary" data-actie="nieuw">Nieuwe toets</button>
-      <button type="button" class="btn" data-actie="opnieuw">Zelfde vragen opnieuw</button>
-      ${fout.length ? `<button type="button" class="btn" data-actie="foutFlash">Fouten naar flashcards (${fout.length})</button>` : ""}
-      <a class="btn" href="#/voortgang">Naar voortgang</a>
-    </div>
-    ${lesKaart.length ? `<div class="card"><p class="m0"><strong>Nog eens uitleg nodig?</strong> Video's bij je zwakste onderdelen:</p><div class="row">${lesKaart.map(b => videoKnop(b, { klein: false }).replace("Video-uitleg", `Video's: ${esc(kort(b.les || b.onderwerp, 40))}`)).join("")}</div></div>` : ""}
-    ${tabel("Terugkoppelingsrapportage", isVraag() ? "Les" : "Onderdeel", perOnderdeel)}
-    ${tabel("Per vraagtype", "Type", perType)}
-    ${fout.length ? `<h2>Nog eens bekijken</h2>${fout.map(it => { const b = kaartVan(it); return `<article class="card"><div class="begrip-kop"><h3 class="term">${rich(plain(b.begrip))}</h3>${sterKnop(b.id)}</div><div class="tekst">${rich(b.uitleg)}</div>${kaartVoet(b)}</article>`; }).join("")}` : ""}`;
-  telOp($(".cijfer span", main), 1, c, 900, cijferTekst);
-  telOp($(".uit-p strong", main), 0, behaald, 700);
-  if (c >= 8 && !q.tijdOm && !q.gevierd) { q.gevierd = true; setTimeout(() => confetti($(".cijfer", main)), 350); }
+    ${nogEens.length ? `<section class="tt-box" aria-labelledby="tt-nh">
+      <div class="tt-box-h"><h2 id="tt-nh">Nog eens bekijken</h2><span class="tt-mute tt-k"><span class="tt-mono">${nogEens.length}</span> ${nogEens.length === 1 ? "vraag" : "vragen"} niet helemaal goed: <span class="tt-mono">${nogEens.filter(i => !i.behaald).length}</span> fout, <span class="tt-mono">${nogEens.filter(i => i.behaald > 0).length}</span> deels</span></div>
+      <div class="tabelwrap tt-tw"><table class="tt-tabel tt-reg">
+        <thead><tr><th scope="col">Vraag</th><th scope="col">Jouw antwoord</th><th scope="col">Juist antwoord</th><th scope="col">Les, onderwerp</th><th scope="col">Punten</th><th scope="col"><span class="tt-mute">Ster</span></th></tr></thead>
+        <tbody>${nogEens.map((it, j) => rij(it, j >= 6)).join("")}
+        ${nogEens.length > 6 ? `<tr class="tt-more"><td colspan="6"><button type="button" class="btn btn-klein tt-btn-q" data-actie="toonAlle">Toon alle ${nogEens.length} vragen</button></td></tr>` : ""}</tbody>
+      </table></div></section>` : ""}
+  </div>`;
+  telOp($(".tt-cf", main), 1, c, 900, cijferTekst);
+  telOp($(".tt-pts b", main), 0, behaald, 700);
+  if (c >= 8 && !q.tijdOm && !q.gevierd) { q.gevierd = true; setTimeout(() => confetti($(".tt-grade", main)), 350); }
   linkTermen(main);
   acties(main, {
     nieuw: () => { app.quiz = null; startScherm(main, signal, {}); main.focus({ preventScroll: true }); },
@@ -565,6 +925,7 @@ function uitslag(main, signal) {
       Object.assign(q, { i: 0, klaar: false, tijdOm: false, verstreken: 0, fase: "vragen", gevierd: false, limit: q.instel?.tijd ? q.instel.tijd * q.items.length : 0 });
       opslaan(); vraagScherm(main, signal);
     },
+    toonAlle: el => { $$(".tt-meer", main).forEach(r => (r.hidden = false)); el.closest("tr").remove(); say(`Alle ${nogEens.length} vragen getoond`); },
     foutFlash: () => { const p = prog(), now = Date.now(); for (const it of fout) p.cards[it.id] = nuHerhalen(p.cards[it.id], now); bewaar(); app.flash = null; toast(`${fout.length} kaarten staan klaar in de flashcards.`); },
     ster: el => wisselSter(el.dataset.id, el),
     videos: el => toonVideos(app.gen.byId(el.dataset.id))

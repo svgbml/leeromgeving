@@ -38,8 +38,8 @@ const PROJECTMODULE = "eiwitten-in-interactie";
 // vórige module; dat maakte meerdere tests hier wisselvallig.
 const kiesModule = async (page, id) => {
   await page.goto("/#/vandaag");
-  await page.locator("#module").selectOption(id);
-  await expect(page.locator("#module")).toHaveValue(id);
+  { await page.locator("#modulekiezer summary").click(); await page.locator(`#module [data-module="${id}"]`).click(); }
+  await expect(page.locator(`#module [data-module="${id}"]`)).toHaveAttribute("aria-current", "true");
   await expect
     .poll(() => page.evaluate(() => JSON.parse(localStorage.getItem("leeromgeving:module") || "null")))
     .toBe(id);
@@ -155,7 +155,7 @@ test("Rubrics zit achter het slot zolang de kluis dicht is", async ({ page }) =>
   await page.locator("[data-slot=wachtwoord]").fill("dit-is-het-niet");
   await page.getByRole("button", { name: "Openen" }).click();
   await expect(page.locator("#slot-stand")).toContainText("klopt niet", { timeout: 20000 });
-  await expect(page.getByRole("heading", { level: 2, name: /Rapportage/ })).toHaveCount(0);
+  await expect(page.getByRole("heading", { level: 3, name: /Rapportage/ })).toHaveCount(0);
 });
 
 test("Rubrics toont de vorm van elk formulier en waarschuwt bij de onzekere rubric", async ({ page }) => {
@@ -168,9 +168,10 @@ test("Rubrics toont de vorm van elk formulier en waarschuwt bij de onzekere rubr
   await ontgrendel(page);
   // Na het ontgrendelen tekent het scherm zichzelf opnieuw en ontsleutelt het drie bestanden;
   // onder een volle testrun duurt dat langer dan de standaardwachttijd van vijf seconden.
-  await expect(page.getByRole("heading", { level: 2, name: "Presentatie (LU3)" }))
+  // Elk formulier is een eigen kopje onder "Omgezet in de site".
+  await expect(page.getByRole("heading", { level: 3, name: "Presentatie (LU3)" }))
     .toBeVisible({ timeout: 20000 });
-  await expect(page.getByRole("heading", { level: 2, name: /Rapportage/ })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 3, name: /Rapportage/ })).toBeVisible();
   // De rapportage-rubric is niet betrouwbaar ontleed; dat moet op het scherm staan.
   await expect(page.locator(".waarschuwing")).toContainText(/NIET betrouwbaar/);
 
@@ -208,7 +209,7 @@ test("Protocollen hergebruikt de labhandleidingen en maakt geen tweede lijst", a
   await page.goto("/#/project/protocollen");
   await expect(page.getByRole("heading", { level: 1, name: "Protocollen" })).toBeVisible();
   await expect(page.getByRole("heading", { level: 2, name: "Protocollen van deze module" })).toBeVisible();
-  await page.locator(".kernlijst a").first().click();
+  await page.getByRole("region", { name: "Protocollen van deze module" }).locator("table a").first().click();
   await expect(page).toHaveURL(/#\/lab\/protocollen/);
 });
 
@@ -234,7 +235,7 @@ test("Opdrachten toont achter het slot de uitwerking van de opdracht zelf", asyn
   test.skip(!WACHTWOORD, "zonder .wachtwoord is de kluis niet te openen");
 
   await ontgrendel(page);
-  const kaart = page.locator("section.card", { hasText: "Opdracht 1" }).first();
+  const kaart = page.locator("section.pr-op", { hasText: "Opdracht 1" }).first();
   await expect(kaart).toContainText("Uitwerking bij deze opdracht", { timeout: 20000 });
   // De vragen uit de opdracht zelf, niet het algemene stappenplan van de soort.
   await kaart.getByText(/De vragen in deze opdracht/).click();

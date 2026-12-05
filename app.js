@@ -13,6 +13,7 @@ import { setupBeweging, confetti } from "./src/ui/motion.js";
 import { koppelTermPopover, koppelSlideViewer, koppelMelder } from "./src/ui/kaart-extra.js";
 import { verstuurOpenstaand } from "./src/domain/meldingen.js";
 import { toonSneltoetsen } from "./src/ui/sneltoetsen.js";
+import { tekenZijstand } from "./src/ui/zijstand.js";
 import { registreerSW } from "./src/core/pwa.js";
 import { startAutoSync } from "./src/core/sync.js";
 
@@ -61,32 +62,46 @@ function titelVoor(route, vleugel, lijst) {
     : `${naam} · ${VLEUGELS[vleugel].naam} · ${app.mod.titel} · Leeromgeving BML`;
 }
 
-// ---------- thema (licht/donker; hoog contrast staat in Instellingen) ----------
+// ---------- thema (licht/donker/systeem staat in Instellingen, net als hoog contrast) ----------
+// De keuze zelf zet instellingen.js (zetThema); standaard licht; alleen bij de keuze "systeem" volgen we het systeem.
 function setupTheme() {
-  const btn = $("#theme"), root = document.documentElement, meta = document.querySelector('meta[name="theme-color"]');
-  const apply = (t, save) => {
-    root.setAttribute("data-theme", t);
-    btn.setAttribute("aria-pressed", String(t === "dark"));
-    meta.setAttribute("content", t === "dark" ? "#0f1719" : "#0b6e74");
-    if (save) { try { localStorage.setItem("leeromgeving:thema", t); } catch {} say(t === "dark" ? "Donkere modus aan" : "Donkere modus uit"); }
-  };
-  apply(root.getAttribute("data-theme") || "light", false);
-  btn.addEventListener("click", () => apply(root.getAttribute("data-theme") === "dark" ? "light" : "dark", true));
+  const meta = document.querySelector('meta[name="theme-color"]');
+  meta?.setAttribute("content", document.documentElement.getAttribute("data-theme") === "dark" ? "#0f1620" : "#17212b");
   matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", e => {
     let saved = null; try { saved = localStorage.getItem("leeromgeving:thema"); } catch {}
-    if (!saved) apply(e.matches ? "dark" : "light", false);
+    if (saved === "systeem") document.documentElement.setAttribute("data-theme", e.matches ? "dark" : "light");
   });
 }
 
-// ---------- modulekeuze ----------
+// ---------- modulekeuze (zijbalk, ontwerp 41: "actieve run" als uitklaplijst) ----------
+const moduleCode = m => m.jaar ? `J${m.jaar}P${m.periode_nr}` : "";
+
+// Naam en code van de actieve module in de samenvatting, en de actieve rij in de lijst.
+function toonRunMeta() {
+  if (!app.mod) return;
+  const naam = $("#run-naam"), meta = $("#run-meta");
+  if (naam) naam.textContent = app.mod.titel;
+  if (meta) { meta.textContent = moduleCode(app.mod); meta.title = app.mod.periode || ""; }
+  for (const b of document.querySelectorAll("#module [data-module]")) {
+    if (b.dataset.module === app.mod.id) b.setAttribute("aria-current", "true"); else b.removeAttribute("aria-current");
+  }
+}
+
 function vulModulekeuze() {
-  const sel = $("#module"), groepjes = {};
-  for (const m of app.modules) (groepjes[m.periode] ||= []).push(m);
-  sel.innerHTML = Object.entries(groepjes)
-    .sort((a, b) => (a[1][0].jaar - b[1][0].jaar) || (a[1][0].periode_nr - b[1][0].periode_nr))
-    .map(([g, ms]) => `<optgroup label="${esc(g)}">${ms.map(m => `<option value="${esc(m.id)}">${esc(m.titel)}</option>`).join("")}</optgroup>`).join("");
-  sel.value = app.mod.id;
-  sel.addEventListener("change", async () => { await kiesModule(sel.value); toon(true); });
+  const lijst = $("#module"), kiezer = $("#modulekiezer");
+  const ms = [...app.modules].sort((a, b) => (a.jaar - b.jaar) || (a.periode_nr - b.periode_nr));
+  lijst.innerHTML = ms.map(m => `<li><button type="button" data-module="${esc(m.id)}">${esc(m.titel)} <span>${esc(moduleCode(m))}</span></button></li>`).join("");
+  toonRunMeta();
+  lijst.addEventListener("click", async e => {
+    const b = e.target.closest("[data-module]");
+    if (!b) return;
+    kiezer.open = false;
+    kiezer.querySelector("summary").focus();
+    if (b.dataset.module !== app.mod.id) { await kiesModule(b.dataset.module); toonRunMeta(); toon(true); }
+  });
+  // Escape sluit de lijst; klikken ernaast ook.
+  kiezer.addEventListener("keydown", e => { if (e.key === "Escape" && kiezer.open) { kiezer.open = false; kiezer.querySelector("summary").focus(); } });
+  document.addEventListener("click", e => { if (kiezer.open && !kiezer.contains(e.target)) kiezer.open = false; });
 }
 
 // ---------- sneltoetsen (#51) ----------
@@ -150,10 +165,15 @@ async function init() {
   sneltoetsen();
   bijWissel(route => {
     app.route = route;
+    toonRunMeta();
     const vleugel = vleugelVan(route);
     kiesVleugel(vleugel);
     tekenTabs(vleugel);
-    tekenVleugelkiezer(vleugel);
+    // Instellingen hoort bij geen vleugel: geen tabbalk en geen vleugel gemarkeerd (ontwerp IN-A).
+    const instel = route === "instellingen";
+    tekenVleugelkiezer(instel ? null : vleugel);
+    if (instel) { $("#tabs-theorie").hidden = true; $("#tabs-vleugel").hidden = true; }
+    tekenZijstand(vleugel);
     // Tabs van module-eigen schermen verbergen bij een andere module (en dan ook niet op dat scherm blijven).
     // Na tekenTabs, want dat vervangt de tabbalk bij een vleugelwissel.
     for (const [naam, modules] of Object.entries(PER_MODULE)) {
@@ -176,8 +196,6 @@ async function init() {
   // Service worker alleen in de gebouwde site (met data/index.json), niet tijdens ontwikkelen.
   if (app.index) registreerSW();
   // Installeerknop in de voet (#58).
-  addEventListener("beforeinstallprompt", () => $("#installeer")?.removeAttribute("hidden"));
-  $("#installeer")?.addEventListener("click", async () => { const { installeer } = await import("./src/core/pwa.js"); if (await installeer()) $("#installeer").hidden = true; });
 }
 
 init();

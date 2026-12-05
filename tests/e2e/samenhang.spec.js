@@ -31,7 +31,7 @@ test("vanaf Vandaag spring je naar de juiste module én vleugel", async ({ page 
   const mod = await knop.getAttribute("data-id");
   await knop.click();
   await expect(page).toHaveURL(/#\/project\/opdrachten/);
-  await expect(page.locator("#module")).toHaveValue(mod);
+  await expect(page.locator(`#module [data-module="${mod}"]`)).toHaveAttribute("aria-current", "true");
 });
 
 test("Voortgang zet de drie vleugels naast elkaar met één getal (5.2)", async ({ page }) => {
@@ -63,7 +63,7 @@ test("een uitgewerkte sessie komt terug in de labstand", async ({ page }) => {
   await page.goto("/#/lab/analyse");
   await page.locator("[data-wijzig=klaar]").check();
   await page.goto("/#/voortgang");
-  await expect(page.locator("#vg-vleugels")).toContainText(/Lab — 1 van \d+ sessies uitgewerkt/);
+  await expect(page.locator("#vg-vleugels")).toContainText(/Lab —\s+1 van \d+ sessies uitgewerkt/);
 });
 
 test("zoeken vindt werk buiten de theorie en wisselt daarvoor van module (5.3)", async ({ page }) => {
@@ -75,7 +75,7 @@ test("zoeken vindt werk buiten de theorie en wisselt daarvoor van module (5.3)",
   await expect(blok).toContainText("andere module");
   await knop.click();
   await expect(page).toHaveURL(/#\/lab\/protocollen\?sessie=\d+/);
-  await expect(page.locator("#module")).toHaveValue("eiwitten-in-de-praktijk");
+  await expect(page.locator(`#module [data-module="eiwitten-in-de-praktijk"]`)).toHaveAttribute("aria-current", "true");
   await expect(page.locator(".sub")).toContainText(/ELISA/i);
 });
 
@@ -124,7 +124,7 @@ for (const route of ["vandaag", "voortgang", "begrippen?q=elisa"]) {
 test("Inleveren toont de inlevermomenten van de module en telt alleen bij een datum af", async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem("leeromgeving:module", JSON.stringify("dna-kraak-de-code")));
   await page.goto("/#/project/inleveren");
-  const kaart = page.locator(".card", { has: page.getByRole("heading", { level: 2, name: "Wanneer" }) });
+  const kaart = page.locator(".pr-part", { has: page.getByRole("heading", { level: 2, name: "Wanneer", exact: true }) });
   await expect(kaart).toBeVisible();
   // De drie leeruitkomsten staan er, want de tabel van de opleiding loopt over LU1 t/m LU3.
   await expect(kaart).toContainText("LU1");
@@ -147,6 +147,9 @@ test("een module zonder deadlinetabel zegt dat het de datums niet weet", async (
 });
 
 test("Vandaag noemt de eerstvolgende deadline met een echte datum", async ({ page }) => {
+  // Vandaag toont alleen de gekozen module; DNA kraak de code heeft een deadlinetabel met
+  // echte datums (de andere modules noemen weken of lessen, of hun datums zijn voorbij).
+  await page.addInitScript(() => localStorage.setItem("leeromgeving:module", JSON.stringify("dna-kraak-de-code")));
   await page.goto("/#/vandaag");
   const kaart = page.locator("#dash-vleugels");
   await expect(kaart).toContainText("Eerstvolgende deadline");

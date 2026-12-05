@@ -87,7 +87,7 @@ export function zetInstelling(k, v) { instellingen()[k] = v; schrijf(SLEUTEL.ins
 // Lettergrootte, lettertype en contrast op <html> zetten (#55, #57). Ook al gedaan in index.html, vóór het tekenen.
 export function pasToe() {
   const i = instellingen(), root = document.documentElement;
-  root.style.fontSize = i.lettergrootte === 100 ? "" : `${i.lettergrootte * 1.0625}%`;
+  root.style.fontSize = i.lettergrootte === 100 ? "" : `${i.lettergrootte}%`;
   root.dataset.lettertype = i.lettertype;
   root.dataset.contrast = i.contrast ? "hoog" : "";
 }
@@ -142,13 +142,18 @@ export async function samenvattingKaarten(mod) {
 export const weightOf = (id, p = prog()) => { const q = p.quiz[id] || { ok: 0, no: 0 }; return Math.max(0.5, 1 + 2 * q.no - q.ok); };
 
 // Zet de module meteen (Vandaag kan dan al tekenen) en laadt de kaarten; app.laden wacht daarop.
+// De laatst gekozen module wint: kies je tijdens het opstarten al een andere, dan mag het
+// trager ladende opstarten die keuze niet terugdraaien.
+let gevraagd = null;
 export function kiesModule(id) {
   const mod = app.modules.find(m => m.id === id) || app.modules[0];
   if (!app.mod) app.mod = mod;
+  gevraagd = mod;
   return (app.laden = laadModuleData(mod));
 }
 async function laadModuleData(mod) {
   const data = await fetchData(mod);
+  if (gevraagd !== mod) return app.laden;
   app.mod = mod; app.data = data;
   app.gen = createQuizGenerator({ data, weightOf: x => weightOf(x) });
   app.flash = null; app.quiz = leesToets(mod.id);
@@ -320,7 +325,10 @@ export function momentopname() {
 }
 export function toepassen(s) {
   for (const [id, p] of Object.entries(s.modules || {})) { progs.set(id, normaliseProg(p)); schrijf(SLEUTEL.prog(id), progs.get(id)); }
-  boek = s.dagboek || {}; schrijf(SLEUTEL.dagboek, boek);
+  // Dagboek uit sync: alleen dagen met een getal, want n komt ongeëscapet op Vandaag.
+  boek = Object.fromEntries(Object.entries(s.dagboek && typeof s.dagboek === "object" ? s.dagboek : {})
+    .filter(([, d]) => d && typeof d === "object").map(([dag, d]) => [dag, { ...d, n: Number.isFinite(d.n) ? d.n : 0 }]));
+  schrijf(SLEUTEL.dagboek, boek);
   schrijf(SLEUTEL.mijlpalen, s.mijlpalen || {});
   schrijf(SLEUTEL.toetsdata, s.toetsdata || {});
 }

@@ -21,8 +21,8 @@ test.afterEach(() => expect(fouten, fouten.join("\n")).toEqual([]));
 
 const kiesModule = async (page, id) => {
   await page.goto("/#/vandaag");
-  await page.locator("#module").selectOption(id);
-  await expect(page.locator("#module")).toHaveValue(id);
+  { await page.locator("#modulekiezer summary").click(); await page.locator(`#module [data-module="${id}"]`).click(); }
+  await expect(page.locator(`#module [data-module="${id}"]`)).toHaveAttribute("aria-current", "true");
 };
 
 async function ontgrendel(page) {
@@ -64,10 +64,10 @@ test("een examentoets spelen, inclusief het puntenmodel van een open vraag", asy
 
   const bank = page.locator("#examenbank");
   await expect(bank.getByText(/vragen uit de officiële oefentoets/)).toBeVisible();
-  await bank.locator("#xn").selectOption("10");
+  await bank.locator("#xn button", { hasText: /^10$/ }).click();
   await bank.getByRole("button", { name: "Start examenvragen" }).click();
 
-  await expect(page.locator("#vraag .prompt")).toBeVisible({ timeout: 15000 });
+  await expect(page.locator("#vraag .tt-q").first()).toBeVisible({ timeout: 15000 });
   // Tien opgaven, maar een matrixvraag valt uiteen in een vraag per rij: minstens tien items.
   const aantal = +(await page.locator("#qnr").textContent()).match(/van (\d+)/)[1];
   expect(aantal).toBeGreaterThanOrEqual(10);
@@ -78,17 +78,17 @@ test("een examentoets spelen, inclusief het puntenmodel van een open vraag", asy
   for (let i = 0; i < aantal; i++) {
     const model = page.getByRole("button", { name: "Toon antwoordmodel" });
     if (await model.count()) {
-      await page.locator("#antwoord").fill("Een eigen antwoord om na te kijken.");
-      await model.click();
-      await expect(page.getByRole("group", { name: /Puntenmodel/ })).toBeVisible();
-      await expect(page.getByText("Antwoordmodel")).toBeVisible();
-      await page.getByRole("button", { name: "Punten vastleggen" }).click();
+      await model.first().locator("xpath=ancestor::*[@data-qi]").locator("textarea").fill("Een eigen antwoord om na te kijken.");
+      await model.first().click();
+      await expect(page.getByRole("group", { name: /Puntenmodel/ }).first()).toBeVisible();
+      await expect(page.getByText("Antwoordmodel", { exact: true }).first()).toBeVisible();
+      await page.getByRole("button", { name: "Punten vastleggen" }).first().click();
       modelGezien = true;
     } else {
-      const optie = page.locator("#vraag .opt").first();
+      const optie = page.locator("#vraag .tt-opt:not([disabled])").first();
       if (await optie.count()) await optie.click();
       else {
-        const controleer = page.locator("[data-actie=controleer]");
+        const controleer = page.locator("[data-actie=controleer]").first();
         if (await controleer.count()) await controleer.click();
       }
     }

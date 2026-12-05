@@ -11,10 +11,9 @@
 // dat volgt uit de status die je in Opdrachten zet. "bezig" is geen bewijs — dan heb je nog
 // niets om te laten zien — en zulk werk staat apart als onderweg.
 //
-// De vorm van dit scherm volgt uit één getal: er is werk uit zeven modules, zo'n zestig stuks.
-// Een vinkjeslijst per pijler zou dat viermaal herhalen, ruim tweehonderd vakjes op één pagina.
-// Daarom staat het werk één keer, met per regel vier knoppen, en tonen de pijlers alleen wat je
-// eraan hebt gehangen.
+// Opmaak: ontwerp PPO-B2 "Pijlerbord". Bovenaan het bord met per pijler wat eraan hangt, daaronder
+// het werk één keer, per regel vier koppelknoppen (zestig stuks maal vier pijlers als
+// vinkjeslijsten zou ruim tweehonderd vakjes zijn).
 import { esc } from "../domain/text.js";
 import {
   pijlersVan, bewijssoortenVan, alleOpdrachten, bewijsPerPijler, pijlerStand
@@ -22,51 +21,41 @@ import {
 import {
   app, laadPPO, laadAlleProjectData, ppoBewijs, zetPpoBewijs, opdrachtStatussen
 } from "../core/store.js";
-import { $, $$, acties, say } from "../core/dom.js";
+import { $, acties, say } from "../core/dom.js";
 import { link } from "../core/router.js";
+import { pijlerVak, statusPil, IC } from "../ui/ppo-bord.js";
 
-const stand = s => `${s.gevuld} van de ${s.totaal} pijlers heeft bewijs dat binnen is`;
+const kop = sub => `<div class="ppo-head"><div><h1>Bewijsstukken</h1><p class="ppo-sub">${sub}</p></div></div>`;
 
-// De regel onder een pijlerkop. Staat apart omdat een klik hem ter plekke bijwerkt in plaats van
-// het hele scherm te hertekenen; dan zou de focus uit de knop springen die je net indrukte.
-const pijlerRegel = ({ binnen, onderweg }) => binnen.length
-  ? `${binnen.length} ${binnen.length === 1 ? "bewijsstuk" : "bewijsstukken"} binnen${
-      onderweg.length ? `, ${onderweg.length} nog onderweg` : ""}.`
-  : onderweg.length
-    ? `Nog niets binnen; ${onderweg.length} ${onderweg.length === 1 ? "stuk" : "stukken"} onderweg.`
-    : "Nog niets aan deze pijler gehangen.";
+const stand = s => `<b class="ppo-mono">${s.gevuld}</b> van de <b class="ppo-mono">${s.totaal}</b> pijlers heeft bewijs dat binnen is`;
 
 // Wat je aan een pijler hing, met de status eruit. Binnen eerst: dat is wat je kunt laten zien.
 const gehangenLijst = ({ binnen, onderweg }) => {
   const alles = [...binnen, ...onderweg];
   if (!alles.length) return "";
-  return `<ul class="feiten">${alles.map(o => `<li>${esc(o.titel)}
-    <span class="src">${esc(o.moduleTitel)} · ${o.telt ? "binnen" : `nog ${esc(o.status)}`}</span></li>`).join("")}</ul>`;
+  return `<ul class="ppo-gl">${alles.map(o => `<li>${esc(o.titel)}
+    <small${o.telt ? "" : ` class="ppo-ow"`}>${esc(o.moduleTitel)} · ${o.telt ? "binnen" : `nog ${esc(o.status)}`}</small></li>`).join("")}</ul>`;
 };
 
-// De hele portfoliokaart. Een klik op een pijlerknop bouwt alleen deze kaart opnieuw op: de knop
-// staat in de kaart eronder, dus de focus blijft waar hij was en de lijst loopt wél mee.
-const portfolio = perPijler => `
-  <h2>Je portfolio per pijler</h2>
-  ${perPijler.map(vak => `<h3>${esc(vak.pijler.naam)}</h3>
-    <p class="src">${esc(pijlerRegel(vak))}</p>
-    ${gehangenLijst(vak)}
-    ${vak.verdwenen.length ? `<p class="waarschuwing" role="alert">${vak.verdwenen.length}
-      ${vak.verdwenen.length === 1 ? "koppeling wijst" : "koppelingen wijzen"} naar werk dat niet meer
-      in de data staat (${esc(vak.verdwenen.join(", "))}). De projectdata is opnieuw gegenereerd;
-      hang het opnieuw aan.</p>` : ""}`).join("")}`;
+const verdwenen = vak => vak.verdwenen.length ? `<p class="ppo-warn ppo-warn-vak" role="alert">${IC.let}<span>${vak.verdwenen.length}
+  ${vak.verdwenen.length === 1 ? "koppeling wijst" : "koppelingen wijzen"} naar werk dat niet meer
+  in de data staat (${esc(vak.verdwenen.join(", "))}). De projectdata is opnieuw gegenereerd;
+  hang het opnieuw aan.</span></p>` : "";
+
+// Het bord. Een klik op een koppelknop bouwt alleen dit opnieuw op: de knop staat eronder, dus
+// de focus blijft waar hij was en het bord loopt wél mee.
+const bord = perPijler => perPijler.map(vak =>
+  pijlerVak(vak.pijler, vak, { extra: gehangenLijst(vak) + verdwenen(vak) })).join("");
 
 export default {
   async mount({ main, signal }) {
-    main.innerHTML = `<h1>Bewijsstukken</h1><p class="sub">PPO</p>
-      <p class="loading" role="status">Je werk uit alle modules laden…</p>`;
+    main.innerHTML = `<div class="ppo">${kop("PPO")}
+      <p class="ppo-msg" role="status">Je werk uit alle modules laden…</p></div>`;
 
     let ppo = null, perModule = {};
     try { [ppo, perModule] = await Promise.all([laadPPO(), laadAlleProjectData()]); }
     catch {
-      $(".loading", main)?.replaceWith(Object.assign(document.createElement("div"), {
-        className: "card", innerHTML: `<p class="m0" role="alert">De PPO-gegevens konden niet geladen worden.</p>`
-      }));
+      main.innerHTML = `<div class="ppo">${kop("PPO")}<section class="ppo-box"><p class="ppo-msg" role="alert">De PPO-gegevens konden niet geladen worden.</p></section></div>`;
       return;
     }
     if (signal.aborted) return;
@@ -91,70 +80,86 @@ export default {
         if (!perMod.has(o.moduleTitel)) perMod.set(o.moduleTitel, []);
         perMod.get(o.moduleTitel).push(o);
       }
+      const mod = id => app.modules.find(m => m.id === id);
 
-      main.innerHTML = `
-        <h1>Bewijsstukken</h1>
-        <p class="sub">PPO · over alle modules heen</p>
+      main.innerHTML = `<div class="ppo">
+        ${kop("PPO · over alle modules heen")}
 
-        ${!opdrachten.length ? `<div class="card">
-          <p class="m0">Er is nog geen werk om aan een pijler te hangen: de projectvleugel heeft voor
+        ${!opdrachten.length ? `<section class="ppo-box"><p class="ppo-msg">Er is nog geen werk om aan een pijler te hangen: de projectvleugel heeft voor
             geen enkele module opdrachten in de data.</p>
-          <p class="src"><a href="${esc(link("project/opdrachten"))}">Open Opdrachten</a></p>
-        </div>` : `
-          <div class="card">
-            <h2>Hoe dit werkt</h2>
-            <p class="m0" id="ppostand" role="status">${stand(s)}</p>
-            <p class="m0">Je hangt zelf je werk aan een pijler: hetzelfde verslag kan bij <em>Ik</em>
-              of bij <em>Wij</em> horen, afhankelijk van wat je eruit haalt. De opleiding zegt wélke
-              soorten bewijs meetellen, niet welk stuk bij welke pijler hoort.</p>
-            <p class="m0">Afvinken dat iets <em>klaar</em> is hoeft hier niet: een opdracht telt als
-              binnen zodra hij in de projectvleugel op ingeleverd of beoordeeld staat.</p>
-            ${s.leeg.length ? `<p class="src">Nog zonder bewijs: ${esc(s.leeg.join(", "))}.</p>` : ""}
+          <p class="ppo-msg"><a href="${esc(link("project/opdrachten"))}">Open Opdrachten</a></p></section>` : `
+        <section class="ppo-box ppo-dos" aria-labelledby="ppo-bh">
+          <div class="ppo-box-h"><h2 id="ppo-bh">Je portfolio per pijler</h2><span id="ppostand" class="ppo-klein" role="status">${stand(s)}</span></div>
+          <div class="ppo-pb ppo-pb-gl" id="ppoportfolio">${bord(perPijler)}</div>
+          <p class="ppo-prov">${IC.info}<span>Wat hier hangt, kies je zelf hieronder bij Je werk. Een stuk telt als binnen zodra het in de projectvleugel op ingeleverd of beoordeeld staat.</span></p>
+        </section>
+
+        <section class="ppo-box" aria-labelledby="ppo-hw">
+          <div class="ppo-box-h"><h2 id="ppo-hw">Hoe dit werkt</h2>${s.leeg.length
+            ? `<span class="ppo-mute ppo-klein" id="ppoleeg">Nog zonder bewijs: ${esc(s.leeg.join(", "))}.</span>` : ""}</div>
+          <p class="ppo-msg">Je hangt zelf je werk aan een pijler: hetzelfde verslag kan bij <em>Ik</em>
+            of bij <em>Wij</em> horen, afhankelijk van wat je eruit haalt. De opleiding zegt wélke
+            soorten bewijs meetellen, niet welk stuk bij welke pijler hoort.</p>
+          <p class="ppo-msg">Afvinken dat iets <em>klaar</em> is hoeft hier niet: een opdracht telt als
+            binnen zodra hij in de projectvleugel op ingeleverd of beoordeeld staat.</p>
+        </section>
+
+        <section class="ppo-box ppo-dos" aria-labelledby="ppo-jw">
+          <div class="ppo-box-h"><h2 id="ppo-jw">Je werk</h2></div>
+          <p class="ppo-msg">Klik een pijler aan om dit werk eraan te hangen. Eén stuk mag bij meer dan
+            één pijler horen.</p>
+          <div class="ppo-ctl">
+            <p><b class="ppo-mono">${zichtbaar.length}</b> van de <b class="ppo-mono">${opdrachten.length}</b> stuks${
+              alles ? "" : " — alleen wat al is ingeleverd of beoordeeld"}</p>
+            <button type="button" class="ppo-btn ppo-btn-s" data-actie="toggleAlles" aria-pressed="${alles}">${
+              alles ? "Alleen ingeleverd werk" : "Toon al mijn werk"}</button>
           </div>
-
-          <div class="card" id="ppoportfolio">${portfolio(perPijler)}</div>
-
-          <div class="card">
-            <h2>Je werk</h2>
-            <p class="m0">Klik een pijler aan om dit werk eraan te hangen. Eén stuk mag bij meer dan
-              één pijler horen.</p>
-            <div class="row tussen">
-              <p class="m0 src">${zichtbaar.length} van de ${opdrachten.length} stuks${
-                alles ? "" : " — alleen wat al is ingeleverd of beoordeeld"}</p>
-              <button class="btn btn-klein" data-actie="toggleAlles" aria-pressed="${alles}">${
-                alles ? "Alleen ingeleverd werk" : "Toon al mijn werk"}</button>
-            </div>
-            ${!zichtbaar.length ? `<p class="m0">Er staat nog niets op ingeleverd of beoordeeld.
-              Zet de status in <a href="${esc(link("project/opdrachten"))}">Opdrachten</a>, of toon
-              al je werk om vooruit te plannen.</p>` : [...perMod].map(([mod, lijst]) => `
-              <h3>${esc(mod)}</h3>
-              <ul class="kernlijst">${lijst.map(o => `<li>
-                <p class="m0">${esc(o.titel)} <span class="src">${o.vorm ? `${esc(o.vorm)} · ` : ""}${
-                  o.herkansing ? "herkansing · " : ""}${o.telt ? "binnen" : esc(o.status)}</span></p>
-                <div class="row">${pijlers.map(p => {
-                  const aan = ppoBewijs()[p.id]?.[o.sleutel] === true;
-                  return `<button class="btn btn-klein" data-actie="hang" data-pijler="${esc(p.id)}"
-                    data-sleutel="${esc(o.sleutel)}" aria-pressed="${aan}"
-                    aria-label="${esc(o.titel)} aan pijler ${esc(p.naam)} hangen">${esc(p.naam)}</button>`;
-                }).join("")}</div>
-              </li>`).join("")}</ul>`).join("")}
+          ${!zichtbaar.length ? `<p class="ppo-msg ppo-leeg">Er staat nog niets op ingeleverd of beoordeeld.
+            Zet de status in <a href="${esc(link("project/opdrachten"))}">Opdrachten</a>, of toon
+            al je werk om vooruit te plannen.</p>` : `
+          <div class="ppo-tw ppo-werk">
+            <table>
+              <thead><tr><th scope="col">Werk</th><th scope="col">Status</th>${pijlers.map(p =>
+                `<th scope="col" class="ppo-k">${esc(p.naam)}</th>`).join("")}</tr></thead>
+              ${[...perMod].map(([titel, lijst]) => {
+                const m = mod(lijst[0].modId);
+                return `<tbody>
+                <tr class="ppo-modrij"><th class="ppo-mod" colspan="${2 + pijlers.length}" scope="rowgroup">${esc(titel)}${
+                  m?.jaar && m?.periode_nr ? `<span class="ppo-mono">J${esc(String(m.jaar))}P${esc(String(m.periode_nr))}</span>` : ""}</th></tr>
+                ${lijst.map(o => `<tr>
+                  <th scope="row"><span class="ppo-wt">${esc(o.titel)}${o.vorm ? ` <span class="ppo-tag">${esc(o.vorm)}</span>` : ""}${
+                    o.herkansing ? ` <span class="ppo-tag">herkansing</span>` : ""}</span></th>
+                  <td>${statusPil(o.status)}</td>
+                  ${pijlers.map(p => {
+                    const aan = ppoBewijs()[p.id]?.[o.sleutel] === true;
+                    return `<td class="ppo-k"><button type="button" class="ppo-kk" data-actie="hang" data-pijler="${esc(p.id)}"
+                      data-sleutel="${esc(o.sleutel)}" aria-pressed="${aan}"
+                      aria-label="${esc(o.titel)} aan pijler ${esc(p.naam)} hangen">${IC.vink}${esc(p.naam)}</button></td>`;
+                  }).join("")}
+                </tr>`).join("")}
+              </tbody>`;
+              }).join("")}
+            </table>
           </div>`}
+          <p class="ppo-prov">${IC.info}<span>Wat je ergens hebt gehangen blijft zichtbaar, ook als het nog niet is ingeleverd. De status zet je in <a href="${esc(link("project/opdrachten"))}">Opdrachten</a>.</span></p>
+        </section>`}
 
-        ${bewijssoortenVan(ppo).length ? `<div class="card">
-          <h2>Wat de opleiding als bewijs ziet</h2>
-          <p class="m0">Niet alles hiervan staat in deze app. Feedback, reflecties en ervaringen uit
+        ${bewijssoortenVan(ppo).length ? `<section class="ppo-box" aria-labelledby="ppo-ob">
+          <div class="ppo-box-h"><h2 id="ppo-ob">Wat de opleiding als bewijs ziet</h2></div>
+          <p class="ppo-msg">Niet alles hiervan staat in deze app. Feedback, reflecties en ervaringen uit
             stage of werkveld horen er net zo goed bij; die houd je in je eigen portfolio bij.</p>
-          <ul class="feiten">${bewijssoortenVan(ppo).map(b => `<li>${esc(b)}</li>`).join("")}</ul>
-        </div>` : ""}
+          <ul class="ppo-sl">${bewijssoortenVan(ppo).map(b => `<li>${esc(b)}</li>`).join("")}</ul>
+        </section>` : ""}
 
-        <p class="src">Wat je hier aanhangt staat in deze browser, niet in Brightspace en niet in de
+        <p class="ppo-herk">Wat je hier aanhangt staat in deze browser, niet in Brightspace en niet in de
           synchronisatie. <a href="${esc(link("ppo/eisen"))}">De eisen per jaar</a> ·
-          <a href="${esc(link("project/opdrachten"))}">De status van je opdrachten</a></p>`;
+          <a href="${esc(link("project/opdrachten"))}">De status van je opdrachten</a></p>
+      </div>`;
     };
 
     acties(main, {
-      // Alleen deze knop, de pijlerregel en de teller bijwerken: hertekenen zou de focus uit de
-      // knop halen die je net indrukte, en er staan hier tientallen regels onder elkaar.
+      // Alleen deze knop, het bord en de teller bijwerken: hertekenen zou de focus uit de knop
+      // halen die je net indrukte, en er staan hier tientallen regels onder elkaar.
       hang: el => {
         const aan = el.getAttribute("aria-pressed") !== "true";
         zetPpoBewijs(el.dataset.pijler, el.dataset.sleutel, aan);
@@ -162,13 +167,16 @@ export default {
 
         const opdrachten = alleOpdrachten(perModule, opdrachtStatussen(), app.modules);
         const perPijler = bewijsPerPijler(pijlers, ppoBewijs(), opdrachten);
+        const s = pijlerStand(perPijler);
         const regelEl = $("#ppostand", main);
-        if (regelEl) regelEl.textContent = stand(pijlerStand(perPijler));
+        if (regelEl) regelEl.innerHTML = stand(s);
+        const leegEl = $("#ppoleeg", main);
+        if (leegEl) leegEl.textContent = s.leeg.length ? `Nog zonder bewijs: ${s.leeg.join(", ")}.` : "";
         const kaart = $("#ppoportfolio", main);
-        if (kaart) kaart.innerHTML = portfolio(perPijler);
+        if (kaart) kaart.innerHTML = bord(perPijler);
         say(aan ? "Aan deze pijler gehangen" : "Niet meer aan deze pijler");
       },
-      toggleAlles: () => { alles = !alles; teken(); $$("[data-actie=toggleAlles]", main)[0]?.focus(); }
+      toggleAlles: () => { alles = !alles; teken(); $("[data-actie=toggleAlles]", main)?.focus(); }
     }, signal);
 
     teken();

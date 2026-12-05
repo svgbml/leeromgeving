@@ -1,20 +1,33 @@
-// Flashcards met FSRS. Het scherm wordt één keer opgebouwd; daarna wordt alleen de kaart
-// vervangen (#69), zodat filters, meter en focus blijven staan.
+// Flashcards met FSRS. Het scherm wordt één keer opgebouwd; daarna worden alleen de kaart en het
+// sessiepaneel vervangen (#69), zodat filters en focus blijven staan.
+// Opmaak volgens ontwerp F-01 Werkstation: kaart groot links, sessiepaneel rechts, filters in een
+// inklapbare witte balk. Klassen fc-* (style.css (sectie "Pagina: flashcards")) en lk-* (src/ui/flashcards-leskeuze.js).
 import { esc, rich, plain, shuffle, besteGelijkenis, gelijkenis } from "../domain/text.js";
 import { grade as srsGrade, preview, ivText, isLeech, localDay } from "../domain/srs.js";
-import { mask, toetsbaar, createQuizGenerator } from "../domain/quiz.js";
+import { mask, createQuizGenerator } from "../domain/quiz.js";
 import { sleutels, basisId, soortVan, clozeNr, clozes, slideVolgorde } from "../domain/kaarten.js";
 import { STD_LIMIET } from "../domain/stats.js";
 import { app, prog, bewaar, instellingen, noteerDag, fetchData, weightOf } from "../core/store.js";
-import { $, acties, say, toast } from "../core/dom.js";
+import { $, $$, acties, say } from "../core/dom.js";
 import { zetParams, link } from "../core/router.js";
-import { meters, confetti } from "../ui/motion.js";
+import { confetti } from "../ui/motion.js";
 import { veegbaar } from "../ui/swipe.js";
-import { laadExtra, engels, sterKnop, wisselSter, notitieHtml, notitieBewerker, bewaarNotitie, kaartVoet, linkTermen, verwantHtml, videoKnop, toonVideos } from "../ui/kaart-extra.js";
-import { SEP, lijst, keuzeZin, keuzeVeld, leesKeuze, toonKeuze, wisKeuze } from "../ui/keuzeveld.js";
+import { laadExtra, engels, sterKnop, wisselSter, notitieHtml, notitieBewerker, bewaarNotitie, kaartVoet, linkTermen, verwantHtml, videosVoor, toonVideos } from "../ui/kaart-extra.js";
+import { SEP, lijst, keuzeZin, leesKeuze, toonKeuze, wisKeuze, keuzeLabel } from "../ui/keuzeveld.js";
+import { lesKiezer, toonLesKeuze, nieuweLesKeuze, lesNamenZin } from "../ui/flashcards-leskeuze.js";
 
 const KNOPPEN = ["Opnieuw", "Moeilijk", "Goed", "Makkelijk"];
+const LIMIETEN = [5, 10, 15, 25, 40, 60];
+const MODI = [["", "Normaal", "Klaarstaande en nieuwe kaarten"], ["les", "Les", "Alle nieuwe kaarten van de gekozen lessen"], ["moeilijk", "Moeilijk", "Alleen moeilijke kaarten"], ["alle", "Alle", "Klaarstaande kaarten uit alle modules"]];
 const lesLabel = l => `Les ${l.nr} – ${l.titel}`;
+const lesKort = les => String(les || "").split(/\s+[–-]\s+/)[0];
+
+const ICOON = {
+  focus: `<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M1 5V1h4M11 1h4v4M15 11v4h-4M5 15H1v-4" fill="none" stroke="currentColor" stroke-width="1.6"></path></svg>`,
+  chev: `<svg class="fc-chev" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"></path></svg>`,
+  neer: `<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"></path></svg>`,
+  video: `<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="3" width="9" height="8" fill="none" stroke="currentColor" stroke-width="1.4"></rect><path d="M10 6l3-2v6l-3-2" fill="none" stroke="currentColor" stroke-width="1.4"></path></svg>`
+};
 
 // Context per module (voor "alle modules", #8): data, generator en voortgang.
 const ctxCache = new Map();
@@ -71,35 +84,144 @@ export default {
     const zelfde = app.flash && ["topic", "les", "ster", "modus"].every(k => gelijk(app.flash[k], f0[k])) && (f0.modus !== "alle" || app.flash.modus === "alle");
     if (!zelfde) app.flash = f0.modus === "alle" ? await bouwAlle(f0) : bouwSessie(f0);
     const f = app.flash;
-    const lessen = (app.data.lessen || []).filter(l => l.aantal > 0);
     const p0 = prog();
+    const isVraag = app.data.kaarttype === "vraag", woord = isVraag ? "vragen" : "kaarten";
+    const kaarten = app.gen.toetsbareKaarten;
+    const lesItems = (app.data.lessen || []).slice().sort((a, b) => a.nr - b.nr)
+      .map(l => ({ l, naam: lesLabel(l), n: kaarten.filter(b => b.les === lesLabel(l)).length })).filter(i => i.n > 0);
+    let gekozenLes = lijst(f.les).filter(x => lesItems.some(i => i.naam === x));
 
-    main.innerHTML = `
-      <div class="kop-rij"><h1 style="view-transition-name:titel">Flashcards</h1>
-        <button type="button" class="btn btn-klein" data-actie="focus" aria-pressed="false" title="Focusmodus (f)">Focus</button></div>
-      <p class="sub">${f.modus === "alle" ? "Alle modules · alleen kaarten die klaarstaan" : `<span style="view-transition-name:mod-${esc(app.mod.id)}">${esc(app.mod.titel)}</span>`}
-        ${f.modus === "les" ? ` · alle nieuwe kaarten van ${esc(keuzeZin(f.les, "lessen"))}` : f.modus === "moeilijk" ? " · alleen moeilijke kaarten" : ""}</p>
-      ${f.modus === "alle" ? "" : `<div class="row filters">
-        ${lessen.length ? keuzeVeld("fl", "Lessen", lessen.map(lesLabel), f.les, "Alle lessen", "lessen") : ""}
-        ${keuzeVeld("ft", "Onderwerpen", [...new Set(app.gen.toetsbareKaarten.map(b => b.onderwerp))], f.topic, "Alle onderwerpen", "onderwerpen")}
-        <label class="field">Nieuw per dag<select id="fn" data-wijzig="limiet">${[5, 10, 15, 25, 40, 60].map(v => `<option ${v === (p0.limiet ?? STD_LIMIET) ? "selected" : ""}>${v}</option>`).join("")}</select></label>
-        <label class="check"><input type="checkbox" id="fs" data-wijzig="filter"> Alleen gemarkeerd</label>
-      </div>`}
-      <p class="count" id="telling"></p>
-      <div class="meter" data-meter="flash" role="progressbar" aria-label="Voortgang sessie" aria-valuemin="0"><span></span></div>
-      <div id="kaartvak"></div>
-      <p class="src sneltoets-hint">Toetsen: spatie = omdraaien · 1–4 = beoordelen · z = ongedaan maken · s = ster · n = notitie · f = focus · ? = alle toetsen</p>`;
+    // Onderwerpen gegroepeerd per les, zoals in het ontwerp (een onderwerp staat bij de eerste les waarin het voorkomt).
+    const onderwerpGroepen = () => {
+      const gezien = new Set(), groepen = [];
+      for (const it of [...lesItems, { naam: "", l: null }]) {
+        const ow = [...new Set(kaarten.filter(b => it.naam ? b.les === it.naam : !lesItems.some(i => i.naam === b.les)).map(b => b.onderwerp))].filter(o => o && !gezien.has(o));
+        ow.forEach(o => gezien.add(o));
+        if (ow.length) groepen.push({ kop: it.l ? `Les ${it.l.nr}` : "Overig", ow });
+      }
+      return groepen;
+    };
+    const topicsAlle = onderwerpGroepen();
+    const aantalTopics = topicsAlle.reduce((n, g) => n + g.ow.length, 0);
+    const modusNu = f.modus || "";
+    const subTekst = () => f.modus === "alle" ? "Alle modules · alleen kaarten die klaarstaan"
+      : `<span style="view-transition-name:mod-${esc(app.mod.id)}">${esc(app.mod.titel)}</span>, ${esc(app.mod.periode || "")}.${
+        f.modus === "les" ? ` Alle nieuwe kaarten van ${esc(keuzeZin(f.les, "lessen"))}.` : f.modus === "moeilijk" ? " Alleen moeilijke kaarten." :
+        gekozenLes.length ? ` ${isVraag ? "Vragen" : "Kaarten"} uit ${esc(lesNamenZin(gekozenLes, lesItems).replace(/(les \d+) [^,]+/g, "$1"))}.` : ""}`;
+
+    main.innerHTML = `<div class="fc">
+      <div class="fc-head">
+        <div>
+          <h1 class="fc-h1" style="view-transition-name:titel">Flashcards</h1>
+          <p class="fc-mute fc-sub" id="fc-sub">${subTekst()}</p>
+        </div>
+        <div class="fc-tools">
+          <div class="fc-seg fc-modus" role="group" aria-label="Modus">${MODI.map(([m, t, uitleg]) => `<button type="button" data-actie="modus" data-modus="${m}" aria-pressed="${m === modusNu}" title="${esc(uitleg)}">${t}</button>`).join("")}</div>
+          <button type="button" class="fc-btn" data-actie="focus" aria-pressed="false" aria-keyshortcuts="f" title="Focusmodus (f)">${ICOON.focus}Focus <kbd class="fc-kbd">f</kbd></button>
+        </div>
+      </div>
+
+      ${f.modus === "alle" ? "" : `<details class="fc-box fc-filt"${matchMedia("(min-width: 760px)").matches ? " open" : ""}>
+        <summary>${ICOON.chev}<h2>Filters</h2><span class="fc-sum" id="fc-sum"></span></summary>
+        ${lesItems.length ? lesKiezer({ id: "fl", items: lesItems, gekozen: gekozenLes, eenheid: n => `${n} ${woord}` }) : ""}
+        <div class="fc-frow">
+          <div class="fc-fld"><span id="ft-lab">Onderwerpen</span>
+            <details class="fc-menu keuzemenu" data-veld="ft" data-alles="Alle onderwerpen" data-meer="onderwerpen">
+              <summary class="fc-btn fc-btn-s" aria-describedby="ft-lab"><span id="ft-uit">${esc(keuzeLabel(lijst(f.topic), "Alle onderwerpen", "onderwerpen"))}</span> ${ICOON.neer}</summary>
+              <div class="fc-pop" role="group" aria-label="Onderwerpen, meerdere tegelijk">
+                <div class="fc-pop-kop"><button type="button" class="fc-btn fc-btn-q fc-btn-s" data-actie="keuzeAlles" data-veld="ft">Alle onderwerpen</button><span class="fc-mute" data-telling="ft">${lijst(f.topic).length ? `${lijst(f.topic).length} van ${aantalTopics}` : `alle ${aantalTopics}`}</span></div>
+                ${topicsAlle.map(g => `<p>${esc(g.kop)}</p>${g.ow.map(o => `<label><input type="checkbox" data-keuze="ft" value="${esc(o)}" ${lijst(f.topic).includes(o) ? "checked" : ""}> ${esc(o)}</label>`).join("")}`).join("")}
+              </div>
+            </details>
+          </div>
+          <div class="fc-fld"><span id="fc-npd">Nieuw per dag</span>
+            <div class="fc-seg fc-num" role="group" aria-labelledby="fc-npd">${LIMIETEN.map(v => `<button type="button" data-actie="limiet" data-v="${v}" aria-pressed="${v === (p0.limiet ?? STD_LIMIET)}">${v}</button>`).join("")}</div>
+          </div>
+          <label class="fc-chk"><input type="checkbox" id="fs" data-wijzig="filter"> Alleen gemarkeerd</label>
+        </div>
+        <div class="fc-fmeta" role="status" id="fc-fmeta"></div>
+      </details>`}
+
+      <div class="fc-work">
+        <div id="kaartvak" class="fc-vak"></div>
+        <aside class="fc-box fc-sess" aria-labelledby="fc-sh">
+          <div class="fc-box-h"><h2 id="fc-sh">Sessie</h2><span class="fc-pill fc-b">${modusNu === "alle" ? "alle modules" : (MODI.find(m => m[0] === modusNu) || MODI[0])[1].toLowerCase()}</span></div>
+          <div class="fc-blk">
+            <p class="fc-m0" id="fc-teller"></p>
+            <div class="fc-bar" data-meter="flash" role="progressbar" aria-label="Voortgang sessie" aria-valuemin="0"><span></span></div>
+            <p class="visually-hidden" id="telling"></p>
+          </div>
+          <div class="fc-cnt"><div><span>Herhalen</span><b id="fc-n-herh">0</b></div><div><span>Nieuw</span><b id="fc-n-nieuw">0</b></div><div><span>Nog</span><b id="fc-n-nog">0</b></div></div>
+          ${f.modus === "alle" || f.cram ? "" : `<div class="fc-blk fc-mute fc-klein">Daglimiet nieuw: <b class="fc-mono fc-ink" id="fc-limiet">${p0.limiet ?? STD_LIMIET}</b></div>`}
+          <div class="fc-qh"><span>Wachtrij</span><span class="fc-mono fc-norm" id="fc-qbereik"></span></div>
+          <ol class="fc-ql" id="fc-wachtrij"></ol>
+          <p class="fc-qmore" id="fc-qmeer" hidden></p>
+        </aside>
+      </div>
+
+      <section class="fc-box fc-keys-box sneltoets-hint" aria-label="Sneltoetsen">
+        <ul class="fc-keys">
+          <li><kbd class="fc-kbd">spatie</kbd> omdraaien</li>
+          <li><kbd class="fc-kbd">1</kbd>–<kbd class="fc-kbd">4</kbd> beoordelen</li>
+          <li><kbd class="fc-kbd">z</kbd> ongedaan maken</li>
+          <li><kbd class="fc-kbd">s</kbd> ster</li>
+          <li><kbd class="fc-kbd">n</kbd> notitie</li>
+          <li><kbd class="fc-kbd">f</kbd> focus</li>
+          <li><kbd class="fc-kbd">?</kbd> alle toetsen</li>
+        </ul>
+      </section>
+    </div>`;
     if ($("#fs", main)) $("#fs", main).checked = f.ster;
     const vak = $("#kaartvak", main);
 
+    // Samenvatting in de filterbalk en de telling eronder.
+    function filterInfo() {
+      if (!$("#fc-sum", main)) return;
+      const topics = lijst(f.topic), lim = prog().limiet ?? STD_LIMIET;
+      $("#fc-sum", main).innerHTML = `${gekozenLes.length ? `<b>${gekozenLes.length}</b> ${gekozenLes.length === 1 ? "les" : "lessen"}` : "alle lessen"}, ${topics.length ? `<b>${topics.length}</b> onderwerp${topics.length === 1 ? "" : "en"}` : "alle onderwerpen"}, <b>${lim}</b> nieuw per dag${f.ster ? ", alleen gemarkeerd" : ""}`;
+      const p = prog();
+      const n = kaarten.filter(b => (!gekozenLes.length || gekozenLes.includes(b.les)) && (!topics.length || topics.includes(b.onderwerp)) && (!f.ster || p.sterren[b.id])).length;
+      $("#fc-fmeta", main).innerHTML = `<span><b>${n}</b> ${woord} in ${gekozenLes.length ? `${gekozenLes.length} ${gekozenLes.length === 1 ? "les" : "lessen"} <span class="fc-mute">(${esc(lesNamenZin(gekozenLes, lesItems))})</span>` : "alle lessen"}</span>`;
+      $("#fc-sub", main).innerHTML = subTekst();
+    }
+
+    function genVan(item) { return item.mod === app.mod.id ? app.gen : ctxCache.get(item.mod)?.gen || app.gen; }
+    function status(item) {
+      const c = prog(item.mod).cards[item.key];
+      return !c ? ["nieuw", "fc-b"] : isLeech(c) ? ["moeilijk", "fc-r"] : ["herhalen", "fc-a"];
+    }
+    function vraagTekst(item) {
+      const b = genVan(item).byId(basisId(item.key)); if (!b) return "";
+      // Bij een omgekeerde kaart is het begrip het antwoord: dat hoort niet in de wachtrij te staan.
+      return soortVan(item.key) === "omgekeerd" ? `Omgekeerde kaart · ${plain(b.onderwerp || "")}` : plain(b.begrip);
+    }
+
+    // Sessiepaneel: teller, meter, aantallen en de eerstvolgende kaarten.
     function kop() {
       const total = f.queue.length + f.done;
       $("#telling", main).textContent = `${f.done} van ${total} gedaan`;
-      const m = $(".meter", main);
+      $("#fc-teller", main).innerHTML = f.queue.length
+        ? `<span class="fc-big">${f.done + 1}</span> <span class="fc-mute">van</span> <span class="fc-mono">${total}</span> <span class="fc-mute">kaarten</span>`
+        : `<span class="fc-big">${f.done}</span> <span class="fc-mute">van</span> <span class="fc-mono">${total}</span> <span class="fc-mute">kaarten gedaan</span>`;
+      const m = $(".fc-bar", main);
       m.setAttribute("aria-valuemax", total); m.setAttribute("aria-valuenow", f.done);
       m.firstElementChild.style.width = `${total ? f.done / total * 100 : 0}%`;
-      meters(main);
+      let herh = 0, nieuw = 0;
+      for (const it of f.queue) prog(it.mod).cards[it.key] ? herh++ : nieuw++;
+      $("#fc-n-herh", main).textContent = herh; $("#fc-n-nieuw", main).textContent = nieuw; $("#fc-n-nog", main).textContent = f.queue.length;
+      if ($("#fc-limiet", main)) $("#fc-limiet", main).textContent = prog().limiet ?? STD_LIMIET;
+      const toon = f.queue.slice(0, 7);
+      $("#fc-qbereik", main).textContent = toon.length ? `${f.done + 1}–${f.done + toon.length}` : "leeg";
+      $("#fc-wachtrij", main).innerHTML = toon.map((it, i) => {
+        const b = genVan(it).byId(basisId(it.key)), [st, kl] = status(it);
+        return `<li${i ? "" : ` class="fc-now"`}><span class="fc-ln">${esc(lesKort(b?.les) || (f.modus === "alle" ? "" : "–"))}</span><span class="fc-qt">${i ? "" : "<b>Nu:</b> "}${esc(vraagTekst(it))}</span><span class="fc-st"><span class="fc-pill ${kl}">${st}</span></span></li>`;
+      }).join("") || `<li><span class="fc-ln"></span><span class="fc-qt fc-mute">Geen kaarten meer in de wachtrij.</span></li>`;
+      const rest = f.queue.length - toon.length, meer = $("#fc-qmeer", main);
+      meer.hidden = rest <= 0;
+      meer.innerHTML = `Daarna nog <span class="fc-mono">${rest}</span> kaart${rest === 1 ? "" : "en"}.`;
     }
+
+    const terugKnop = () => f.undo.length ? `<button type="button" class="fc-btn fc-btn-q fc-btn-s" data-actie="undo" aria-keyshortcuts="z" title="Ongedaan maken (z)">↶ Terug <kbd class="fc-kbd">z</kbd></button>` : "";
 
     async function teken() {
       kop();
@@ -112,50 +234,49 @@ export default {
       const inst = instellingen(), typen = inst.typen && soort !== "normaal";
       const cz = soort === "cloze" ? clozes(b)[clozeNr(item.key) - 1] : null;
       if (soort === "cloze" && !cz) { f.queue.shift(); return teken(); }
-      const isVraag = app.data.kaarttype === "vraag";
+      const isV = app.data.kaarttype === "vraag";
       const voor = soort === "omgekeerd"
-        ? `<p class="modelkop">Welk begrip hoort hierbij?</p><div class="tekst0 voor-tekst">${rich(mask(b))}</div>`
+        ? `<p class="fc-label">Welk begrip hoort hierbij?</p><div class="fc-atext tekst0">${rich(mask(b))}</div>`
         : soort === "cloze"
-          ? `${isVraag ? `<p class="modelkop">${rich(b.begrip)}</p>` : `<p class="modelkop">${esc(plain(b.begrip))} — vul in</p>`}<div class="tekst0 voor-tekst">${rich(cz.vraag)}</div>`
-          : `<p class="${isVraag ? "prompt flash-vraag" : "q"}">${rich(b.begrip)}</p>`;
+          ? `<p class="fc-label">${isV ? rich(b.begrip) : `${esc(plain(b.begrip))} — vul in`}</p><div class="fc-atext tekst0">${rich(cz.vraag)}</div>`
+          : `<h2 class="fc-qtext" id="fc-q">${rich(b.begrip)}</h2>`;
       const achter = soort === "cloze"
-        ? `<div class="tekst0">${rich(cz.vol)}</div>`
-        : `<p class="${soort === "omgekeerd" ? "q klein" : "achter-vraag"}">${rich(b.begrip)}</p><hr aria-hidden="true" class="scheiding"><div class="tekst0">${rich(b.uitleg)}</div>`;
-      const tags = `<div class="flash-tags"><span class="tag">${esc(b.onderwerp)}</span>${b.les ? `<span class="tag">${esc(b.les)}</span>` : ""}
-        ${f.modus === "alle" ? `<span class="tag">${esc(app.mod.titel)}</span>` : ""}
-        ${soort !== "normaal" ? `<span class="tag tag-extra">${soort === "omgekeerd" ? "omgekeerd" : "invullen"}</span>` : ""}
-        ${isLeech(c) ? `<span class="tag tag-moeilijk">moeilijke kaart</span>` : ""}${engels(b)}</div>`;
+        ? `<p class="fc-label">${isV ? rich(b.begrip) : esc(plain(b.begrip))}</p><div class="fc-atext tekst0">${rich(cz.vol)}</div>`
+        : `<h2 class="fc-qtext${soort === "omgekeerd" ? " fc-qklein" : ""}">${rich(b.begrip)}</h2><hr class="fc-sep" aria-hidden="true"><div class="fc-atext tekst0">${rich(b.uitleg)}</div>`;
+      const tags = `<div class="fc-tagrow">${b.les ? `<span class="fc-tag">${esc(lesKort(b.les))}</span>` : ""}<span class="fc-tag">${esc(b.onderwerp)}</span>
+        ${f.modus === "alle" ? `<span class="fc-tag">${esc(app.mod.titel)}</span>` : ""}
+        ${soort !== "normaal" ? `<span class="fc-pill fc-a">${soort === "omgekeerd" ? "omgekeerd" : "invullen"}</span>` : ""}
+        ${isLeech(c) ? `<span class="fc-pill fc-r">moeilijke kaart</span>` : ""}${engels(b)}</div>`;
+      const total = f.queue.length + f.done;
       vak.innerHTML = `
-        <div class="flip-scene">
-          <section class="card flash flip-kaart kaart-in" aria-label="Flashcard" aria-live="polite">
+        <section class="fc-card flip-kaart" aria-label="Flashcard" aria-live="polite">
+          <div class="fc-card-h">${tags}<div class="fc-ctools" id="fc-ctools">${sterKnop(b.id)}${terugKnop()}</div></div>
+          <div class="fc-card-b">
+            <p class="fc-mute fc-mono fc-nr">Kaart ${f.done + 1} van ${total}</p>
             <div class="flip-voor">
-              <div class="flash-top">${tags}${sterKnop(b.id)}</div>
               ${voor}
-              ${typen ? `<label class="typ-veld"><span class="visually-hidden">Jouw antwoord</span><input id="typ" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Typ je antwoord en druk op Enter"></label>` : ""}
+              ${typen ? `<label class="fc-typ"><span class="visually-hidden">Jouw antwoord</span><input id="typ" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Typ je antwoord en druk op Enter"></label>` : ""}
             </div>
             <div class="flip-achter" hidden>
-              <div class="flash-top">${tags}${sterKnop(b.id)}</div>
               <div id="typ-uitslag"></div>
               ${achter}
-              ${b.aanvulling ? `<p class="extra"><span class="tag tag-extra">aanvulling</span> ${rich(b.aanvulling)}</p>` : ""}
+              ${b.aanvulling ? `<p class="fc-extra"><span class="fc-pill fc-a">aanvulling</span> ${rich(b.aanvulling)}</p>` : ""}
               ${notitieHtml(b.id)}
-              ${isLeech(c) ? `<div class="leech-tip"><strong>Deze kaart ging ${c.lapses}× fout.</strong> Probeer hem kleiner te maken: schrijf in je eigen woorden één kernzin of een ezelsbruggetje op.
-                <button type="button" class="btn btn-klein" data-actie="notitie">Notitie toevoegen</button></div>` : ""}
+              ${isLeech(c) ? `<div class="fc-leech"><strong>Deze kaart ging ${c.lapses}× fout.</strong> Probeer hem kleiner te maken: schrijf in je eigen woorden één kernzin of een ezelsbruggetje op.
+                <button type="button" class="fc-btn fc-btn-s" data-actie="notitie">Notitie toevoegen</button></div>` : ""}
               <div id="notitievak"></div>
               ${verwantHtml(b)}
-              <div class="row kaart-acties">${videoKnop(b)}<button type="button" class="btn btn-klein" data-actie="notitie">Notitie (n)</button></div>
-              ${kaartVoet(b)}
+              <div class="fc-srcrow">${kaartVoet(b)}</div>
             </div>
-          </section>
-        </div>
-        <div id="knoppen">${toonKnop()}</div>`;
+          </div>
+          <div id="knoppen" class="fc-rate fc-rate-1">
+            <button type="button" class="fc-rb fc-rb-p" id="show" data-actie="omdraaien">${typen ? "Controleer" : "Toon antwoord"} <kbd class="fc-kbd" aria-hidden="true">spatie</kbd></button>
+          </div>
+          <p class="fc-hint" hidden>Op de telefoon: veeg naar links (opnieuw), rechts (goed) of omhoog (makkelijk).</p>
+        </section>`;
       if (typen) { const i = $("#typ", vak); i.focus(); i.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); omdraaien(); } }); }
       else $("#show", vak)?.focus();
       f.shown = false;
-      function toonKnop() {
-        return `<div class="row">${f.undo.length ? `<button type="button" class="btn" data-actie="undo" title="Ongedaan maken (z)">↶ Terug</button>` : ""}
-          <button type="button" class="btn btn-primary grow" id="show" data-actie="omdraaien">${typen ? "Controleer" : "Toon antwoord"} <span aria-hidden="true">(spatie)</span></button></div>`;
-      }
     }
 
     function omdraaien() {
@@ -164,8 +285,8 @@ export default {
       f.shown = true;
       const kaart = $(".flip-kaart", vak);
       $(".flip-achter", vak).hidden = false;
-      kaart.classList.remove("kaart-in"); kaart.classList.add("omgedraaid");
-      $(".flip-voor", vak).setAttribute("aria-hidden", "true");
+      $(".flip-voor", vak).hidden = true;
+      kaart.classList.add("omgedraaid");
       // Getypt antwoord vergelijken (#3).
       let voorstel = 2;
       const typ = $("#typ", vak);
@@ -174,16 +295,23 @@ export default {
         const juist = soort === "cloze" ? clozes(b)[clozeNr(item.key) - 1].antwoord : plain(b.begrip);
         const g = soort === "cloze" ? gelijkenis(typ.value, juist) : besteGelijkenis(typ.value, b.begrip);
         voorstel = g >= 0.85 ? 2 : g >= 0.6 ? 1 : 0;
-        $("#typ-uitslag", vak).innerHTML = `<p class="feedback ${voorstel === 2 ? "ok" : voorstel === 1 ? "" : "no"}"><strong>${voorstel === 2 ? "Goed" : voorstel === 1 ? "Bijna" : "Niet goed"}.</strong>
+        $("#typ-uitslag", vak).innerHTML = `<p class="fc-feedback"><span class="fc-pill ${voorstel === 2 ? "fc-g" : voorstel === 1 ? "fc-a" : "fc-r"}">${voorstel === 2 ? "Goed" : voorstel === 1 ? "Bijna" : "Niet goed"}</span>
           Jij: <em>${esc(typ.value || "–")}</em>${voorstel === 2 && g === 1 ? "" : ` · juist: <strong>${esc(juist)}</strong>`}</p>`;
       }
+      // Notitie en video komen in de kop van de kaart erbij zodra het antwoord te zien is.
+      const videoAan = instellingen().videos, nv = videoAan ? videosVoor(app.mod.id, b.les).length : 0;
+      $("#fc-ctools", vak).innerHTML = `${sterKnop(b.id)}
+        <button type="button" class="fc-btn fc-btn-q fc-btn-s" data-actie="notitie" aria-keyshortcuts="n">Notitie <kbd class="fc-kbd">n</kbd></button>
+        ${videoAan ? `<button type="button" class="fc-btn fc-btn-q fc-btn-s btn-video" data-actie="videos" data-id="${esc(b.id)}" aria-haspopup="dialog">${ICOON.video}Video${nv ? ` (${nv})` : ""}</button>` : ""}
+        ${terugKnop()}`;
       const r = instellingen().retentie;
-      $("#knoppen", vak).innerHTML = `<div class="grade" role="group" aria-label="Hoe goed wist je het?">
-        ${KNOPPEN.map((l, g) => `<button type="button" class="btn ${g === voorstel ? "btn-primary" : ""}" data-actie="beoordeel" data-g="${g}">${l}${f.cram ? "" : `<small>${ivText(preview(c, g, Date.now(), r))}</small>`}<span class="visually-hidden"> (toets ${g + 1})</span></button>`).join("")}
-      </div>${f.undo.length ? `<button type="button" class="btn btn-klein" data-actie="undo">↶ Vorige kaart terug (z)</button>` : ""}
-      <p class="src veeg-hint">Op de telefoon: veeg naar links (opnieuw), rechts (goed) of omhoog (makkelijk).</p>`;
+      const k = $("#knoppen", vak);
+      k.className = "fc-rate";
+      k.setAttribute("role", "group"); k.setAttribute("aria-label", "Hoe goed wist je het?");
+      k.innerHTML = KNOPPEN.map((l, g) => `<button type="button" class="fc-rb fc-r${g + 1}${g === voorstel ? " fc-voorstel" : ""}" data-actie="beoordeel" data-g="${g}" aria-keyshortcuts="${g + 1}"><span class="fc-lb">${l}</span>${f.cram ? "" : `<span class="fc-iv">${ivText(preview(c, g, Date.now(), r))}</span>`}<kbd class="fc-kbd" aria-hidden="true">${g + 1}</kbd><span class="visually-hidden"> (toets ${g + 1})</span></button>`).join("");
+      $(".fc-hint", vak).hidden = false;
       linkTermen($(".flip-achter", vak), b.id);
-      $(`.grade [data-g="${voorstel}"]`, vak)?.focus();
+      $(`[data-g="${voorstel}"]`, vak)?.focus();
       say(`Antwoord: ${plain(b.uitleg).slice(0, 160)}`);
       veegbaar(kaart, g => beoordeel(g), signal);
     }
@@ -223,22 +351,28 @@ export default {
       const p = prog();
       const next = Object.values(p.cards).map(c => c.due).filter(d => d > Date.now()).sort((a, b) => a - b)[0];
       const hard = f.modus === "alle" ? 0 : app.gen.toetsbareKaarten.filter(b => isLeech(p.cards[b.id])).length;
-      vak.innerHTML = `<div class="card kaart-in"><h2 class="kop0">Klaar voor nu</h2>
-        <p>Er staan geen kaarten meer klaar.${next && f.modus !== "alle" ? ` Volgende herhaling: ${new Date(next).toLocaleString("nl-NL", { weekday: "long", hour: "2-digit", minute: "2-digit" })}.` : ""}</p>
-        <div class="row">
-          ${f.modus !== "alle" ? `<button type="button" class="btn btn-primary" data-actie="nogmaals">Oefen deze selectie nog een keer</button>` : ""}
-          ${hard ? `<a class="btn" href="${link("flashcards", { modus: "moeilijk" })}">Alleen moeilijke kaarten (${hard})</a>` : ""}
-          ${f.undo.length ? `<button type="button" class="btn" data-actie="undo">↶ Laatste terug</button>` : ""}
-          <a class="btn" href="#/vandaag">Naar Vandaag</a>
-        </div></div>`;
+      vak.innerHTML = `<section class="fc-card fc-klaar" aria-labelledby="fc-klaar-h">
+        <div class="fc-card-b">
+          <h2 class="fc-qtext" id="fc-klaar-h">Klaar voor nu</h2>
+          <p class="fc-atext fc-klaar-p">Er staan geen kaarten meer klaar.${next && f.modus !== "alle" ? ` Volgende herhaling: ${new Date(next).toLocaleString("nl-NL", { weekday: "long", hour: "2-digit", minute: "2-digit" })}.` : ""}</p>
+        </div>
+        <div class="fc-rate fc-rate-knoppen">
+          ${f.modus !== "alle" ? `<button type="button" class="fc-btn fc-btn-p" data-actie="nogmaals">Oefen deze selectie nog een keer</button>` : ""}
+          ${hard ? `<a class="fc-btn" href="${link("flashcards", { modus: "moeilijk" })}">Alleen moeilijke kaarten (${hard})</a>` : ""}
+          ${f.undo.length ? `<button type="button" class="fc-btn" data-actie="undo">↶ Laatste terug</button>` : ""}
+          <a class="fc-btn" href="#/vandaag">Naar Vandaag</a>
+        </div></section>`;
       if (f.done && !f.gevierd) { f.gevierd = true; confetti($("h2", vak)); }
     }
 
     const filters = () => {
-      const nf = { topic: leesKeuze("ft", main), les: leesKeuze("fl", main), ster: $("#fs", main)?.checked || false, modus: "" };
+      const modus = f.modus === "les" || f.modus === "moeilijk" ? f.modus : "";
+      const nf = { topic: leesKeuze("ft", main), les: gekozenLes.slice(), ster: $("#fs", main)?.checked || false, modus };
       app.flash = bouwSessie(nf); Object.assign(f, app.flash);
-      zetParams({ t: nf.topic.join(SEP), les: nf.les.join(SEP), ster: nf.ster ? 1 : "" });
+      zetParams({ t: nf.topic.join(SEP), les: nf.les.join(SEP), ster: nf.ster ? 1 : "", modus });
+      filterInfo();
       teken();
+      say(`${f.queue.length} kaart${f.queue.length === 1 ? "" : "en"} in deze sessie`);
     };
     const notitie = () => {
       const item = f.queue[0]; if (!item || !f.shown) return;
@@ -253,10 +387,25 @@ export default {
       (knop || $("[data-actie=focus]", main))?.setAttribute("aria-pressed", String(aan));
       say(aan ? "Focusmodus aan. Esc om te stoppen." : "Focusmodus uit");
     };
+    const lesKlik = el => {
+      gekozenLes = nieuweLesKeuze(el, gekozenLes, lesItems);
+      toonLesKeuze(main, gekozenLes);
+      filters();
+    };
     acties(main, {
       filter: filters,
+      lesChip: lesKlik, lesToets: lesKlik,
       keuzeAlles: el => { say(wisKeuze(el.dataset.veld, main)); filters(); },
-      limiet: el => { prog().limiet = +el.value; bewaar(); filters(); },
+      limiet: el => {
+        prog().limiet = +el.dataset.v; bewaar();
+        for (const k of $$("[data-actie=limiet]", main)) k.setAttribute("aria-pressed", String(k === el));
+        filters();
+      },
+      modus: el => {
+        const m = el.dataset.modus;
+        location.hash = m === "alle" ? link("flashcards", { modus: "alle" })
+          : link("flashcards", { modus: m, les: gekozenLes.join(SEP), t: lijst(f.topic).join(SEP), ster: f.ster ? 1 : "" });
+      },
       omdraaien, beoordeel: el => beoordeel(+el.dataset.g), undo, notitie,
       ster: el => wisselSter(el.dataset.id, el),
       videos: el => toonVideos(app.gen.byId(el.dataset.id)),
@@ -269,11 +418,12 @@ export default {
       if (!f.shown && (e.key === " " || e.key === "Enter") && document.activeElement?.id !== "show") { e.preventDefault(); omdraaien(); }
       else if (f.shown && ["1", "2", "3", "4"].includes(e.key)) { e.preventDefault(); beoordeel(+e.key - 1); }
       else if (e.key === "z") undo();
-      else if (e.key === "s" && f.queue[0]) { const k = $(f.shown ? ".flip-achter .ster" : ".flip-voor .ster", vak); wisselSter(basisId(f.queue[0].key), k); }
+      else if (e.key === "s" && f.queue[0]) wisselSter(basisId(f.queue[0].key), $(".fc-ctools .ster", vak));
       else if (e.key === "n") { e.preventDefault(); notitie(); }
       else if (e.key === "f") focus();
       else if (e.key === "Escape" && document.body.classList.contains("focus")) focus();
     }, { signal });
+    filterInfo();
     teken();
   }
 };

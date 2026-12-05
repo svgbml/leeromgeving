@@ -85,7 +85,7 @@ schrijf("index.html", html);
 
 // Service worker (#72, #73).
 const shell = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "icon.svg",
-  ...bestanden("src", [".js"]), "fonts/ibm-plex-sans-var.woff2", ...bestanden("img", [".png"]).filter(p => /icon/.test(p)),
+  ...bestanden("src", [".js"]), "fonts/source-sans-3-var.woff2", "fonts/source-sans-3-italic-var.woff2", "fonts/jetbrains-mono-var.woff2", ...bestanden("img", [".png"]).filter(p => /icon/.test(p)),
   "data/modules.json", "data/index.json", "data/woordenlijst.json", "data/videos.json",
 ].filter(p => p === "./" || existsSync(join(UIT, p)));
 const hash = createHash("sha256");

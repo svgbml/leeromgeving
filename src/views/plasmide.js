@@ -1,17 +1,29 @@
 // Plasmidebouwer (module "DNA kraak de code"): zelf een plasmide in elkaar zetten, de app controleert
 // het en legt per bevinding uit waarom het klopt of niet. De regels staan in src/domain/plasmide.js.
-// Opbouw van het scherm: opdracht kiezen · circulaire plasmidekaart · palet · constructie in leesrichting
-// (met de transcriptie- en eiwitspanen eromheen) · uitleg van het gekozen onderdeel · uitslag · naslag.
+// Opbouw (ontwerp P-08 "constructie bovenaan"): opdracht kiezen · opdrachtkaart · constructie in
+// leesrichting over de volle breedte · plasmidekaart naast de uitslag · palet naast het detail · naslag.
+// Foutmarkeringen (open leesraam, ontbrekend stopcodon) verschijnen pas na "Controleer plasmide".
 import { esc } from "../domain/text.js";
 import { app } from "../core/store.js";
 import { $, acties, say, toast } from "../core/dom.js";
 import { link, zetParams } from "../core/router.js";
 import { confetti } from "../ui/motion.js";
-import { ONDERDELEN, SOORTEN, OPDRACHTEN, onderdeel, opdracht, controleer, lengte, GASTHEERNAAM } from "../domain/plasmide.js";
+import { ONDERDELEN, SOORTEN, OPDRACHTEN, onderdeel, opdracht, controleer, GASTHEERNAAM } from "../domain/plasmide.js";
 
 const SLEUTEL = id => `leeromgeving:plasmide:${id}`;
-const GASTHEERKORT = { pro: "prokaryoot", euk: "eukaryoot", beide: "pro + euk" };
+const GASTHEERKORT = { pro: "pro", euk: "euk", beide: "pro + euk" };
+const GASTHEERPILL = { pro: "E. coli", euk: "humane cel" };
 const BEVINDING = { fout: "Fout", letop: "Let op", goed: "Goed", info: "Ter info" };
+const PILL = { fout: "r", letop: "a", goed: "g", info: "x" };
+const SOORTNOTE = {
+  basis: "Waar op de cirkel maakt niet uit.",
+  transcriptie: "Waar RNA-polymerase begint en loslaat.",
+  translatie: "Waar het ribosoom instapt; ligt bínnen de transcriptie-elementen.",
+  codering: "In hetzelfde leesraam."
+};
+const CHEV = `<svg class="pl-chev" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>`;
+const somBp = delen => delen.reduce((n, d) => n + d.bp, 0);
+const meervoud = (n, een, veel) => `${n} ${n === 1 ? een : veel}`;
 
 // ---------- opslag per module en per opdracht ----------
 function laadStaat(modId) {
@@ -27,175 +39,267 @@ function laadStaat(modId) {
 }
 const bewaarStaat = (modId, alles) => { try { localStorage.setItem(SLEUTEL(modId), JSON.stringify(alles)); } catch {} };
 
-// ---------- circulaire plasmidekaart ----------
-const CX = 340, CY = 282, R = 150, DIK = 26, GAT = 2.4, MINHOEK = 9;
-const rad = g => (g - 90) * Math.PI / 180;
-const punt = (r, g) => [CX + r * Math.cos(rad(g)), CY + r * Math.sin(rad(g))];
-const nr = n => n.toFixed(1);
-
-function boog(r, g1, g2) {
-  const [x1, y1] = punt(r, g1), [x2, y2] = punt(r, g2);
-  return `M${nr(x1)} ${nr(y1)}A${r} ${r} 0 ${g2 - g1 > 180 ? 1 : 0} 1 ${nr(x2)} ${nr(y2)}`;
-}
-
-// Verdeelt de 360 graden over de onderdelen: elk minstens MINHOEK, de rest naar verhouding van de bp.
-function verdeel(delen) {
-  const vrij = 360 - delen.length * GAT;
-  const bpTot = delen.reduce((n, d) => n + d.bp, 0) || 1;
-  const extra = Math.max(0, vrij - delen.length * MINHOEK);
-  const vast = delen.length * MINHOEK > vrij;
-  let g = GAT / 2;
-  return delen.map(d => {
-    const hoek = vast ? vrij / delen.length : MINHOEK + extra * (d.bp / bpTot);
-    const s = { d, g1: g, g2: g + hoek, mid: g + hoek / 2, hoek };
-    g += hoek + GAT;
-    return s;
-  });
-}
-
-function kaartSvg(ids, sel) {
-  const delen = ids.map(onderdeel).filter(Boolean);
-  const kb = (lengte(ids) / 1000).toFixed(1).replace(".", ",");
-  const ticks = Array.from({ length: 72 }, (_, i) => i * 5).map(g => {
-    const lang = g % 45 === 0;
-    const [x1, y1] = punt(R + DIK / 2 + 6, g), [x2, y2] = punt(R + DIK / 2 + (lang ? 13 : 9), g);
-    return `<line x1="${nr(x1)}" y1="${nr(y1)}" x2="${nr(x2)}" y2="${nr(y2)}" class="pl-tick${lang ? " lang" : ""}"/>`;
-  }).join("");
-
-  const segmenten = verdeel(delen);
-  const vlakken = segmenten.map((s, i) => {
-    const richting = (s.d.rol === "promotor" || s.d.codeert) && s.hoek >= 12;
-    const g2 = richting ? s.g2 - 3.4 : s.g2;
-    const [px, py] = punt(R, s.g2 + 0.2);
-    const [ax, ay] = punt(R + DIK / 2, g2), [bx, by] = punt(R - DIK / 2, g2);
-    return `<g class="pl-seg pl-s-${s.d.soort}${i === sel ? " aan" : ""}" data-actie="kiesDeel" data-i="${i}">
-      <title>${esc(s.d.lang)}</title>
-      ${i === sel ? `<path d="${boog(R, s.g1 - 0.6, s.g2 + 0.6)}" class="pl-halo"/>` : ""}
-      <path d="${boog(R, s.g1, g2)}" class="pl-vlak"/>
-      ${richting ? `<polygon points="${nr(ax)} ${nr(ay)} ${nr(px)} ${nr(py)} ${nr(bx)} ${nr(by)}" class="pl-vlak-vol"/>` : ""}
-    </g>`;
-  }).join("");
-
-  const labels = segmenten.map((s, i) => {
-    const rechts = Math.cos(rad(s.mid)) >= -0.02;
-    const [x1, y1] = punt(R + DIK / 2 + 2, s.mid), [x2, y2] = punt(R + DIK / 2 + 26, s.mid);
-    const hx = x2 + (rechts ? 12 : -12);
-    return `<g class="pl-label pl-s-${s.d.soort}${i === sel ? " aan" : ""}" data-actie="kiesDeel" data-i="${i}">
-      <path d="M${nr(x1)} ${nr(y1)}L${nr(x2)} ${nr(y2)}L${nr(hx)} ${nr(y2)}" class="pl-leader"/>
-      <text x="${nr(hx + (rechts ? 5 : -5))}" y="${nr(y2 + 4)}" text-anchor="${rechts ? "start" : "end"}">${esc(s.d.naam)}</text>
-    </g>`;
-  }).join("");
-
-  const omschrijving = delen.length
-    ? `Plasmidekaart met ${delen.length} onderdelen, met de klok mee: ${delen.map(d => d.lang).join(", ")}.`
-    : "Lege plasmidekaart: nog geen onderdelen geplaatst.";
-
-  // Bijgesneden rond de ring plus de labels eromheen, zodat de kaart de kaartbreedte goed vult.
-  return `<svg viewBox="80 80 520 408" class="pl-svg" role="img" aria-label="${esc(omschrijving)}">
-    ${ticks}
-    <circle cx="${CX}" cy="${CY}" r="${R}" class="pl-ring"/>
-    <circle cx="${CX}" cy="${CY}" r="${R - DIK / 2}" class="pl-rand"/>
-    <circle cx="${CX}" cy="${CY}" r="${R + DIK / 2}" class="pl-rand"/>
-    ${vlakken}
-    ${labels}
-    <text x="${CX}" y="${CY - 6}" class="pl-mid-naam" text-anchor="middle">pLEP</text>
-    <text x="${CX}" y="${CY + 18}" class="pl-mid-bp" text-anchor="middle">${delen.length ? `± ${kb} kb` : "nog leeg"}</text>
-    <text x="${CX}" y="${CY + 38}" class="pl-mid-n" text-anchor="middle">${delen.length} onderdeel${delen.length === 1 ? "" : "en"}</text>
-  </svg>`;
-}
-
-// ---------- constructie in leesrichting, met de spanen eromheen ----------
-// Rij 1 = transcriptie-eenheid (promotor t/m terminator), rij 2 = de onderdelen, rij 3 = de eiwitten.
-function spanen(delen) {
+// ---------- leesramen en de plek van een ontbrekend stopcodon ----------
+// Een leesraam loopt van een ATG tot het eerstvolgende stopcodon. Zonder stop eindigt het na het
+// laatste coderende onderdeel erachter; daar hoort dan het stopcodon (de "open plek").
+function leesramen(delen) {
   const uit = [];
+  delen.forEach((d, i) => {
+    if (d.rol !== "start" || uit.some(r => i <= r.tot)) return;
+    let stop = -1;
+    for (let j = i + 1; j < delen.length; j++) if (delen[j].rol === "stop") { stop = j; break; }
+    if (stop >= 0) { uit.push({ van: i, tot: stop, open: false }); return; }
+    let laatst = i;
+    for (let j = i + 1; j < delen.length; j++) if (delen[j].codeert) laatst = j;
+    uit.push({ van: i, tot: laatst, open: true });
+  });
+  return uit;
+}
+function transcriptie(delen) {
   const prom = delen.findIndex(d => d.rol === "promotor");
   let term = -1;
   for (let i = delen.length - 1; i >= 0; i--) if (delen[i].rol === "terminator") { term = i; break; }
-  if (prom >= 0 && term > prom) uit.push({ rij: 1, van: prom, tot: term, soort: "tx", tekst: "transcriptie-eenheid → mRNA" });
-
-  const eiwitten = [];
-  delen.forEach((d, i) => {
-    if (d.rol !== "start") return;
-    if (eiwitten.some(e => i <= e.tot)) return; // dit ATG ligt al binnen een eerder leesraam
-    let eind = -1;
-    for (let j = i + 1; j < delen.length; j++) if (delen[j].rol === "stop") { eind = j; break; }
-    eiwitten.push({ van: i, tot: eind === -1 ? delen.length - 1 : eind, open: eind === -1 });
-  });
-  eiwitten.forEach((e, k) => uit.push({
-    rij: 3, van: e.van, tot: e.tot, soort: e.open ? "open" : "eiwit",
-    tekst: e.open ? "leesraam zonder stopcodon" : `eiwit${eiwitten.length > 1 ? ` ${k + 1}` : ""}`
-  }));
-  return uit;
+  return prom >= 0 && term > prom ? { van: prom, tot: term } : null;
 }
 
-function stripHtml(ids, sel) {
-  const delen = ids.map(onderdeel).filter(Boolean);
-  if (!delen.length) {
-    return `<p class="pl-leeg">Nog niets geplaatst. Kies hiernaast een onderdeel; het komt achter het onderdeel dat je geselecteerd hebt, of anders aan het eind.</p>`;
+// ---------- constructie in leesrichting (lineaire SVG) ----------
+const LX = 60, LB = 1110, MINW = 30;
+function lineairSvg(delen, sel, gat) {
+  // Blokken: de onderdelen, plus na controleren een gestippeld vak op de open plek.
+  const blokken = delen.map((d, i) => ({ d, i }));
+  if (gat) blokken.splice(gat.na + 1, 0, { gat: true });
+  const n = blokken.length, totaal = somBp(delen) || 1;
+  const extra = Math.max(0, LB - n * MINW);
+  let x = LX;
+  for (const b of blokken) {
+    b.w = n * MINW > LB ? LB / n : MINW + (b.gat ? 0 : extra * (b.d.bp / totaal));
+    b.x = x; x += b.w;
   }
-  const vakken = delen.map((d, i) => `<button type="button" class="pl-chip pl-s-${d.soort}${i === sel ? " aan" : ""}" style="grid-area:2/${i + 1}/3/${i + 2}"
-      data-actie="kiesDeel" data-i="${i}" aria-pressed="${i === sel}" title="${esc(d.lang)}">
-      <span class="pl-chip-n">${esc(d.naam)}</span>
-      <span class="visually-hidden">, ${esc(d.lang)}, plek ${i + 1} van ${delen.length}</span>
-    </button>`).join("");
-  const bogen = spanen(delen).map(s =>
-    `<span class="pl-span pl-span-${s.soort}" style="grid-area:${s.rij}/${s.van + 1}/${s.rij + 1}/${s.tot + 2}"><span>${esc(s.tekst)}</span></span>`).join("");
-  return `<div class="pl-strip-schuif"><div class="pl-strip" style="grid-template-columns:repeat(${delen.length},minmax(4rem,1fr))">${bogen}${vakken}</div></div>`;
+  const xVan = i => blokken.find(b => b.i === i)?.x ?? LX;
+  const xTot = i => { const b = blokken.find(b => b.i === i); return b ? b.x + b.w : LX; };
+
+  const tx = transcriptie(delen);
+  let svg = "";
+  if (tx) {
+    const x1 = xVan(tx.van), x2 = xTot(tx.tot), mrna = somBp(delen.slice(tx.van, tx.tot + 1));
+    svg += `<text class="pl-svl pl-t-tx" x="${x1 + 4}" y="18">Transcriptie-eenheid: van ${esc(delen[tx.van].naam)} tot ${esc(delen[tx.tot].naam)}, ${mrna} bp mRNA</text>
+      <rect x="${x1}" y="24" width="${x2 - x1}" height="13" class="pl-tx-vlak"/>
+      <path d="M${x1 + 4} 30.5H${x2 - 9}" class="pl-tx-lijn"/>
+      <path d="M${x2 - 9} 30.5l-7-3.5v7z" class="pl-tx-pijl"/>
+      <path d="M${x1 + 2} 24v13" class="pl-tx-start"/>`;
+  }
+
+  for (const b of blokken) {
+    const mx = b.x + b.w / 2;
+    if (b.gat) {
+      svg += `<g class="pl-l-gat"><rect x="${b.x}" y="50" width="${b.w}" height="56"/>
+        <text x="${mx}" y="75" text-anchor="middle" class="pl-l-gat-n">stop?</text>
+        <text x="${mx}" y="92" text-anchor="middle" class="pl-l-gat-s">ontbreekt</text></g>`;
+      continue;
+    }
+    const breed = b.w >= 50;
+    svg += `<g class="pl-l-blok pl-s-${b.d.soort}${b.i === sel ? " aan" : ""}" data-actie="kiesDeel" data-i="${b.i}">
+      <title>${esc(b.d.lang)}, ${b.d.bp} bp</title>
+      <rect x="${b.x}" y="50" width="${b.w}" height="56" class="pl-l-vlak"/>
+      <rect x="${b.x}" y="50" width="${b.w}" height="6" class="pl-l-kop"/>
+      <text x="${mx}" y="${breed ? 78 : 80}" text-anchor="middle" class="pl-l-naam${breed ? "" : " klein"}">${esc(b.d.naam)}</text>
+      ${breed ? `<text x="${mx}" y="95" text-anchor="middle" class="pl-svm">${b.d.bp} bp${b.d.rol === "marker" && b.w > 200 ? " · selectiemarker" : ""}</text>` : ""}
+    </g>`;
+  }
+
+  // Invoegpunt: na het geselecteerde onderdeel, anders aan het eind.
+  if (delen.length) {
+    const ix = sel >= 0 ? xTot(sel) : xTot(delen.length - 1);
+    const tekst = sel >= 0 ? `invoegpunt na ${delen[sel].naam}` : "invoegpunt aan het eind";
+    const rechts = ix > 600;
+    svg += `<path d="M${ix} 40v120" class="pl-ip-lijn"/><path d="M${ix - 7} 36h14l-7 9z" class="pl-ip-pijl"/>
+      <text class="pl-svl pl-t-ink" x="${rechts ? ix - 14 : ix + 14}" y="45" text-anchor="${rechts ? "end" : "start"}">${esc(tekst)}</text>`;
+  }
+
+  // bp-as: streepjes op elke grens, getallen alleen waar ze niet botsen.
+  const grenzen = [{ x: LX, bp: 0 }];
+  let bp = 0;
+  for (const b of blokken) { if (!b.gat) bp += b.d.bp; grenzen.push({ x: b.x + b.w, bp }); }
+  svg += `<path d="${grenzen.map(g => `M${g.x.toFixed(1)} 106v9`).join("")}M${LX} 115H${LX + LB}" class="pl-as"/>`;
+  let vorige = -999;
+  grenzen.forEach((g, k) => {
+    const laatste = k === grenzen.length - 1;
+    if (g.x - vorige < 46 && !laatste) return;
+    if (laatste && g.x - vorige < 46 && k > 0) svg = svg.replace(/<text class="pl-svm pl-as-t"[^>]*>[^<]*<\/text>$/, "");
+    svg += `<text class="pl-svm pl-as-t" x="${g.x.toFixed(1)}" y="130" text-anchor="middle">${g.bp}</text>`;
+    vorige = g.x;
+  });
+  svg += `<text class="pl-svm" x="${LX}" y="146" font-size="9">bp vanaf het begin van de constructie · korte onderdelen staan breder dan de schaal</text>`;
+
+  // Leesramen onder de blokken.
+  const ramen = leesramen(delen);
+  ramen.forEach((r, k) => {
+    const x1 = xVan(r.van), x2 = r.open && gat && gat.na === r.tot ? xTot(r.tot) : xTot(r.tot);
+    const namen = delen.slice(r.van, r.tot + 1).filter(d => d.codeert || d.rol === "start").map(d => d.naam);
+    const fout = r.open && gat && gat.na === r.tot;
+    svg += `<rect x="${x1}" y="158" width="${Math.max(4, x2 - x1)}" height="13" class="pl-lr-vlak"/>
+      <path d="M${x1 + 4} 164.5H${x2 - 4}" class="pl-lr-lijn"/>
+      ${fout ? `<path d="M${x2} 158v13" class="pl-lr-open"/><text class="pl-svl pl-t-fout" x="${x2 + 8}" y="169">open: geen stop</text>` : ""}
+      <text class="pl-svl pl-t-cod" x="${x1 + 4}" y="188">${ramen.length > 1 ? `Eiwit ${k + 1}: ` : "Leesraam van het eiwit: "}${esc(namen.join(" · "))}${ramen.length === 1 && namen.length > 2 ? " in één raam" : ""}</text>`;
+  });
+
+  const beschrijving = `De constructie van links naar rechts: ${delen.map(d => `${d.naam} ${d.bp} bp`).join(", ")}. Samen ${somBp(delen)} bp.`
+    + (tx ? ` Boven de blokken loopt de transcriptie-eenheid van ${delen[tx.van].naam} tot ${delen[tx.tot].naam}.` : "")
+    + (ramen.length ? ` Onder de blokken ${ramen.length === 1 ? "loopt het leesraam" : `lopen ${ramen.length} leesramen`}.` : "")
+    + (gat ? ` Na ${delen[gat.na].naam} staat een rood gestippeld vak: daar hoort het stopcodon, en dat ontbreekt.` : "");
+  return `<svg class="pl-con-svg" viewBox="0 0 1200 196" role="img" aria-label="${esc(beschrijving)}">${svg}</svg>`;
+}
+
+// ---------- circulaire plasmidekaart ----------
+const CX = 130, CY = 130, R = 78, GAT = 1.2, MINHOEK = 2.6;
+const rad = g => (g - 90) * Math.PI / 180;
+const punt = (r, g) => [CX + r * Math.cos(rad(g)), CY + r * Math.sin(rad(g))];
+const nr = n => n.toFixed(1);
+function boog(g1, g2) {
+  const [x1, y1] = punt(R, g1), [x2, y2] = punt(R, g2);
+  return `M${nr(x1)} ${nr(y1)}A${R} ${R} 0 ${g2 - g1 > 180 ? 1 : 0} 1 ${nr(x2)} ${nr(y2)}`;
+}
+function kaartSvg(delen, sel, gat) {
+  const items = delen.map((d, i) => ({ d, i, bp: d.bp }));
+  if (gat) items.splice(gat.na + 1, 0, { gat: true, bp: 0 });
+  const vrij = 360 - items.length * GAT, tot = somBp(delen) || 1;
+  const rest = Math.max(0, vrij - items.length * MINHOEK);
+  let g = GAT / 2;
+  for (const it of items) {
+    it.hoek = items.length * MINHOEK > vrij ? vrij / items.length : MINHOEK + rest * (it.bp / tot);
+    it.g1 = g; it.g2 = g + it.hoek; it.mid = g + it.hoek / 2; g += it.hoek + GAT;
+  }
+  let bogen = "", labels = "", klein = 0;
+  for (const it of items) {
+    if (it.gat) {
+      bogen += `<path d="${boog(it.g1, it.g2)}" class="pl-k-gat-z"/><path d="${boog(it.g1, it.g2)}" class="pl-k-gat"/>`;
+      const [x1, y1] = punt(R + 6, it.mid), [x2, y2] = punt(R + 30, it.mid);
+      const rechts = Math.cos(rad(it.mid)) >= 0;
+      labels += `<path d="M${nr(x1)} ${nr(y1)}L${nr(x2)} ${nr(y2)}" class="pl-k-gatlijn"/>
+        <circle cx="${nr(x2)}" cy="${nr(y2 - 6)}" r="8" class="pl-k-gatbol"/>
+        <path d="M${nr(x2)} ${nr(y2 - 11)}v5M${nr(x2)} ${nr(y2 - 3)}v1" class="pl-k-gatuit"/>
+        <text class="pl-svl pl-t-fout" x="${nr(x2 + (rechts ? 12 : -12))}" y="${nr(y2 - 2)}" text-anchor="${rechts ? "start" : "end"}">stop hoort hier</text>`;
+      continue;
+    }
+    const s = `pl-s-${it.d.soort}`;
+    bogen += `<g class="pl-k-seg ${s}${it.i === sel ? " aan" : ""}" data-actie="kiesDeel" data-i="${it.i}"><title>${esc(it.d.lang)}, ${it.d.bp} bp</title>
+      ${it.i === sel ? `<path d="${boog(it.g1, it.g2)}" class="pl-k-halo"/>` : ""}<path d="${boog(it.g1, it.g2)}" class="pl-k-boog"/></g>`;
+    const rechts = Math.cos(rad(it.mid)) >= 0, onder = Math.sin(rad(it.mid)) > 0.3;
+    const anker = Math.abs(Math.cos(rad(it.mid))) < 0.35 ? "middle" : rechts ? "start" : "end";
+    if (it.hoek >= 24) {
+      const [lx, ly] = punt(R + 22, it.mid);
+      labels += `<g class="${s}" data-actie="kiesDeel" data-i="${it.i}"><text class="pl-svl pl-k-naam" x="${nr(lx)}" y="${nr(ly + (onder ? 6 : -2))}" text-anchor="${anker}">${esc(it.d.naam)}</text>
+        <text class="pl-svm" x="${nr(lx)}" y="${nr(ly + (onder ? 18 : 10))}" text-anchor="${anker}">${it.d.bp} bp</text></g>`;
+    } else {
+      const ver = R + 22 + (klein++ % 2) * 12;
+      const [x1, y1] = punt(R + 6, it.mid), [x2, y2] = punt(ver, it.mid);
+      labels += `<g class="${s}" data-actie="kiesDeel" data-i="${it.i}"><path d="M${nr(x1)} ${nr(y1)}L${nr(x2)} ${nr(y2)}" class="pl-k-leider"/>
+        <text class="pl-svl pl-k-naam" x="${nr(x2 + (rechts ? 2 : -2))}" y="${nr(y2 + 4)}" text-anchor="${rechts ? "start" : "end"}">${esc(it.d.naam)}</text></g>`;
+    }
+  }
+  const beschrijving = delen.length
+    ? `Circulaire plasmidekaart van ${somBp(delen)} basenparen met ${delen.length} onderdelen, met de klok mee: ${delen.map(d => `${d.lang} ${d.bp} bp`).join(", ")}.${gat ? ` Na ${delen[gat.na].naam} staat een rode markering: daar hoort het stopcodon, en dat ontbreekt.` : ""}`
+    : "Lege plasmidekaart: nog geen onderdelen geplaatst.";
+  return `<svg viewBox="-30 -4 320 268" role="img" aria-label="${esc(beschrijving)}">
+    <circle cx="${CX}" cy="${CY}" r="${R}" class="pl-k-ring"/>
+    ${bogen}
+    <path d="M130 36l0-10M126 30l4-5 4 5" class="pl-k-start"/>
+    ${labels}
+    <text x="${CX}" y="126" text-anchor="middle" class="pl-k-mid">${delen.length ? `${somBp(delen)} bp` : "nog leeg"}</text>
+    <text class="pl-svm" x="${CX}" y="142" text-anchor="middle" font-size="11">${meervoud(delen.length, "onderdeel", "onderdelen")}</text>
+    <text class="pl-svm pl-t-mute" x="${CX}" y="156" text-anchor="middle" font-size="10">leesrichting met de klok mee</text>
+  </svg>`;
 }
 
 // ---------- palet ----------
-const gastheerTag = g => g === "beide" ? "" : `<span class="tag tag-${g === "pro" ? "info" : "extra"}">${GASTHEERKORT[g]}</span>`;
-
+const icoon = d => ({
+  rbs: `<path d="M3 14a6 6 0 0 1 12 0z" fill="currentColor"/>`,
+  kozak: `<path d="M3 14a6 6 0 0 1 12 0z" fill="none" stroke="currentColor" stroke-width="1.8"/>`,
+  ires: `<path d="M2 9c3-5 5 5 8 0s3-3 6-1" fill="none" stroke="currentColor" stroke-width="1.8"/>`,
+  start: `<path d="M4 4v10M4 4l9 5-9 5" fill="none" stroke="currentColor" stroke-width="1.8"/>`,
+  stop: `<rect x="4" y="4" width="10" height="10" fill="currentColor"/>`
+}[d.rol]);
 function paletHtml() {
-  return SOORTEN.map(s => `
-    <div class="pl-groep">
-      <h3 class="pl-groep-k"><span class="pl-stip pl-s-${s.id}" aria-hidden="true"></span>${esc(s.naam)}</h3>
-      <p class="pl-groep-u">${esc(s.uitleg)}</p>
-      <div class="pl-knoppen">
-        ${ONDERDELEN.filter(o => o.soort === s.id).map(o => `
-          <button type="button" class="pl-add pl-s-${o.soort}" data-actie="voegToe" data-id="${o.id}">
-            <span class="pl-add-n">${esc(o.naam)}</span>
-            <span class="pl-add-l">${esc(o.lang)}</span>
-          </button>`).join("")}
-      </div>
-    </div>`).join("");
+  return SOORTEN.map((s, k) => {
+    const lijst = ONDERDELEN.filter(o => o.soort === s.id);
+    return `<details class="pl-pgrp pl-s-${s.id}" data-soort="${s.id}" open>
+      <summary>${CHEV}<span>${esc(s.naam)}</span><span class="pl-mono pl-mute pl-klein">${lijst.length}</span></summary>
+      <p class="pl-pnote">${esc(SOORTNOTE[s.id] || s.uitleg)}</p>
+      <div class="pl-pbody"><div class="pl-parts" role="group" aria-label="${esc(s.naam)} toevoegen">
+        ${lijst.map(o => `<button type="button" class="pl-part pl-s-${o.soort}" data-actie="voegToe" data-id="${o.id}"
+            aria-label="Voeg ${esc(o.naam)} toe, ${esc(o.lang)}, ${o.bp} bp, ${GASTHEERKORT[o.gastheer]}">${icoon(o) ? `<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">${icoon(o)}</svg>` : ""}${esc(o.naam)}
+          <span class="pl-bp">${o.bp} bp</span><span class="pl-hl" data-hl="${o.id}">${GASTHEERKORT[o.gastheer]}</span></button>`).join("")}
+      </div></div>
+    </details>`;
+  }).join("") + `<p class="pl-phint">Een onderdeel komt achter het geselecteerde onderdeel te staan, of anders aan het eind.</p>`;
 }
 
-// ---------- uitleg van één onderdeel ----------
-function detailHtml(id) {
-  const d = onderdeel(id);
+// ---------- detail van één onderdeel ----------
+function detailHtml(d, gatBevinding) {
   if (!d) {
-    return `<div class="card pl-detail pl-detail-leeg"><p class="m0">Klik op een onderdeel in de kaart, in je constructie of in het palet om te lezen wat het doet, waarom je het nodig hebt en welke fout er vaak mee gemaakt wordt.</p></div>`;
+    return `<div class="pl-box-h"><h2 id="pl-dh">Detail</h2></div>
+      <div class="pl-blk"><p>Klik op een onderdeel in de constructie, op de kaart of in het palet om te lezen wat het doet, waarom je het nodig hebt en welke fout er vaak mee gemaakt wordt.</p></div>`;
   }
-  return `<div class="card pl-detail pl-s-${d.soort}">
-    <h2 class="kop0">${esc(d.lang)} ${gastheerTag(d.gastheer)}</h2>
-    <dl class="pl-dl">
-      <dt>Wat het is</dt><dd>${esc(d.uitleg)}</dd>
-      <dt>Waarom je het nodig hebt</dt><dd>${esc(d.waarom)}</dd>
-      <dt>Veelgemaakte fout</dt><dd>${esc(d.valkuil)}</dd>
-    </dl>
-    <p class="src m0">Hoort bij <a href="${link("begrippen", { id: d.bron })}">de kaart over ${esc(d.naam)}</a> · indicatief ${d.bp} bp</p>
-  </div>`;
+  return `<div class="pl-box-h${gatBevinding ? " pl-det-h" : ""}"><h2 id="pl-dh">${esc(d.naam)}</h2>${gatBevinding
+      ? `<span class="pl-pill pl-r">ontbreekt</span>` : `<span class="pl-pill pl-x">${GASTHEERKORT[d.gastheer]}</span>`}</div>
+    <div class="pl-blk"><span class="pl-lab">Lange naam</span><p class="pl-big">${esc(d.lang)}</p></div>
+    <div class="pl-blk"><span class="pl-lab">Wat het is</span><p>${esc(d.uitleg)}</p></div>
+    <div class="pl-blk pl-why"><span class="pl-lab">Waarom</span><p>${esc(d.waarom)}</p></div>
+    ${gatBevinding ? `<div class="pl-blk pl-fix"><span class="pl-lab">Bevinding</span>
+      <p><b>Fout — ${esc(gatBevinding.kop.toLowerCase())}.</b> ${esc(gatBevinding.tekst)}</p>
+      <p class="pl-mt8"><button type="button" class="pl-btn pl-btn-f pl-btn-s" data-actie="zetStop">${esc(gatBevinding.knop)}</button></p></div>` : ""}
+    <div class="pl-blk pl-warn"><span class="pl-lab">Valkuil</span><p>${esc(d.valkuil)}</p></div>
+    <div class="pl-blk"><p class="pl-mute pl-klein2">Hoort bij <a href="${link("begrippen", { id: d.bron })}">de kaart over ${esc(d.naam)}</a> · indicatief <span class="pl-mono">${d.bp} bp</span></p></div>`;
 }
 
 // ---------- uitslag ----------
-function uitslagHtml(ids, opdId) {
-  const r = controleer(ids, opdId);
+function uitslagKop(r) {
+  if (r.klaar) return "Dit plasmide klopt";
   const n = r.aantal;
-  const kop = r.klaar
-    ? "Dit plasmide klopt"
-    : `${n.fout} ${n.fout === 1 ? "fout" : "fouten"}${n.letop ? ` en ${n.letop} ${n.letop === 1 ? "waarschuwing" : "waarschuwingen"}` : ""}`;
-  return `<div class="card pl-uitslag${r.klaar ? " klaar" : ""}">
-    <h2 class="kop0" id="pl-u-kop" tabindex="-1">${esc(kop)}</h2>
-    <p class="pl-balk" aria-hidden="true">${["fout", "letop", "goed", "info"].filter(s => n[s]).map(s => `<span class="pl-balk-${s}" style="flex:${n[s]}"></span>`).join("")}</p>
-    <ul class="pl-bev" role="list">
-      ${r.bevindingen.map(b => `<li class="pl-bev-i pl-b-${b.soort}">
-        <span class="pl-bev-t">${BEVINDING[b.soort]}</span>
-        <div><strong>${esc(b.kop)}</strong> ${esc(b.tekst)}${b.bron ? ` <a class="pl-bron" href="${link("begrippen", { id: b.bron })}">kaart</a>` : ""}</div>
-      </li>`).join("")}
-    </ul>
-  </div>`;
+  const delen = [n.fout && meervoud(n.fout, "fout", "fouten"), n.letop && `${n.letop} let op`, n.goed && `${n.goed} goed`, n.info && `${n.info} ter info`].filter(Boolean);
+  return `Uitslag: ${delen.join(", ") || "niets te melden"}`;
 }
+function uitslagHtml(delen, opdId, r, gat) {
+  const o = opdracht(opdId), n = r.aantal, tot = r.bevindingen.length || 1;
+  return `<div class="pl-res-h">
+      <div><h2 id="pl-u-kop" tabindex="-1">${esc(uitslagKop(r))}</h2>
+      <p class="pl-mute pl-res-sub">Gecontroleerd tegen de opdracht ${esc(o.titel)}${o.gastheer ? `, gastheer ${esc(GASTHEERNAAM[o.gastheer])}` : ""}.</p></div>
+      <div class="pl-tagrow">
+        ${gat ? `<button type="button" class="pl-btn pl-btn-f" data-actie="naarFout">Ga naar de fout in de constructie</button>` : ""}
+        <button type="button" class="pl-btn pl-btn-s" data-actie="controleer">Opnieuw controleren</button>
+      </div>
+    </div>
+    <div class="pl-vdl">
+      <div class="pl-vb" role="img" aria-label="Verdeling van de bevindingen: ${n.fout} fout, ${n.letop} let op, ${n.goed} goed, ${n.info} ter info">
+        ${["fout", "letop", "goed", "info"].filter(s => n[s]).map(s => `<span class="pl-v-${s}" style="width:${n[s] / tot * 100}%">${n[s]}</span>`).join("")}
+      </div>
+      <ul class="pl-vkey">${["fout", "letop", "goed", "info"].map(s => `<li><span class="pl-vk pl-v-${s}" aria-hidden="true"></span>${BEVINDING[s]} <span class="pl-mono">${n[s]}</span></li>`).join("")}</ul>
+    </div>
+    <div class="tabelwrap pl-tw"><table class="pl-reg">
+      <caption class="pl-mute">${meervoud(r.bevindingen.length, "bevinding", "bevindingen")}${n.fout ? ", de fouten eerst" : ""}.</caption>
+      <thead><tr><th scope="col">Status</th><th scope="col">Bevinding</th><th scope="col">Wat het betekent</th><th scope="col">Lesstof</th></tr></thead>
+      <tbody>${r.bevindingen.map(b => `<tr class="pl-b-${b.soort}${b.soort === "fout" ? " pl-bad" : ""}">
+        <td class="pl-stc"><span class="pl-pill pl-${PILL[b.soort]}">${BEVINDING[b.soort]}</span></td>
+        <td class="pl-ttl">${esc(b.kop)}</td>
+        <td class="pl-txt">${esc(b.tekst)}${gat && b.kop === gat.kop ? ` <button type="button" class="pl-btn pl-btn-q pl-btn-s" data-actie="zetStop">${esc(gat.knop)}</button>` : ""}</td>
+        <td class="pl-lnk">${b.bron ? `<a href="${link("begrippen", { id: b.bron })}">kaart<span class="visually-hidden"> over ${esc(b.kop)}</span></a>` : ""}</td>
+      </tr>`).join("")}</tbody>
+    </table></div>
+    <p class="pl-rfoot"><span>Constructie: <b>${esc(delen.map(d => d.naam).join(" · ") || "leeg")}</b></span><span>Totale lengte <b>${somBp(delen)} bp</b></span></p>`;
+}
+const uitslagLeeg = `<div class="pl-res-h"><div><h2>Uitslag</h2>
+  <p class="pl-mute pl-res-sub">Nog niet gecontroleerd. Klik op Controleer plasmide; de bevindingen en eventuele fouten verschijnen dan hier, in de constructie en op de kaart.</p></div></div>`;
+
+// ---------- naslag ----------
+const naslagHtml = () => `<summary>${CHEV}Naslag: alle onderdelen<span class="pl-sum">${ONDERDELEN.length} onderdelen in ${SOORTEN.length} soorten, met valkuil en kaart</span></summary>
+  <div class="tabelwrap pl-tw"><table class="pl-reg">
+    <caption class="pl-mute">Per soort, met uitleg, valkuil en de kaart waar het bij hoort.</caption>
+    <thead><tr><th scope="col">Onderdeel</th><th scope="col">bp</th><th scope="col">Gastheer</th><th scope="col">Uitleg</th><th scope="col">Valkuil</th><th scope="col">Kaart</th></tr></thead>
+    <tbody>${SOORTEN.map(s => `<tr class="pl-gh"><th colspan="6" scope="colgroup">${esc(s.naam)} — ${esc(SOORTNOTE[s.id].replace(/\.$/, "").toLowerCase())}</th></tr>
+      ${ONDERDELEN.filter(o => o.soort === s.id).map(o => `<tr><td class="pl-nmc">${esc(o.naam)}</td><td class="pl-bpc">${o.bp}</td>
+        <td><span class="pl-tag">${GASTHEERKORT[o.gastheer]}</span></td><td>${esc(o.uitleg)}</td><td>${esc(o.valkuil)}</td>
+        <td><a href="${link("begrippen", { id: o.bron })}">kaart<span class="visually-hidden"> over ${esc(o.naam)}</span></a></td></tr>`).join("")}`).join("")}
+    </tbody></table></div>`;
 
 // ---------- scherm ----------
 export default {
@@ -203,135 +307,240 @@ export default {
     const m = app.mod;
     const alles = laadStaat(m.id);
     let opdId = OPDRACHTEN.some(o => o.id === params.opdracht) ? params.opdracht : "ecoli";
-    let delen = alles[opdId] ? [...alles[opdId]] : [];
-    let sel = -1, uitslag = false;
+    let ids = alles[opdId] ? [...alles[opdId]] : [];
+    let sel = -1, uitslag = false, gatGekozen = false;
 
-    main.innerHTML = `
-      <h1 style="view-transition-name:titel">Plasmidebouwer</h1>
-      <p class="sub"><span style="view-transition-name:mod-${esc(m.id)}">${esc(m.titel)}</span> · les 2, 4 en 5 · zet zelf een plasmide in elkaar en laat het nakijken</p>
-      <div class="pl-opdrachten" role="group" aria-label="Kies een opdracht">
-        ${OPDRACHTEN.map(o => `<button type="button" class="chip" data-actie="kiesOpdracht" data-id="${o.id}">${esc(o.kort)}</button>`).join("")}
-      </div>
-      <div class="card pl-opdracht" id="pl-opdracht"></div>
-      <div class="pl-werk">
-        <figure class="card pl-kaart" id="pl-kaart"></figure>
-        <div class="card pl-palet">
-          <h2 class="kop0">Onderdelen</h2>
-          <p class="pl-groep-u">Een onderdeel komt achter het geselecteerde onderdeel te staan, of anders aan het eind.</p>
-          ${paletHtml()}
+    main.innerHTML = `<div class="pl-pagina">
+      <div class="pl-head">
+        <div>
+          <h1 style="view-transition-name:titel">Plasmidebouwer</h1>
+          <p class="pl-mute pl-sub"><span style="view-transition-name:mod-${esc(m.id)}">${esc(m.titel)}</span> · les 2, 4 en 5 · zet zelf een plasmide in elkaar en laat het nakijken</p>
         </div>
+        <div class="pl-tools"><span id="pl-status" class="pl-tagrow"></span>
+          <button type="button" class="pl-btn" data-actie="naslag">Naslag onderdelen</button></div>
       </div>
-      <section class="card pl-constructie" aria-labelledby="pl-c-kop">
-        <h2 class="kop0" id="pl-c-kop">Je constructie, in leesrichting</h2>
-        <div id="pl-strip"></div>
-        <p class="src pl-wenk">De ORI en de selectiemarker mogen overal op de cirkel staan; bij de rest telt de volgorde. De balk erboven is de transcriptie-eenheid, de balk eronder het leesraam van een eiwit.</p>
-        <div class="row pl-gereed">
-          <button type="button" class="btn btn-klein" data-actie="links" id="pl-links">← Naar links</button>
-          <button type="button" class="btn btn-klein" data-actie="rechts" id="pl-rechts">Naar rechts →</button>
-          <button type="button" class="btn btn-klein" data-actie="weg" id="pl-weg">Verwijderen</button>
-          <span class="pl-spacer"></span>
-          <button type="button" class="btn btn-primary btn-klein" data-actie="controleer">Controleer plasmide</button>
-          <button type="button" class="btn btn-klein" data-actie="voorbeeld">Toon een goed antwoord</button>
-          <button type="button" class="btn btn-klein" data-actie="leeg">Leeg maken</button>
+
+      <section class="pl-box" aria-labelledby="pl-oh">
+        <div class="pl-box-h"><h2 id="pl-oh">Opdracht</h2><span class="pl-mute pl-klein2">Eén opdracht tegelijk. De bouw blijft bewaard per opdracht.</span></div>
+        <div class="pl-asg" role="group" aria-labelledby="pl-oh">
+          ${OPDRACHTEN.map(o => `<button type="button" class="pl-ab" data-actie="kiesOpdracht" data-id="${o.id}" aria-pressed="false">${esc(o.kort)}</button>`).join("")}
         </div>
       </section>
-      <div id="pl-detail"></div>
-      <div id="pl-uitslag"></div>
-      <details class="card pl-naslag">
-        <summary>Naslag: alle onderdelen op een rij</summary>
-        ${SOORTEN.map(s => `
-          <h3 class="pl-groep-k"><span class="pl-stip pl-s-${s.id}" aria-hidden="true"></span>${esc(s.naam)}</h3>
-          <dl class="pl-dl">
-            ${ONDERDELEN.filter(o => o.soort === s.id).map(o => `
-              <dt>${esc(o.lang)} ${gastheerTag(o.gastheer)}</dt>
-              <dd>${esc(o.uitleg)} <em>${esc(o.valkuil)}</em> <a href="${link("begrippen", { id: o.bron })}">kaart</a></dd>`).join("")}
-          </dl>`).join("")}
-      </details>`;
 
-    const opdrachtKaart = $("#pl-opdracht", main), kaartVak = $("#pl-kaart", main), stripVak = $("#pl-strip", main);
-    const detailVak = $("#pl-detail", main), uitslagVak = $("#pl-uitslag", main);
+      <section class="pl-task" aria-labelledby="pl-th" id="pl-opdracht"></section>
 
-    const bewaar = () => { alles[opdId] = [...delen]; bewaarStaat(m.id, alles); };
+      <section class="pl-con" aria-labelledby="pl-c-kop">
+        <div class="pl-con-h">
+          <div class="pl-tagrow"><h2 id="pl-c-kop">Constructie in leesrichting</h2><span id="pl-con-pills" class="pl-tagrow"></span></div>
+          <span class="pl-mute pl-klein2">Totale lengte <span class="pl-bpt" id="pl-con-bp"></span></span>
+        </div>
+        <div class="pl-scroll" id="pl-lineair"></div>
+        <ul class="pl-con-leg" aria-label="Kleuren van de soorten">
+          ${SOORTEN.map(s => `<li><span class="pl-sw pl-s-${s.id}" aria-hidden="true"></span>${esc(s.naam)}</li>`).join("")}
+        </ul>
+        <div class="pl-con-w"><p class="pl-hint"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M7 6v4M7 3.6v.8" stroke="currentColor" stroke-width="1.6"/></svg><span>De ORI en de selectiemarker mogen overal op de cirkel staan; bij de rest telt de volgorde.</span></p></div>
+        <div class="pl-con-w">
+          <h3 id="pl-kies-h" class="pl-kies-h">Kies een onderdeel om te verplaatsen of te verwijderen</h3>
+          <div class="pl-parts" role="group" aria-labelledby="pl-kies-h" id="pl-strip"></div>
+        </div>
+        <div class="pl-con-act">
+          <div class="pl-grp">
+            <button type="button" class="pl-btn pl-btn-s" data-actie="links" id="pl-links">← Naar links</button>
+            <button type="button" class="pl-btn pl-btn-s" data-actie="rechts" id="pl-rechts">Naar rechts →</button>
+            <button type="button" class="pl-btn pl-btn-s pl-btn-w" data-actie="weg" id="pl-weg">Verwijderen</button>
+          </div>
+          <div class="pl-grp">
+            <span id="pl-fixplek"></span>
+            <button type="button" class="pl-btn pl-btn-p" data-actie="controleer">Controleer plasmide</button>
+            <button type="button" class="pl-btn pl-btn-s" data-actie="voorbeeld">Toon een goed antwoord</button>
+            <button type="button" class="pl-btn pl-btn-s pl-btn-q" data-actie="leeg">Leeg maken</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="pl-duo">
+        <section class="pl-box" aria-labelledby="pl-kh">
+          <div class="pl-box-h"><h2 id="pl-kh">Plasmidekaart</h2><span class="pl-mono pl-mute pl-klein" id="pl-kaart-meta"></span></div>
+          <div class="pl-map-w">
+            <div id="pl-kaart"></div>
+            <ul class="pl-legend" aria-label="Kleuren op de kaart">
+              ${SOORTEN.map(s => `<li><span class="pl-sw pl-s-${s.id}" aria-hidden="true"></span>${esc(s.naam.toLowerCase())}</li>`).join("")}
+              <li id="pl-leg-gat" hidden><span class="pl-sw pl-sw-gat" aria-hidden="true"></span>hier mist iets</li>
+            </ul>
+          </div>
+          <div class="pl-mstat" id="pl-mstat" hidden></div>
+        </section>
+        <section class="pl-res" id="pl-uitslag" aria-labelledby="pl-u-kop"></section>
+      </div>
+
+      <div class="pl-pair">
+        <section class="pl-box" aria-labelledby="pl-ph">
+          <div class="pl-box-h"><h2 id="pl-ph">Onderdelen</h2><span class="pl-pill pl-b">${SOORTEN.length} soorten</span></div>
+          ${paletHtml()}
+        </section>
+        <aside class="pl-box pl-det" id="pl-detail" aria-labelledby="pl-dh"></aside>
+      </div>
+
+      <details class="pl-box pl-ref" id="pl-naslag">${naslagHtml()}</details>
+    </div>`;
+
+    const opdrachtKaart = $("#pl-opdracht", main), lineairVak = $("#pl-lineair", main), stripVak = $("#pl-strip", main);
+    const kaartVak = $("#pl-kaart", main), detailVak = $("#pl-detail", main), uitslagVak = $("#pl-uitslag", main);
+    const delenNu = () => ids.map(onderdeel).filter(Boolean);
+    const bewaar = () => { alles[opdId] = [...ids]; bewaarStaat(m.id, alles); };
+
+    // Na controleren: waar hoort het ontbrekende stopcodon? (alleen bij een open leesraam én een fout)
+    function zoekGat(delen, r) {
+      if (!uitslag || !r || !r.aantal.fout) return null;
+      const open = leesramen(delen).find(x => x.open);
+      if (!open) return null;
+      const bev = r.bevindingen.find(b => b.soort === "fout" && /stopcodon/i.test(b.kop)) || r.bevindingen.find(b => b.soort === "fout");
+      return { na: open.tot, kop: bev.kop, tekst: bev.tekst, knop: `Zet stop na ${delen[open.tot].naam}` };
+    }
 
     function tekenOpdracht() {
       const o = opdracht(opdId);
       for (const b of main.querySelectorAll("[data-actie=kiesOpdracht]")) b.setAttribute("aria-pressed", String(b.dataset.id === opdId));
       opdrachtKaart.innerHTML = `
-        <h2 class="kop0">${esc(o.titel)}</h2>
-        <p>${esc(o.vraag)}</p>
-        <p class="src m0">${o.gastheer ? `Gastheer: ${esc(GASTHEERNAAM[o.gastheer])} · ` : ""}doel: ${o.doel === "klonering" ? "klonering" : o.doel === "expressie" ? "eiwitexpressie" : "vrij"}</p>`;
+        <div class="pl-card-h"><div class="pl-tagrow"><span class="pl-pill pl-x">opdrachtkaart</span></div>
+          <span class="pl-pill pl-b">${o.gastheer ? GASTHEERPILL[o.gastheer] : "vrij"}</span></div>
+        <div class="pl-task-b">
+          <h2 class="pl-ttitle" id="pl-th">${esc(o.titel)}</h2>
+          <p class="pl-ttext">${esc(o.vraag)}</p>
+          <p class="pl-tmeta">${o.gastheer ? `<span>Gastheer: <b>${esc(GASTHEERNAAM[o.gastheer])}</b></span>` : ""}<span>Doel: <b>${o.doel === "klonering" ? "klonering" : o.doel === "expressie" ? "eiwitexpressie" : "vrij"}</b></span></p>
+        </div>`;
     }
 
     function teken() {
-      kaartVak.innerHTML = kaartSvg(delen, sel);
-      stripVak.innerHTML = stripHtml(delen, sel);
-      detailVak.innerHTML = detailHtml(delen[sel]);
-      for (const [knop, uit] of [["#pl-links", sel <= 0], ["#pl-rechts", sel < 0 || sel >= delen.length - 1], ["#pl-weg", sel < 0]]) {
-        $(knop, main).disabled = uit;
+      const delen = delenNu();
+      const r = uitslag ? controleer(ids, opdId) : null;
+      const gat = zoekGat(delen, r);
+      if (!gat) gatGekozen = false;
+      const bp = somBp(delen);
+
+      // kop: status-pillen pas na controleren
+      $("#pl-status", main).innerHTML = r ? `${r.klaar ? `<span class="pl-pill pl-g">klopt</span>` : r.aantal.fout ? `<span class="pl-pill pl-r">${meervoud(r.aantal.fout, "fout", "fouten")}</span>` : ""}<span class="pl-pill pl-x">gecontroleerd</span>` : "";
+      $("#pl-con-pills", main).innerHTML = `<span class="pl-pill pl-x">${meervoud(delen.length, "onderdeel", "onderdelen")}</span>${gat ? `<span class="pl-pill pl-r">stopcodon ontbreekt</span>` : ""}`;
+      $("#pl-con-bp", main).textContent = `${bp} bp`;
+
+      lineairVak.innerHTML = delen.length ? lineairSvg(delen, sel, gat)
+        : `<p class="pl-leeg">Nog niets geplaatst. Kies hieronder een onderdeel in het palet; het komt achter het onderdeel dat je geselecteerd hebt, of anders aan het eind.</p>`;
+
+      const knoppen = delen.map((d, i) => `<button type="button" class="pl-part pl-chip pl-s-${d.soort}" data-actie="kiesDeel" data-i="${i}" aria-pressed="${i === sel && !gatGekozen}" title="${esc(d.lang)}">${esc(d.naam)} <span class="pl-bp">${d.bp}</span><span class="visually-hidden">, ${esc(d.lang)}, plek ${i + 1} van ${delen.length}</span></button>`);
+      if (gat) knoppen.splice(gat.na + 1, 0, `<button type="button" class="pl-part pl-miss" id="pl-gat" data-actie="kiesGat" aria-pressed="${gatGekozen}" aria-label="Open plek na ${esc(delen[gat.na].naam)}: hier hoort het stopcodon">stop? <span class="pl-bp">hier</span></button>`);
+      stripVak.innerHTML = knoppen.join("") || `<p class="pl-leeg">Nog geen onderdelen.</p>`;
+
+      $("#pl-fixplek", main).innerHTML = gat ? `<button type="button" class="pl-btn pl-btn-f" data-actie="zetStop">${esc(gat.knop)}</button>` : "";
+      for (const [knop, uit] of [["#pl-links", sel <= 0], ["#pl-rechts", sel < 0 || sel >= delen.length - 1], ["#pl-weg", sel < 0 || gatGekozen]]) $(knop, main).disabled = uit;
+
+      kaartVak.innerHTML = kaartSvg(delen, gatGekozen ? -1 : sel, gat);
+      $("#pl-kaart-meta", main).textContent = `${bp} bp · ${meervoud(delen.length, "onderdeel", "onderdelen")}`;
+      $("#pl-leg-gat", main).hidden = !gat;
+      const mstat = $("#pl-mstat", main);
+      mstat.hidden = !r;
+      mstat.classList.toggle("pl-mstat-fout", !!(r && r.aantal.fout));
+      mstat.innerHTML = r ? `<span>Totale lengte <b>${bp} bp</b></span>${r.aantal.fout
+        ? `<span>${meervoud(r.aantal.fout, "fout", "fouten")}: <b>${esc(r.bevindingen.filter(b => b.soort === "fout").map(b => b.kop.toLowerCase()).join(", "))}</b></span>${gat ? `<button type="button" class="pl-btn pl-btn-s pl-btn-w" data-actie="zetStop">${esc(gat.knop)}</button>` : ""}`
+        : `<span>geen fouten</span>`}` : "";
+
+      uitslagVak.classList.toggle("pl-res-fout", !!(r && r.aantal.fout));
+      uitslagVak.classList.toggle("pl-res-goed", !!(r && r.klaar));
+      uitslagVak.innerHTML = r ? uitslagHtml(delen, opdId, r, gat) : uitslagLeeg;
+
+      for (const el of main.querySelectorAll("[data-hl]")) {
+        const mis = gat && el.dataset.hl === "stop";
+        el.textContent = mis ? "ontbreekt" : GASTHEERKORT[onderdeel(el.dataset.hl).gastheer];
+        el.classList.toggle("pl-hl-mis", !!mis);
+        el.closest(".pl-part").classList.toggle("pl-miss", !!mis);
       }
-      if (uitslag) uitslagVak.innerHTML = uitslagHtml(delen, opdId);
+      detailVak.innerHTML = gatGekozen ? detailHtml(onderdeel("stop"), gat) : detailHtml(delen[sel], null);
     }
 
+    // Kies je een onderdeel, dan klapt zijn soort in het palet open (als je hem had dichtgeklapt).
+    const openGroep = soort => { const d = main.querySelector(`.pl-pgrp[data-soort="${soort}"]`); if (d) d.open = true; };
+
     function wijzig(nieuw, nieuweSel = sel) {
-      delen = nieuw;
-      sel = Math.min(nieuweSel, delen.length - 1);
+      ids = nieuw;
+      sel = Math.min(nieuweSel, ids.length - 1);
+      gatGekozen = false;
       bewaar();
       teken();
     }
-
     function verwissel(stap) {
       if (sel < 0) return;
       const j = sel + stap;
-      if (j < 0 || j >= delen.length) return;
-      const kopie = [...delen];
+      if (j < 0 || j >= ids.length) return;
+      const kopie = [...ids];
       [kopie[sel], kopie[j]] = [kopie[j], kopie[sel]];
       wijzig(kopie, j);
-      say(`${onderdeel(delen[j]).lang} staat nu op plek ${j + 1} van ${delen.length}`);
+      say(`${onderdeel(ids[j]).lang} staat nu op plek ${j + 1} van ${ids.length}`);
+    }
+    function wisselOpdracht(nieuw) {
+      opdId = nieuw;
+      ids = alles[opdId] ? [...alles[opdId]] : [];
+      sel = -1; uitslag = false; gatGekozen = false;
+      tekenOpdracht(); teken();
     }
 
     acties(main, {
       kiesOpdracht: el => {
         if (el.dataset.id === opdId) return;
-        opdId = el.dataset.id;
-        delen = alles[opdId] ? [...alles[opdId]] : [];
-        sel = -1; uitslag = false; uitslagVak.innerHTML = "";
+        wisselOpdracht(el.dataset.id);
         zetParams({ opdracht: opdId });
-        tekenOpdracht(); teken();
         say(`Opdracht: ${opdracht(opdId).titel}`);
       },
       voegToe: el => {
-        if (delen.length >= 40) { toast("Veertig onderdelen is wel genoeg."); return; }
-        const plek = sel < 0 ? delen.length : sel + 1;
-        const kopie = [...delen];
+        if (ids.length >= 40) { toast("Veertig onderdelen is wel genoeg."); return; }
+        const plek = sel < 0 ? ids.length : sel + 1;
+        const kopie = [...ids];
         kopie.splice(plek, 0, el.dataset.id);
         wijzig(kopie, plek);
         say(`${onderdeel(el.dataset.id).lang} toegevoegd op plek ${plek + 1}`);
       },
       kiesDeel: el => {
-        sel = +el.dataset.i;
+        sel = +el.dataset.i; gatGekozen = false;
+        openGroep(onderdeel(ids[sel]).soort);
         teken();
-        say(`${onderdeel(delen[sel]).lang} gekozen, plek ${sel + 1} van ${delen.length}. De uitleg staat onder je constructie.`);
+        say(`${onderdeel(ids[sel]).lang} gekozen, plek ${sel + 1} van ${ids.length}. De uitleg staat naast het palet.`);
       },
+      kiesGat: () => {
+        const r = controleer(ids, opdId), gat = zoekGat(delenNu(), r);
+        if (!gat) return;
+        sel = gat.na; gatGekozen = true;
+        openGroep("translatie");
+        teken();
+        $("#pl-gat", main)?.focus();
+        say(`Open plek na ${onderdeel(ids[gat.na]).naam}: hier hoort het stopcodon. Een onderdeel uit het palet komt nu op deze plek.`);
+      },
+      zetStop: () => {
+        const gat = zoekGat(delenNu(), controleer(ids, opdId));
+        if (!gat) return;
+        const kopie = [...ids];
+        kopie.splice(gat.na + 1, 0, "stop");
+        wijzig(kopie, gat.na + 1);
+        say(`Stopcodon toegevoegd op plek ${gat.na + 2}. Controleer opnieuw om te zien of het nu klopt.`);
+      },
+      naarFout: () => { const g = $("#pl-gat", main); if (g) { g.scrollIntoView({ block: "center" }); g.focus({ preventScroll: true }); } },
+      naslag: () => { const d = $("#pl-naslag", main); d.open = true; d.scrollIntoView({ block: "start" }); d.querySelector("summary").focus({ preventScroll: true }); },
       links: () => verwissel(-1),
       rechts: () => verwissel(1),
       weg: () => {
         if (sel < 0) return;
-        const naam = onderdeel(delen[sel]).lang;
-        const kopie = delen.filter((_, i) => i !== sel);
+        const naam = onderdeel(ids[sel]).lang;
+        const kopie = ids.filter((_, i) => i !== sel);
         wijzig(kopie, Math.min(sel, kopie.length - 1));
         say(`${naam} verwijderd`);
       },
-      leeg: () => { if (delen.length) { wijzig([], -1); uitslag = false; uitslagVak.innerHTML = ""; say("Plasmide leeggemaakt"); } },
+      leeg: () => { if (ids.length) { uitslag = false; wijzig([], -1); say("Plasmide leeggemaakt"); } },
       voorbeeld: () => {
-        wijzig([...opdracht(opdId).voorbeeld], -1);
         uitslag = true;
-        uitslagVak.innerHTML = uitslagHtml(delen, opdId);
+        wijzig([...opdracht(opdId).voorbeeld], -1);
         toast("Dit is één goede oplossing; vaak kan het ook anders.");
       },
       controleer: () => {
         uitslag = true;
-        const r = controleer(delen, opdId);
-        uitslagVak.innerHTML = uitslagHtml(delen, opdId);
+        teken();
+        const r = controleer(ids, opdId);
         const kop = $("#pl-u-kop", main);
         kop?.focus();
         if (r.klaar) confetti(kop);
@@ -344,11 +553,7 @@ export default {
     // Een link met ?opdracht=… wisselt zonder het scherm opnieuw op te bouwen.
     zetUpdate(p => {
       const nieuw = OPDRACHTEN.some(o => o.id === p.opdracht) ? p.opdracht : opdId;
-      if (nieuw === opdId) return;
-      opdId = nieuw;
-      delen = alles[opdId] ? [...alles[opdId]] : [];
-      sel = -1; uitslag = false; uitslagVak.innerHTML = "";
-      tekenOpdracht(); teken();
+      if (nieuw !== opdId) wisselOpdracht(nieuw);
     });
   }
 };
