@@ -11,6 +11,7 @@ import { esc } from "../domain/text.js";
 import { markdown } from "../domain/markdown.js";
 import { haal, open as kluisOpen } from "../core/kluis.js";
 import { slotKaart, slotActies } from "../ui/slot.js";
+import { laadKort, protocolBlok } from "../ui/protocol-kort.js";
 import { sessiesVan, kiesSessie, experimentenVan, stappen, protocolVan, sessieSleutel } from "../domain/lab.js";
 import { sessieGedaan } from "../domain/samenhang.js";
 import { labKop, dossier, herkomstLb, zijpaneel, praktijktoets, geenSessiesLb, fout, leeg, ICOON } from "../ui/lab-dossier.js";
@@ -134,15 +135,15 @@ export default {
         }
         return;
       }
-      if (prot) laadProtocol(prot.bestand).then(doc => {
+      if (prot) Promise.all([laadProtocol(prot.bestand), laadKort(prot.bestand)]).then(([doc, kort]) => {
         if (signal.aborted) return;
         const vak = $("#protocol-vak", main);
         if (!vak) return;
         vak.innerHTML = `<article class="lb-paper" aria-labelledby="lb-pt">
           <div class="lb-runhead"><div><h2 id="lb-pt">Protocol</h2> · ${exps.length} ${exps.length === 1 ? "experiment" : "experimenten"}${
             st.totaal ? ` · minstens <span class="lb-mono">${st.totaal}</span> stappen` : ""}</div><span>${esc(sessie.titel || "")}</span></div>
-          <div class="lb-txt verslag-tekst">${eenNiveauLager(doc.html)}
-            <p class="lb-endnote">Einde van het protocol van deze sessie. De handleiding zelf is de bron in het lab.</p></div>
+          ${protocolBlok(kort, `${eenNiveauLager(doc.html)}
+            <p class="lb-endnote">Einde van het protocol van deze sessie. De handleiding zelf is de bron in het lab.</p>`, "lb-txt verslag-tekst")}
         </article>`;
         maakFiguren(vak);
       }).catch(() => {

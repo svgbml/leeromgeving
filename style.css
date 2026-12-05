@@ -3039,3 +3039,20 @@ td.vg-pc{width:170px}
 
 /* Inhoud vult de breedte van het scherm (geen vaste maximumbreedte meer) */
 .content{max-width:none}
+
+/* Kort protocol (stappen met tips) boven de volledige handleiding */
+.pk-kort{font-size:1rem;line-height:1.5;margin:4px 0 16px}
+.pk-kort p{margin:12px 0 6px}
+.pk-kort p:first-child{margin-top:0}
+.pk-kort ul{margin:0 0 10px;padding-left:1.4em;list-style:disc}
+.pk-kort li{margin:3px 0;padding-left:2px;overflow-wrap:anywhere}
+.pk-kort li::marker{color:var(--ink)}
+.pk-kort .pk-tip{color:var(--ink)}
+.pk-kort .pk-tip strong:first-child{color:var(--accent)}
+.pk-vol{border-top:1px solid var(--line);padding-top:10px}
+.pk-vol>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;color:var(--accent)}
+.pk-vol>summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.lb-paper .pk-kort{padding:24px 40px 4px;max-width:calc(78ch + 80px)}
+.lb-paper .pk-vol{margin:0 40px 24px}
+.pr-box .pk-kort,#protocol-vak>.pk-kort{max-width:78ch}
+@media(max-width:600px){.lb-paper .pk-kort{padding:18px 16px 4px}.lb-paper .pk-vol{margin:0 16px 18px}}
