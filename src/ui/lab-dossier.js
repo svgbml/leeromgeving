@@ -92,7 +92,7 @@ export function zijpaneel({ sessie, i, toets, links, expRegel = e => esc(e.naam 
       ${exps.length ? `<ul>${exps.map(e => `<li>${expRegel(e)}</li>`).join("")}</ul>`
         : `<p class="lb-mute">Deze sessie noemt nog geen experimenten.</p>`}${naExps}</div>
     <div class="lb-blk"><h3>Apparatuur</h3>
-      ${appar.length ? `<p>${appar.map(esc).join(" · ")}</p>` : `<p class="lb-mute">niets genoemd</p>`}</div>
+      ${appar.length ? `<p>${appar.map(esc).join(" · ")}</p>` : `<p class="lb-mute">nog niet uitgelezen; zie het protocol</p>`}</div>
     ${t || h ? `<div class="lb-blk"><h3>Praktijktoets</h3>
       ${t ? `<p>${esc(hoofdletter(t.termijn) || "Termijn niet genoemd")}${t.beoordeling ? ` (${esc(t.beoordeling)})` : ""}</p>` : ""}
       ${h ? `<p class="lb-klein">Herkansing ${esc(h.termijn || "")}</p>` : ""}</div>` : ""}

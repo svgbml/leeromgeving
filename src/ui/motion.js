@@ -32,7 +32,10 @@ export function zetBeweging(k) {
 // Paginawissel met de View Transitions API (Chrome, Edge, Safari 18+); anders direct.
 export function overgang(teken) {
   if (rustig() || typeof document.startViewTransition !== "function") { teken(); return; }
-  document.startViewTransition(teken);
+  // Een overgang die door een nieuwe wordt afgebroken (bv. bij doorsturen) weigert zijn promises;
+  // dat is geen fout, dus afvangen in plaats van een onafgehandelde fout in de console.
+  const t = document.startViewTransition(teken);
+  for (const p of [t.ready, t.finished, t.updateCallbackDone]) p?.catch(() => {});
 }
 
 // Laat een getal oplopen, bijvoorbeeld het cijfer op de uitslag.

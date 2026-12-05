@@ -68,8 +68,9 @@ export default {
 
     // Snelkeuze per toets, alleen als de data een toetsindeling per les heeft (lessen[].toets).
     const perToets = new Map();
-    for (const l of lessen) if (l.toets && /toets/i.test(l.toets)) (perToets.get(l.toets) || perToets.set(l.toets, []).get(l.toets)).push(l);
-    const toetsen = [...perToets].filter(([, ls]) => ls.length < lessen.length)
+    for (const l of lessen) if (l.toets) (perToets.get(l.toets) || perToets.set(l.toets, []).get(l.toets)).push(l);
+    // Zelfde regel als bij Flashcards en Video's: groepen van minstens twee lessen, niet alle lessen.
+    const toetsen = [...perToets].filter(([, ls]) => ls.length >= 2 && ls.length < lessen.length)
       .map(([naam, ls]) => ({ naam, les: ls.map(lesLabel), nrs: reeksen(ls.map(l => l.nr)) }));
 
     main.innerHTML = `

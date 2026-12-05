@@ -2617,7 +2617,7 @@ td.vg-pc{width:170px}
 /* protocollijst en protocoltekst */
 .pr-pn{margin:0 0 1em;padding:0;list-style:none;border-top:1px solid var(--line-zacht)}
 .pr-pn li{padding:9px 0 9px 26px;border-bottom:1px solid var(--line-zacht);position:relative}
-.pr-pn li::before{content:"";position:absolute;left:4px;top:.95em;width:10px;height:12px;border:1.5px solid var(--line);border-radius:1px}
+.pr-pn li::before{content:"–";position:absolute;left:8px;top:9px;color:var(--muted)}
 .pr-step{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
 .pr .pr-step .btn[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
 .pr-doc h2{font-size:1.5rem;line-height:1.25;font-weight:700;margin:0 0 6px}
@@ -2988,3 +2988,6 @@ td.vg-pc{width:170px}
   .ins-keys td:first-child{width:40%}
   .ins-btn{white-space:normal}
 }
+
+/* Zijpaneel "Deze sessie" (lab) blijft in beeld bij een lang protocol */
+@media(min-width:1040px){.lb-sess{position:sticky;top:56px;align-self:start}}
