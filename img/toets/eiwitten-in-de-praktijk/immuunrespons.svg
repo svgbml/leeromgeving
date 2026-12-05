@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" width="640" height="430" font-family="Arial, Helvetica, sans-serif" font-size="13">
+  <title>Antilichaamconcentratie tegen antigeen A en antigeen B in het bloed over 56 dagen, met injecties op dag 0 en dag 28</title>
+  <rect width="640" height="430" fill="#ffffff"/>
+  <line x1="80" y1="30" x2="80" y2="370" stroke="#37474f" stroke-width="1.5"/>
+  <line x1="80" y1="370" x2="610" y2="370" stroke="#37474f" stroke-width="1.5"/>
+  <g font-size="12" fill="#37474f" text-anchor="end">
+    <text x="74" y="374">1</text><text x="74" y="289">10</text><text x="74" y="204">100</text><text x="74" y="119">1000</text><text x="74" y="34">10 000</text>
+  </g>
+  <g stroke="#eceff1"><line x1="80" y1="285" x2="610" y2="285"/><line x1="80" y1="200" x2="610" y2="200"/><line x1="80" y1="115" x2="610" y2="115"/><line x1="80" y1="30" x2="610" y2="30"/></g>
+  <text x="26" y="200" fill="#37474f" transform="rotate(-90 26 200)" text-anchor="middle">antilichaamconcentratie (willekeurige eenheden, log-schaal)</text>
+  <g font-size="12" fill="#37474f" text-anchor="middle">
+    <text x="80" y="390">0</text><text x="174" y="390">14</text><text x="268" y="390">28</text><text x="362" y="390">42</text><text x="456" y="390">56</text>
+  </g>
+  <text x="300" y="414" fill="#37474f" text-anchor="middle">tijd (dagen)</text>
+  <!-- injecties -->
+  <g fill="#37474f" font-size="12">
+    <path d="M80 18 l-6 -10 h12 z"/><text x="92" y="16">dag 0: antigeen A</text>
+    <path d="M268 18 l-6 -10 h12 z"/><text x="280" y="16">dag 28: antigeen A + antigeen B</text>
+  </g>
+  <!-- lijn A -->
+  <path d="M80 370 L120 368 Q150 280 175 250 Q200 245 230 290 Q250 330 268 345 Q285 330 300 130 Q312 60 330 62 Q380 70 456 110" fill="none" stroke="#1565c0" stroke-width="3"/>
+  <text x="462" y="108" fill="#1565c0" font-weight="bold">anti-A</text>
+  <!-- lijn B -->
+  <path d="M268 370 L305 368 Q335 280 360 250 Q385 245 415 290 Q440 330 456 345" fill="none" stroke="#c62828" stroke-width="3" stroke-dasharray="8 5"/>
+  <text x="462" y="350" fill="#c62828" font-weight="bold">anti-B</text>
+</svg>

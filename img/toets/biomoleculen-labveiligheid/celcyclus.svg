@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 380" width="560" height="380" font-family="Arial, Helvetica, sans-serif" font-size="13" role="img" aria-label="Celcyclus met fasen G1, S, G2 en M en drie gemarkeerde controlepunten">
+<rect width="560" height="380" fill="#f7fbfc"/>
+<path d="M280.0,80.0 A120,120 0 0 1 340.0,303.9 L320.0,269.3 A80,80 0 0 0 280.0,120.0 Z" fill="#9cc3d3" stroke="#fff" stroke-width="2"/>
+<text x="376.6" y="179.1" font-size="14" text-anchor="middle" fill="#1b2b34" font-weight="bold">G1</text>
+<path d="M340.0,303.9 A120,120 0 0 1 167.2,241.0 L204.8,227.4 A80,80 0 0 0 320.0,269.3 Z" fill="#c8dde6" stroke="#fff" stroke-width="2"/>
+<text x="245.8" y="299.0" font-size="14" text-anchor="middle" fill="#1b2b34" font-weight="bold">S</text>
+<path d="M167.2,241.0 A120,120 0 0 1 202.9,108.1 L228.6,138.7 A80,80 0 0 0 204.8,227.4 Z" fill="#9cc3d3" stroke="#fff" stroke-width="2"/>
+<text x="183.4" y="179.1" font-size="14" text-anchor="middle" fill="#1b2b34" font-weight="bold">G2</text>
+<path d="M202.9,108.1 A120,120 0 0 1 280.0,80.0 L280.0,120.0 A80,80 0 0 0 228.6,138.7 Z" fill="#b5532f" stroke="#fff" stroke-width="2"/>
+<text x="245.8" y="111.0" font-size="14" text-anchor="middle" fill="#fff" font-weight="bold">M</text>
+<line x1="342.0" y1="307.4" x2="353.0" y2="326.4" stroke="#1b2b34" stroke-width="2"/>
+<circle cx="353.0" cy="326.4" r="4" fill="#1b2b34"/>
+<text x="360.0" y="342.6" font-size="11" text-anchor="start" fill="#1b2b34">controlepunt 1</text>
+<line x1="200.3" y1="105.0" x2="186.2" y2="88.2" stroke="#1b2b34" stroke-width="2"/>
+<circle cx="186.2" cy="88.2" r="4" fill="#1b2b34"/>
+<text x="177.2" y="81.4" font-size="11" text-anchor="end" fill="#1b2b34">controlepunt 2</text>
+<line x1="247.9" y1="80.2" x2="242.2" y2="59.0" stroke="#1b2b34" stroke-width="2"/>
+<circle cx="242.2" cy="59.0" r="4" fill="#1b2b34"/>
+<text x="238.6" y="49.5" font-size="11" text-anchor="end" fill="#1b2b34">controlepunt 3</text>
+<text x="455.9" y="110.0" font-size="12" text-anchor="start" fill="#1b2b34">G0 (rustfase)</text>
+<line x1="450.9" y1="106.0" x2="389.1" y2="137.0" stroke="#4a6572" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="280.0" y="205.0" font-size="13" text-anchor="middle" fill="#1b2b34" font-weight="bold">celcyclus</text>
+<text x="20.0" y="30.0" font-size="14" text-anchor="start" fill="#1b2b34" font-weight="bold">Celcyclus met drie controlepunten</text>
+</svg>

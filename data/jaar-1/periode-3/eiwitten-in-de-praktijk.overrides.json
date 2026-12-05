@@ -473,5 +473,10 @@
   "11": {
    "vleugel": "lab"
   }
+ },
+ "kaarten": {
+  "eiw-292": {
+   "uitleg": "<ul><li>Een mooi voorbeeld van studenten van de opleiding: IHC met anti-HER2/neu op borstkankerweefsel. Het meest linkse plaatje is de negatieve controle, waarbij het primaire antilichaam niet is toegevoegd.</li><li>Er staat geen legenda bij, maar let op hoe in drie losse (seriële) coupes steeds hetzelfde gebied met hetzelfde groepje tumorcellen is teruggevonden.</li></ul>"
+  }
  }
 }

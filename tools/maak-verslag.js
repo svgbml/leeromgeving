@@ -10,7 +10,7 @@ import { toetsbaar } from "../src/domain/quiz.js";
 import { VLEUGELS, STANDAARD_VLEUGEL } from "../src/domain/vleugels.js";
 
 // Verslagen die met de hand zijn geschreven of aangeleverd; die laat dit script met rust.
-const HANDWERK = new Set(["dna-kraak-de-code"]);
+const HANDWERK = new Set(["dna-kraak-de-code", "biomoleculen-labveiligheid", "de-cel", "eiwitten-in-de-praktijk", "dna-ontrafeld", "eiwitten-in-interactie"]);
 
 // B1: lessen zijn per vleugel gemarkeerd (zie de overrides), en lab en project krijgen hun eigen
 // verslag. De theorievleugel toont voorlopig nog álles, zodat stof die naar lab of project is

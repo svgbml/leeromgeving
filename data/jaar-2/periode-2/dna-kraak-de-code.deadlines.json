@@ -4,8 +4,8 @@
  "_bron": "Brightspace, cursus BML-B DNA toolbox, kraak de code 2026-27 P2 Breda, pagina \"Activiteiten deadlines\" onder Module informatie. Overgenomen op 26-11-2026.",
  "_betrouwbaarheid": "Letterlijk overgenomen uit de tabel op die pagina, inclusief hoe de opleiding de termijn formuleert (\"week 4\", \"2 dagen na elke les\"). Niet elke regel is een datum: waar de tabel een week of een les noemt, staat dat hier ook zo en wordt er geen datum van gemaakt. Brightspace blijft de plek waar de deadline klopt.",
  "activiteiten": [
-  { "lu": "LU1", "ec": 5, "onderdeel": "DNA technologie en analyse", "toets": "Reminqo Toets 1 (les 1 t/m 5)", "beoordeling": "cijfer (≥4,5)", "termijn": "week 4", "soort": "week" },
-  { "lu": "LU1", "ec": 5, "onderdeel": "DNA technologie en analyse", "toets": "Reminqo Toets 2 (les 6 t/m 9)", "beoordeling": "cijfer (≥4,5)", "termijn": "week 8", "soort": "week" },
+  { "lu": "LU1", "ec": 5, "onderdeel": "DNA technologie en analyse", "toets": "Remindo Toets 1 (les 2 t/m 5)", "_noot": "Aankondiging Brightspace 27-11-2026: DNA technologie I kans 1 gaat over les 2 t/m 5 (de deadlinetabel zei 1 t/m 5)", "beoordeling": "cijfer (≥4,5)", "termijn": "week 4", "soort": "week" },
+  { "lu": "LU1", "ec": 5, "onderdeel": "DNA technologie en analyse", "toets": "Remindo Toets 2 (les 6 t/m 9)", "beoordeling": "cijfer (≥4,5)", "termijn": "week 8", "soort": "week" },
   { "lu": "LU1", "ec": 5, "onderdeel": "DNA technologie en analyse", "toets": "Gemiddelde van beide toetsen", "beoordeling": "gemiddelde ≥ 5,5", "termijn": null, "soort": "geen" },
   { "lu": "LU1", "ec": 5, "onderdeel": "DNA technologie en analyse", "toets": "Eindopdracht", "beoordeling": "vld/nvd", "termijn": "maandag 18 januari 23:59u", "soort": "datum", "datum": "2027-01-18T23:59" },
   { "lu": "LU1", "ec": 5, "onderdeel": "DNA technologie en analyse", "toets": "Ethiek opdracht", "beoordeling": "formatief", "termijn": "les 10, week 5", "soort": "les" },

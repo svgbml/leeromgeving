@@ -6,7 +6,8 @@ export const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;"
 // Staat er toch nog een entiteit in de data (&eacute;, &rarr;), laat de browser die alsnog
 // omzetten. Veilig: er komt geen "<" bij, dus er kan geen tag ontstaan.
 const ents = s => s.replace(/&amp;(#\d+|#x[0-9a-fA-F]+|[a-zA-Z][a-zA-Z0-9]*);/g, "&$1;");
-export const rich = s => ents(esc(s)).replace(/&lt;(\/?)(b|i|u|em|strong|br|sup|sub|ul|ol|li|p)&gt;/g, "<$1$2>");
+// Ook kale tabeltags (zonder attributen) voor tabellen in vragen en casussen.
+export const rich = s => ents(esc(s)).replace(/&lt;(\/?)(b|i|u|em|strong|br|sup|sub|ul|ol|li|p|table|thead|tbody|tr|th|td|caption)&gt;/g, "<$1$2>");
 
 const NAMED = {
   amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", eacute: "é", egrave: "è", euml: "ë",

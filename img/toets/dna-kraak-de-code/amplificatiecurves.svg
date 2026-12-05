@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 350" width="600" height="350" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="600" height="350" fill="#f7fbfc"/>
+<rect x="70" y="50" width="500" height="250" fill="#ffffff" stroke="#4a6572"/>
+<line x1="70.0" y1="300" x2="70.0" y2="305" stroke="#4a6572"/>
+<text x="70.0" y="320" font-size="11" text-anchor="middle" fill="#1b2b34" font-weight="normal">0</text>
+<line x1="132.5" y1="300" x2="132.5" y2="305" stroke="#4a6572"/>
+<text x="132.5" y="320" font-size="11" text-anchor="middle" fill="#1b2b34" font-weight="normal">5</text>
+<line x1="195.0" y1="300" x2="195.0" y2="305" stroke="#4a6572"/>
+<text x="195.0" y="320" font-size="11" text-anchor="middle" fill="#1b2b34" font-weight="normal">10</text>
+<line x1="257.5" y1="300" x2="257.5" y2="305" stroke="#4a6572"/>
+<text x="257.5" y="320" font-size="11" text-anchor="middle" fill="#1b2b34" font-weight="normal">15</text>
+<line x1="320.0" y1="300" x2="320.0" y2="305" stroke="#4a6572"/>
+<text x="320.0" y="320" font-size="11" text-anchor="middle" fill="#1b2b34" font-weight="normal">20</text>
+<line x1="382.5" y1="300" x2="382.5" y2="305" stroke="#4a6572"/>
+<text x="382.5" y="320" font-size="11" text-anchor="middle" fill="#1b2b34" font-weight="normal">25</text>
+<line x1="445.0" y1="300" x2="445.0" y2="305" stroke="#4a6572"/>
+<text x="445.0" y="320" font-size="11" text-anchor="middle" fill="#1b2b34" font-weight="normal">30</text>
+<line x1="507.5" y1="300" x2="507.5" y2="305" stroke="#4a6572"/>
+<text x="507.5" y="320" font-size="11" text-anchor="middle" fill="#1b2b34" font-weight="normal">35</text>
+<line x1="570.0" y1="300" x2="570.0" y2="305" stroke="#4a6572"/>
+<text x="570.0" y="320" font-size="11" text-anchor="middle" fill="#1b2b34" font-weight="normal">40</text>
+<line x1="65" y1="300.0" x2="70" y2="300.0" stroke="#4a6572"/>
+<text x="61" y="304.0" font-size="11" text-anchor="end" fill="#1b2b34" font-weight="normal">0.0</text>
+<line x1="65" y1="237.5" x2="70" y2="237.5" stroke="#4a6572"/>
+<text x="61" y="241.5" font-size="11" text-anchor="end" fill="#1b2b34" font-weight="normal">0.5</text>
+<line x1="65" y1="175.0" x2="70" y2="175.0" stroke="#4a6572"/>
+<text x="61" y="179.0" font-size="11" text-anchor="end" fill="#1b2b34" font-weight="normal">1.0</text>
+<line x1="65" y1="112.5" x2="70" y2="112.5" stroke="#4a6572"/>
+<text x="61" y="116.5" font-size="11" text-anchor="end" fill="#1b2b34" font-weight="normal">1.5</text>
+<line x1="65" y1="50.0" x2="70" y2="50.0" stroke="#4a6572"/>
+<text x="61" y="54.0" font-size="11" text-anchor="end" fill="#1b2b34" font-weight="normal">2.0</text>
+<line x1="70" y1="275.0" x2="570" y2="275.0" stroke="#c0392b" stroke-dasharray="6 4"/>
+<text x="566" y="269.0" font-size="11" text-anchor="end" fill="#c0392b" font-weight="normal">drempel</text>
+<polyline points="70.0,300.0 82.5,300.0 95.0,300.0 107.5,300.0 120.0,300.0 132.5,299.9 145.0,299.9 157.5,299.7 170.0,299.5 182.5,299.1 195.0,298.3 207.5,296.9 220.0,294.3 232.5,289.5 245.0,281.0 257.5,266.8 270.0,244.3 282.5,212.8 295.0,175.0 307.5,137.2 320.0,105.7 332.5,83.2 345.0,69.0 357.5,60.5 370.0,55.7 382.5,53.1 395.0,51.7 407.5,50.9 420.0,50.5 432.5,50.3 445.0,50.1 457.5,50.1 470.0,50.0 482.5,50.0 495.0,50.0 507.5,50.0 520.0,50.0 532.5,50.0 545.0,50.0 557.5,50.0 570.0,50.0" fill="none" stroke="#1f6fb4" stroke-width="2.2"/>
+<text x="407.5" y="85.0" font-size="12" text-anchor="start" fill="#1f6fb4" font-weight="normal">staal A</text>
+<polyline points="70.0,300.0 82.5,300.0 95.0,300.0 107.5,300.0 120.0,300.0 132.5,300.0 145.0,300.0 157.5,300.0 170.0,299.9 182.5,299.9 195.0,299.7 207.5,299.5 220.0,299.1 232.5,298.3 245.0,296.9 257.5,294.3 270.0,289.5 282.5,281.0 295.0,266.8 307.5,244.3 320.0,212.8 332.5,175.0 345.0,137.2 357.5,105.7 370.0,83.2 382.5,69.0 395.0,60.5 407.5,55.7 420.0,53.1 432.5,51.7 445.0,50.9 457.5,50.5 470.0,50.3 482.5,50.1 495.0,50.1 507.5,50.0 520.0,50.0 532.5,50.0 545.0,50.0 557.5,50.0 570.0,50.0" fill="none" stroke="#2e8b57" stroke-width="2.2"/>
+<text x="445.0" y="101.0" font-size="12" text-anchor="start" fill="#2e8b57" font-weight="normal">staal B</text>
+<polyline points="70.0,300.0 82.5,300.0 95.0,300.0 107.5,300.0 120.0,300.0 132.5,300.0 145.0,300.0 157.5,300.0 170.0,300.0 182.5,300.0 195.0,300.0 207.5,299.9 220.0,299.9 232.5,299.7 245.0,299.5 257.5,299.1 270.0,298.3 282.5,296.9 295.0,294.3 307.5,289.5 320.0,281.0 332.5,266.8 345.0,244.3 357.5,212.8 370.0,175.0 382.5,137.2 395.0,105.7 407.5,83.2 420.0,69.0 432.5,60.5 445.0,55.7 457.5,53.1 470.0,51.7 482.5,50.9 495.0,50.5 507.5,50.3 520.0,50.1 532.5,50.1 545.0,50.0 557.5,50.0 570.0,50.0" fill="none" stroke="#8e44ad" stroke-width="2.2"/>
+<text x="482.5" y="117.0" font-size="12" text-anchor="start" fill="#8e44ad" font-weight="normal">staal C</text>
+<polyline points="70.0,300.0 82.5,300.0 95.0,300.0 107.5,300.0 120.0,300.0 132.5,300.0 145.0,300.0 157.5,300.0 170.0,300.0 182.5,300.0 195.0,300.0 207.5,300.0 220.0,300.0 232.5,300.0 245.0,299.9 257.5,299.9 270.0,299.7 282.5,299.5 295.0,299.1 307.5,298.3 320.0,296.9 332.5,294.3 345.0,289.5 357.5,281.0 370.0,266.8 382.5,244.3 395.0,212.8 407.5,175.0 420.0,137.2 432.5,105.7 445.0,83.2 457.5,69.0 470.0,60.5 482.5,55.7 495.0,53.1 507.5,51.7 520.0,50.9 532.5,50.5 545.0,50.3 557.5,50.1 570.0,50.1" fill="none" stroke="#b07d1a" stroke-width="2.2"/>
+<text x="520.0" y="133.0" font-size="12" text-anchor="start" fill="#b07d1a" font-weight="normal">staal D</text>
+<text x="320.0" y="340" font-size="13" text-anchor="middle" fill="#1b2b34" font-weight="normal">cyclus</text>
+<text x="24" y="175.0" font-size="13" text-anchor="middle" transform="rotate(-90 24 175.0)" fill="#1b2b34">&#916;Rn</text>
+<text x="70" y="34" font-size="13" text-anchor="start" fill="#1b2b34" font-weight="bold">Amplificatiecurves van vier stalen, zelfde target</text>
+</svg>

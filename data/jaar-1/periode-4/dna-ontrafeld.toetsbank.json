@@ -1,0 +1,5930 @@
+{
+ "versie": 1,
+ "module": "dna-ontrafeld",
+ "toelichting": "Eigen oefenvragen, gemaakt bij de lessen van DNA ontrafeld (LU1 en de themalessen). Foto's van Wikimedia Commons met vermelding van maker en licentie; overige figuren zelf gemaakt.",
+ "casussen": [
+  {
+   "id": "don-c01",
+   "titel": "Een karyogram uit het lab",
+   "lessen": [
+    1
+   ],
+   "tekst": "<p>Een laboratorium maakt een karyogram van een cellijn die in het project wordt gebruikt. Je telt 47 chromosomen: 22 paar autosomen, één extra chromosoom 8, en de geslachtschromosomen X en Y.</p>",
+   "gegeven": [
+    "Een normale menselijke cel heeft 46 chromosomen.",
+    "Het karyogram is gemaakt van cellen in metafase."
+   ]
+  },
+  {
+   "id": "don-c02",
+   "titel": "Gameten tellen bij een plant",
+   "lessen": [
+    1
+   ],
+   "tekst": "<p>Een plantensoort heeft 2n = 14. Een onderzoeker wil weten hoeveel genetische variatie er tussen de gameten van één plant kan zijn.</p>"
+  },
+  {
+   "id": "don-c03",
+   "titel": "DNA uit wangslijmvlies",
+   "lessen": [
+    2
+   ],
+   "tekst": "<p>Vier studenten isoleren DNA uit wangslijmvliescellen met een kolomkit en meten hun extract op de spectrofotometer (onverdund).</p><table><caption>Tabel 1. Meetresultaten van vier extracten.</caption><thead><tr><th>Student</th><th>A260</th><th>A280</th><th>A230</th></tr></thead><tbody><tr><td>1</td><td>0,40</td><td>0,22</td><td>0,19</td></tr><tr><td>2</td><td>0,35</td><td>0,25</td><td>0,17</td></tr><tr><td>3</td><td>0,52</td><td>0,28</td><td>0,61</td></tr><tr><td>4</td><td>0,05</td><td>0,03</td><td>0,03</td></tr></tbody></table>",
+   "gegeven": [
+    "Een A260 van 1 komt overeen met ongeveer 50 ng/µl dsDNA.",
+    "Zuiver DNA: A260/A280 ≈ 1,8 en A260/A230 ≈ 2,0–2,2."
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/dna-ontrafeld/nanodrop.jpg",
+     "alt": "Een kleine spectrofotometer voor het meten van druppels DNA-oplossing.",
+     "bijschrift": "Spectrofotometer voor kleine volumes. Foto: Ajay Kumar Chaurasiya, CC BY-SA 4.0, Wikimedia Commons."
+    }
+   ]
+  },
+  {
+   "id": "don-c04",
+   "titel": "Plasmide-isolatie op de gel",
+   "lessen": [
+    2,
+    5
+   ],
+   "tekst": "<p>Een student isoleert plasmide-DNA (pGEM-T met een insert, totaal ongeveer 3,5 kb) en laat het ongeknipt op een 1%-agarosegel lopen naast een marker. Ze ziet in haar laan drie scherpe banden en bovenin de laan een vage, uitgesmeerde band.</p>",
+   "gegeven": [
+    "De marker loopt van 0,5 tot 10 kb."
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/dna-ontrafeld/gel-foto.jpg",
+     "alt": "Foto van een agarosegel met DNA-banden onder uv-licht.",
+     "bijschrift": "Agarosegel met DNA onder uv-licht. Foto: Mnolf, CC BY-SA 3.0, Wikimedia Commons."
+    }
+   ]
+  },
+  {
+   "id": "don-c05",
+   "titel": "Het experiment van Meselson en Stahl",
+   "lessen": [
+    3
+   ],
+   "tekst": "<p>Bacteriën groeien lang op een medium met ¹⁵N en worden daarna overgezet op ¹⁴N. Na elke deling wordt DNA geïsoleerd en in een cesiumchloridegradiënt gecentrifugeerd. De figuur toont vier mogelijke uitkomsten (buis 1 tot en met 4).</p>",
+   "gegeven": [
+    "Zwaar DNA (¹⁵N) zakt het diepst; licht DNA (¹⁴N) blijft het hoogst."
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/dna-ontrafeld/meselson.svg",
+     "alt": "Vier centrifugebuizen. Buis 1: één band op de zware positie. Buis 2: één band op de hybride positie. Buis 3: een band op de lichte en een op de hybride positie. Buis 4: een band op de lichte en een op de zware positie.",
+     "bijschrift": "Vier mogelijke bandpatronen na centrifugeren (eigen figuur)."
+    }
+   ]
+  },
+  {
+   "id": "don-c06",
+   "titel": "Replicatie in een remmerproef",
+   "lessen": [
+    3
+   ],
+   "tekst": "<p>Een onderzoeker test drie stoffen op gekweekte cellen en meet na een uur wat er met de DNA-synthese gebeurt.</p><table><caption>Tabel 2. Effect van drie remmers.</caption><thead><tr><th>Stof</th><th>Waarneming</th></tr></thead><tbody><tr><td>X</td><td>De replicatievork komt niet op gang; het DNA blijft volledig dubbelstrengs</td></tr><tr><td>Y</td><td>Er ontstaan veel korte DNA-stukjes van 100–200 nucleotiden die niet aan elkaar komen</td></tr><tr><td>Z</td><td>De vork komt op gang maar stopt na korte tijd; het DNA voor de vork raakt sterk overwonden</td></tr></tbody></table>"
+  },
+  {
+   "id": "don-c07",
+   "titel": "Gradiënt-PCR van het leptinegen",
+   "lessen": [
+    4
+   ],
+   "tekst": "<p>Een student vermeerdert een stuk van het leptinegen uit een plasmide. De primers hebben een berekende Tm van 60 en 62 °C. Ze draait een gradiënt-PCR met zes annealingtemperaturen en laat de producten op een gel lopen.</p><table><caption>Tabel 3. Resultaat van de gradiënt-PCR.</caption><thead><tr><th>Laan</th><th>Annealing (°C)</th><th>Gezien op de gel</th></tr></thead><tbody><tr><td>1</td><td>50</td><td>Sterke band van verwachte grootte en twee extra banden</td></tr><tr><td>2</td><td>53</td><td>Sterke band en één zwakke extra band</td></tr><tr><td>3</td><td>56</td><td>Eén sterke band van de verwachte grootte</td></tr><tr><td>4</td><td>59</td><td>Eén band van de verwachte grootte</td></tr><tr><td>5</td><td>62</td><td>Zwakke band van de verwachte grootte</td></tr><tr><td>6</td><td>65</td><td>Geen band</td></tr></tbody></table>",
+   "gegeven": [
+    "Negatieve controle (zonder template): geen band."
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/dna-ontrafeld/thermocycler.jpg",
+     "alt": "Een thermocycler voor PCR met een geopend blok voor buisjes.",
+     "bijschrift": "Thermocycler. Foto: Juan Carlos Fonseca Mata, CC BY-SA 4.0, Wikimedia Commons."
+    }
+   ]
+  },
+  {
+   "id": "don-c08",
+   "titel": "Pipetteerschema voor een PCR",
+   "lessen": [
+    4
+   ],
+   "tekst": "<p>Je zet een PCR in met een eindvolume van 50 µl en gebruikt de volgende voorraadoplossingen.</p><table><caption>Tabel 4. Voorraden en gewenste eindconcentraties.</caption><thead><tr><th>Stof</th><th>Voorraad</th><th>Gewenst</th></tr></thead><tbody><tr><td>Genomisch DNA</td><td>20 ng/µl</td><td>100 ng totaal</td></tr><tr><td>Buffer</td><td>10×</td><td>1×</td></tr><tr><td>MgCl₂</td><td>25 mM</td><td>2 mM</td></tr><tr><td>dNTP-mix</td><td>10 mM</td><td>0,2 mM</td></tr><tr><td>Forward primer</td><td>10 µM</td><td>0,4 µM</td></tr><tr><td>Reverse primer</td><td>10 µM</td><td>0,4 µM</td></tr><tr><td>Taq-polymerase</td><td>5 U/µl</td><td>1,25 U</td></tr><tr><td>MQ-water</td><td></td><td>aanvullen</td></tr></tbody></table>"
+  },
+  {
+   "id": "don-c09",
+   "titel": "Primers ontwerpen",
+   "lessen": [
+    4
+   ],
+   "tekst": "<p>Je wilt het volgende fragment (sense-streng) vermeerderen met primers van 12 nucleotiden:</p><p>5′-ATGCGTACCTGA…(400 nt)…TTCAGGCATGCA-3′</p>",
+   "gegeven": [
+    "Primers schrijf je altijd van 5′ naar 3′.",
+    "Regel van Wallace: Tm ≈ 2 × (A+T) + 4 × (G+C)."
+   ]
+  },
+  {
+   "id": "don-c10",
+   "titel": "Lambda-DNA knippen voor het praktijkverslag",
+   "lessen": [
+    5
+   ],
+   "tekst": "<p>Een student knipt lambda-DNA (lineair, 48 502 bp) met EcoRI en laat het product lopen naast lambda geknipt met HindIII als marker. In laan 3 laat ze ongeknipt lambda-DNA lopen. De figuur is een schets van haar gel.</p><table><caption>Tabel 5. Fragmenten van lambda-DNA volgens de restrictiekaart.</caption><thead><tr><th>Enzym</th><th>Fragmenten (bp)</th></tr></thead><tbody><tr><td>HindIII</td><td>23 130 · 9416 · 6557 · 4361 · 2322 · 2027 · 564 · 125</td></tr><tr><td>EcoRI</td><td>21 226 · 7421 · 5804 · 5643 · 4878 · 3530</td></tr></tbody></table>",
+   "gegeven": [
+    "Laan 1: lambda/HindIII (marker). Laan 2: lambda/EcoRI. Laan 3: ongeknipt lambda. Laan 4: leeg."
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/dna-ontrafeld/gel-lambda.svg",
+     "alt": "Schets van een agarosegel met vier lanen. Laan 1 heeft zeven banden, laan 2 vijf banden waarvan één dikker, laan 3 één hoge band met een lichte veeg eronder, laan 4 is leeg.",
+     "bijschrift": "Schets van de gel (eigen figuur)."
+    }
+   ]
+  },
+  {
+   "id": "don-c11",
+   "titel": "Een gen in een vector zetten",
+   "lessen": [
+    5
+   ],
+   "tekst": "<p>Je wilt een gen van 1,2 kb in een vector van 3,0 kb kloneren. De multiple cloning site van de vector bevat (in deze volgorde) EcoRI, BamHI en HindIII. Het gen heeft zelf een interne EcoRI-plaats, maar geen BamHI- of HindIII-plaats. Je hebt PCR-primers ontworpen met een restrictieplaats aan het 5′-uiteinde.</p>",
+   "gegeven": [
+    "<table><caption>Tabel 6. Herkenningsplaatsen.</caption><thead><tr><th>Enzym</th><th>Plaats</th></tr></thead><tbody><tr><td>EcoRI</td><td>G↓AATTC</td></tr><tr><td>BamHI</td><td>G↓GATCC</td></tr><tr><td>HindIII</td><td>A↓AGCTT</td></tr></tbody></table>"
+   ]
+  },
+  {
+   "id": "don-c12",
+   "titel": "Van gen naar rijp mRNA",
+   "lessen": [
+    6
+   ],
+   "tekst": "<p>Een stukje van een eukaryoot gen is hieronder schematisch weergegeven (coding-streng). Hoofdletters zijn exonen, kleine letters een intron.</p><p>5′-ATGGCC<i>gtaagtcttcag</i>GATTGA-3′</p>",
+   "gegeven": [
+    "Splicing verwijdert het intron precies; GT aan het begin en AG aan het eind van het intron zijn de herkenningssignalen."
+   ]
+  },
+  {
+   "id": "don-c13",
+   "titel": "Template of coding?",
+   "lessen": [
+    6
+   ],
+   "tekst": "<p>Drie studenten krijgen dezelfde opdracht: 'Schrijf het mRNA van 5′-CATGTGTACA-3′'. Bij student A staat erbij dat het de coding-streng is, bij student B dat het de template-streng is. Student C krijgt geen informatie over de streng.</p>"
+  },
+  {
+   "id": "don-c14",
+   "titel": "Lac-transcriptie bij vier media",
+   "lessen": [
+    7
+   ],
+   "tekst": "<p>Een onderzoeker kweekt wildtype <i>E. coli</i> op vier media en meet de β-galactosidase-activiteit.</p><table><caption>Tabel 7. Groeimedia.</caption><thead><tr><th>Medium</th><th>Glucose</th><th>Lactose</th></tr></thead><tbody><tr><td>1</td><td>ja</td><td>nee</td></tr><tr><td>2</td><td>ja</td><td>ja</td></tr><tr><td>3</td><td>nee</td><td>nee</td></tr><tr><td>4</td><td>nee</td><td>ja</td></tr></tbody></table>",
+   "gegeven": [
+    "Hoog cAMP betekent dat CRP (CAP) aan de promoter kan binden."
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/dna-ontrafeld/lac-operon.svg",
+     "alt": "Schema van het lac-operon met zes vakken A tot en met F op een DNA-lijn, plus een smal vak gelabeld CAP-plaats.",
+     "bijschrift": "Lac-operon (eigen figuur)."
+    }
+   ]
+  },
+  {
+   "id": "don-c15",
+   "titel": "Mutanten in regulatiesystemen",
+   "lessen": [
+    7
+   ],
+   "tekst": "<p>Je onderzoekt vier <i>E. coli</i>-mutanten op een plaat met X-gal (blauw als β-galactosidase actief is) zonder lactose, en op een plaat met alleen maltose als koolstofbron.</p><table><caption>Tabel 8. Mutanten.</caption><thead><tr><th>Mutant</th><th>Mutatie</th></tr></thead><tbody><tr><td>M1</td><td>lacI volledig uitgeschakeld</td></tr><tr><td>M2</td><td>lac-operator gemuteerd: repressor bindt niet meer</td></tr><tr><td>M3</td><td>malT volledig uitgeschakeld</td></tr><tr><td>M4</td><td>argR uitgeschakeld</td></tr></tbody></table>"
+  },
+  {
+   "id": "don-c16",
+   "titel": "Mutaties in een kort gen",
+   "lessen": [
+    8
+   ],
+   "tekst": "<p>Een kort gen heeft dit mRNA: 5′-AUG UUU GGC GAA UGG AAA UAA-3′ (spaties alleen voor de leesbaarheid). Bij vier patiënten is een mutatie gevonden.</p><table><caption>Tabel 9. Deel van de codontabel (mRNA).</caption><thead><tr><th>Codon</th><th>Aminozuur</th><th>Codon</th><th>Aminozuur</th></tr></thead><tbody><tr><td>AUG</td><td>Met (start)</td><td>GCA / GCC / GCG / GCU</td><td>Ala</td></tr><tr><td>UUU / UUC</td><td>Phe</td><td>GAU / GAC</td><td>Asp</td></tr><tr><td>UGG</td><td>Trp</td><td>CAG</td><td>Gln</td></tr><tr><td>GGC / GGA</td><td>Gly</td><td>UUG</td><td>Leu</td></tr><tr><td>UAA / UAG / UGA</td><td>Stop</td><td>AAA / AAG</td><td>Lys</td></tr><tr><td>GAA / GAG</td><td>Glu</td><td>GUA / GUG</td><td>Val</td></tr><tr><td>AAU / AAC</td><td>Asn</td><td>UGU / UGC</td><td>Cys</td></tr></tbody></table><table><caption>Tabel 10. Mutaties bij vier patiënten (in het mRNA).</caption><thead><tr><th>Patiënt</th><th>Verandering</th></tr></thead><tbody><tr><td>1</td><td>GGC → GGA (codon 3)</td></tr><tr><td>2</td><td>GAA → GUA (codon 4)</td></tr><tr><td>3</td><td>UGG → UAG (codon 5)</td></tr><tr><td>4</td><td>Deletie van de eerste U van codon 2</td></tr></tbody></table>"
+  },
+  {
+   "id": "don-c17",
+   "titel": "Een deletie van drie basen",
+   "lessen": [
+    8
+   ],
+   "tekst": "<p>Bij cystische fibrose heeft de meest voorkomende mutatie een deletie van drie baseparen in het CFTR-gen. Daardoor mist het eiwit één fenylalanine (ΔF508).</p>",
+   "gegeven": [
+    "Het CFTR-eiwit is een chloridekanaal in het celmembraan."
+   ]
+  },
+  {
+   "id": "don-c18",
+   "titel": "Een spoor op een plaats delict",
+   "lessen": [
+    10,
+    12
+   ],
+   "tekst": "<p>Op een plaats delict is een bloedspoor veiliggesteld. Het lab heeft een STR-profiel gemaakt van het spoor en van twee verdachten. De figuur toont de elektroferogrammen van drie markers; de getallen onder de pieken zijn de allelen.</p>",
+   "gegeven": [
+    "Allelfrequenties in de populatie: D3S1358 14 = 0,10 en 16 = 0,25; vWA 15 = 0,10 en 18 = 0,20; FGA 21 = 0,18 en 23 = 0,14."
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/dna-ontrafeld/str-profiel.svg",
+     "alt": "Drie rijen elektroferogrammen. Spoor: D3S1358 14 en 16, vWA 15 en 18, FGA 21 en 23. Verdachte A: 14 en 16, 15 en 17, 21 en 23. Verdachte B: 14 en 16, 15 en 18, 21 en 23.",
+     "bijschrift": "Vereenvoudigd STR-profiel (eigen figuur)."
+    }
+   ]
+  },
+  {
+   "id": "don-c19",
+   "titel": "Een gemengd spoor",
+   "lessen": [
+    10
+   ],
+   "tekst": "<p>Een uitstrijkje van een deurklink geeft een elektroferogram waarin je bij veel markers drie tot vijf pieken ziet, in verschillende kleuren.</p>",
+   "gegeven": [
+    "Eén persoon heeft per marker hoogstens twee allelen."
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/dna-ontrafeld/str-mengsel.jpg",
+     "alt": "Elektroferogram van een mengsel van drie personen met vier kleurkanalen; bij veel markers drie tot vijf gelabelde pieken",
+     "bijschrift": "STR-mengprofiel van drie personen. Figuur: National Institute of Standards and Technology, publiek domein, Wikimedia Commons."
+    }
+   ]
+  },
+  {
+   "id": "don-c20",
+   "titel": "Vachtkleur bij labradors",
+   "lessen": [
+    11
+   ],
+   "tekst": "<p>Bij labradors bepaalt gen B de pigmentkleur (B zwart, b bruin) en gen E of het pigment in het haar komt (E wel, e niet: geel). Een fokker kruist twee zwarte honden die beide BbEe zijn.</p>",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/dna-ontrafeld/labradors.jpg",
+     "alt": "Drie labradors naast elkaar: een zwarte, een bruine en een gele.",
+     "bijschrift": "Labradors in de drie vachtkleuren. Foto: Erikeltic, CC BY-SA 3.0, Wikimedia Commons."
+    }
+   ]
+  },
+  {
+   "id": "don-c21",
+   "titel": "Een driegenkruising bij erwten",
+   "lessen": [
+    11
+   ],
+   "tekst": "<p>Bij erwten zijn paars (P), geel (Y) en rond (R) dominant over wit (p), groen (y) en gerimpeld (r). Je kruist PpYyRr × Ppyyrr. De genen liggen op verschillende chromosomen.</p>"
+  },
+  {
+   "id": "don-c22",
+   "titel": "Een familie met hemofilie",
+   "lessen": [
+    12
+   ],
+   "tekst": "<p>In de stamboom komt een X-gebonden recessieve aandoening voor (zoals hemofilie).</p>",
+   "gegeven": [
+    "Gebruik Xᴴ voor het normale allel en Xʰ voor het ziekte-allel."
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/dna-ontrafeld/stamboom-x.svg",
+     "alt": "Stamboom met drie generaties. Generatie I: gezonde man I-1 en gezonde vrouw I-2. Generatie II: aangedane man II-1, gezonde vrouwen II-2 en II-3, en II-3 met gezonde partner II-4. Generatie III: aangedane zoon III-1, dochter III-2 en gezonde zoon III-3.",
+     "bijschrift": "Stamboom van een X-gebonden recessieve aandoening (eigen figuur)."
+    }
+   ]
+  },
+  {
+   "id": "don-c23",
+   "titel": "Gekoppelde genen bij de fruitvlieg",
+   "lessen": [
+    12
+   ],
+   "tekst": "<p>Een F1-vrouwtje fruitvlieg (heterozygoot voor lichaamskleur en vleugelvorm, ouderlijke combinaties grijs-normaal en zwart-verschrompeld) wordt teruggekruist met een dubbel recessief mannetje.</p><table><caption>Tabel 11. Nakomelingen van de terugkruising.</caption><thead><tr><th>Fenotype</th><th>Aantal</th></tr></thead><tbody><tr><td>Grijs, normale vleugels</td><td>412</td></tr><tr><td>Zwart, verschrompelde vleugels</td><td>398</td></tr><tr><td>Grijs, verschrompelde vleugels</td><td>92</td></tr><tr><td>Zwart, normale vleugels</td><td>98</td></tr></tbody></table>",
+   "gegeven": [
+    "Bij onafhankelijke segregatie verwacht je vier even grote klassen."
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/dna-ontrafeld/vlieg-vleugels.png",
+     "alt": "Twee fruitvliegen: links met normale vleugels, rechts met verschrompelde (vestigial) vleugels.",
+     "bijschrift": "Normale en verschrompelde vleugels bij de fruitvlieg. Foto: Huckabee2007, CC0, Wikimedia Commons."
+    }
+   ]
+  },
+  {
+   "id": "don-c24",
+   "titel": "De bewijskracht van een match",
+   "lessen": [
+    12,
+    10
+   ],
+   "tekst": "<p>Het profiel van een spoor komt op vier markers overeen met dat van een verdachte.</p><table><caption>Tabel 12. Genotype van het spoor en allelfrequenties.</caption><thead><tr><th>Marker</th><th>Genotype</th><th>Allelfrequenties</th></tr></thead><tbody><tr><td>TH01</td><td>6, 9.3</td><td>0,23 en 0,30</td></tr><tr><td>D8S1179</td><td>13, 13</td><td>0,32</td></tr><tr><td>vWA</td><td>16, 17</td><td>0,20 en 0,25</td></tr><tr><td>FGA</td><td>22, 24</td><td>0,18 en 0,14</td></tr></tbody></table>"
+  },
+  {
+   "id": "don-c25",
+   "titel": "Primers met een restrictieplaats",
+   "lessen": [
+    13,
+    4,
+    5
+   ],
+   "tekst": "<p>Om het XylA-gen in een vector te zetten, worden deze primers gebruikt:</p><table><caption>Tabel 13. Primers voor XylA.</caption><thead><tr><th>Primer</th><th>Sequentie (5′→3′)</th></tr></thead><tbody><tr><td>Forward</td><td>GTGGCCCAG<b>GCCGGC</b>AAA<b>ATG</b>GCTAAGGAATATTTC</td></tr><tr><td>Reverse</td><td>AA<b>TCTAGA</b>TATTGGTACATGGCAACAATAG</td></tr></tbody></table>",
+   "gegeven": [
+    "NaeI herkent GCC↓GGC (blunt). XbaI herkent T↓CTAGA (5′-overhang CTAG)."
+   ]
+  },
+  {
+   "id": "don-c26",
+   "titel": "Een shuttlevector voor gist",
+   "lessen": [
+    13,
+    5
+   ],
+   "tekst": "<p>Het XylA-gen wordt in een shuttlevector gezet die in <i>E. coli</i> en in bakkersgist kan worden gebruikt. De giststam mist een werkend URA3-gen en kan zonder toegevoegd uracil niet groeien.</p>",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/dna-ontrafeld/shuttlevector.svg",
+     "alt": "Circulaire plasmidekaart met pUC-ori, AmpR, 2µ-ori, URA3, promoter, MCS en terminator.",
+     "bijschrift": "Schematische shuttlevector (eigen figuur)."
+    }
+   ]
+  },
+  {
+   "id": "don-c27",
+   "titel": "Gerichte evolutie op xylose",
+   "lessen": [
+    13
+   ],
+   "tekst": "<p>De eerste giststammen met XylA groeiden traag op xylose. De onderzoekers verbeterden de stam in stappen.</p><table><caption>Tabel 14. Xylose-isomerase-activiteit en groei.</caption><thead><tr><th>Stam</th><th>Activiteit (nmol/min/mg eiwit)</th><th>Groei op xylose</th></tr></thead><tbody><tr><td>Eerste transformanten</td><td>4–39</td><td>Nauwelijks</td></tr><tr><td>Nieuw plasmide met sterkere promoter</td><td>300–1100</td><td>Aeroob, langzaam</td></tr><tr><td>Na gerichte evolutie (aeroob, ca. 80 dagen)</td><td>Hoog</td><td>Aeroob, 24× sneller</td></tr><tr><td>Na gerichte evolutie zonder zuurstof</td><td>Hoog</td><td>Anaeroob, met ethanolproductie</td></tr></tbody></table>",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/dna-ontrafeld/gist.jpg",
+     "alt": "Ovale gistcellen onder de microscoop; aan twee cellen zit een kleiner bolletje vast",
+     "bijschrift": "Bakkersgist (Saccharomyces cerevisiae) met DIC-microscopie. Foto: Masur, publiek domein, Wikimedia Commons."
+    }
+   ]
+  },
+  {
+   "id": "don-c28",
+   "titel": "Retinoblastoom in een familie",
+   "lessen": [
+    14
+   ],
+   "tekst": "<p>Een kind van twee jaar heeft tumoren in beide ogen. Bij een oogonderzoek valt een witte pupilreflex op. Ook de vader had als kind retinoblastoom.</p>",
+   "gegeven": [
+    "Retinoblastoom komt voor bij ongeveer 1 op 20 000 kinderen; ongeveer 40% is erfelijk.",
+    "Het netvlies bevat ongeveer 10⁸ netvliescellen."
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/dna-ontrafeld/retinoblastoom.jpg",
+     "alt": "Gezicht van een jong kind met een witte reflectie in de pupil van één oog.",
+     "bijschrift": "Witte pupilreflex bij retinoblastoom. Foto: maker onbekend, publiek domein, Wikimedia Commons."
+    }
+   ]
+  },
+  {
+   "id": "don-c29",
+   "titel": "Verlies van heterozygotie aantonen",
+   "lessen": [
+    14,
+    5
+   ],
+   "tekst": "<p>Bij een patiënt met een tumor wordt een RFLP-marker vlak bij een tumorsuppressorgen onderzocht. DNA uit bloed en uit tumorweefsel wordt geknipt met een restrictie-enzym en op een gel gezet. In laan ‘Ouder’ staat het DNA van een ouder van de patiënt.</p>",
+   "gegeven": [
+    "De marker heeft twee allelen: een fragment van 3,2 kb en een van 2,1 kb."
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/dna-ontrafeld/loh-gel.svg",
+     "alt": "Gelschets met vier lanen: marker, bloed met banden bij 3,2 en 2,1 kb, tumor met alleen 3,2 kb, ouder met alleen 3,2 kb.",
+     "bijschrift": "Schets van een LOH-analyse (eigen figuur)."
+    }
+   ]
+  },
+  {
+   "id": "don-c30",
+   "titel": "Een translocatie bij leukemie",
+   "lessen": [
+    14
+   ],
+   "tekst": "<p>In het beenmerg van een patiënt met leukemie toont een karyogram een uitwisseling tussen chromosoom 9 en 22. Daardoor ontstaat een verkort chromosoom 22.</p>",
+   "gegeven": [
+    "Het gen ABL op chromosoom 9 codeert voor een tyrosinekinase dat normaal streng gereguleerd wordt."
+   ],
+   "afbeeldingen": [
+    {
+     "src": "img/toets/dna-ontrafeld/philadelphia.jpg",
+     "alt": "Twee paren chromosomen, 9 en 22; bij elk paar wijst een pijlpunt naar het afwijkende chromosoom",
+     "bijschrift": "Translocatie t(9;22). Foto: Armed Forces Institute of Pathology, publiek domein, Wikimedia Commons."
+    }
+   ]
+  }
+ ],
+ "vragen": [
+  {
+   "id": "don-q001",
+   "les_nr": 1,
+   "onderwerp": "DNA-structuur",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Welke streng is complementair aan 5′-GATTACA-3′, genoteerd van 5′ naar 3′?",
+   "waarom": "Het complement is 3′-CTAATGT-5′; omgedraaid naar 5′→3′ wordt dat 5′-TGTAATC-3′.",
+   "valkuil": "Het complement opschrijven zonder om te draaien (optie A).",
+   "opties": [
+    "5′-CTAATGT-3′",
+    "5′-TGTAATC-3′",
+    "5′-ACATTAG-3′",
+    "5′-GATTACA-3′"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q002",
+   "les_nr": 1,
+   "onderwerp": "DNA-structuur",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Waarom smelt een DNA-fragment met 65% GC bij een hogere temperatuur dan een even lang fragment met 35% GC?",
+   "waarom": "G-C heeft drie waterstofbruggen tegen twee bij A-T, en GC-paren stapelen ook sterker; er is meer energie nodig om de strengen te scheiden.",
+   "opties": [
+    "G-C-paren hebben drie waterstofbruggen en stapelen sterker",
+    "GC-rijk DNA bevat meer fosfaatgroepen",
+    "GC-rijk DNA is enkelstrengs",
+    "A-T-paren zijn covalent gebonden"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "don-q003",
+   "les_nr": 1,
+   "onderwerp": "DNA-structuur",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Geef bij elke bewering aan of hij juist of onjuist is.",
+   "waarom": "Het 3′-uiteinde heeft de vrije OH, het 5′-uiteinde het fosfaat. Allelen zijn varianten van hetzelfde gen.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "De twee strengen van DNA lopen antiparallel.",
+      0
+     ],
+     [
+      "Aan het 5′-uiteinde van een streng zit een vrije OH-groep.",
+      1
+     ],
+     [
+      "Een diploïde menselijke cel heeft 46 chromosomen.",
+      0
+     ],
+     [
+      "Allelen zijn verschillende genen op hetzelfde chromosoom.",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "don-q004",
+   "les_nr": 1,
+   "onderwerp": "DNA-structuur",
+   "niveau": "onthouden",
+   "punten": 3,
+   "vraag": "Koppel elk begrip aan de juiste omschrijving.",
+   "waarom": "Dit zijn de basisbegrippen die in les 11 en 12 steeds terugkomen.",
+   "paren": [
+    {
+     "term": "Locus",
+     "oms": "De vaste plaats van een gen op een chromosoom"
+    },
+    {
+     "term": "Allel",
+     "oms": "Een variant van een gen"
+    },
+    {
+     "term": "Homozygoot",
+     "oms": "Twee gelijke allelen op een locus"
+    },
+    {
+     "term": "Karyogram",
+     "oms": "Geordend beeld van alle chromosomen van een cel"
+    },
+    {
+     "term": "Haploïd",
+     "oms": "Eén set chromosomen"
+    }
+   ]
+  },
+  {
+   "id": "don-q005",
+   "les_nr": 1,
+   "onderwerp": "Meiose",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Zet de gebeurtenissen van de meiose in de goede volgorde.",
+   "waarom": "Replicatie in de S-fase, crossing-over in profase I, scheiding van homologen in anafase I, scheiding van zusterchromatiden in anafase II.",
+   "volgorde": [
+    "Het DNA wordt gerepliceerd",
+    "Homologe chromosomen paren en crossing-over vindt plaats",
+    "Homologe chromosomen gaan naar tegenovergestelde polen",
+    "Zusterchromatiden gaan uit elkaar",
+    "Vier haploïde cellen ontstaan"
+   ]
+  },
+  {
+   "id": "don-q006",
+   "les_nr": 1,
+   "onderwerp": "Meiose",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "In welke fase halveert het aantal chromosomen per cel?",
+   "waarom": "In meiose I gaan de homologe chromosomen uit elkaar; elke cel houdt één exemplaar van elk paar over.",
+   "valkuil": "Meiose II kiezen: daar gaan zusterchromatiden uit elkaar, het aantal chromosomen blijft gelijk.",
+   "opties": [
+    "Mitose",
+    "Meiose I",
+    "Meiose II",
+    "Bevruchting"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q007",
+   "les_nr": 1,
+   "onderwerp": "Meiose",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Een organisme heeft 2n = 10. Hoeveel genetisch verschillende gameten kan het maken door onafhankelijke verdeling alleen (zonder crossing-over)?",
+   "waarom": "Bij n paren zijn er 2ⁿ combinaties.",
+   "valkuil": "Met 2n in plaats van n rekenen (2¹⁰).",
+   "reken": {
+    "antwoord": 32,
+    "eenheid": "gameten",
+    "marge": 0,
+    "uitwerking": "Er zijn n = 5 homologe paren; elk paar kan op twee manieren liggen: 2⁵ = 32."
+   }
+  },
+  {
+   "id": "don-q008",
+   "les_nr": 1,
+   "onderwerp": "Meiose",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Noem de drie bronnen van genetische variatie bij geslachtelijke voortplanting.",
+   "waarom": "Samen zorgen deze drie ervoor dat vrijwel elke nakomeling genetisch uniek is.",
+   "kern": [
+    "Crossing-over tussen homologe chromosomen in profase I",
+    "Onafhankelijke verdeling van homologe paren in metafase I",
+    "Willekeurige bevruchting van eicel door zaadcel"
+   ]
+  },
+  {
+   "id": "don-q009",
+   "les_nr": 1,
+   "onderwerp": "Meiose",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Mitose of meiose? Geef aan of de bewering over <b>meiose</b> juist is.",
+   "waarom": "Meiose: twee delingen, vier haploïde en verschillende cellen, met paring van homologen.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "Er ontstaan vier dochtercellen.",
+      0
+     ],
+     [
+      "De dochtercellen zijn genetisch identiek.",
+      1
+     ],
+     [
+      "Homologe chromosomen paren.",
+      0
+     ],
+     [
+      "Er is één deling.",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "don-q010",
+   "les_nr": 1,
+   "onderwerp": "Centrale dogma",
+   "niveau": "onthouden",
+   "punten": 3,
+   "vraag": "Koppel het proces aan zijn product.",
+   "waarom": "Het centrale dogma met de uitzondering reverse transcriptie, die je in de themales biotechnologie gebruikt.",
+   "paren": [
+    {
+     "term": "Replicatie",
+     "oms": "DNA"
+    },
+    {
+     "term": "Transcriptie",
+     "oms": "RNA"
+    },
+    {
+     "term": "Translatie",
+     "oms": "Polypeptide"
+    },
+    {
+     "term": "Reverse transcriptie",
+     "oms": "cDNA"
+    }
+   ]
+  },
+  {
+   "id": "don-q011",
+   "les_nr": 1,
+   "onderwerp": "Centrale dogma",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Welk proces wordt nagebootst in een PCR?",
+   "waarom": "PCR kopieert DNA met een DNA-polymerase, net als replicatie, maar alleen het stuk tussen twee primers.",
+   "opties": [
+    "Transcriptie",
+    "Translatie",
+    "Replicatie",
+    "Splicing"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "don-q012",
+   "les_nr": 1,
+   "onderwerp": "Opzet en toetsing",
+   "niveau": "onthouden",
+   "punten": 1,
+   "vraag": "Hoe wordt leeruitkomst 1 (Moleculaire genetica) afgesloten?",
+   "waarom": "LU1 (5 EC) sluit af met een casustoets in Remindo; LU2 heeft de praktijktoets en het verslag, LU3 het assessment.",
+   "opties": [
+    "Met een praktijktoets",
+    "Met een casustoets in Remindo, inclusief datavaardigheden",
+    "Met een mondeling assessment",
+    "Met een praktijkverslag"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q013",
+   "les_nr": 1,
+   "onderwerp": "Opzet en toetsing",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "don-c01",
+   "vraag": "Is deze cellijn afkomstig van een man of een vrouw, en hoe zie je dat?",
+   "waarom": "XY is mannelijk; het extra chromosoom 8 verandert daar niets aan.",
+   "kern": [
+    "Van een man",
+    "Er zijn een X- en een Y-chromosoom aanwezig"
+   ]
+  },
+  {
+   "id": "don-q014",
+   "les_nr": 1,
+   "onderwerp": "Opzet en toetsing",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "don-c01",
+   "vraag": "Hoe heet de afwijking die deze cellijn heeft?",
+   "waarom": "Er is één chromosoom te veel (drie exemplaren van chromosoom 8): trisomie.",
+   "opties": [
+    "Triploïdie",
+    "Trisomie 8",
+    "Monosomie",
+    "Translocatie"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q015",
+   "les_nr": 1,
+   "onderwerp": "Opzet en toetsing",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "don-c01",
+   "vraag": "Bij welke stap van de meiose kan zo'n extra chromosoom ontstaan? Leg uit.",
+   "waarom": "Bij non-disjunctie krijgt de ene gameet twee kopieën en de andere geen; na bevruchting ontstaat trisomie of monosomie.",
+   "kern": [
+    "Non-disjunctie in meiose I of II",
+    "De homologen of zusterchromatiden gaan niet uit elkaar, waardoor een gameet een chromosoom te veel krijgt"
+   ]
+  },
+  {
+   "id": "don-q016",
+   "les_nr": 1,
+   "onderwerp": "Opzet en toetsing",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "don-c01",
+   "vraag": "Waarom worden chromosomen voor een karyogram juist in metafase bekeken?",
+   "waarom": "In metafase zijn de chromosomen maximaal gecondenseerd en daardoor goed te onderscheiden.",
+   "opties": [
+    "Dan is het DNA het meest gecondenseerd en goed zichtbaar",
+    "Dan is het DNA enkelstrengs",
+    "Dan is er nog geen DNA-replicatie geweest",
+    "Dan zijn de homologen gefuseerd"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "don-q017",
+   "les_nr": 1,
+   "onderwerp": "Opzet en toetsing",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "don-c02",
+   "vraag": "Hoeveel chromosomen bevat een gameet van deze plant?",
+   "waarom": "Gameten zijn haploïd.",
+   "reken": {
+    "antwoord": 7,
+    "eenheid": "chromosomen",
+    "marge": 0,
+    "uitwerking": "n = 14 / 2 = 7."
+   }
+  },
+  {
+   "id": "don-q018",
+   "les_nr": 1,
+   "onderwerp": "Opzet en toetsing",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "don-c02",
+   "vraag": "Hoeveel verschillende gameten zijn mogelijk door onafhankelijke verdeling alleen?",
+   "waarom": "Er zijn zeven homologe paren, elk met twee mogelijke oriëntaties.",
+   "reken": {
+    "antwoord": 128,
+    "eenheid": "gameten",
+    "marge": 0,
+    "uitwerking": "2⁷ = 128."
+   }
+  },
+  {
+   "id": "don-q019",
+   "les_nr": 1,
+   "onderwerp": "Opzet en toetsing",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "don-c02",
+   "vraag": "Waarom is het werkelijke aantal mogelijke gameten nog veel groter?",
+   "waarom": "Crossing-over mengt allelen binnen een chromosoompaar, waardoor er nog veel meer combinaties mogelijk zijn.",
+   "opties": [
+    "Door crossing-over ontstaan nieuwe combinaties binnen een chromosoom",
+    "Door mitose in de gameten",
+    "Doordat gameten diploïd zijn",
+    "Doordat replicatie fouten maakt"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "don-q020",
+   "les_nr": 2,
+   "onderwerp": "Functie van chemicaliën",
+   "niveau": "onthouden",
+   "punten": 3,
+   "vraag": "Koppel de stof aan zijn functie bij een DNA-extractie.",
+   "waarom": "Bij de toets gaat het om de functie van elke stof.",
+   "paren": [
+    {
+     "term": "SDS",
+     "oms": "Lost membranen op en ontvouwt eiwitten"
+    },
+    {
+     "term": "Proteinase K",
+     "oms": "Breekt eiwitten af, ook DNasen"
+    },
+    {
+     "term": "EDTA",
+     "oms": "Bindt Mg²⁺ zodat DNasen niet werken"
+    },
+    {
+     "term": "Isopropanol",
+     "oms": "Laat DNA neerslaan"
+    },
+    {
+     "term": "RNase A",
+     "oms": "Breekt RNA af"
+    },
+    {
+     "term": "Tris-HCl",
+     "oms": "Houdt de pH stabiel"
+    }
+   ]
+  },
+  {
+   "id": "don-q021",
+   "les_nr": 2,
+   "onderwerp": "Functie van chemicaliën",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Waarom voeg je natriumacetaat toe voordat je DNA met ethanol neerslaat?",
+   "waarom": "Pas als de lading van de fosfaatgroepen geneutraliseerd is, kan de alcohol de watermantel weghalen en slaat het DNA neer.",
+   "valkuil": "Denken dat de alcohol alleen genoeg is.",
+   "opties": [
+    "Na⁺ neutraliseert de negatieve fosfaatgroepen van het DNA",
+    "Acetaat breekt eiwitten af",
+    "Het verhoogt de pH zodat DNA denatureert",
+    "Het remt RNase"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "don-q022",
+   "les_nr": 2,
+   "onderwerp": "Functie van chemicaliën",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Wat doet chloroform bij een fenol-chloroformextractie?",
+   "waarom": "Chloroform is zwaar en apolair: de organische fase zakt naar onder en neemt eiwitten en vetten mee; het DNA blijft in de waterfase.",
+   "opties": [
+    "Het bindt DNA aan silica",
+    "Het zorgt voor een scherpe fasescheiding en lost vet en eiwit op",
+    "Het slaat het DNA neer",
+    "Het remt DNasen door Mg²⁺ te binden"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q023",
+   "les_nr": 2,
+   "onderwerp": "Functie van chemicaliën",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Juist of onjuist?",
+   "waarom": "Ethanol laat DNA neerslaan zonder het te denatureren; proteinase K hoort bij het lyseren.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "Bij organische extractie zit het DNA in de bovenste waterfase.",
+      0
+     ],
+     [
+      "Ethanol denatureert het DNA tijdens de precipitatie.",
+      1
+     ],
+     [
+      "EDTA en natriumcitraat remmen DNasen op dezelfde manier.",
+      0
+     ],
+     [
+      "Proteinase K hoort bij de laatste stap, het neerslaan van DNA.",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "don-q024",
+   "les_nr": 2,
+   "onderwerp": "Isolatiemethoden",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Zet de stappen van een DNA-isolatie met een silicakolom in de goede volgorde.",
+   "waarom": "Binden gebeurt bij veel zout, wassen met ethanol (DNA blijft gebonden), elueren zonder zout.",
+   "volgorde": [
+    "Cellen lyseren met detergens en proteinase K",
+    "Lysaat met chaotroop zout en ethanol op de kolom zetten",
+    "Kolom wassen met een ethanolhoudende wasbuffer",
+    "Kolom droogcentrifugeren",
+    "DNA elueren met water of een buffer zonder zout"
+   ]
+  },
+  {
+   "id": "don-q025",
+   "les_nr": 2,
+   "onderwerp": "Isolatiemethoden",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Waarom laat DNA los van de silica als je er water op zet?",
+   "waarom": "DNA bindt aan silica als chaotroop zout de watermantel verstoort; in water zonder zout gaat het DNA weer in oplossing.",
+   "opties": [
+    "Water breekt het DNA in stukken",
+    "Zonder zout herstelt de watermantel en bindt DNA niet meer aan silica",
+    "Water heeft een lage pH",
+    "Water denatureert de silica"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q026",
+   "les_nr": 2,
+   "onderwerp": "Isolatiemethoden",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Noem één voordeel en één nadeel van uitzouten ten opzichte van fenol-chloroformextractie.",
+   "waarom": "Fenol-chloroform geeft zeer zuiver DNA maar werkt met giftige stoffen in de zuurkast.",
+   "kern": [
+    "Voordeel: veilig (geen giftige oplosmiddelen) en goedkoop",
+    "Nadeel: het DNA is minder zuiver"
+   ]
+  },
+  {
+   "id": "don-q027",
+   "les_nr": 2,
+   "onderwerp": "Plantenextractie",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Welke stof voeg je bij een plantenextractie toe om polyfenolen weg te vangen?",
+   "waarom": "PVP bindt polyfenolen, zodat ze niet aan het DNA blijven zitten. CTAB is het detergens dat ook polysachariden wegvangt.",
+   "opties": [
+    "CTAB",
+    "PVP",
+    "EDTA",
+    "Natriumacetaat"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q028",
+   "les_nr": 2,
+   "onderwerp": "Plasmide-isolatie",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Zet de stappen van een plasmide-isolatie met alkalische lysis in de goede volgorde.",
+   "waarom": "Bij neutralisatie vouwt het plasmide terug en slaat het chromosomale DNA met het SDS-eiwitcomplex neer.",
+   "volgorde": [
+    "Bacteriën resuspenderen in buffer met RNase",
+    "Lyseren met NaOH en SDS",
+    "Neutraliseren met kaliumacetaat",
+    "Centrifugeren: chromosomaal DNA en eiwit in de pellet",
+    "Plasmide uit de bovenstaande vloeistof opzuiveren"
+   ]
+  },
+  {
+   "id": "don-q029",
+   "les_nr": 2,
+   "onderwerp": "Plasmide-isolatie",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Een student vortext stevig na het toevoegen van NaOH/SDS. Wat is het risico?",
+   "waarom": "Gebroken chromosomaal DNA slaat niet meer goed neer en verontreinigt het plasmide-isolaat. Zwenk voorzichtig.",
+   "opties": [
+    "Het plasmide wordt superspiraal",
+    "Chromosomaal DNA breekt in stukjes die mee in het preparaat komen",
+    "Het RNA wordt niet afgebroken",
+    "De pH wordt te laag"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q030",
+   "les_nr": 2,
+   "onderwerp": "Spectrofotometrie",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Een onverdund DNA-extract heeft A260 = 0,62. Hoeveel ng/µl dubbelstrengs DNA bevat het?",
+   "waarom": "Een A260 van 1 komt overeen met ongeveer 50 µg/ml dsDNA.",
+   "reken": {
+    "antwoord": 31,
+    "eenheid": "ng/µl",
+    "marge": 0.02,
+    "uitwerking": "0,62 × 50 µg/ml = 31 µg/ml = 31 ng/µl."
+   }
+  },
+  {
+   "id": "don-q031",
+   "les_nr": 2,
+   "onderwerp": "Spectrofotometrie",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Je meet een 20× verdund extract: A260 = 0,18. Wat is de concentratie in het onverdunde extract (ng/µl)?",
+   "waarom": "Vergeet de verdunningsfactor niet.",
+   "valkuil": "De verdunningsfactor vergeten (9 ng/µl).",
+   "reken": {
+    "antwoord": 180,
+    "eenheid": "ng/µl",
+    "marge": 0.02,
+    "uitwerking": "0,18 × 50 = 9 µg/ml in de cuvet; × 20 = 180 µg/ml = 180 ng/µl."
+   }
+  },
+  {
+   "id": "don-q032",
+   "les_nr": 2,
+   "onderwerp": "Spectrofotometrie",
+   "niveau": "analyseren",
+   "punten": 1,
+   "vraag": "Een extract heeft A260/A280 = 1,85 en A260/A230 = 0,9. Wat is de beste conclusie?",
+   "waarom": "De A260/A280 is in orde (geen eiwit), maar een lage A260/A230 wijst op stoffen die bij 230 nm absorberen, zoals chaotroop zout of fenol.",
+   "opties": [
+    "Het extract is volledig zuiver",
+    "Er zit veel eiwit in",
+    "Er zitten waarschijnlijk resten zout, guanidine of fenol in",
+    "Er zit veel RNA in"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "don-q033",
+   "les_nr": 2,
+   "onderwerp": "Spectrofotometrie",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "don-c03",
+   "vraag": "Bereken de DNA-concentratie van student 1.",
+   "waarom": "A260 × 50 geeft ng/µl voor dsDNA.",
+   "reken": {
+    "antwoord": 20,
+    "eenheid": "ng/µl",
+    "marge": 0.02,
+    "uitwerking": "0,40 × 50 = 20 ng/µl."
+   }
+  },
+  {
+   "id": "don-q034",
+   "les_nr": 2,
+   "onderwerp": "Spectrofotometrie",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "don-c03",
+   "vraag": "Welke student heeft waarschijnlijk eiwitverontreiniging?",
+   "waarom": "Student 2: A260/A280 = 0,35/0,25 = 1,4, ver onder 1,8.",
+   "opties": [
+    "Student 1",
+    "Student 2",
+    "Student 3",
+    "Student 4"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q035",
+   "les_nr": 2,
+   "onderwerp": "Spectrofotometrie",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "don-c03",
+   "vraag": "Wat is er bij student 3 waarschijnlijk misgegaan, en wat had hij anders moeten doen?",
+   "waarom": "Guanidine uit de bindbuffer absorbeert bij 230 nm; een extra wasstap en goed drogen voorkomen dat.",
+   "kern": [
+    "A260/A230 is laag (0,52/0,61 ≈ 0,85): er zijn resten chaotroop zout of andere reagentia achtergebleven",
+    "Beter wassen met wasbuffer en de kolom goed droogcentrifugeren vóór elutie"
+   ]
+  },
+  {
+   "id": "don-q036",
+   "les_nr": 2,
+   "onderwerp": "Spectrofotometrie",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "don-c03",
+   "vraag": "Waarom is de meting van student 4 niet betrouwbaar, en hoe kun je de kwaliteit van dit DNA toch nagaan?",
+   "waarom": "Bij een zeer lage absorptie geeft een kleine meetfout een grote fout in de ratio.",
+   "kern": [
+    "De absorptie is erg laag (A260 0,05), dicht bij de detectiegrens, dus ratio's zijn onbetrouwbaar",
+    "Controleer met agarosegelelektroforese (of een gevoeligere fluorescentiemeting)"
+   ]
+  },
+  {
+   "id": "don-q037",
+   "les_nr": 2,
+   "onderwerp": "Spectrofotometrie",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "don-c04",
+   "vraag": "Verklaar waarom ongeknipt plasmide-DNA meer dan één band geeft.",
+   "waarom": "Meer banden betekent hier niet dat er meer soorten plasmide zijn.",
+   "kern": [
+    "Hetzelfde plasmide kan in verschillende vormen voorkomen: superspiraal, open circulair en lineair",
+    "Die vormen lopen verschillend door de gel (superspiraal het verst, open circulair het minst ver)"
+   ]
+  },
+  {
+   "id": "don-q038",
+   "les_nr": 2,
+   "onderwerp": "Spectrofotometrie",
+   "niveau": "analyseren",
+   "punten": 1,
+   "casus": "don-c04",
+   "vraag": "Waar kan de vage, uitgesmeerde band bovenin de laan vandaan komen?",
+   "waarom": "Lang chromosomaal DNA loopt nauwelijks de gel in en breekt in fragmenten van wisselende lengte; dat wijst op te ruw schudden na de lysis.",
+   "opties": [
+    "RNA",
+    "Primer-dimeren",
+    "Chromosomaal DNA van E. coli",
+    "Superspiraal plasmide"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "don-q039",
+   "les_nr": 2,
+   "onderwerp": "Spectrofotometrie",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "don-c04",
+   "vraag": "Waarom kun je de grootte van het plasmide niet betrouwbaar aflezen uit deze ongeknipte laan met een lineaire marker?",
+   "waarom": "Superspiraal DNA is compacter en loopt sneller dan lineair DNA van dezelfde lengte; knip het plasmide eerst lineair.",
+   "opties": [
+    "De marker is te klein",
+    "Circulaire vormen lopen anders dan lineair DNA van dezelfde lengte",
+    "Plasmide-DNA is enkelstrengs",
+    "De gel is te dun"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q040",
+   "les_nr": 2,
+   "onderwerp": "Spectrofotometrie",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "don-c04",
+   "vraag": "Welke twee aanpassingen in de isolatieprocedure verminderen de chromosomale verontreiniging?",
+   "waarom": "Mechanische stress en lange alkalische behandeling breken het chromosomale DNA.",
+   "kern": [
+    "Na NaOH/SDS niet vortexen maar voorzichtig zwenken",
+    "De lysisstap niet te lang laten duren (maximaal enkele minuten)"
+   ]
+  },
+  {
+   "id": "don-q041",
+   "les_nr": 3,
+   "onderwerp": "Meselson en Stahl",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "don-c05",
+   "vraag": "Welke buis hoort bij het DNA vóór het overzetten naar ¹⁴N?",
+   "waarom": "Al het DNA is zwaar: één band onderin.",
+   "opties": [
+    "Buis 1",
+    "Buis 2",
+    "Buis 3",
+    "Buis 4"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "don-q042",
+   "les_nr": 3,
+   "onderwerp": "Meselson en Stahl",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "don-c05",
+   "vraag": "Welke buis verwacht je na één deling als replicatie <b>conservatief</b> zou zijn?",
+   "waarom": "Conservatief: de oude helix blijft zwaar, de nieuwe is geheel licht: twee banden, zwaar en licht.",
+   "opties": [
+    "Buis 1",
+    "Buis 2",
+    "Buis 3",
+    "Buis 4"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "don-q043",
+   "les_nr": 3,
+   "onderwerp": "Meselson en Stahl",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "don-c05",
+   "vraag": "Welke buis werd na twee delingen werkelijk gevonden?",
+   "waarom": "Semiconservatief: na twee delingen is de helft hybride en de helft licht.",
+   "opties": [
+    "Buis 1",
+    "Buis 2",
+    "Buis 3",
+    "Buis 4"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "don-q044",
+   "les_nr": 3,
+   "onderwerp": "Meselson en Stahl",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "don-c05",
+   "vraag": "Waarom was de uitkomst na één deling nog niet genoeg om het dispersieve model uit te sluiten?",
+   "waarom": "Daarom was de tweede generatie nodig.",
+   "kern": [
+    "Na één deling voorspellen zowel het semiconservatieve als het dispersieve model één hybride band",
+    "Pas na twee delingen verschillen ze: dispersief geeft één band, semiconservatief twee"
+   ]
+  },
+  {
+   "id": "don-q045",
+   "les_nr": 3,
+   "onderwerp": "Meselson en Stahl",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "don-c05",
+   "vraag": "Welk percentage van het DNA is na drie delingen op ¹⁴N hybride (semiconservatief)?",
+   "waarom": "Het aantal oude strengen blijft gelijk (2), het totaal verdubbelt per deling.",
+   "reken": {
+    "antwoord": 25,
+    "eenheid": "%",
+    "marge": 0,
+    "uitwerking": "Na 3 delingen zijn er 8 helices, waarvan 2 een oude streng bevatten: 2/8 = 25%."
+   }
+  },
+  {
+   "id": "don-q046",
+   "les_nr": 3,
+   "onderwerp": "Enzymen bij de replicatievork",
+   "niveau": "onthouden",
+   "punten": 3,
+   "vraag": "Koppel elk eiwit aan zijn functie bij de replicatie.",
+   "waarom": "Zes eiwitten die je bij de replicatievork moet kunnen benoemen.",
+   "paren": [
+    {
+     "term": "Helicase",
+     "oms": "Opent de dubbele helix"
+    },
+    {
+     "term": "Topoisomerase",
+     "oms": "Haalt de overwinding voor de vork weg"
+    },
+    {
+     "term": "SSB's",
+     "oms": "Houden enkelstrengs DNA open"
+    },
+    {
+     "term": "Primase",
+     "oms": "Legt een RNA-primer"
+    },
+    {
+     "term": "DNA-polymerase III",
+     "oms": "Verlengt de primer 5′→3′"
+    },
+    {
+     "term": "DNA-ligase",
+     "oms": "Sluit de okazakifragmenten aan elkaar"
+    }
+   ]
+  },
+  {
+   "id": "don-q047",
+   "les_nr": 3,
+   "onderwerp": "Enzymen bij de replicatievork",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Klik in de figuur op het okazakifragment.",
+   "waarom": "C wijst naar een los stuk nieuw DNA op de lagging strand: een okazakifragment. A is de helicase, B de leading strand en D een RNA-primer.",
+   "aanwijs": {
+    "afbeelding": {
+     "src": "img/toets/dna-ontrafeld/replicatievork.svg",
+     "alt": "Schema van een replicatievork met vier gelabelde posities A tot en met D.",
+     "bijschrift": ""
+    },
+    "gebieden": [
+     {
+      "id": "a",
+      "x": 51.1,
+      "y": 30,
+      "w": 5,
+      "h": 10.8,
+      "label": "A"
+     },
+     {
+      "id": "b",
+      "x": 74.3,
+      "y": 22.3,
+      "w": 5,
+      "h": 10.8,
+      "label": "B"
+     },
+     {
+      "id": "c",
+      "x": 65.4,
+      "y": 63.8,
+      "w": 5,
+      "h": 10.8,
+      "label": "C"
+     },
+     {
+      "id": "d",
+      "x": 56.4,
+      "y": 60.8,
+      "w": 5,
+      "h": 10.8,
+      "label": "D"
+     }
+    ],
+    "correct": "c"
+   }
+  },
+  {
+   "id": "don-q048",
+   "les_nr": 3,
+   "onderwerp": "Enzymen bij de replicatievork",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Klik in dezelfde figuur op de RNA-primer.",
+   "waarom": "D wijst naar het korte oranje stuk aan het begin van een fragment: de RNA-primer die primase heeft gelegd.",
+   "aanwijs": {
+    "afbeelding": {
+     "src": "img/toets/dna-ontrafeld/replicatievork.svg",
+     "alt": "Schema van een replicatievork met vier gelabelde posities A tot en met D.",
+     "bijschrift": ""
+    },
+    "gebieden": [
+     {
+      "id": "a",
+      "x": 51.1,
+      "y": 30,
+      "w": 5,
+      "h": 10.8,
+      "label": "A"
+     },
+     {
+      "id": "b",
+      "x": 74.3,
+      "y": 22.3,
+      "w": 5,
+      "h": 10.8,
+      "label": "B"
+     },
+     {
+      "id": "c",
+      "x": 65.4,
+      "y": 63.8,
+      "w": 5,
+      "h": 10.8,
+      "label": "C"
+     },
+     {
+      "id": "d",
+      "x": 56.4,
+      "y": 60.8,
+      "w": 5,
+      "h": 10.8,
+      "label": "D"
+     }
+    ],
+    "correct": "d"
+   }
+  },
+  {
+   "id": "don-q049",
+   "les_nr": 3,
+   "onderwerp": "Enzymen bij de replicatievork",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Waarom wordt de lagging strand in stukjes gemaakt?",
+   "waarom": "De lagging strand loopt antiparallel; synthese 5′→3′ gaat daar van de vork af, dus telkens als de vork verder is begint een nieuw fragment.",
+   "opties": [
+    "Omdat helicase die streng langzamer opent",
+    "Omdat DNA-polymerase alleen 5′→3′ kan bouwen en die streng van de vork af moet groeien",
+    "Omdat primase op die streng ontbreekt",
+    "Omdat die streng uit RNA bestaat"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q050",
+   "les_nr": 3,
+   "onderwerp": "Enzymen bij de replicatievork",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Juist of onjuist?",
+   "waarom": "Polymerase heeft altijd een vrij 3′-OH nodig. Ligase is vooral druk op de lagging strand met zijn vele fragmenten.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "DNA-polymerase kan zonder primer een nieuwe streng beginnen.",
+      1
+     ],
+     [
+      "Ook de leading strand heeft een primer nodig.",
+      0
+     ],
+     [
+      "DNA-polymerase leest de template in de richting 3′→5′.",
+      0
+     ],
+     [
+      "Ligase is vooral nodig op de leading strand.",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "don-q051",
+   "les_nr": 3,
+   "onderwerp": "Enzymen bij de replicatievork",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Zet de gebeurtenissen bij de start van replicatie in volgorde.",
+   "waarom": "Openen, primen, verlengen, primer vervangen en dichtmaken.",
+   "volgorde": [
+    "Eiwitten herkennen de origin of replication",
+    "Helicase opent de helix; SSB's binden het enkelstrengs DNA",
+    "Primase legt een RNA-primer",
+    "DNA-polymerase III verlengt de primer",
+    "DNA-polymerase I vervangt de primer door DNA en ligase sluit de breuk"
+   ]
+  },
+  {
+   "id": "don-q052",
+   "les_nr": 3,
+   "onderwerp": "Proofreading en herstel",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Welk herstelsysteem verwijdert thyminedimeren die door uv-licht zijn ontstaan?",
+   "waarom": "Nucleotide-excisieherstel knipt het vervormde stuk uit; polymerase vult aan en ligase sluit.",
+   "opties": [
+    "Proofreading",
+    "Mismatch-reparatie",
+    "Nucleotide-excisieherstel",
+    "Telomerase"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "don-q053",
+   "les_nr": 3,
+   "onderwerp": "Proofreading en herstel",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Wat is het verschil tussen proofreading en mismatch-reparatie?",
+   "waarom": "Beide verhogen de nauwkeurigheid, maar op een ander moment.",
+   "kern": [
+    "Proofreading gebeurt door het polymerase zelf, tijdens het inbouwen (3′→5′-exonuclease)",
+    "Mismatch-reparatie is een apart systeem dat fouten na de replicatie in de nieuwe streng herstelt"
+   ]
+  },
+  {
+   "id": "don-q054",
+   "les_nr": 3,
+   "onderwerp": "Telomeren",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Waarom worden lineaire chromosomen bij elke replicatieronde een stukje korter?",
+   "waarom": "Na verwijdering van de laatste primer is er geen 3′-OH om het gat op te vullen.",
+   "opties": [
+    "Helicase kan het uiteinde niet openen",
+    "De laatste RNA-primer op de lagging strand kan niet door DNA worden vervangen",
+    "Topoisomerase knipt de uiteinden af",
+    "De leading strand stopt te vroeg"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q055",
+   "les_nr": 3,
+   "onderwerp": "Telomeren",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Juist of onjuist over telomeren?",
+   "waarom": "Telomeren zijn niet-coderende herhalingen; bacteriën hebben een circulair chromosoom zonder uiteinden.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "Telomeren bevatten veel genen.",
+      1
+     ],
+     [
+      "Telomerase is actief in de meeste kankercellen.",
+      0
+     ],
+     [
+      "Bacteriën hebben telomeren nodig voor hun chromosoom.",
+      1
+     ],
+     [
+      "Menselijke telomeren bestaan uit herhalingen van TTAGGG.",
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "don-q056",
+   "les_nr": 3,
+   "onderwerp": "Telomeren",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "don-c06",
+   "vraag": "Welk eiwit remt stof X waarschijnlijk?",
+   "waarom": "Zonder helicase gaat de helix niet open.",
+   "opties": [
+    "Ligase",
+    "Helicase",
+    "Telomerase",
+    "DNA-polymerase I"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q057",
+   "les_nr": 3,
+   "onderwerp": "Telomeren",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "don-c06",
+   "vraag": "Welk eiwit remt stof Y waarschijnlijk?",
+   "waarom": "Okazakifragmenten worden wel gemaakt maar niet aan elkaar gezet: ligase werkt niet.",
+   "opties": [
+    "Ligase",
+    "Primase",
+    "Helicase",
+    "Topoisomerase"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "don-q058",
+   "les_nr": 3,
+   "onderwerp": "Telomeren",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "don-c06",
+   "vraag": "Welk eiwit remt stof Z waarschijnlijk?",
+   "waarom": "Topoisomerase haalt de spanning voor de vork weg; zonder topoisomerase loopt de vork vast.",
+   "opties": [
+    "SSB",
+    "Primase",
+    "Topoisomerase",
+    "Ligase"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "don-q059",
+   "les_nr": 3,
+   "onderwerp": "Telomeren",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "don-c06",
+   "vraag": "Leg uit waarom de korte stukjes bij stof Y alleen van de lagging strand komen.",
+   "waarom": "Zonder ligase blijven de fragmenten van de lagging strand los.",
+   "kern": [
+    "De leading strand wordt continu gemaakt en heeft geen fragmenten",
+    "De lagging strand bestaat uit okazakifragmenten die ligase aan elkaar moet zetten"
+   ]
+  },
+  {
+   "id": "don-q060",
+   "les_nr": 4,
+   "onderwerp": "PCR-cyclus",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Zet de stappen van één PCR-cyclus in de goede volgorde.",
+   "waarom": "Strengen scheiden, primers laten hechten, primers verlengen.",
+   "volgorde": [
+    "Denaturatie bij ongeveer 95 °C",
+    "Annealing van de primers bij 50–65 °C",
+    "Extensie door Taq-polymerase bij 72 °C"
+   ]
+  },
+  {
+   "id": "don-q061",
+   "les_nr": 4,
+   "onderwerp": "PCR-cyclus",
+   "niveau": "onthouden",
+   "punten": 3,
+   "vraag": "Koppel de stap aan wat er gebeurt.",
+   "waarom": "De drie vaste stappen plus de optionele afsluitende stap.",
+   "paren": [
+    {
+     "term": "Denaturatie",
+     "oms": "Waterstofbruggen breken, de strengen gaan uit elkaar"
+    },
+    {
+     "term": "Annealing",
+     "oms": "Primers hechten aan hun complementaire plek"
+    },
+    {
+     "term": "Extensie",
+     "oms": "Het polymerase bouwt dNTP's in vanaf de primer"
+    },
+    {
+     "term": "Laatste extensie",
+     "oms": "Alle producten worden volledig afgemaakt"
+    }
+   ]
+  },
+  {
+   "id": "don-q062",
+   "les_nr": 4,
+   "onderwerp": "PCR-cyclus",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Je PCR geeft naast het verwachte product drie extra, kleinere banden. Wat pas je als eerste aan?",
+   "waarom": "Bij een te lage annealingtemperatuur hechten primers ook op plekken die maar deels passen. Hoger maakt de binding specifieker.",
+   "valkuil": "Meer Mg²⁺ maakt het polymerase juist minder kieskeurig.",
+   "opties": [
+    "De annealingtemperatuur verlagen",
+    "De annealingtemperatuur verhogen",
+    "Meer MgCl₂ toevoegen",
+    "Meer cycli draaien"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q063",
+   "les_nr": 4,
+   "onderwerp": "PCR-cyclus",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Waarom is Taq-polymerase zo geschikt voor PCR?",
+   "waarom": "Taq komt uit een thermofiele bacterie; daardoor hoef je niet na elke cyclus nieuw enzym toe te voegen.",
+   "opties": [
+    "Het heeft geen primer nodig",
+    "Het is actief bij 72 °C en overleeft herhaald verhitten tot 95 °C",
+    "Het leest RNA als template",
+    "Het werkt zonder Mg²⁺"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q064",
+   "les_nr": 4,
+   "onderwerp": "PCR-cyclus",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "don-c07",
+   "vraag": "Welke annealingtemperatuur is de beste keuze voor deze primers?",
+   "waarom": "Bij 56 °C is er één sterke, specifieke band: hoog genoeg voor specificiteit, laag genoeg voor goede binding.",
+   "opties": [
+    "50 °C",
+    "53 °C",
+    "56 °C",
+    "65 °C"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "don-q065",
+   "les_nr": 4,
+   "onderwerp": "PCR-cyclus",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "don-c07",
+   "vraag": "Verklaar waarom laan 6 geen band geeft.",
+   "waarom": "Boven de Tm is de primer-templatebinding instabiel.",
+   "kern": [
+    "65 °C ligt boven de Tm van de primers",
+    "De primers blijven dan niet aan het template gebonden, dus het polymerase kan niet starten"
+   ]
+  },
+  {
+   "id": "don-q066",
+   "les_nr": 4,
+   "onderwerp": "PCR-cyclus",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "don-c07",
+   "vraag": "Verklaar de extra banden in laan 1.",
+   "waarom": "Specificiteit neemt toe met de annealingtemperatuur.",
+   "kern": [
+    "Bij een lage annealingtemperatuur binden primers ook aan plekken die niet volledig passen",
+    "Daardoor worden ook aspecifieke producten vermeerderd"
+   ]
+  },
+  {
+   "id": "don-q067",
+   "les_nr": 4,
+   "onderwerp": "PCR-cyclus",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "don-c07",
+   "vraag": "Wat bewijst de lege negatieve controle?",
+   "waarom": "Een negatieve controle zonder template hoort leeg te zijn; een band zou op besmetting wijzen.",
+   "opties": [
+    "Dat de primers goed zijn",
+    "Dat er geen contaminatie met template of PCR-product in de reagentia zat",
+    "Dat de annealingtemperatuur goed was",
+    "Dat het polymerase werkte"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q068",
+   "les_nr": 4,
+   "onderwerp": "Bestanddelen en rekenen",
+   "niveau": "onthouden",
+   "punten": 3,
+   "vraag": "Koppel het bestanddeel aan zijn functie.",
+   "waarom": "Elke stof in de PCR-mix heeft een eigen functie.",
+   "paren": [
+    {
+     "term": "dNTP's",
+     "oms": "Bouwstenen voor de nieuwe streng"
+    },
+    {
+     "term": "MgCl₂",
+     "oms": "Cofactor van het polymerase"
+    },
+    {
+     "term": "KCl",
+     "oms": "Neutraliseert de lading van de DNA-ruggengraat"
+    },
+    {
+     "term": "Tween",
+     "oms": "Vangt resten SDS op"
+    },
+    {
+     "term": "Tris-HCl",
+     "oms": "Buffer voor een stabiele pH"
+    },
+    {
+     "term": "Primers",
+     "oms": "Startpunt en begrenzing van het product"
+    }
+   ]
+  },
+  {
+   "id": "don-q069",
+   "les_nr": 4,
+   "onderwerp": "Bestanddelen en rekenen",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Waarom gebruik je in een PCR dNTP's en geen dNMP's?",
+   "waarom": "Twee van de drie fosfaten worden afgesplitst; die energie drijft de vorming van de fosfodiesterbinding.",
+   "opties": [
+    "dNMP's zijn niet complementair",
+    "De afsplitsing van pyrofosfaat uit een dNTP levert de energie voor de nieuwe binding",
+    "dNMP's remmen het polymerase",
+    "dNTP's binden beter aan Mg²⁺ dan aan DNA"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q070",
+   "les_nr": 4,
+   "onderwerp": "Bestanddelen en rekenen",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Je wilt 50 ng template in een reactie van 25 µl. De voorraad bevat 12,5 ng/µl. Hoeveel µl pipetteer je?",
+   "waarom": "Bij een totale hoeveelheid deel je de gewenste massa door de concentratie.",
+   "reken": {
+    "antwoord": 4,
+    "eenheid": "µl",
+    "marge": 0.01,
+    "uitwerking": "50 ng / 12,5 ng/µl = 4 µl."
+   }
+  },
+  {
+   "id": "don-q071",
+   "les_nr": 4,
+   "onderwerp": "Bestanddelen en rekenen",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "MgCl₂-voorraad 25 mM, gewenst 1,5 mM in 50 µl. Hoeveel µl?",
+   "waarom": "C₁ · V₁ = C₂ · V₂.",
+   "reken": {
+    "antwoord": 3,
+    "eenheid": "µl",
+    "marge": 0.01,
+    "uitwerking": "50 × 1,5 / 25 = 3 µl."
+   }
+  },
+  {
+   "id": "don-q072",
+   "les_nr": 4,
+   "onderwerp": "Bestanddelen en rekenen",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Je maakt een mastermix voor 12 reacties van 25 µl, met één reactie extra. Elke reactie bevat 2,5 µl 10×-buffer. Hoeveel buffer gaat in de mastermix?",
+   "waarom": "Reken met het aantal reacties plus één extra.",
+   "valkuil": "Met 12 in plaats van 13 rekenen.",
+   "reken": {
+    "antwoord": 32.5,
+    "eenheid": "µl",
+    "marge": 0.01,
+    "uitwerking": "13 × 2,5 = 32,5 µl."
+   }
+  },
+  {
+   "id": "don-q073",
+   "les_nr": 4,
+   "onderwerp": "Bestanddelen en rekenen",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "don-c08",
+   "vraag": "Hoeveel µl MgCl₂ pipetteer je?",
+   "waarom": "C₁V₁ = C₂V₂.",
+   "reken": {
+    "antwoord": 4,
+    "eenheid": "µl",
+    "marge": 0.01,
+    "uitwerking": "50 × 2 / 25 = 4 µl."
+   }
+  },
+  {
+   "id": "don-q074",
+   "les_nr": 4,
+   "onderwerp": "Bestanddelen en rekenen",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "don-c08",
+   "vraag": "Hoeveel µl van elke primer?",
+   "waarom": "C₁V₁ = C₂V₂.",
+   "reken": {
+    "antwoord": 2,
+    "eenheid": "µl",
+    "marge": 0.01,
+    "uitwerking": "50 × 0,4 / 10 = 2 µl."
+   }
+  },
+  {
+   "id": "don-q075",
+   "les_nr": 4,
+   "onderwerp": "Bestanddelen en rekenen",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "don-c08",
+   "vraag": "Hoeveel µl Taq-polymerase?",
+   "waarom": "Eenheden delen door eenheden per µl.",
+   "reken": {
+    "antwoord": 0.25,
+    "eenheid": "µl",
+    "marge": 0.01,
+    "uitwerking": "1,25 U / 5 U/µl = 0,25 µl."
+   }
+  },
+  {
+   "id": "don-q076",
+   "les_nr": 4,
+   "onderwerp": "Bestanddelen en rekenen",
+   "niveau": "toepassen",
+   "punten": 3,
+   "casus": "don-c08",
+   "vraag": "Hoeveel µl MQ-water vul je aan?",
+   "waarom": "Tel eerst alle andere volumes op.",
+   "reken": {
+    "antwoord": 30.75,
+    "eenheid": "µl",
+    "marge": 0.01,
+    "uitwerking": "DNA 5 + buffer 5 + MgCl₂ 4 + dNTP 1 + primers 2 + 2 + Taq 0,25 = 19,25 µl; 50 − 19,25 = 30,75 µl."
+   }
+  },
+  {
+   "id": "don-q077",
+   "les_nr": 4,
+   "onderwerp": "Bestanddelen en rekenen",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "don-c08",
+   "vraag": "Waarom voeg je het Taq-polymerase als laatste toe?",
+   "waarom": "Het enzym gaat pas aan het werk als alles klaar is.",
+   "kern": [
+    "Zo is het enzym zo kort mogelijk actief bij kamertemperatuur, waardoor er minder aspecifieke producten en primer-dimeren ontstaan",
+    "Je verspilt het dure enzym niet als je eerder een pipetteerfout maakt"
+   ]
+  },
+  {
+   "id": "don-q078",
+   "les_nr": 4,
+   "onderwerp": "Exponentiële groei en kopieën",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Hoeveel kopieën ontstaan er theoretisch na 20 cycli uit 50 startkopieën? Geef het antwoord in miljoenen.",
+   "waarom": "Na n cycli is er 2ⁿ keer zo veel.",
+   "reken": {
+    "antwoord": 52.4288,
+    "eenheid": "miljoen",
+    "marge": 0.02,
+    "uitwerking": "50 × 2²⁰ = 50 × 1 048 576 = 52 428 800 ≈ 52,4 miljoen."
+   }
+  },
+  {
+   "id": "don-q079",
+   "les_nr": 4,
+   "onderwerp": "Exponentiële groei en kopieën",
+   "niveau": "toepassen",
+   "punten": 3,
+   "vraag": "Hoeveel kopieën plasmide (5000 bp) zitten er in 1 pg? Gebruik 650 g/mol per bp en NA = 6,022 · 10²³. Geef het antwoord in duizenden (afgerond op 1 decimaal).",
+   "waarom": "massa / molmassa = mol; mol × NA = kopieën.",
+   "reken": {
+    "antwoord": 185.3,
+    "eenheid": "duizend",
+    "marge": 0.02,
+    "uitwerking": "Molmassa = 5000 × 650 = 3,25 · 10⁶ g/mol. mol = 1 · 10⁻¹² / 3,25 · 10⁶ = 3,08 · 10⁻¹⁹. Kopieën = 3,08 · 10⁻¹⁹ × 6,022 · 10²³ ≈ 1,85 · 10⁵ = 185,3 duizend."
+   }
+  },
+  {
+   "id": "don-q080",
+   "les_nr": 4,
+   "onderwerp": "Exponentiële groei en kopieën",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "In welke cyclus ontstaan de eerste dubbelstrengs producten met precies de lengte tussen de primers?",
+   "waarom": "In cyclus 1 en 2 zijn de kopieën aan minstens één kant nog langer dan het amplicon; pas in cyclus 3 ontstaan de eerste korte, dubbelstrengs producten.",
+   "opties": [
+    "Cyclus 1",
+    "Cyclus 2",
+    "Cyclus 3",
+    "Cyclus 5"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "don-q081",
+   "les_nr": 4,
+   "onderwerp": "Exponentiële groei en kopieën",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Een PCR van 30 cycli uit één startkopie levert ~10⁹ moleculen in 50 µl. Leg uit waarom één spatje van dit product een volgende PCR vals-positief kan maken.",
+   "waarom": "Daarom scheid je ruimtes voor en na PCR en gebruik je filtertips en negatieve controles.",
+   "kern": [
+    "Eén µl bevat ongeveer 2 · 10⁷ kopieën",
+    "PCR kan al uit één kopie een zichtbaar product maken",
+    "Een onzichtbaar druppeltje of aerosol bevat dus ruim genoeg template"
+   ]
+  },
+  {
+   "id": "don-q082",
+   "les_nr": 4,
+   "onderwerp": "Primerontwerp",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "don-c09",
+   "vraag": "Wat is de forward primer?",
+   "waarom": "De forward primer is gelijk aan het begin van de sense-streng.",
+   "opties": [
+    "5′-ATGCGTACCTGA-3′",
+    "5′-TCAGGTACGCAT-3′",
+    "5′-TACGCATGGACT-3′",
+    "5′-TGCATGCCTGAA-3′"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "don-q083",
+   "les_nr": 4,
+   "onderwerp": "Primerontwerp",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "don-c09",
+   "vraag": "Wat is de reverse primer?",
+   "waarom": "Het reverse complement van TTCAGGCATGCA is TGCATGCCTGAA.",
+   "valkuil": "Alleen het complement nemen zonder om te draaien (optie B).",
+   "opties": [
+    "5′-TTCAGGCATGCA-3′",
+    "5′-AAGTCCGTACGT-3′",
+    "5′-TGCATGCCTGAA-3′",
+    "5′-ACGTACGGACTT-3′"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "don-q084",
+   "les_nr": 4,
+   "onderwerp": "Primerontwerp",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "don-c09",
+   "vraag": "Bereken met de regel van Wallace de Tm van de forward primer.",
+   "waarom": "Tel A+T en G+C.",
+   "reken": {
+    "antwoord": 36,
+    "eenheid": "°C",
+    "marge": 0,
+    "uitwerking": "ATGCGTACCTGA: A+T = 6, G+C = 6 → 2·6 + 4·6 = 36 °C."
+   }
+  },
+  {
+   "id": "don-q085",
+   "les_nr": 4,
+   "onderwerp": "Primerontwerp",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "don-c09",
+   "vraag": "Noem twee redenen waarom deze primers voor een echte PCR op humaan DNA te kort zijn.",
+   "waarom": "Gangbaar is 18–25 nt met 40–60% GC.",
+   "kern": [
+    "Een sequentie van 12 nt komt in een groot genoom vaak meerdere keren voor, dus de primer is niet specifiek",
+    "De Tm is laag, zodat je bij een lage annealingtemperatuur moet werken met veel aspecifieke binding"
+   ]
+  },
+  {
+   "id": "don-q086",
+   "les_nr": 4,
+   "onderwerp": "Primerontwerp",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Juist of onjuist over primerontwerp?",
+   "waarom": "Te veel G/C aan het 3′-uiteinde maakt aspecifieke start waarschijnlijk.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "De Tm van beide primers moet ongeveer gelijk zijn.",
+      0
+     ],
+     [
+      "Een primer mag gerust met zichzelf een haarspeld vormen.",
+      1
+     ],
+     [
+      "Een GC-gehalte van 40–60% is gunstig.",
+      0
+     ],
+     [
+      "Het 3′-uiteinde mag eindigen op een reeks van vijf G's.",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "don-q087",
+   "les_nr": 4,
+   "onderwerp": "Primerontwerp",
+   "niveau": "analyseren",
+   "punten": 1,
+   "vraag": "Je negatieve controle geeft een band van ongeveer 45 bp. Wat is de waarschijnlijkste verklaring?",
+   "waarom": "Een heel klein product in een reactie zonder template ontstaat door primers die aan elkaar hechten en worden verlengd.",
+   "opties": [
+    "Contaminatie met genomisch DNA",
+    "Primer-dimeren",
+    "Het verwachte product",
+    "Plasmide-DNA"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q088",
+   "les_nr": 5,
+   "onderwerp": "Plasmiden en vectoren",
+   "niveau": "onthouden",
+   "punten": 3,
+   "vraag": "Koppel het onderdeel van een kloneervector aan zijn functie.",
+   "waarom": "De minimale onderdelen plus twee veelgebruikte extra's.",
+   "paren": [
+    {
+     "term": "Ori",
+     "oms": "Zorgt dat het plasmide gerepliceerd wordt"
+    },
+    {
+     "term": "Ampicillineresistentiegen",
+     "oms": "Selectie van cellen met plasmide"
+    },
+    {
+     "term": "Multiple cloning site",
+     "oms": "Reeks unieke knipplaatsen voor het insert"
+    },
+    {
+     "term": "lacZα",
+     "oms": "Blauw-witselectie"
+    },
+    {
+     "term": "Promoter",
+     "oms": "Start van de transcriptie van het insert"
+    }
+   ]
+  },
+  {
+   "id": "don-q089",
+   "les_nr": 5,
+   "onderwerp": "Plasmiden en vectoren",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Juist of onjuist over plasmiden?",
+   "waarom": "Plasmiden kunnen in tientallen tot honderden kopieën voorkomen; mitochondriaal DNA is circulair en geen plasmide.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "Plasmiden repliceren onafhankelijk van het chromosoom.",
+      0
+     ],
+     [
+      "Een plasmide komt altijd in één kopie per cel voor.",
+      1
+     ],
+     [
+      "Plasmiden kunnen via conjugatie tussen bacteriën worden uitgewisseld.",
+      0
+     ],
+     [
+      "Mitochondriaal DNA is een lineair plasmide.",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "don-q090",
+   "les_nr": 5,
+   "onderwerp": "Plasmiden en vectoren",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Waarom kan een gen uit een kwal (GFP) in een bacterie tot expressie komen?",
+   "waarom": "Codons worden in vrijwel alle organismen op dezelfde manier vertaald. Wel moet je een promoter gebruiken die de gastheer herkent.",
+   "opties": [
+    "Bacteriën hebben dezelfde promoters als kwallen",
+    "De genetische code is (vrijwel) universeel",
+    "GFP heeft geen ribosoom nodig",
+    "Kwallen zijn prokaryoten"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q091",
+   "les_nr": 5,
+   "onderwerp": "Restrictie-enzymen",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Waarom knipt een bacterie met EcoRI haar eigen DNA niet?",
+   "waarom": "Een methyltransferase beschermt de eigen herkenningsplaatsen; vreemd faag-DNA is niet gemethyleerd en wordt geknipt.",
+   "opties": [
+    "Haar DNA heeft geen GAATTC",
+    "De herkenningsplaatsen in haar eigen DNA zijn gemethyleerd",
+    "EcoRI wordt pas buiten de cel actief",
+    "Haar DNA is enkelstrengs"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q092",
+   "les_nr": 5,
+   "onderwerp": "Restrictie-enzymen",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Welke sequentie is een palindroom en dus een waarschijnlijke herkenningsplaats?",
+   "waarom": "GAATTC: de andere streng, 5′→3′ gelezen, is ook GAATTC.",
+   "valkuil": "GGATTC lijkt op de BamHI-plaats maar is geen palindroom; BamHI herkent GGATCC.",
+   "opties": [
+    "5′-GGATTC-3′",
+    "5′-GAATTC-3′",
+    "5′-GATGAC-3′",
+    "5′-CCGCGA-3′"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q093",
+   "les_nr": 5,
+   "onderwerp": "Restrictie-enzymen",
+   "niveau": "onthouden",
+   "punten": 3,
+   "vraag": "Koppel het enzym aan het soort uiteinde dat het geeft.",
+   "waarom": "Kijk waar de knip zit ten opzichte van het midden van het palindroom.",
+   "paren": [
+    {
+     "term": "EcoRI (G↓AATTC)",
+     "oms": "5′-overhang AATT"
+    },
+    {
+     "term": "PstI (CTGCA↓G)",
+     "oms": "3′-overhang TGCA"
+    },
+    {
+     "term": "SmaI (CCC↓GGG)",
+     "oms": "Blunt"
+    },
+    {
+     "term": "BamHI (G↓GATCC)",
+     "oms": "5′-overhang GATC"
+    }
+   ]
+  },
+  {
+   "id": "don-q094",
+   "les_nr": 5,
+   "onderwerp": "Restrictie-enzymen",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Hoe vaak komt een herkenningsplaats van 6 bp gemiddeld voor in willekeurig DNA? Geef het antwoord als ‘eens per … bp’.",
+   "waarom": "Elke positie heeft kans 1/4 op de juiste base.",
+   "reken": {
+    "antwoord": 4096,
+    "eenheid": "bp",
+    "marge": 0,
+    "uitwerking": "4⁶ = 4096."
+   }
+  },
+  {
+   "id": "don-q095",
+   "les_nr": 5,
+   "onderwerp": "Restrictie-enzymen",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Waarom kies je bij het kloneren liever twee verschillende restrictie-enzymen voor vector en insert?",
+   "waarom": "Twee verschillende overhangs passen niet op elkaar, dus geen zelfligatie en een vaste oriëntatie.",
+   "opties": [
+    "Omdat één enzym niet genoeg DNA knipt",
+    "Het insert gaat er in één richting in en de vector kan niet met zichzelf sluiten",
+    "Omdat blunt ends niet ligeren",
+    "Om de ori te verwijderen"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q096",
+   "les_nr": 5,
+   "onderwerp": "Restrictiekaarten",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Een lineair DNA-fragment van 12 kb heeft vier HindIII-plaatsen. Hoeveel fragmenten krijg je?",
+   "waarom": "Lineair n + 1, circulair n.",
+   "reken": {
+    "antwoord": 5,
+    "eenheid": "fragmenten",
+    "marge": 0,
+    "uitwerking": "Lineair: n + 1 = 5."
+   }
+  },
+  {
+   "id": "don-q097",
+   "les_nr": 5,
+   "onderwerp": "Restrictiekaarten",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Een circulair plasmide van 6000 bp heeft BamHI-plaatsen op positie 500 en 2300. Hoe groot is het grootste fragment?",
+   "waarom": "Bij een circulair plasmide tel je ook het stuk ‘over het nulpunt’.",
+   "reken": {
+    "antwoord": 4200,
+    "eenheid": "bp",
+    "marge": 0,
+    "uitwerking": "Fragmenten: 2300 − 500 = 1800 bp en 6000 − 1800 = 4200 bp."
+   }
+  },
+  {
+   "id": "don-q098",
+   "les_nr": 5,
+   "onderwerp": "Restrictiekaarten",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "don-c10",
+   "vraag": "Hoeveel EcoRI-knipplaatsen heeft lambda-DNA?",
+   "waarom": "Lineair DNA: fragmenten = knipplaatsen + 1.",
+   "reken": {
+    "antwoord": 5,
+    "eenheid": "knipplaatsen",
+    "marge": 0,
+    "uitwerking": "Zes fragmenten in lineair DNA: n + 1 = 6, dus n = 5."
+   }
+  },
+  {
+   "id": "don-q099",
+   "les_nr": 5,
+   "onderwerp": "Restrictiekaarten",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "don-c10",
+   "vraag": "Klik in laan 2 op de band die twee fragmenten bevat.",
+   "waarom": "De fragmenten van 5804 en 5643 bp verschillen maar 161 bp en lopen op een gewone gel als één dikkere band.",
+   "aanwijs": {
+    "afbeelding": {
+     "src": "img/toets/dna-ontrafeld/gel-lambda.svg",
+     "alt": "Schets van de agarosegel met vier lanen.",
+     "bijschrift": ""
+    },
+    "gebieden": [
+     {
+      "id": "a",
+      "x": 34.25,
+      "y": 22.8,
+      "w": 11.5,
+      "h": 2.4,
+      "label": "21 226"
+     },
+     {
+      "id": "b",
+      "x": 34.25,
+      "y": 40.6,
+      "w": 11.5,
+      "h": 2.4,
+      "label": "7421"
+     },
+     {
+      "id": "c",
+      "x": 34.25,
+      "y": 44.6,
+      "w": 11.5,
+      "h": 2.6,
+      "label": "dikke band"
+     },
+     {
+      "id": "d",
+      "x": 34.25,
+      "y": 47.7,
+      "w": 11.5,
+      "h": 2.4,
+      "label": "4878"
+     },
+     {
+      "id": "e",
+      "x": 34.25,
+      "y": 53.2,
+      "w": 11.5,
+      "h": 2.4,
+      "label": "3530"
+     }
+    ],
+    "correct": "c"
+   }
+  },
+  {
+   "id": "don-q100",
+   "les_nr": 5,
+   "onderwerp": "Restrictiekaarten",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "don-c10",
+   "vraag": "In de markerlaan zie je zeven banden in plaats van acht. Verklaar dat.",
+   "waarom": "Een klein fragment heeft per molecuul weinig massa, dus weinig kleuring.",
+   "kern": [
+    "Het kleinste HindIII-fragment (125 bp) bevat weinig DNA en kleurt nauwelijks aan",
+    "Het kan ook van de gel zijn gelopen"
+   ]
+  },
+  {
+   "id": "don-q101",
+   "les_nr": 5,
+   "onderwerp": "Restrictiekaarten",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "don-c10",
+   "vraag": "Welke uitspraak over laan 3 (ongeknipt lambda) klopt?",
+   "waarom": "Ongeknipt lineair lambda-DNA loopt als één grote band bovenin; een lichte veeg wijst op wat afbraak.",
+   "opties": [
+    "Er zijn zes banden te zien",
+    "Er is één hoge band van ongeveer 48,5 kb",
+    "Lambda-DNA is circulair en geeft dus drie banden",
+    "Laan 3 hoort leeg te zijn"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q102",
+   "les_nr": 5,
+   "onderwerp": "Restrictiekaarten",
+   "niveau": "toepassen",
+   "punten": 3,
+   "casus": "don-c10",
+   "vraag": "De student wil uit de gel de grootte van een onbekend fragment bepalen. Beschrijf hoe ze dat doet.",
+   "waarom": "De afgelegde afstand is ongeveer evenredig met de logaritme van de lengte.",
+   "kern": [
+    "Afstand van de markerbanden tot het putje meten",
+    "Ijklijn maken: log(lengte) uitzetten tegen de afgelegde afstand",
+    "Afstand van het onbekende fragment meten en de lengte aflezen op de ijklijn (binnen het bereik van de marker)"
+   ]
+  },
+  {
+   "id": "don-q103",
+   "les_nr": 5,
+   "onderwerp": "Restrictiekaarten",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "don-c11",
+   "vraag": "Welk enzymenpaar kies je voor de primers en de vector?",
+   "waarom": "EcoRI zou het gen in tweeën knippen; BamHI en HindIII komen niet in het gen voor en geven twee verschillende overhangs.",
+   "opties": [
+    "EcoRI en BamHI",
+    "EcoRI en HindIII",
+    "BamHI en HindIII",
+    "Alleen EcoRI"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "don-q104",
+   "les_nr": 5,
+   "onderwerp": "Restrictiekaarten",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "don-c11",
+   "vraag": "Waarom zet je een paar extra basen vóór de restrictieplaats aan het 5′-uiteinde van de primer?",
+   "waarom": "Zonder die extra basen knipt het PCR-product inefficiënt.",
+   "kern": [
+    "Restrictie-enzymen knippen slecht als hun plaats vlak aan het uiteinde van het DNA ligt",
+    "Extra basen geven het enzym ruimte om te binden"
+   ]
+  },
+  {
+   "id": "don-q105",
+   "les_nr": 5,
+   "onderwerp": "Restrictiekaarten",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "don-c11",
+   "vraag": "Hoe groot is het recombinante plasmide ongeveer (in kb), als het kleine stukje MCS tussen BamHI en HindIII verwaarloosbaar is?",
+   "waarom": "Vector plus insert.",
+   "reken": {
+    "antwoord": 4.2,
+    "eenheid": "kb",
+    "marge": 0.02,
+    "uitwerking": "3,0 + 1,2 = 4,2 kb."
+   }
+  },
+  {
+   "id": "don-q106",
+   "les_nr": 5,
+   "onderwerp": "Restrictiekaarten",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "don-c11",
+   "vraag": "Zet de kloneerstappen in de goede volgorde.",
+   "waarom": "Vermeerderen, knippen, plakken, transformeren, controleren.",
+   "volgorde": [
+    "PCR van het gen met primers met BamHI- en HindIII-plaats",
+    "PCR-product en vector knippen met BamHI en HindIII",
+    "Insert en vector ligeren met DNA-ligase",
+    "E. coli transformeren en uitplaten op ampicilline",
+    "Kolonies controleren met een restrictieanalyse"
+   ]
+  },
+  {
+   "id": "don-q107",
+   "les_nr": 5,
+   "onderwerp": "Ethiek",
+   "niveau": "analyseren",
+   "punten": 2,
+   "vraag": "Geef één argument vóór en één argument tegen het aanpassen van embryo's met CRISPR-Cas om een ernstige erfelijke ziekte te voorkomen.",
+   "waarom": "Bij ethiek gaat het om goed onderbouwde argumenten; er is niet één juist antwoord.",
+   "kern": [
+    "Voor: een ernstige ziekte wordt voorkomen, ook bij latere generaties",
+    "Tegen: de verandering wordt doorgegeven, onbedoelde effecten zijn onbekend en het embryo kan geen toestemming geven"
+   ]
+  },
+  {
+   "id": "don-q108",
+   "les_nr": 6,
+   "onderwerp": "RNA",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Juist of onjuist over RNA?",
+   "waarom": "rRNA is met 80–85% verreweg het meest voorkomende RNA; mRNA is 1–5%.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "RNA bevat ribose met een 2′-OH-groep.",
+      0
+     ],
+     [
+      "RNA gebruikt thymine in plaats van uracil.",
+      1
+     ],
+     [
+      "RNA kan met zichzelf basenparen vormen tot stam-lusstructuren.",
+      0
+     ],
+     [
+      "mRNA vormt het grootste deel van het RNA in een cel.",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "don-q109",
+   "les_nr": 6,
+   "onderwerp": "RNA",
+   "niveau": "onthouden",
+   "punten": 3,
+   "vraag": "Koppel de RNA-soort aan zijn functie.",
+   "waarom": "Elk type RNA heeft een eigen rol in de genexpressie.",
+   "paren": [
+    {
+     "term": "mRNA",
+     "oms": "Boodschapper met de code voor een eiwit"
+    },
+    {
+     "term": "tRNA",
+     "oms": "Brengt aminozuren naar het ribosoom"
+    },
+    {
+     "term": "rRNA",
+     "oms": "Bouwsteen en katalytisch deel van het ribosoom"
+    },
+    {
+     "term": "snRNA",
+     "oms": "Onderdeel van het spliceosoom"
+    },
+    {
+     "term": "microRNA",
+     "oms": "Remt de translatie of stabiliteit van bepaalde mRNA's"
+    }
+   ]
+  },
+  {
+   "id": "don-q110",
+   "les_nr": 6,
+   "onderwerp": "RNA",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Hoe kan een forensisch lab uit een spoor afleiden of het om bloed of speeksel gaat?",
+   "waarom": "Alle cellen hebben hetzelfde DNA, maar het mRNA-patroon verschilt per weefsel.",
+   "opties": [
+    "Uit het STR-profiel",
+    "Uit het mRNA-profiel: elk weefsel brengt andere genen tot expressie",
+    "Uit de hoeveelheid DNA",
+    "Uit het mitochondriaal DNA"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q111",
+   "les_nr": 6,
+   "onderwerp": "Transcriptie",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Zet de stappen van de transcriptie bij een eukaryoot gen in volgorde.",
+   "waarom": "Bij eukaryoten binden eerst de transcriptiefactoren, daarna het polymerase.",
+   "volgorde": [
+    "Transcriptiefactoren binden aan de TATA-box",
+    "RNA-polymerase II bindt en vormt het initiatiecomplex",
+    "Het polymerase opent de helix en bouwt RNA 5′→3′",
+    "Het polymerase schrijft voorbij het polyadenylatiesignaal",
+    "Het pre-mRNA wordt losgeknipt en krijgt een poly-A-staart"
+   ]
+  },
+  {
+   "id": "don-q112",
+   "les_nr": 6,
+   "onderwerp": "Transcriptie",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Welke uitspraak over RNA-polymerase is juist?",
+   "waarom": "RNA-polymerase heeft geen primer nodig, in tegenstelling tot DNA-polymerase.",
+   "opties": [
+    "Het heeft een RNA-primer nodig",
+    "Het leest de template 3′→5′ en bouwt RNA 5′→3′",
+    "Het bouwt RNA in de richting 3′→5′",
+    "Het werkt alleen op enkelstrengs DNA uit de cel"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q113",
+   "les_nr": 6,
+   "onderwerp": "Transcriptie",
+   "niveau": "onthouden",
+   "punten": 3,
+   "vraag": "Prokaryoot of eukaryoot? Koppel het kenmerk aan het juiste organisme.",
+   "waarom": "Let op: dezelfde omschrijving kan bij meerdere kenmerken horen.",
+   "paren": [
+    {
+     "term": "Transcriptie en translatie tegelijk in het cytoplasma",
+     "oms": "Prokaryoot"
+    },
+    {
+     "term": "Sigmafactor herkent de promoter",
+     "oms": "Prokaryoot"
+    },
+    {
+     "term": "Pre-mRNA met intronen",
+     "oms": "Eukaryoot"
+    },
+    {
+     "term": "Terminatie na een polyadenylatiesignaal",
+     "oms": "Eukaryoot"
+    }
+   ]
+  },
+  {
+   "id": "don-q114",
+   "les_nr": 6,
+   "onderwerp": "Transcriptie",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Hoe stopt transcriptie bij veel bacteriële genen?",
+   "waarom": "Intrinsieke terminatie: de haarspeld in het RNA laat het polymerase los; bij andere genen helpt het eiwit rho.",
+   "opties": [
+    "Het RNA vormt een GC-rijke stam-lus gevolgd door U's, waardoor het polymerase loslaat",
+    "Bij het stopcodon UAA",
+    "Door de poly-A-staart",
+    "Door splicing"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "don-q115",
+   "les_nr": 6,
+   "onderwerp": "RNA-processing",
+   "niveau": "onthouden",
+   "punten": 2,
+   "vraag": "Koppel de bewerking van pre-mRNA aan de functie.",
+   "waarom": "Drie bewerkingen vóór het mRNA de kern verlaat.",
+   "paren": [
+    {
+     "term": "5′-cap",
+     "oms": "Bescherming tegen afbraak en binding aan het ribosoom"
+    },
+    {
+     "term": "Poly-A-staart",
+     "oms": "Bescherming en levensduur van het mRNA"
+    },
+    {
+     "term": "Splicing",
+     "oms": "Intronen verwijderen en exonen verbinden"
+    }
+   ]
+  },
+  {
+   "id": "don-q116",
+   "les_nr": 6,
+   "onderwerp": "RNA-processing",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Juist of onjuist?",
+   "waarom": "Bacteriën hebben geen spliceosoom; daarom kloneer je eukaryote genen als cDNA.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "UTR's zitten in het rijpe mRNA maar worden niet vertaald.",
+      0
+     ],
+     [
+      "Intronen worden vertaald in aminozuren.",
+      1
+     ],
+     [
+      "Door alternatieve splicing kan één gen meerdere eiwitten opleveren.",
+      0
+     ],
+     [
+      "Bacteriën verwijderen intronen met een spliceosoom.",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "don-q117",
+   "les_nr": 6,
+   "onderwerp": "RNA-processing",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Een pre-mRNA bevat 6 exonen. Hoeveel intronen worden er minstens uitgesplicet?",
+   "waarom": "Intronen liggen tussen de exonen.",
+   "reken": {
+    "antwoord": 5,
+    "eenheid": "intronen",
+    "marge": 0,
+    "uitwerking": "Tussen 6 exonen zitten 5 intronen."
+   }
+  },
+  {
+   "id": "don-q118",
+   "les_nr": 6,
+   "onderwerp": "Template en coding",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "De template-streng is 5′-TACGGT-3′. Wat is het mRNA (5′→3′)?",
+   "waarom": "Omdraaien: 3′-TGGCAT-5′; complement: 5′-ACCGUA-3′.",
+   "valkuil": "Het complement niet omdraaien (optie A).",
+   "opties": [
+    "5′-AUGCCA-3′",
+    "5′-ACCGUA-3′",
+    "5′-UACGGU-3′",
+    "5′-UGGCAU-3′"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q119",
+   "les_nr": 6,
+   "onderwerp": "Template en coding",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "De coding-streng is 5′-ATGAAACCC-3′. Wat is het mRNA?",
+   "waarom": "Het mRNA is gelijk aan de coding-streng met U voor T.",
+   "opties": [
+    "5′-UACUUUGGG-3′",
+    "5′-AUGAAACCC-3′",
+    "5′-GGGUUUCAU-3′",
+    "5′-CCCAAAGUA-3′"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q120",
+   "les_nr": 6,
+   "onderwerp": "Template en coding",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Leg uit waarom de sequentie van een gen in databanken als coding-streng wordt genoteerd.",
+   "waarom": "Afspraak: genen schrijf je als de streng die op het mRNA lijkt.",
+   "kern": [
+    "De coding-streng heeft dezelfde sequentie als het mRNA (met T in plaats van U)",
+    "Zo kun je de codons en het eiwit direct aflezen"
+   ]
+  },
+  {
+   "id": "don-q121",
+   "les_nr": 6,
+   "onderwerp": "Template en coding",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "don-c12",
+   "vraag": "Schrijf het rijpe mRNA van dit stuk (5′→3′).",
+   "waarom": "Exon 1 AUGGCC + exon 2 GAUUGA.",
+   "kern": [
+    "5′-AUGGCCGAUUGA-3′",
+    "Het intron is verwijderd en T is vervangen door U"
+   ]
+  },
+  {
+   "id": "don-q122",
+   "les_nr": 6,
+   "onderwerp": "Template en coding",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "don-c12",
+   "vraag": "Hoeveel aminozuren codeert dit rijpe mRNA (zonder stopcodon)?",
+   "waarom": "AUG GCC GAU UGA: Met-Ala-Asp, daarna stop.",
+   "opties": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q123",
+   "les_nr": 6,
+   "onderwerp": "Template en coding",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "don-c12",
+   "vraag": "Een mutatie verandert de AG aan het eind van het intron in AA. Wat kan het gevolg zijn voor het eiwit?",
+   "waarom": "Een mutatie in een splice-plaats kan het hele eiwit veranderen, ook al ligt hij in niet-coderend DNA.",
+   "kern": [
+    "Het intron wordt niet (correct) verwijderd",
+    "Er komen extra nucleotiden in het mRNA, waardoor het leesraam kan verschuiven of een vroeg stopcodon ontstaat"
+   ]
+  },
+  {
+   "id": "don-q124",
+   "les_nr": 6,
+   "onderwerp": "Template en coding",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "don-c12",
+   "vraag": "Waarom zou dit gen in E. coli geen goed eiwit opleveren als je het genomische DNA inbrengt?",
+   "waarom": "Bacteriën hebben geen spliceosoom; gebruik cDNA.",
+   "opties": [
+    "E. coli heeft geen ribosomen",
+    "E. coli kan het intron niet uitsplicen",
+    "E. coli leest geen AUG",
+    "E. coli maakt geen mRNA"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q125",
+   "les_nr": 6,
+   "onderwerp": "Template en coding",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "don-c13",
+   "vraag": "Wat is het juiste antwoord van student A?",
+   "waarom": "Coding-streng: T wordt U.",
+   "opties": [
+    "5′-CAUGUGUACA-3′",
+    "5′-UGUACACAUG-3′",
+    "5′-GUACACAUGU-3′",
+    "5′-ACAUGUGUAC-3′"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "don-q126",
+   "les_nr": 6,
+   "onderwerp": "Template en coding",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "don-c13",
+   "vraag": "Wat is het juiste antwoord van student B?",
+   "waarom": "Omdraaien: 3′-ACATGTGTAC-5′; complement: 5′-UGUACACAUG-3′.",
+   "opties": [
+    "5′-CAUGUGUACA-3′",
+    "5′-UGUACACAUG-3′",
+    "5′-GUACAUGUAC-3′",
+    "5′-ACAUGUGUAC-3′"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q127",
+   "les_nr": 6,
+   "onderwerp": "Template en coding",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "don-c13",
+   "vraag": "Wat moet student C doen, en waarom?",
+   "waarom": "Bij een gegeven sequentie zonder vermelding is dat volgens afspraak de coding-streng, maar check de opgave.",
+   "kern": [
+    "Navragen of opzoeken welke streng gegeven is",
+    "Dezelfde letters geven als template een ander mRNA dan als coding-streng"
+   ]
+  },
+  {
+   "id": "don-q128",
+   "les_nr": 7,
+   "onderwerp": "Lac-operon",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Klik in de figuur op de plaats waar de lac-repressor bindt.",
+   "waarom": "De repressor bindt aan de operator (C), tussen promoter (B) en lacZ (D).",
+   "aanwijs": {
+    "afbeelding": {
+     "src": "img/toets/dna-ontrafeld/lac-operon.svg",
+     "alt": "Schema van het lac-operon met zes vakken A tot en met F op een DNA-lijn, plus een smal vak gelabeld CAP-plaats.",
+     "bijschrift": "Lac-operon (eigen figuur)."
+    },
+    "gebieden": [
+     {
+      "id": "A",
+      "x": 3.7,
+      "y": 37.5,
+      "w": 14.8,
+      "h": 25,
+      "label": "A"
+     },
+     {
+      "id": "B",
+      "x": 24.1,
+      "y": 37.5,
+      "w": 7.4,
+      "h": 25,
+      "label": "B"
+     },
+     {
+      "id": "C",
+      "x": 31.5,
+      "y": 37.5,
+      "w": 7.4,
+      "h": 25,
+      "label": "C"
+     },
+     {
+      "id": "D",
+      "x": 38.9,
+      "y": 37.5,
+      "w": 25.9,
+      "h": 25,
+      "label": "D"
+     },
+     {
+      "id": "E",
+      "x": 64.8,
+      "y": 37.5,
+      "w": 16.7,
+      "h": 25,
+      "label": "E"
+     },
+     {
+      "id": "F",
+      "x": 81.5,
+      "y": 37.5,
+      "w": 13,
+      "h": 25,
+      "label": "F"
+     }
+    ],
+    "correct": "C"
+   }
+  },
+  {
+   "id": "don-q129",
+   "les_nr": 7,
+   "onderwerp": "Lac-operon",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Klik op het gen dat codeert voor β-galactosidase.",
+   "waarom": "lacZ codeert voor β-galactosidase; lacY voor de permease en lacA voor de transacetylase.",
+   "aanwijs": {
+    "afbeelding": {
+     "src": "img/toets/dna-ontrafeld/lac-operon.svg",
+     "alt": "Schema van het lac-operon met zes vakken A tot en met F op een DNA-lijn, plus een smal vak gelabeld CAP-plaats.",
+     "bijschrift": "Lac-operon (eigen figuur)."
+    },
+    "gebieden": [
+     {
+      "id": "A",
+      "x": 3.7,
+      "y": 37.5,
+      "w": 14.8,
+      "h": 25,
+      "label": "A"
+     },
+     {
+      "id": "B",
+      "x": 24.1,
+      "y": 37.5,
+      "w": 7.4,
+      "h": 25,
+      "label": "B"
+     },
+     {
+      "id": "C",
+      "x": 31.5,
+      "y": 37.5,
+      "w": 7.4,
+      "h": 25,
+      "label": "C"
+     },
+     {
+      "id": "D",
+      "x": 38.9,
+      "y": 37.5,
+      "w": 25.9,
+      "h": 25,
+      "label": "D"
+     },
+     {
+      "id": "E",
+      "x": 64.8,
+      "y": 37.5,
+      "w": 16.7,
+      "h": 25,
+      "label": "E"
+     },
+     {
+      "id": "F",
+      "x": 81.5,
+      "y": 37.5,
+      "w": 13,
+      "h": 25,
+      "label": "F"
+     }
+    ],
+    "correct": "D"
+   }
+  },
+  {
+   "id": "don-q130",
+   "les_nr": 7,
+   "onderwerp": "Lac-operon",
+   "niveau": "onthouden",
+   "punten": 3,
+   "vraag": "Koppel het gen aan zijn product.",
+   "waarom": "lacI heeft een eigen promoter; lacZ, lacY en lacA liggen samen achter de lac-promoter.",
+   "paren": [
+    {
+     "term": "lacI",
+     "oms": "Repressor"
+    },
+    {
+     "term": "lacZ",
+     "oms": "β-galactosidase"
+    },
+    {
+     "term": "lacY",
+     "oms": "Permease"
+    },
+    {
+     "term": "lacA",
+     "oms": "Transacetylase"
+    }
+   ]
+  },
+  {
+   "id": "don-q131",
+   "les_nr": 7,
+   "onderwerp": "Lac-operon",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Wat is de directe inducer van het lac-operon in de cel?",
+   "waarom": "Allolactose bindt aan de repressor, die daardoor de operator loslaat.",
+   "valkuil": "Lactose zelf noemen: het is allolactose, een omzettingsproduct.",
+   "opties": [
+    "Glucose",
+    "Lactose",
+    "Allolactose",
+    "cAMP"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "don-q132",
+   "les_nr": 7,
+   "onderwerp": "Lac-operon",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Leg de ‘paradox’ uit: hoe ontstaat allolactose als het operon uit staat en er geen permease is?",
+   "waarom": "De repressor laat af en toe even los.",
+   "kern": [
+    "Er is altijd een kleine, lekkende expressie",
+    "Daardoor zijn er een paar moleculen permease en β-galactosidase",
+    "Die halen de eerste lactose binnen en zetten een deel om in allolactose"
+   ]
+  },
+  {
+   "id": "don-q133",
+   "les_nr": 7,
+   "onderwerp": "Negatieve en positieve controle",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Juist of onjuist?",
+   "waarom": "Een activator helpt het polymerase juist binden.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "Bij enzyminductie zet het substraat de genen aan.",
+      0
+     ],
+     [
+      "Bij enzymrepressie is het eindproduct een corepressor.",
+      0
+     ],
+     [
+      "Een activator verhindert de binding van RNA-polymerase.",
+      1
+     ],
+     [
+      "Het mal-operon staat onder positieve controle.",
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "don-q134",
+   "les_nr": 7,
+   "onderwerp": "Negatieve en positieve controle",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "don-c14",
+   "vraag": "Op welk medium is de activiteit het hoogst?",
+   "waarom": "Geen glucose (cAMP-CRP gebonden) én lactose (repressor weg).",
+   "opties": [
+    "Medium 1",
+    "Medium 2",
+    "Medium 3",
+    "Medium 4"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "don-q135",
+   "les_nr": 7,
+   "onderwerp": "Negatieve en positieve controle",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "don-c14",
+   "vraag": "Wat verwacht je op medium 2?",
+   "waarom": "De repressor is weg, maar zonder cAMP-CRP bindt het polymerase de zwakke promoter slecht.",
+   "opties": [
+    "Geen activiteit",
+    "Lage activiteit",
+    "Hoge activiteit",
+    "Alleen permease, geen β-galactosidase"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q136",
+   "les_nr": 7,
+   "onderwerp": "Negatieve en positieve controle",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "don-c14",
+   "vraag": "Leg uit waarom medium 3 geen activiteit geeft, ook al is cAMP hoog.",
+   "waarom": "Positieve en negatieve controle moeten beide ‘aan’ staan.",
+   "kern": [
+    "Zonder lactose is er geen allolactose",
+    "De repressor blijft op de operator zitten en blokkeert de transcriptie"
+   ]
+  },
+  {
+   "id": "don-q137",
+   "les_nr": 7,
+   "onderwerp": "Negatieve en positieve controle",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "don-c14",
+   "vraag": "Een lacI-knock-outmutant groeit op medium 3. Wat meet je?",
+   "waarom": "Zonder repressor staat het operon constitutief aan; cAMP is hoog, dus er is duidelijke activiteit.",
+   "opties": [
+    "Geen activiteit",
+    "Activiteit, omdat er geen repressor is",
+    "Activiteit alleen als er glucose is",
+    "Minder activiteit dan wildtype op medium 4"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q138",
+   "les_nr": 7,
+   "onderwerp": "Negatieve en positieve controle",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "don-c15",
+   "vraag": "Welke mutanten worden blauw op de X-gal-plaat zonder lactose?",
+   "waarom": "M1 heeft geen repressor en bij M2 kan de repressor niet binden; in beide staat het lac-operon constitutief aan.",
+   "opties": [
+    "Alleen M1",
+    "M1 en M2",
+    "M2 en M3",
+    "Alle vier"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q139",
+   "les_nr": 7,
+   "onderwerp": "Negatieve en positieve controle",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "don-c15",
+   "vraag": "Welke mutant groeit niet op de plaat met alleen maltose?",
+   "waarom": "Zonder de activator MalT worden de maltose-genen niet afgeschreven.",
+   "opties": [
+    "M1",
+    "M2",
+    "M3",
+    "M4"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "don-q140",
+   "les_nr": 7,
+   "onderwerp": "Negatieve en positieve controle",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "don-c15",
+   "vraag": "Wat merk je bij mutant M4 als je hem kweekt op een medium met veel arginine?",
+   "waarom": "argR-knock-out geeft constitutieve expressie van het arg-operon.",
+   "kern": [
+    "De argininesynthese blijft aan",
+    "Zonder ArgR-repressor kan arginine als corepressor de synthese niet uitzetten; de cel verspilt energie"
+   ]
+  },
+  {
+   "id": "don-q141",
+   "les_nr": 7,
+   "onderwerp": "Negatieve en positieve controle",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "don-c15",
+   "vraag": "Je vindt een tweede lac-operon op een plasmide in M2 (met een normale operator). Is dat tweede operon ook constitutief aan? Leg uit.",
+   "waarom": "Operatormutaties werken alleen ‘in cis’, op het operon waar ze in liggen.",
+   "kern": [
+    "Nee, het plasmide-operon heeft een normale operator",
+    "De repressor (normaal aanwezig) kan daar wel binden; een operatormutatie werkt alleen op het eigen operon"
+   ]
+  },
+  {
+   "id": "don-q142",
+   "les_nr": 7,
+   "onderwerp": "Promoters en transcriptiefactoren",
+   "niveau": "onthouden",
+   "punten": 1,
+   "vraag": "Welke sequentie is de Pribnow-box van een bacteriële promoter?",
+   "waarom": "σ70 herkent TTGACA (−35) en TATAAT (−10); de TATA-box hoort bij eukaryoten.",
+   "opties": [
+    "TTGACA rond −35",
+    "TATAAT rond −10",
+    "TATA-box rond −25",
+    "AAUAAA"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q143",
+   "les_nr": 7,
+   "onderwerp": "Promoters en transcriptiefactoren",
+   "niveau": "onthouden",
+   "punten": 3,
+   "vraag": "Koppel het element van een eukaryoot gen aan de beschrijving.",
+   "waarom": "Eukaryote regulatie heeft meer lagen dan bacteriële.",
+   "paren": [
+    {
+     "term": "Kernpromoter",
+     "oms": "Hier assembleert RNA-polymerase II met de algemene transcriptiefactoren"
+    },
+    {
+     "term": "Proximaal promoterelement",
+     "oms": "Dichtbij, bindt regulerende factoren met direct contact"
+    },
+    {
+     "term": "Enhancer",
+     "oms": "Ver weg gelegen, versterkt transcriptie via een DNA-lus"
+    },
+    {
+     "term": "Mediator",
+     "oms": "Eiwitcomplex dat factoren op afstand met het polymerase verbindt"
+    }
+   ]
+  },
+  {
+   "id": "don-q144",
+   "les_nr": 7,
+   "onderwerp": "Promoters en transcriptiefactoren",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Noem drie redenen waarom genregulatie bij eukaryoten complexer is dan bij bacteriën.",
+   "waarom": "Meercellige organismen hebben weefselspecifieke regulatie nodig.",
+   "kern": [
+    "DNA zit in chromatine dat eerst toegankelijk moet worden",
+    "Er zijn veel transcriptiefactoren nodig om RNA-polymerase II te laten binden",
+    "Enhancers en silencers op afstand, plus regulatie na de transcriptie (splicing, mRNA-stabiliteit)"
+   ]
+  },
+  {
+   "id": "don-q145",
+   "les_nr": 7,
+   "onderwerp": "Promoters en transcriptiefactoren",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Een stof zorgt dat histonen sterk geacetyleerd raken. Wat verwacht je voor de transcriptie van genen in dat gebied?",
+   "waarom": "Acetylering maakt het chromatine losser en promoters toegankelijker.",
+   "opties": [
+    "Afname",
+    "Toename",
+    "Geen effect",
+    "Alleen effect bij bacteriën"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q146",
+   "les_nr": 8,
+   "onderwerp": "Genetische code",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Juist of onjuist over de genetische code?",
+   "waarom": "De code is redundant maar eenduidig.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "Er zijn 64 codons, waarvan 61 voor aminozuren coderen.",
+      0
+     ],
+     [
+      "Elk codon kan voor meerdere aminozuren coderen.",
+      1
+     ],
+     [
+      "Veel aminozuren hebben meerdere codons.",
+      0
+     ],
+     [
+      "AUG is zowel startcodon als codon voor methionine.",
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "don-q147",
+   "les_nr": 8,
+   "onderwerp": "Genetische code",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Waarom zijn veel substituties op de derde positie van een codon stil?",
+   "waarom": "Dat is de redundantie van de code.",
+   "opties": [
+    "De derde base wordt niet afgelezen",
+    "Codons voor hetzelfde aminozuur verschillen vaak alleen in de derde base",
+    "Het ribosoom corrigeert de derde base",
+    "De derde base hoort bij het anticodon"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q148",
+   "les_nr": 8,
+   "onderwerp": "Ribosoom en tRNA",
+   "niveau": "onthouden",
+   "punten": 3,
+   "vraag": "Koppel de plaats of het onderdeel aan de functie.",
+   "waarom": "De ribosoomplaatsen en de eiwitten die de translatie sturen.",
+   "paren": [
+    {
+     "term": "A-plaats",
+     "oms": "Binnenkomst van het nieuwe aminoacyl-tRNA"
+    },
+    {
+     "term": "P-plaats",
+     "oms": "tRNA met de groeiende keten"
+    },
+    {
+     "term": "E-plaats",
+     "oms": "Uitgang van het lege tRNA"
+    },
+    {
+     "term": "Aminoacyl-tRNA-synthetase",
+     "oms": "Koppelt het juiste aminozuur aan het tRNA"
+    },
+    {
+     "term": "Release factor",
+     "oms": "Bindt aan een stopcodon en laat de keten vrij"
+    }
+   ]
+  },
+  {
+   "id": "don-q149",
+   "les_nr": 8,
+   "onderwerp": "Ribosoom en tRNA",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Zet de stappen van de elongatie in de goede volgorde.",
+   "waarom": "Codonherkenning, peptidebinding, translocatie.",
+   "volgorde": [
+    "Een tRNA met passend anticodon bindt in de A-plaats",
+    "Er vormt zich een peptidebinding met de keten in de P-plaats",
+    "Het ribosoom schuift één codon op",
+    "Het lege tRNA verlaat het ribosoom via de E-plaats"
+   ]
+  },
+  {
+   "id": "don-q150",
+   "les_nr": 8,
+   "onderwerp": "Ribosoom en tRNA",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Wat gebeurt er bij een stopcodon?",
+   "waarom": "Stopcodons hebben geen tRNA; een release factor laat de keten vrij.",
+   "opties": [
+    "Er bindt een tRNA zonder aminozuur",
+    "Een release factor bindt en er wordt water in plaats van een aminozuur toegevoegd",
+    "Het ribosoom springt naar het volgende AUG",
+    "De poly-A-staart wordt afgeknipt"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q151",
+   "les_nr": 8,
+   "onderwerp": "Ribosoom en tRNA",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Een eiwit dat de cel uit moet, wordt gemaakt door ribosomen op het ruw ER. Wat zorgt ervoor dat het ribosoom daar terechtkomt?",
+   "waarom": "Het signaalpeptide wordt herkend zodra het uit het ribosoom komt.",
+   "opties": [
+    "De 5′-cap",
+    "Een signaalpeptide aan het begin van het eiwit",
+    "Het stopcodon",
+    "De poly-A-staart"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q152",
+   "les_nr": 8,
+   "onderwerp": "Vertalen",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Vertaal het mRNA 5′-CCAUGUUUGGCUGGUAAGG-3′ (gebruik tabel 9).",
+   "waarom": "Begin bij AUG: AUG UUU GGC UGG UAA → Met-Phe-Gly-Trp, stop.",
+   "valkuil": "Vanaf de eerste base lezen.",
+   "opties": [
+    "Met-Phe-Gly-Trp",
+    "Pro-Cys-Leu-Ala",
+    "Met-Phe-Gly-Trp-Lys",
+    "Phe-Gly-Trp"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "don-q153",
+   "les_nr": 8,
+   "onderwerp": "Vertalen",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "De template-streng is 5′-TTACTCCATCAT-3′. Geef het mRNA en het peptide. <table><caption>Tabel 9. Deel van de codontabel (mRNA).</caption><thead><tr><th>Codon</th><th>Aminozuur</th><th>Codon</th><th>Aminozuur</th></tr></thead><tbody><tr><td>AUG</td><td>Met (start)</td><td>GCA / GCC / GCG / GCU</td><td>Ala</td></tr><tr><td>UUU / UUC</td><td>Phe</td><td>GAU / GAC</td><td>Asp</td></tr><tr><td>UGG</td><td>Trp</td><td>CAG</td><td>Gln</td></tr><tr><td>GGC / GGA</td><td>Gly</td><td>UUG</td><td>Leu</td></tr><tr><td>UAA / UAG / UGA</td><td>Stop</td><td>AAA / AAG</td><td>Lys</td></tr><tr><td>GAA / GAG</td><td>Glu</td><td>GUA / GUG</td><td>Val</td></tr><tr><td>AAU / AAC</td><td>Asn</td><td>UGU / UGC</td><td>Cys</td></tr></tbody></table>",
+   "waarom": "Omdraaien: 3′-TACTACCTCATT-5′; complement 5′-AUGAUGGAGUAA-3′; AUG AUG GAG UAA.",
+   "kern": [
+    "mRNA: 5′-AUGAUGGAGUAA-3′",
+    "Peptide: Met-Met-Glu, daarna stop"
+   ]
+  },
+  {
+   "id": "don-q154",
+   "les_nr": 8,
+   "onderwerp": "Mutaties",
+   "niveau": "onthouden",
+   "punten": 3,
+   "vraag": "Koppel het mutatietype aan het voorbeeld (mRNA-codon).",
+   "waarom": "GAG → GUG is de mutatie bij sikkelcelanemie.",
+   "paren": [
+    {
+     "term": "Stil",
+     "oms": "GCA → GCC (Ala → Ala)"
+    },
+    {
+     "term": "Missense",
+     "oms": "GAG → GUG (Glu → Val)"
+    },
+    {
+     "term": "Nonsense",
+     "oms": "UGG → UGA (Trp → stop)"
+    },
+    {
+     "term": "Frameshift",
+     "oms": "Eén extra base na het startcodon"
+    }
+   ]
+  },
+  {
+   "id": "don-q155",
+   "les_nr": 8,
+   "onderwerp": "Mutaties",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "don-c16",
+   "vraag": "Wat is het normale peptide?",
+   "waarom": "AUG UUU GGC GAA UGG AAA, dan UAA (stop).",
+   "opties": [
+    "Met-Phe-Gly-Glu-Trp-Lys",
+    "Met-Phe-Gly-Glu-Trp",
+    "Met-Leu-Gly-Glu-Trp-Lys",
+    "Phe-Gly-Glu-Trp-Lys"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "don-q156",
+   "les_nr": 8,
+   "onderwerp": "Mutaties",
+   "niveau": "toepassen",
+   "punten": 3,
+   "casus": "don-c16",
+   "vraag": "Koppel elke patiënt aan het type mutatie.",
+   "waarom": "GGA is ook Gly; GUA is Val in plaats van Glu; UAG is stop; een deletie van één base verschuift het leesraam.",
+   "paren": [
+    {
+     "term": "Patiënt 1",
+     "oms": "Stil"
+    },
+    {
+     "term": "Patiënt 2",
+     "oms": "Missense"
+    },
+    {
+     "term": "Patiënt 3",
+     "oms": "Nonsense"
+    },
+    {
+     "term": "Patiënt 4",
+     "oms": "Frameshift"
+    }
+   ]
+  },
+  {
+   "id": "don-q157",
+   "les_nr": 8,
+   "onderwerp": "Mutaties",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "don-c16",
+   "vraag": "Schrijf het mRNA en het peptide van patiënt 4 vanaf het startcodon.",
+   "waarom": "Na de deletie: AUG UUG GCG AAU GGA AAU AA…; alle codons na de mutatie zijn anders.",
+   "kern": [
+    "mRNA: AUG UUG GCG AAU GGA AAU AA",
+    "Peptide: Met-Leu-Ala-Asn-Gly-Asn… (leesraam verschoven, het oorspronkelijke stopcodon UAA wordt niet meer in frame gelezen)"
+   ]
+  },
+  {
+   "id": "don-q158",
+   "les_nr": 8,
+   "onderwerp": "Mutaties",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "don-c16",
+   "vraag": "Bij welke patiënt verwacht je het minst effect op de functie van het eiwit?",
+   "waarom": "Een stille mutatie verandert het eiwit niet.",
+   "opties": [
+    "Patiënt 1",
+    "Patiënt 2",
+    "Patiënt 3",
+    "Patiënt 4"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "don-q159",
+   "les_nr": 8,
+   "onderwerp": "Mutaties",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "don-c17",
+   "vraag": "Wat gebeurt er met het leesraam bij deze deletie?",
+   "waarom": "Drie basen is één codon: het leesraam blijft intact en er ontbreekt één aminozuur.",
+   "opties": [
+    "Het verschuift vanaf de mutatie",
+    "Het blijft intact",
+    "Het stopt direct",
+    "Het begint opnieuw bij het volgende AUG"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q160",
+   "les_nr": 8,
+   "onderwerp": "Mutaties",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "don-c17",
+   "vraag": "Waarom kan het missen van één aminozuur toch ernstige gevolgen hebben?",
+   "waarom": "Eén aminozuur kan cruciaal zijn voor de vouwing.",
+   "kern": [
+    "Het eiwit vouwt verkeerd",
+    "Het wordt afgebroken of komt niet (goed) in het membraan, waardoor het chloridekanaal niet werkt"
+   ]
+  },
+  {
+   "id": "don-q161",
+   "les_nr": 8,
+   "onderwerp": "Mutaties",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "don-c17",
+   "vraag": "Hoe noem je het verschijnsel dat dit ene gen klachten in longen, darmen en alvleesklier geeft?",
+   "waarom": "Eén gen met meerdere fenotypische effecten: pleiotropie.",
+   "opties": [
+    "Epistasie",
+    "Pleiotropie",
+    "Polygene overerving",
+    "Codominantie"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q162",
+   "les_nr": 8,
+   "onderwerp": "Mutaties",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Welk soort mutatie is meestal het schadelijkst als hij vroeg in het gen ligt?",
+   "waarom": "Een frameshift vroeg in het gen verandert vrijwel het hele eiwit.",
+   "opties": [
+    "Een stille substitutie",
+    "Een missense-substitutie naar een vergelijkbaar aminozuur",
+    "Een insertie van één base",
+    "Een deletie van drie basen"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "don-q163",
+   "les_nr": 8,
+   "onderwerp": "Mutaties",
+   "niveau": "onthouden",
+   "punten": 1,
+   "vraag": "Welk aminozuur is voor volwassenen <b>niet</b> essentieel?",
+   "waarom": "Alanine maakt het lichaam zelf; lysine, tryptofaan en valine moeten uit de voeding komen.",
+   "opties": [
+    "Lysine",
+    "Tryptofaan",
+    "Alanine",
+    "Valine"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "don-q164",
+   "les_nr": 10,
+   "onderwerp": "Forensische identificatie",
+   "niveau": "onthouden",
+   "punten": 2,
+   "vraag": "Zet deze mijlpalen in de forensische identificatie in chronologische volgorde.",
+   "waarom": "1888, 1900, 1984, 1985, jaren negentig.",
+   "volgorde": [
+    "Vingerafdrukken als identificatiemiddel",
+    "Ontdekking van de ABO-bloedgroepen",
+    "DNA-fingerprinting met repetitief DNA",
+    "Uitvinding van de PCR",
+    "STR-analyse als standaard"
+   ]
+  },
+  {
+   "id": "don-q165",
+   "les_nr": 10,
+   "onderwerp": "Forensische identificatie",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Noem drie redenen waarom DNA geschikter is voor identificatie dan bloedgroeptypering.",
+   "waarom": "Bloedgroeptypering is eenvoudig en goedkoop maar weinig onderscheidend.",
+   "kern": [
+    "DNA-profielen verschillen sterk tussen personen; bloedgroepen delen veel mensen",
+    "Met PCR is heel weinig materiaal genoeg",
+    "Het profiel is in alle lichaamscellen gelijk, dus ook speeksel of huidschilfers zijn bruikbaar"
+   ]
+  },
+  {
+   "id": "don-q166",
+   "les_nr": 10,
+   "onderwerp": "Forensische identificatie",
+   "niveau": "onthouden",
+   "punten": 3,
+   "vraag": "Koppel het begrip aan de omschrijving.",
+   "waarom": "Begrippen uit de STR-analyse.",
+   "paren": [
+    {
+     "term": "STR",
+     "oms": "Herhaling van 2–6 bp"
+    },
+    {
+     "term": "VNTR",
+     "oms": "Herhaling van ongeveer 10–70 bp"
+    },
+    {
+     "term": "Multiplex-PCR",
+     "oms": "Meerdere markers in één reactie"
+    },
+    {
+     "term": "Amelogenine",
+     "oms": "Marker voor het geslacht"
+    },
+    {
+     "term": "Microvariant",
+     "oms": "Allel met een onvolledige herhaling, zoals 9.3"
+    }
+   ]
+  },
+  {
+   "id": "don-q167",
+   "les_nr": 10,
+   "onderwerp": "Forensische identificatie",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Waarom zijn STR's beter geschikt dan VNTR's voor oude, afgebroken sporen?",
+   "waarom": "Korte producten (100–500 bp) zijn ook in gefragmenteerd DNA nog vaak intact aanwezig.",
+   "opties": [
+    "STR's liggen in genen",
+    "Het te vermenigvuldigen stuk is kort",
+    "STR's zijn enkelstrengs",
+    "STR's hebben geen primers nodig"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q168",
+   "les_nr": 10,
+   "onderwerp": "Forensische identificatie",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Een tetranucleotide-STR heeft 140 bp flankerend DNA binnen het PCR-product. Hoe groot is het product van een allel met 12 herhalingen?",
+   "waarom": "Productlengte = flank + aantal herhalingen × lengte herhaling.",
+   "reken": {
+    "antwoord": 188,
+    "eenheid": "bp",
+    "marge": 0,
+    "uitwerking": "140 + 12 × 4 = 188 bp."
+   }
+  },
+  {
+   "id": "don-q169",
+   "les_nr": 10,
+   "onderwerp": "Forensische identificatie",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Een product van dezelfde marker is 172 bp. Hoeveel herhalingen heeft het allel?",
+   "waarom": "Trek eerst de flank af.",
+   "reken": {
+    "antwoord": 8,
+    "eenheid": "herhalingen",
+    "marge": 0,
+    "uitwerking": "(172 − 140) / 4 = 8."
+   }
+  },
+  {
+   "id": "don-q170",
+   "les_nr": 10,
+   "onderwerp": "Forensische identificatie",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Waarom gebruik je capillaire elektroforese en geen agarosegel voor STR-analyse?",
+   "waarom": "Allelen verschillen maar 4 bp (of 1 bp bij microvarianten); dat is op agarose niet te scheiden.",
+   "opties": [
+    "Agarose scheidt geen DNA",
+    "Capillaire elektroforese onderscheidt lengteverschillen van 1 bp",
+    "Capillaire elektroforese heeft geen marker nodig",
+    "Op agarose loopt DNA naar de minpool"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q171",
+   "les_nr": 10,
+   "onderwerp": "Forensische identificatie",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Zet de stappen van een STR-analyse in de goede volgorde.",
+   "waarom": "Van spoor tot profiel.",
+   "volgorde": [
+    "DNA isoleren uit het spoor",
+    "Multiplex-PCR met fluorescent gelabelde primers",
+    "Interne lengtestandaard toevoegen",
+    "Capillaire elektroforese met laserdetectie",
+    "Elektroferogram beoordelen en allelen benoemen"
+   ]
+  },
+  {
+   "id": "don-q172",
+   "les_nr": 10,
+   "onderwerp": "Forensische identificatie",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Juist of onjuist?",
+   "waarom": "De positie (lengte) bepaalt het allel; één gelabelde primer is genoeg.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "Per STR-marker zie je bij één persoon maximaal twee pieken.",
+      0
+     ],
+     [
+      "De hoogte van een piek geeft het aantal herhalingen aan.",
+      1
+     ],
+     [
+      "Beide primers moeten fluorescent gelabeld zijn.",
+      1
+     ],
+     [
+      "Bij amelogenine wijst één piek (alleen X) op een vrouw.",
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "don-q173",
+   "les_nr": 10,
+   "onderwerp": "Forensische identificatie",
+   "niveau": "onthouden",
+   "punten": 1,
+   "vraag": "Wat betekent de markernaam D18S51?",
+   "waarom": "Systematische naam: DNA, chromosoom, single-copy-sequentie, volgnummer.",
+   "opties": [
+    "Gen 18 van chromosoom 51",
+    "DNA, chromosoom 18, single copy, locus 51",
+    "Een deletie op chromosoom 18",
+    "Het 51e allel van marker D18"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q174",
+   "les_nr": 10,
+   "onderwerp": "Valkuilen",
+   "niveau": "onthouden",
+   "punten": 3,
+   "vraag": "Koppel de valkuil aan het gevolg.",
+   "waarom": "Wat er mis kan gaan bij forensische PCR.",
+   "paren": [
+    {
+     "term": "Remmers in het extract",
+     "oms": "Zwak of geen signaal"
+    },
+    {
+     "term": "Mutatie in de primerbindingsplaats",
+     "oms": "Null-allel: heterozygoot lijkt homozygoot"
+    },
+    {
+     "term": "Contaminatie met vreemd DNA",
+     "oms": "Extra pieken, gemengd profiel"
+    },
+    {
+     "term": "Heel weinig template",
+     "oms": "Allel-uitval en stotterpieken"
+    }
+   ]
+  },
+  {
+   "id": "don-q175",
+   "les_nr": 10,
+   "onderwerp": "Valkuilen",
+   "niveau": "begrijpen",
+   "punten": 4,
+   "vraag": "Noem vier maatregelen om contaminatie bij STR-analyse te voorkomen.",
+   "waarom": "PCR is zo gevoelig dat één vreemde cel al een profiel geeft.",
+   "kern": [
+    "Gescheiden ruimtes voor vóór en na de PCR",
+    "Handschoenen, labjas en mondkapje",
+    "Filtertips en eigen reagentia",
+    "Negatieve controles in elke run (en schoonmaken met bleek en uv)"
+   ]
+  },
+  {
+   "id": "don-q176",
+   "les_nr": 10,
+   "onderwerp": "Valkuilen",
+   "niveau": "analyseren",
+   "punten": 1,
+   "casus": "don-c18",
+   "vraag": "Welke verdachte kan op basis van deze markers als donor worden uitgesloten?",
+   "waarom": "Verdachte A heeft op vWA allel 17 in plaats van 18: dat past niet bij het spoor.",
+   "opties": [
+    "Verdachte A",
+    "Verdachte B",
+    "Geen van beiden",
+    "Beiden"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "don-q177",
+   "les_nr": 10,
+   "onderwerp": "Valkuilen",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "don-c18",
+   "vraag": "Bereken de genotypefrequentie van het spoor op D3S1358.",
+   "waarom": "Heterozygoot: 2pq.",
+   "reken": {
+    "antwoord": 0.05,
+    "eenheid": "",
+    "marge": 0.01,
+    "uitwerking": "2pq = 2 × 0,10 × 0,25 = 0,05."
+   }
+  },
+  {
+   "id": "don-q178",
+   "les_nr": 10,
+   "onderwerp": "Valkuilen",
+   "niveau": "toepassen",
+   "punten": 3,
+   "casus": "don-c18",
+   "vraag": "Bereken de random match probability (RMP) over de drie markers.",
+   "waarom": "Productregel over onafhankelijke markers.",
+   "reken": {
+    "antwoord": 0.0001008,
+    "eenheid": "",
+    "marge": 0.02,
+    "uitwerking": "D3: 0,05; vWA: 2 × 0,10 × 0,20 = 0,04; FGA: 2 × 0,18 × 0,14 = 0,0504. RMP = 0,05 × 0,04 × 0,0504 = 1,008 · 10⁻⁴ (ongeveer 1 op 10 000)."
+   }
+  },
+  {
+   "id": "don-q179",
+   "les_nr": 10,
+   "onderwerp": "Valkuilen",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "don-c18",
+   "vraag": "Waarom is een profiel van drie markers in de praktijk niet genoeg om verdachte B als donor aan te wijzen?",
+   "waarom": "Hoe meer markers, hoe kleiner de RMP en hoe groter de LR.",
+   "kern": [
+    "Bij een RMP van ongeveer 1 op 10 000 zijn er in een grote bevolking veel mensen met hetzelfde profiel",
+    "Daarom gebruikt men 16 tot 20 markers (CODIS: 20)"
+   ]
+  },
+  {
+   "id": "don-q180",
+   "les_nr": 10,
+   "onderwerp": "Valkuilen",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "don-c19",
+   "vraag": "Wat is de beste conclusie bij drie tot vijf pieken per marker?",
+   "waarom": "Maximaal twee allelen per persoon; vijf allelen betekent minstens drie bijdragers.",
+   "opties": [
+    "Het is een homozygote persoon",
+    "Het spoor bevat DNA van minstens drie personen",
+    "De PCR is mislukt",
+    "Het is mitochondriaal DNA"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q181",
+   "les_nr": 10,
+   "onderwerp": "Valkuilen",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "don-c19",
+   "vraag": "Bij één marker zie je vijf verschillende allelen. Wat is het minimale aantal bijdragers?",
+   "waarom": "Afronden naar boven.",
+   "reken": {
+    "antwoord": 3,
+    "eenheid": "personen",
+    "marge": 0,
+    "uitwerking": "Elke persoon draagt hooguit 2 allelen bij: 5 / 2 = 2,5, naar boven afgerond 3."
+   }
+  },
+  {
+   "id": "don-q182",
+   "les_nr": 10,
+   "onderwerp": "Valkuilen",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "don-c19",
+   "vraag": "Waarom is de interpretatie van een mengsel lastiger dan die van een enkelvoudig spoor?",
+   "waarom": "Mengsels vragen om extra statistiek en voorzichtige conclusies.",
+   "kern": [
+    "Je weet niet welke allelen bij welke persoon horen",
+    "Allelen kunnen gedeeld worden en elkaar maskeren",
+    "Kleine bijdragen kunnen wegvallen of op stotterpieken lijken"
+   ]
+  },
+  {
+   "id": "don-q183",
+   "les_nr": 10,
+   "onderwerp": "Valkuilen",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "don-c19",
+   "vraag": "Waarom liggen de pieken in het elektroferogram in verschillende kleuren?",
+   "waarom": "Kleur en lengtebereik samen maken een multiplex van twintig of meer markers mogelijk.",
+   "opties": [
+    "Elke persoon krijgt een eigen kleur",
+    "Markers met overlappende lengtes hebben primers met een verschillend fluorescent label",
+    "De kleur geeft de hoeveelheid DNA aan",
+    "Langere fragmenten kleuren anders"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q184",
+   "les_nr": 11,
+   "onderwerp": "Mendel",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Zet de vier onderdelen van het model van Mendel in de volgorde waarin ze logisch op elkaar voortbouwen.",
+   "waarom": "De vierde stap is de segregatiewet.",
+   "volgorde": [
+    "Er bestaan alternatieve versies van een gen (allelen)",
+    "Een organisme erft voor elk kenmerk twee allelen, één van elke ouder",
+    "Bij twee verschillende allelen bepaalt het dominante het fenotype",
+    "De twee allelen scheiden bij de vorming van gameten"
+   ]
+  },
+  {
+   "id": "don-q185",
+   "les_nr": 11,
+   "onderwerp": "Mendel",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Een kruising Aa × Aa levert 400 nakomelingen. Hoeveel verwacht je er met het recessieve fenotype?",
+   "waarom": "1/4 × 400 = 100.",
+   "opties": [
+    "50",
+    "100",
+    "200",
+    "300"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q186",
+   "les_nr": 11,
+   "onderwerp": "Mendel",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Wat is het doel van een testkruising?",
+   "waarom": "Kruis met aa: verschijnt er een recessieve nakomeling, dan was de ouder Aa.",
+   "opties": [
+    "Bepalen of genen gekoppeld zijn",
+    "Bepalen of een individu met het dominante fenotype homo- of heterozygoot is",
+    "Bepalen welke allelen dominant zijn",
+    "Nieuwe allelen maken"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q187",
+   "les_nr": 11,
+   "onderwerp": "Mendel",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Een heterozygote ouder (Aa) wordt teruggekruist met aa. Hoe groot is de kans dat zes nakomelingen allemaal het dominante fenotype hebben? Geef het antwoord in procenten.",
+   "waarom": "Productregel voor onafhankelijke nakomelingen.",
+   "reken": {
+    "antwoord": 1.5625,
+    "eenheid": "%",
+    "marge": 0.02,
+    "uitwerking": "(1/2)⁶ = 1/64 = 0,015625 = 1,56%."
+   }
+  },
+  {
+   "id": "don-q188",
+   "les_nr": 11,
+   "onderwerp": "Mendel",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Wat is de kans op aaBbcc bij de kruising AaBbCc × AaBbCc? Geef als breuk-uitkomst in decimalen.",
+   "waarom": "Bereken per gen en vermenigvuldig.",
+   "reken": {
+    "antwoord": 0.03125,
+    "eenheid": "",
+    "marge": 0.01,
+    "uitwerking": "aa: 1/4; Bb: 1/2; cc: 1/4 → 1/4 × 1/2 × 1/4 = 1/32 = 0,03125."
+   }
+  },
+  {
+   "id": "don-q189",
+   "les_nr": 11,
+   "onderwerp": "Mendel",
+   "niveau": "onthouden",
+   "punten": 1,
+   "vraag": "Welke fenotypische verhouding verwacht je bij AaBb × AaBb met volledige dominantie en onafhankelijke genen?",
+   "waarom": "De klassieke dihybride verhouding.",
+   "opties": [
+    "3 : 1",
+    "1 : 2 : 1",
+    "9 : 3 : 3 : 1",
+    "9 : 3 : 4"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "don-q190",
+   "les_nr": 11,
+   "onderwerp": "Uitbreidingen op Mendel",
+   "niveau": "onthouden",
+   "punten": 3,
+   "vraag": "Koppel het begrip aan het voorbeeld.",
+   "waarom": "Uitbreidingen op de regels van Mendel.",
+   "paren": [
+    {
+     "term": "Onvolledige dominantie",
+     "oms": "Rood × wit geeft roze bloemen"
+    },
+    {
+     "term": "Codominantie",
+     "oms": "Bloedgroep AB"
+    },
+    {
+     "term": "Pleiotropie",
+     "oms": "Eén gen geeft klachten in longen en darmen (CF)"
+    },
+    {
+     "term": "Epistasie",
+     "oms": "Labrador ee is geel, ongeacht gen B"
+    },
+    {
+     "term": "Polygene overerving",
+     "oms": "Continue variatie in lichaamslengte"
+    }
+   ]
+  },
+  {
+   "id": "don-q191",
+   "les_nr": 11,
+   "onderwerp": "Uitbreidingen op Mendel",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Ouders met bloedgroep A (Iᴬi) en B (Iᴮi) krijgen een kind. Hoe groot is de kans op bloedgroep O?",
+   "waarom": "ii: 1/2 × 1/2 = 1/4.",
+   "opties": [
+    "0",
+    "1/4",
+    "1/2",
+    "3/4"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q192",
+   "les_nr": 11,
+   "onderwerp": "Uitbreidingen op Mendel",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Juist of onjuist?",
+   "waarom": "Dominantie zegt niets over hoe vaak een allel voorkomt; polydactylie is dominant maar zeldzaam.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "Een dominant allel komt altijd vaker voor in de populatie.",
+      1
+     ],
+     [
+      "Bij Tay-Sachs is de ziekte op organismeniveau recessief.",
+      0
+     ],
+     [
+      "Een dominant allel ‘onderdrukt’ het recessieve allel chemisch.",
+      1
+     ],
+     [
+      "Polygene kenmerken geven een klokvormige verdeling.",
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "don-q193",
+   "les_nr": 11,
+   "onderwerp": "Uitbreidingen op Mendel",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "don-c20",
+   "vraag": "Welke fenotypische verhouding verwacht de fokker (zwart : bruin : geel)?",
+   "waarom": "B_E_ zwart (9), bbE_ bruin (3), __ee geel (3 + 1 = 4).",
+   "opties": [
+    "9 : 3 : 4",
+    "9 : 3 : 3 : 1",
+    "12 : 3 : 1",
+    "3 : 1"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "don-q194",
+   "les_nr": 11,
+   "onderwerp": "Uitbreidingen op Mendel",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "don-c20",
+   "vraag": "Hoeveel gele pups verwacht hij in een nest van 8?",
+   "waarom": "Geel = ee, kans 1/4.",
+   "reken": {
+    "antwoord": 2,
+    "eenheid": "pups",
+    "marge": 0,
+    "uitwerking": "4/16 × 8 = 2."
+   }
+  },
+  {
+   "id": "don-q195",
+   "les_nr": 11,
+   "onderwerp": "Uitbreidingen op Mendel",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "don-c20",
+   "vraag": "Een gele labrador wordt gekruist met een bruine (bbEE) en krijgt alleen zwarte pups. Wat is het genotype van de gele hond? Leg uit.",
+   "waarom": "De gele hond is ee; bij Bb zou je ook bruine pups verwachten.",
+   "kern": [
+    "BBee",
+    "Alle pups krijgen E van de bruine ouder en zijn dus gekleurd; omdat ze allemaal zwart zijn, gaf de gele ouder steeds B door, dus is hij BB"
+   ]
+  },
+  {
+   "id": "don-q196",
+   "les_nr": 11,
+   "onderwerp": "Uitbreidingen op Mendel",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "don-c20",
+   "vraag": "Hoe heet dit type interactie tussen genen?",
+   "waarom": "Gen E maskeert het effect van gen B.",
+   "opties": [
+    "Pleiotropie",
+    "Epistasie",
+    "Codominantie",
+    "Koppeling"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q197",
+   "les_nr": 11,
+   "onderwerp": "Uitbreidingen op Mendel",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "don-c21",
+   "vraag": "Hoe groot is de kans op een plant ppyyrr (decimaal)?",
+   "waarom": "Per gen de kans, dan vermenigvuldigen.",
+   "reken": {
+    "antwoord": 0.0625,
+    "eenheid": "",
+    "marge": 0.01,
+    "uitwerking": "pp 1/4 × yy 1/2 × rr 1/2 = 1/16 = 0,0625."
+   }
+  },
+  {
+   "id": "don-q198",
+   "les_nr": 11,
+   "onderwerp": "Uitbreidingen op Mendel",
+   "niveau": "toepassen",
+   "punten": 3,
+   "casus": "don-c21",
+   "vraag": "Hoe groot is de kans op een plant met minstens twee recessieve kenmerken (decimaal)?",
+   "waarom": "Somregel over elkaar uitsluitende genotypen.",
+   "reken": {
+    "antwoord": 0.375,
+    "eenheid": "",
+    "marge": 0.01,
+    "uitwerking": "ppyyRr 1/16 + ppYyrr 1/16 + Ppyyrr 2/16 + PPyyrr 1/16 + ppyyrr 1/16 = 6/16 = 0,375."
+   }
+  },
+  {
+   "id": "don-q199",
+   "les_nr": 11,
+   "onderwerp": "Uitbreidingen op Mendel",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "don-c21",
+   "vraag": "Waarom mag je hier de productregel gebruiken?",
+   "waarom": "Bij gekoppelde genen mag dat niet (les 12).",
+   "kern": [
+    "De genen liggen op verschillende chromosomen",
+    "Ze segregeren onafhankelijk, dus de kansen zijn onafhankelijk"
+   ]
+  },
+  {
+   "id": "don-q200",
+   "les_nr": 11,
+   "onderwerp": "Uitbreidingen op Mendel",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Welke uitspraak over cystische fibrose is juist?",
+   "waarom": "CF is autosomaal recessief en pleiotroop.",
+   "opties": [
+    "Het is een dominante aandoening",
+    "Het defecte allel geeft een kapot chloridekanaal",
+    "Het is X-gebonden",
+    "Het is een voorbeeld van polygene overerving"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q201",
+   "les_nr": 12,
+   "onderwerp": "X-gebonden overerving",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "don-c22",
+   "vraag": "Klik op de vrouw uit generatie II of III die met zekerheid draagster is.",
+   "waarom": "II-3 heeft een aangedane zoon (III-1) met een gezonde vader; de zoon kreeg zijn X van haar.",
+   "aanwijs": {
+    "afbeelding": {
+     "src": "img/toets/dna-ontrafeld/stamboom-x.svg",
+     "alt": "Stamboom met drie generaties. Generatie I: gezonde man I-1 en gezonde vrouw I-2. Generatie II: aangedane man II-1, gezonde vrouwen II-2 en II-3, en II-3 met gezonde partner II-4. Generatie III: aangedane zoon III-1, dochter III-2 en gezonde zoon III-3.",
+     "bijschrift": "Stamboom van een X-gebonden recessieve aandoening (eigen figuur)."
+    },
+    "gebieden": [
+     {
+      "id": "ii2",
+      "x": 37.2,
+      "y": 41.2,
+      "w": 5.6,
+      "h": 8.5,
+      "label": "II-2"
+     },
+     {
+      "id": "ii3",
+      "x": 57.2,
+      "y": 41.2,
+      "w": 5.6,
+      "h": 8.5,
+      "label": "II-3"
+     },
+     {
+      "id": "iii2",
+      "x": 67.2,
+      "y": 74.5,
+      "w": 5.6,
+      "h": 8.5,
+      "label": "III-2"
+     }
+    ],
+    "correct": "ii3"
+   }
+  },
+  {
+   "id": "don-q202",
+   "les_nr": 12,
+   "onderwerp": "X-gebonden overerving",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "don-c22",
+   "vraag": "Leg uit waarom I-2 draagster moet zijn.",
+   "waarom": "Zonen erven hun X van de moeder.",
+   "kern": [
+    "Haar zoon II-1 is aangedaan",
+    "Een zoon krijgt zijn X-chromosoom altijd van zijn moeder; haar man I-1 is gezond"
+   ]
+  },
+  {
+   "id": "don-q203",
+   "les_nr": 12,
+   "onderwerp": "X-gebonden overerving",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "don-c22",
+   "vraag": "Hoe groot is de kans dat III-2 draagster is (in procenten)?",
+   "waarom": "Kijk naar het allel dat de moeder doorgeeft.",
+   "reken": {
+    "antwoord": 50,
+    "eenheid": "%",
+    "marge": 0,
+    "uitwerking": "Moeder Xᴴ Xʰ × vader Xᴴ Y: een dochter krijgt Xᴴ van vader en met kans 1/2 Xʰ van moeder."
+   }
+  },
+  {
+   "id": "don-q204",
+   "les_nr": 12,
+   "onderwerp": "X-gebonden overerving",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "don-c22",
+   "vraag": "II-2 trouwt met een gezonde man. Hoe groot is de kans dat hun eerste zoon aangedaan is (in procenten)?",
+   "waarom": "Twee onzekere stappen vermenigvuldigen.",
+   "reken": {
+    "antwoord": 25,
+    "eenheid": "%",
+    "marge": 0,
+    "uitwerking": "II-2 is met kans 1/2 draagster; een zoon van een draagster is met kans 1/2 aangedaan: 1/2 × 1/2 = 1/4."
+   }
+  },
+  {
+   "id": "don-q205",
+   "les_nr": 12,
+   "onderwerp": "X-gebonden overerving",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Koppel de ouders aan de verwachting voor hun kinderen (N normaal, n ziek, X-gebonden recessief).",
+   "waarom": "Reken het met een kruisingsschema na.",
+   "paren": [
+    {
+     "term": "XᴺXᴺ × XⁿY",
+     "oms": "Alle dochters draagster, alle zonen gezond"
+    },
+    {
+     "term": "XᴺXⁿ × XᴺY",
+     "oms": "Helft van de zonen ziek, helft van de dochters draagster"
+    },
+    {
+     "term": "XᴺXⁿ × XⁿY",
+     "oms": "Helft van de dochters ziek, helft van de zonen ziek"
+    }
+   ]
+  },
+  {
+   "id": "don-q206",
+   "les_nr": 12,
+   "onderwerp": "X-gebonden overerving",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Waarom gaat een X-gebonden aandoening nooit van vader op zoon?",
+   "waarom": "De zoon krijgt X van de moeder.",
+   "opties": [
+    "Vaders geven geen DNA door aan zonen",
+    "Een vader geeft zijn Y aan zijn zoon, niet zijn X",
+    "Het Y-chromosoom beschermt",
+    "Zonen zijn altijd draager"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q207",
+   "les_nr": 12,
+   "onderwerp": "X-gebonden overerving",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Een man ziet bij een kleurentest een cijfer niet dat mensen met normaal kleurenzicht wel zien. Waarom komt rood-groenkleurenblindheid veel vaker voor bij mannen?",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/dna-ontrafeld/ishihara.png",
+     "alt": "Een cirkel van gekleurde stippen waarin met normaal kleurenzicht een cijfer zichtbaar is.",
+     "bijschrift": "Plaat uit een kleurenzichttest. Foto: Shinobu Ishihara, publiek domein, Wikimedia Commons."
+    }
+   ],
+   "waarom": "Vrouwen hebben het allel twee keer nodig.",
+   "opties": [
+    "Mannen hebben twee X-chromosomen",
+    "Mannen zijn hemizygoot: één recessief allel op hun ene X is genoeg",
+    "Het gen ligt op het Y-chromosoom",
+    "Vrouwen hebben het gen niet"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q208",
+   "les_nr": 12,
+   "onderwerp": "X-inactivatie",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Een lapjeskat heeft oranje en zwarte vlekken. Wat verklaart dit patroon?",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/dna-ontrafeld/lapjeskat.jpg",
+     "alt": "Een kat met een vacht in vlekken van oranje, zwart en wit.",
+     "bijschrift": "Lapjeskat. Foto: ولاء, publiek domein, Wikimedia Commons."
+    }
+   ],
+   "waarom": "Het vachtkleurgen ligt op X; de kat is heterozygoot en elke huidcellijn heeft één van beide X-chromosomen actief.",
+   "opties": [
+    "Codominantie op een autosoom",
+    "Willekeurige X-inactivatie: in elke vlek is een andere X actief",
+    "Een mutatie in de huid",
+    "Epistasie tussen twee autosomale genen"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q209",
+   "les_nr": 12,
+   "onderwerp": "X-inactivatie",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Juist of onjuist over X-inactivatie?",
+   "waarom": "De keuze erft door naar dochtercellen; mannen hebben maar één X, die actief blijft.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "Welke X wordt uitgeschakeld is per cel toeval.",
+      0
+     ],
+     [
+      "De dochtercellen kiezen opnieuw welke X actief wordt.",
+      1
+     ],
+     [
+      "Het uitgeschakelde X-chromosoom heet een barrlichaampje.",
+      0
+     ],
+     [
+      "Bij mannen wordt de enige X uitgeschakeld.",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "don-q210",
+   "les_nr": 12,
+   "onderwerp": "Koppeling en recombinatie",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "don-c23",
+   "vraag": "Welke klassen zijn recombinant, en hoe zie je dat de genen gekoppeld zijn?",
+   "waarom": "Bij koppeling overheersen de ouderlijke combinaties.",
+   "kern": [
+    "Recombinant: grijs-verschrompeld en zwart-normaal",
+    "De ouderlijke klassen zijn veel groter dan 25%, dus de genen worden meestal samen doorgegeven"
+   ]
+  },
+  {
+   "id": "don-q211",
+   "les_nr": 12,
+   "onderwerp": "Koppeling en recombinatie",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "don-c23",
+   "vraag": "Bereken de recombinatiefrequentie (in %).",
+   "waarom": "Recombinanten / totaal × 100%.",
+   "reken": {
+    "antwoord": 19,
+    "eenheid": "%",
+    "marge": 0,
+    "uitwerking": "(92 + 98) / 1000 × 100% = 19%."
+   }
+  },
+  {
+   "id": "don-q212",
+   "les_nr": 12,
+   "onderwerp": "Koppeling en recombinatie",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "don-c23",
+   "vraag": "Hoe ver liggen de genen uit elkaar (in cM)?",
+   "waarom": "Kaarteenheden = recombinatiepercentage.",
+   "reken": {
+    "antwoord": 19,
+    "eenheid": "cM",
+    "marge": 0,
+    "uitwerking": "1% recombinatie = 1 cM."
+   }
+  },
+  {
+   "id": "don-q213",
+   "les_nr": 12,
+   "onderwerp": "Koppeling en recombinatie",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "don-c23",
+   "vraag": "Waar ontstonden de recombinante chromosomen?",
+   "waarom": "Het mannetje is dubbel recessief; zijn gameten zijn allemaal gelijk. Variatie komt van het heterozygote vrouwtje.",
+   "opties": [
+    "In de meiose van het F1-vrouwtje, door crossing-over",
+    "In de meiose van het mannetje",
+    "Tijdens de mitose in het embryo",
+    "Door mutatie in de nakomelingen"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "don-q214",
+   "les_nr": 12,
+   "onderwerp": "Koppeling en recombinatie",
+   "niveau": "analyseren",
+   "punten": 2,
+   "vraag": "De recombinatiefrequenties zijn: A–B 9%, B–C 6%, A–C 15%. Wat is de volgorde van de genen?",
+   "waarom": "A–C (15) is de som van A–B (9) en B–C (6), dus B ligt in het midden.",
+   "opties": [
+    "A–C–B",
+    "B–A–C",
+    "A–B–C",
+    "C–A–B"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "don-q215",
+   "les_nr": 12,
+   "onderwerp": "Populatiegenetica",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "In een populatie van 200 planten zijn 98 rood (RR), 84 roze (RW) en 18 wit (WW). Bereken de allelfrequentie p van R.",
+   "waarom": "Tel allelen, niet individuen.",
+   "reken": {
+    "antwoord": 0.7,
+    "eenheid": "",
+    "marge": 0.01,
+    "uitwerking": "R-allelen: 2 × 98 + 84 = 280 van 400 → p = 0,70."
+   }
+  },
+  {
+   "id": "don-q216",
+   "les_nr": 12,
+   "onderwerp": "Populatiegenetica",
+   "niveau": "toepassen",
+   "punten": 3,
+   "vraag": "Een recessieve aandoening komt voor bij 1 op 10 000 mensen. Bereken de frequentie van dragers (2pq) in procenten, uitgaande van hardy-weinberg.",
+   "waarom": "Bepaal eerst q als wortel van q².",
+   "valkuil": "q gelijkstellen aan 1/10 000.",
+   "reken": {
+    "antwoord": 1.98,
+    "eenheid": "%",
+    "marge": 0.02,
+    "uitwerking": "q² = 0,0001 → q = 0,01; p = 0,99; 2pq = 2 × 0,99 × 0,01 = 0,0198 = 1,98%."
+   }
+  },
+  {
+   "id": "don-q217",
+   "les_nr": 12,
+   "onderwerp": "Populatiegenetica",
+   "niveau": "begrijpen",
+   "punten": 4,
+   "vraag": "Noem vier voorwaarden voor het hardy-weinbergevenwicht.",
+   "waarom": "Bij een afwijking is minstens één voorwaarde geschonden.",
+   "kern": [
+    "Geen mutaties",
+    "Willekeurige partnerkeuze",
+    "Geen selectie",
+    "Grote populatie zonder drift en geen migratie"
+   ]
+  },
+  {
+   "id": "don-q218",
+   "les_nr": 12,
+   "onderwerp": "Populatiegenetica",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Hoeveel genotypen zijn mogelijk bij een STR-marker met 12 allelen?",
+   "waarom": "Inclusief de homozygoten.",
+   "reken": {
+    "antwoord": 78,
+    "eenheid": "genotypen",
+    "marge": 0,
+    "uitwerking": "n(n + 1)/2 = 12 × 13 / 2 = 78."
+   }
+  },
+  {
+   "id": "don-q219",
+   "les_nr": 12,
+   "onderwerp": "Bewijskracht",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "don-c24",
+   "vraag": "Bereken de genotypefrequentie op D8S1179.",
+   "waarom": "Homozygoot p², heterozygoot 2pq.",
+   "reken": {
+    "antwoord": 0.1024,
+    "eenheid": "",
+    "marge": 0.01,
+    "uitwerking": "Homozygoot: p² = 0,32² = 0,1024."
+   }
+  },
+  {
+   "id": "don-q220",
+   "les_nr": 12,
+   "onderwerp": "Bewijskracht",
+   "niveau": "toepassen",
+   "punten": 3,
+   "casus": "don-c24",
+   "vraag": "Bereken de RMP over de vier markers (wetenschappelijke notatie mag; geef het getal in decimalen).",
+   "waarom": "Productregel.",
+   "reken": {
+    "antwoord": 0.0000712,
+    "eenheid": "",
+    "marge": 0.02,
+    "uitwerking": "TH01: 2 × 0,23 × 0,30 = 0,138; D8: 0,1024; vWA: 2 × 0,20 × 0,25 = 0,10; FGA: 2 × 0,18 × 0,14 = 0,0504. Product: 0,138 × 0,1024 × 0,10 × 0,0504 ≈ 7,12 · 10⁻⁵."
+   }
+  },
+  {
+   "id": "don-q221",
+   "les_nr": 12,
+   "onderwerp": "Bewijskracht",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "don-c24",
+   "vraag": "Bereken de likelihood ratio (afgerond op honderdtallen).",
+   "waarom": "LR = 1/RMP.",
+   "reken": {
+    "antwoord": 14000,
+    "eenheid": "",
+    "marge": 0.03,
+    "uitwerking": "LR = 1 / RMP = 1 / 7,12 · 10⁻⁵ ≈ 14 000."
+   }
+  },
+  {
+   "id": "don-q222",
+   "les_nr": 12,
+   "onderwerp": "Bewijskracht",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "don-c24",
+   "vraag": "Hoe beoordeel je deze LR volgens de gangbare schaal?",
+   "waarom": "Een LR boven 1000 geeft zeer sterke steun.",
+   "opties": [
+    "Beperkte steun",
+    "Matige steun",
+    "Sterke steun",
+    "Zeer sterke steun"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "don-q223",
+   "les_nr": 12,
+   "onderwerp": "Bewijskracht",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "don-c24",
+   "vraag": "Noem twee redenen waarom de berekende LR te gunstig kan zijn voor de aanklager.",
+   "waarom": "De LR is een theoretische waarde.",
+   "kern": [
+    "Familieleden van de verdachte lijken genetisch meer op hem dan willekeurige mensen",
+    "De berekening veronderstelt hardy-weinberg en onafhankelijke markers, wat niet in elke (sub)populatie geldt"
+   ]
+  },
+  {
+   "id": "don-q224",
+   "les_nr": 13,
+   "onderwerp": "Biobrandstof",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Hoeveel mol CO₂ ontstaat bij volledige verbranding van 1,00 kg ethanol (M = 46,07 g/mol)?",
+   "waarom": "Mol brandstof × aantal C-atomen.",
+   "reken": {
+    "antwoord": 43.4,
+    "eenheid": "mol",
+    "marge": 0.02,
+    "uitwerking": "1000 / 46,07 = 21,7 mol ethanol; per molecuul ontstaan 2 CO₂, dus 43,4 mol CO₂."
+   }
+  },
+  {
+   "id": "don-q225",
+   "les_nr": 13,
+   "onderwerp": "Biobrandstof",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Hoeveel mol CO₂ ontstaat bij volledige verbranding van 1,00 kg octaan (M = 114,23 g/mol)?",
+   "waarom": "Mol brandstof × aantal C-atomen.",
+   "reken": {
+    "antwoord": 70,
+    "eenheid": "mol",
+    "marge": 0.02,
+    "uitwerking": "1000 / 114,23 = 8,75 mol; 8 CO₂ per molecuul: 70 mol."
+   }
+  },
+  {
+   "id": "don-q226",
+   "les_nr": 13,
+   "onderwerp": "Biobrandstof",
+   "niveau": "analyseren",
+   "punten": 2,
+   "vraag": "Waarom is de CO₂-winst van ethanol per gereden kilometer veel kleiner dan de berekening per kilogram doet vermoeden?",
+   "waarom": "De echte winst zit in de herkomst van de koolstof (korte kringloop), te berekenen met een levenscyclusanalyse.",
+   "kern": [
+    "Ethanol levert minder energie (ongeveer twee derde van benzine)",
+    "Je verbruikt dus meer ethanol voor dezelfde afstand"
+   ]
+  },
+  {
+   "id": "don-q227",
+   "les_nr": 13,
+   "onderwerp": "Biobrandstof",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Juist of onjuist?",
+   "waarom": "Tweede generatie gebruikt lignocellulose uit reststromen; gewone gist mist de genen voor xylose.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "Eerstegeneratie-bio-ethanol concurreert met voedselproductie.",
+      0
+     ],
+     [
+      "Tweedegeneratie-biomassa bestaat vooral uit zetmeel.",
+      1
+     ],
+     [
+      "Xylose is de meest voorkomende suiker in hemicellulose van grassen en loofhout.",
+      0
+     ],
+     [
+      "Bakkersgist vergist xylose van nature uitstekend.",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "don-q228",
+   "les_nr": 13,
+   "onderwerp": "Biobrandstof",
+   "niveau": "onthouden",
+   "punten": 3,
+   "vraag": "Koppel het begrip aan de omschrijving.",
+   "waarom": "Vormen van biotechnologie uit de themales.",
+   "paren": [
+    {
+     "term": "Klassieke biotechnologie",
+     "oms": "Organismen gebruiken zoals ze zijn, bijvoorbeeld voor brood of wijn"
+    },
+    {
+     "term": "Moderne biotechnologie",
+     "oms": "Gericht ingrijpen in het DNA"
+    },
+    {
+     "term": "Gerichte evolutie",
+     "oms": "Selectie van spontane mutanten onder een gekozen stress"
+    },
+    {
+     "term": "Metabolic engineering",
+     "oms": "Stofwisselingsroutes gericht aanpassen"
+    }
+   ]
+  },
+  {
+   "id": "don-q229",
+   "les_nr": 13,
+   "onderwerp": "Kloneren van XylA",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Zet de stappen van het onderzoek in de goede volgorde.",
+   "waarom": "Van mRNA naar een getransformeerde gist.",
+   "volgorde": [
+    "mRNA isoleren uit de schimmel",
+    "cDNA maken met reverse transcriptase",
+    "Klonen sequencen en vergelijken met een database",
+    "Het gen vermeerderen met PCR",
+    "Insert en vector knippen en ligeren",
+    "Eerst E. coli transformeren, daarna gist"
+   ]
+  },
+  {
+   "id": "don-q230",
+   "les_nr": 13,
+   "onderwerp": "Kloneren van XylA",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Waarom werkte men met cDNA en niet met genomisch DNA van de schimmel?",
+   "waarom": "cDNA is een kopie van rijp mRNA.",
+   "opties": [
+    "cDNA is goedkoper",
+    "cDNA bevat geen intronen, zodat het gen direct een doorlopend leesraam heeft",
+    "Genomisch DNA is enkelstrengs",
+    "cDNA bevat de promoter van de schimmel"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q231",
+   "les_nr": 13,
+   "onderwerp": "Kloneren van XylA",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Het open leesraam codeert voor 437 aminozuren. Hoe lang is het ORF inclusief stopcodon (in bp)?",
+   "waarom": "Drie basen per aminozuur plus het stopcodon.",
+   "reken": {
+    "antwoord": 1314,
+    "eenheid": "bp",
+    "marge": 0,
+    "uitwerking": "437 × 3 + 3 = 1314 bp."
+   }
+  },
+  {
+   "id": "don-q232",
+   "les_nr": 13,
+   "onderwerp": "Kloneren van XylA",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Schat de massa van dit eiwit met 110 Da per aminozuur (in kDa).",
+   "waarom": "Gemiddelde massa per aminozuur.",
+   "reken": {
+    "antwoord": 48.1,
+    "eenheid": "kDa",
+    "marge": 0.02,
+    "uitwerking": "437 × 110 = 48 070 Da ≈ 48,1 kDa (gemeten: 49,4 kDa)."
+   }
+  },
+  {
+   "id": "don-q233",
+   "les_nr": 13,
+   "onderwerp": "Kloneren van XylA",
+   "niveau": "analyseren",
+   "punten": 2,
+   "casus": "don-c25",
+   "vraag": "Welke delen van de forward primer binden aan het template, en welke niet?",
+   "waarom": "Het 3′-uiteinde moet passen; het 5′-uiteinde mag een staart hebben.",
+   "kern": [
+    "Het deel vanaf ATG (ATGGCTAAGGAATATTTC) is complementair aan het gen en bindt",
+    "Het 5′-deel met de NaeI-plaats en de extra basen bindt niet en wordt via de PCR in het product ingebouwd"
+   ]
+  },
+  {
+   "id": "don-q234",
+   "les_nr": 13,
+   "onderwerp": "Kloneren van XylA",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "don-c25",
+   "vraag": "Waarom staan er een paar extra basen vóór de restrictieplaats?",
+   "waarom": "Het enzym heeft wat DNA naast zijn herkenningsplaats nodig.",
+   "opties": [
+    "Om de Tm te verlagen",
+    "Omdat restrictie-enzymen slecht knippen vlak aan het uiteinde van DNA",
+    "Om een startcodon te maken",
+    "Om primer-dimeren te voorkomen"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q235",
+   "les_nr": 13,
+   "onderwerp": "Kloneren van XylA",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "don-c25",
+   "vraag": "Wat is het voordeel van twee verschillende enzymen (NaeI en XbaI)?",
+   "waarom": "Een blunt en een sticky uiteinde passen maar op één manier.",
+   "opties": [
+    "Het product wordt korter",
+    "Het insert gaat in één richting in de vector",
+    "Er is geen ligase nodig",
+    "Het gen krijgt een intron"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q236",
+   "les_nr": 13,
+   "onderwerp": "Kloneren van XylA",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "don-c25",
+   "vraag": "Welk soort uiteinde geeft NaeI?",
+   "waarom": "GCC↓GGC knipt in het midden van het palindroom: blunt.",
+   "opties": [
+    "5′-overhang",
+    "3′-overhang",
+    "Blunt",
+    "Geen, NaeI knipt maar één streng"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "don-q237",
+   "les_nr": 13,
+   "onderwerp": "Kloneren van XylA",
+   "niveau": "onthouden",
+   "punten": 3,
+   "casus": "don-c26",
+   "vraag": "Koppel het onderdeel aan de functie.",
+   "waarom": "Een shuttlevector heeft voor elke gastheer een eigen ori en selectiemarker.",
+   "paren": [
+    {
+     "term": "pUC-ori",
+     "oms": "Replicatie in E. coli"
+    },
+    {
+     "term": "AmpR",
+     "oms": "Selectie in E. coli"
+    },
+    {
+     "term": "2µ-ori",
+     "oms": "Replicatie in gist"
+    },
+    {
+     "term": "URA3",
+     "oms": "Selectie in gist"
+    },
+    {
+     "term": "Promoter",
+     "oms": "Expressie van XylA in gist"
+    }
+   ]
+  },
+  {
+   "id": "don-q238",
+   "les_nr": 13,
+   "onderwerp": "Kloneren van XylA",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "don-c26",
+   "vraag": "Op welk medium selecteer je de getransformeerde gist?",
+   "waarom": "Alleen gist met het plasmide (URA3) kan zonder uracil groeien.",
+   "opties": [
+    "Medium met ampicilline",
+    "Medium zonder uracil",
+    "Medium met uracil en ampicilline",
+    "Medium met X-gal"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q239",
+   "les_nr": 13,
+   "onderwerp": "Kloneren van XylA",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "don-c26",
+   "vraag": "Waarom transformeer je eerst E. coli en pas daarna gist?",
+   "waarom": "Met een gecontroleerd plasmide transformeer je daarna de gist.",
+   "kern": [
+    "In E. coli kun je snel veel plasmide vermeerderen",
+    "Je controleert eerst (restrictieanalyse, sequencen) of de juiste kloon is gemaakt"
+   ]
+  },
+  {
+   "id": "don-q240",
+   "les_nr": 13,
+   "onderwerp": "Kloneren van XylA",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "don-c26",
+   "vraag": "Waarom gebruik je in gist een URA3-marker en geen antibioticumresistentie?",
+   "waarom": "Auxotrofe markers zijn de standaard bij gist.",
+   "kern": [
+    "Veel antibiotica werken niet of slecht tegen gist",
+    "Met een auxotrofe stam en URA3 kun je eenvoudig selecteren op een medium zonder uracil"
+   ]
+  },
+  {
+   "id": "don-q241",
+   "les_nr": 13,
+   "onderwerp": "Kloneren van XylA",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "don-c27",
+   "vraag": "Hoeveel keer hoger is de hoogste activiteit na het nieuwe plasmide dan de hoogste activiteit van de eerste transformanten (afgerond op hele getallen)?",
+   "waarom": "Deel de maxima op elkaar.",
+   "reken": {
+    "antwoord": 28,
+    "eenheid": "keer",
+    "marge": 0.03,
+    "uitwerking": "1100 / 39 ≈ 28."
+   }
+  },
+  {
+   "id": "don-q242",
+   "les_nr": 13,
+   "onderwerp": "Kloneren van XylA",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "don-c27",
+   "vraag": "Waarom leverde de stam die alleen aeroob op xylose groeide nog geen bio-ethanol op?",
+   "waarom": "Daarom volgde een tweede ronde selectie onder zuurstofarme omstandigheden.",
+   "kern": [
+    "Met zuurstof verbrandt gist suiker via de ademhaling tot CO₂ en water",
+    "Ethanol ontstaat bij vergisting zonder zuurstof"
+   ]
+  },
+  {
+   "id": "don-q243",
+   "les_nr": 13,
+   "onderwerp": "Kloneren van XylA",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "don-c27",
+   "vraag": "Wat is het principe van gerichte evolutie?",
+   "waarom": "Je stuurt de selectie, niet de mutatie zelf.",
+   "opties": [
+    "Het gen wordt met de hand aangepast",
+    "Cellen worden lang onder selectiedruk gekweekt, zodat spontane mutanten die beter groeien de overhand krijgen",
+    "Er wordt een tweede plasmide ingebracht",
+    "Cellen worden bestraald tot ze xylose gebruiken"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q244",
+   "les_nr": 13,
+   "onderwerp": "Kloneren van XylA",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "casus": "don-c27",
+   "vraag": "Noem drie vervolgstappen om de stam geschikt te maken voor industriële productie.",
+   "waarom": "Het doel is een robuuste gist die tweedegeneratie-biomassa efficiënt omzet.",
+   "kern": [
+    "Het gen in het genoom zetten in plaats van op een plasmide",
+    "Overzetten naar een robuuste productiestam die tegen remmende stoffen uit plantenafval kan",
+    "Combineren met routes voor andere hemicellulosesuikers (zoals arabinose) en de opbrengst verhogen"
+   ]
+  },
+  {
+   "id": "don-q245",
+   "les_nr": 14,
+   "onderwerp": "Kanker als genetische ziekte",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Juist of onjuist?",
+   "waarom": "Sporadische kanker (90–95%) ontstaat door somatische mutaties; alleen kiembaanmutaties erven over.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "Een goedaardige tumor breekt door de basale lamina.",
+      1
+     ],
+     [
+      "De meeste kankers ontstaan door somatische mutaties tijdens het leven.",
+      0
+     ],
+     [
+      "Mutaties in lichaamscellen worden doorgegeven aan kinderen.",
+      1
+     ],
+     [
+      "Ongeveer 5–10% van de kankers heeft een erfelijke aanleg.",
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "don-q246",
+   "les_nr": 14,
+   "onderwerp": "Kanker als genetische ziekte",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Waarom ontstaat kanker meestal pas na een opeenstapeling van meerdere mutaties?",
+   "waarom": "Daarom neemt de kans op kanker toe met de leeftijd.",
+   "kern": [
+    "Een cel heeft meerdere nieuwe eigenschappen nodig (ongeremde deling, apoptose ontwijken, onbeperkt delen, invasie)",
+    "Elke eigenschap vraagt een mutatie in een ander gen",
+    "Als reparatiegenen zijn uitgevallen, versnelt de opeenstapeling"
+   ]
+  },
+  {
+   "id": "don-q247",
+   "les_nr": 14,
+   "onderwerp": "Kanker als genetische ziekte",
+   "niveau": "onthouden",
+   "punten": 3,
+   "vraag": "Koppel het erfelijke syndroom aan het betrokken proces of gen.",
+   "waarom": "Erfelijke kankeraanleg gaat vaak over herstel- of remgenen.",
+   "paren": [
+    {
+     "term": "BRCA1/BRCA2",
+     "oms": "Herstel van dubbelstrengsbreuken"
+    },
+    {
+     "term": "Lynchsyndroom (HNPCC)",
+     "oms": "Mismatch-reparatie"
+    },
+    {
+     "term": "Xeroderma pigmentosum",
+     "oms": "Nucleotide-excisieherstel"
+    },
+    {
+     "term": "Erfelijk retinoblastoom",
+     "oms": "RB-tumorsuppressorgen"
+    }
+   ]
+  },
+  {
+   "id": "don-q248",
+   "les_nr": 14,
+   "onderwerp": "Oncogenen en tumorsuppressorgenen",
+   "niveau": "onthouden",
+   "punten": 3,
+   "vraag": "Oncogen of tumorsuppressorgen? Koppel het kenmerk.",
+   "waarom": "Gaspedaal tegenover rem.",
+   "paren": [
+    {
+     "term": "Winst van functie",
+     "oms": "Oncogen"
+    },
+    {
+     "term": "Verlies van functie",
+     "oms": "Tumorsuppressorgen"
+    },
+    {
+     "term": "Eén gemuteerde kopie is genoeg in de cel",
+     "oms": "Oncogen"
+    },
+    {
+     "term": "Beide kopieën moeten uitvallen",
+     "oms": "Tumorsuppressorgen"
+    }
+   ]
+  },
+  {
+   "id": "don-q249",
+   "les_nr": 14,
+   "onderwerp": "Oncogenen en tumorsuppressorgenen",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Waarom komen mutaties in tumorsuppressorgenen zo vaak voor in tumoren?",
+   "waarom": "Uitschakelen is veel makkelijker dan overactief maken.",
+   "opties": [
+    "Tumorsuppressorgenen zijn erg lang",
+    "Bijna elke mutatie kan een eiwit kapotmaken, maar weinig mutaties maken het actiever",
+    "Ze liggen allemaal op het X-chromosoom",
+    "Ze worden niet gerepareerd"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q250",
+   "les_nr": 14,
+   "onderwerp": "Two-hit-hypothese",
+   "niveau": "analyseren",
+   "punten": 1,
+   "casus": "don-c28",
+   "vraag": "Gaat het bij dit kind waarschijnlijk om de erfelijke of de sporadische vorm?",
+   "waarom": "Jong, beide ogen en een aangedane ouder wijzen op een geërfde eerste hit.",
+   "opties": [
+    "Sporadisch",
+    "Erfelijk",
+    "Dat is niet te zeggen",
+    "Geen van beide: retinoblastoom is niet genetisch"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q251",
+   "les_nr": 14,
+   "onderwerp": "Two-hit-hypothese",
+   "niveau": "analyseren",
+   "punten": 3,
+   "casus": "don-c28",
+   "vraag": "Leg met de two-hit-hypothese uit waarom het kind tumoren in beide ogen heeft.",
+   "waarom": "Bij de sporadische vorm moeten beide hits in dezelfde cel ontstaan; dat is veel zeldzamer.",
+   "kern": [
+    "Alle netvliescellen hebben de eerste hit (kiembaanmutatie) al",
+    "Er is maar één somatische tweede hit nodig per cel",
+    "Met zo veel cellen gebeurt die tweede hit vaak in meerdere cellen, in beide ogen"
+   ]
+  },
+  {
+   "id": "don-q252",
+   "les_nr": 14,
+   "onderwerp": "Two-hit-hypothese",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "don-c28",
+   "vraag": "Hoe groot is de kans dat een volgend kind van deze vader de aanleg (de geërfde mutatie) krijgt, als hij heterozygoot is (in %)?",
+   "waarom": "Autosomaal, één kopie bij de vader.",
+   "reken": {
+    "antwoord": 50,
+    "eenheid": "%",
+    "marge": 0,
+    "uitwerking": "De vader geeft met kans 1/2 het gemuteerde allel door."
+   }
+  },
+  {
+   "id": "don-q253",
+   "les_nr": 14,
+   "onderwerp": "Two-hit-hypothese",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "don-c28",
+   "vraag": "Waarom erft de aanleg dominant over, terwijl het RB-gen op celniveau recessief werkt?",
+   "waarom": "Verschil tussen het niveau van de cel en van de familie.",
+   "kern": [
+    "Op celniveau moeten beide kopieën uitvallen (recessief)",
+    "Wie de mutatie erft, heeft in elke cel al één hit en krijgt bijna zeker ergens een tweede, dus de aanleg gedraagt zich in de stamboom dominant"
+   ]
+  },
+  {
+   "id": "don-q254",
+   "les_nr": 14,
+   "onderwerp": "Two-hit-hypothese",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "don-c29",
+   "vraag": "Wat zie je in de tumorlaan vergeleken met bloed?",
+   "waarom": "In de tumor is één allel verdwenen: verlies van heterozygotie.",
+   "opties": [
+    "Een extra band",
+    "Het verlies van de 2,1-kb-band",
+    "Twee keer zo veel DNA",
+    "Geen verschil"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q255",
+   "les_nr": 14,
+   "onderwerp": "Two-hit-hypothese",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "don-c29",
+   "vraag": "Noem twee mechanismen waardoor de tumor het ene allel kwijt kan zijn geraakt.",
+   "waarom": "Allemaal manieren om de tweede, gezonde kopie kwijt te raken.",
+   "kern": [
+    "Verlies van (een deel van) het chromosoom door non-disjunctie of een deletie",
+    "Mitotische recombinatie of genconversie, waardoor het andere allel twee keer aanwezig is"
+   ]
+  },
+  {
+   "id": "don-q256",
+   "les_nr": 14,
+   "onderwerp": "Two-hit-hypothese",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "don-c29",
+   "vraag": "Waarom heb je voor deze analyse een patiënt nodig die in gezond weefsel heterozygoot is voor de marker?",
+   "waarom": "Alleen een heterozygote marker is informatief.",
+   "kern": [
+    "Bij een homozygoot zijn beide allelen gelijk",
+    "Dan zie je niet dat één kopie verdwenen is"
+   ]
+  },
+  {
+   "id": "don-q257",
+   "les_nr": 14,
+   "onderwerp": "Two-hit-hypothese",
+   "niveau": "analyseren",
+   "punten": 1,
+   "casus": "don-c29",
+   "vraag": "De ouder heeft alleen het 3,2-kb-allel. Wat betekent dat voor de herkomst van het 2,1-kb-allel van de patiënt?",
+   "waarom": "Deze ouder heeft geen 2,1-kb-allel en kan het dus niet hebben doorgegeven.",
+   "opties": [
+    "Het komt van deze ouder",
+    "Het komt van de andere ouder",
+    "Het is in de tumor ontstaan",
+    "Dat is niet te bepalen"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q258",
+   "les_nr": 14,
+   "onderwerp": "Van proto-oncogen naar oncogen",
+   "niveau": "onthouden",
+   "punten": 3,
+   "vraag": "Koppel het mechanisme aan het voorbeeld.",
+   "waarom": "Vier manieren waarop een proto-oncogen een oncogen wordt.",
+   "paren": [
+    {
+     "term": "Genamplificatie",
+     "oms": "Veel kopieën van N-MYC bij neuroblastoom"
+    },
+    {
+     "term": "Translocatie naar een sterke promoter",
+     "oms": "MYC naast het immunoglobulinegen bij burkittlymfoom"
+    },
+    {
+     "term": "Fusiegen",
+     "oms": "BCR-ABL bij het Philadelphiachromosoom"
+    },
+    {
+     "term": "Puntmutatie",
+     "oms": "Een RAS-eiwit dat niet meer uitschakelt"
+    }
+   ]
+  },
+  {
+   "id": "don-q259",
+   "les_nr": 14,
+   "onderwerp": "Van proto-oncogen naar oncogen",
+   "niveau": "onthouden",
+   "punten": 1,
+   "casus": "don-c30",
+   "vraag": "Hoe heet het verkorte chromosoom 22?",
+   "waarom": "t(9;22) geeft het Philadelphiachromosoom.",
+   "opties": [
+    "Barrlichaampje",
+    "Philadelphiachromosoom",
+    "Telomeer",
+    "Plasmide"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q260",
+   "les_nr": 14,
+   "onderwerp": "Van proto-oncogen naar oncogen",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "casus": "don-c30",
+   "vraag": "Leg uit waarom deze translocatie de celdeling stimuleert.",
+   "waarom": "Een nieuw eiwit met ontspoorde activiteit.",
+   "kern": [
+    "Er ontstaat een fusiegen BCR-ABL",
+    "Het fusie-eiwit is een tyrosinekinase dat altijd aan staat en steeds groeisignalen geeft"
+   ]
+  },
+  {
+   "id": "don-q261",
+   "les_nr": 14,
+   "onderwerp": "Van proto-oncogen naar oncogen",
+   "niveau": "analyseren",
+   "punten": 1,
+   "casus": "don-c30",
+   "vraag": "Waarin verschilt dit mechanisme van dat bij burkittlymfoom?",
+   "waarom": "Burkitt: verkeerde regulatie; Philadelphia: nieuw fusie-eiwit.",
+   "opties": [
+    "Bij burkittlymfoom ontstaat ook een fusie-eiwit",
+    "Bij burkittlymfoom blijft het MYC-eiwit normaal maar wordt het veel te veel gemaakt",
+    "Bij burkittlymfoom gaat een tumorsuppressorgen verloren",
+    "Er is geen verschil"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q262",
+   "les_nr": 14,
+   "onderwerp": "Van proto-oncogen naar oncogen",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "don-c30",
+   "vraag": "Werkt deze oncogene verandering op celniveau dominant of recessief?",
+   "waarom": "Eén translocatie op één chromosoom is genoeg voor het groeisignaal.",
+   "opties": [
+    "Dominant",
+    "Recessief",
+    "Codominant",
+    "X-gebonden"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "don-q263",
+   "les_nr": 14,
+   "onderwerp": "Van proto-oncogen naar oncogen",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Noem drie manieren waarop een groeifactorreceptor oncogeen kan worden.",
+   "waarom": "Te veel of misplaatst groeisignaal.",
+   "kern": [
+    "Mutatie waardoor de receptor zonder ligand blijft signaleren",
+    "Overexpressie: veel te veel receptoren (bijvoorbeeld HER2)",
+    "Autocriene stimulatie: de cel maakt zijn eigen groeifactor"
+   ]
+  },
+  {
+   "id": "don-q264",
+   "les_nr": 14,
+   "onderwerp": "Van proto-oncogen naar oncogen",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Bij oncogenen zie je vaak dat meer kopieën samengaan met een slechtere prognose. Hoe heet dat?",
+   "waarom": "Meer genkopieën, meer eiwit, sterker groeisignaal.",
+   "opties": [
+    "Dosiseffect",
+    "Penetrantie",
+    "Epistasie",
+    "Koppeling"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "don-q265",
+   "les_nr": 1,
+   "onderwerp": "Karyogram",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Klik in dit karyogram op de geslachtschromosomen.",
+   "waarom": "Rechtsonder staan twee ongelijke chromosomen: een middelgroot X en een klein Y. Alle andere posities zijn paren van gelijke chromosomen.",
+   "aanwijs": {
+    "afbeelding": {
+     "src": "img/toets/dna-ontrafeld/karyogram.jpg",
+     "alt": "Karyogram van een menselijke cel: 22 paren autosomen in vier rijen en rechtsonder de geslachtschromosomen"
+    },
+    "gebieden": [
+     {
+      "id": "a",
+      "x": 3,
+      "y": 3,
+      "w": 11,
+      "h": 21,
+      "label": "Paar linksboven"
+     },
+     {
+      "id": "b",
+      "x": 44,
+      "y": 31,
+      "w": 10,
+      "h": 15,
+      "label": "Paar in rij 2"
+     },
+     {
+      "id": "c",
+      "x": 60,
+      "y": 82,
+      "w": 8,
+      "h": 12,
+      "label": "Klein paar in rij 4"
+     },
+     {
+      "id": "d",
+      "x": 88,
+      "y": 77,
+      "w": 10,
+      "h": 16,
+      "label": "Paar rechtsonder"
+     }
+    ],
+    "correct": "d"
+   }
+  },
+  {
+   "id": "don-q266",
+   "les_nr": 1,
+   "onderwerp": "Karyogram",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Van wie is dit karyogram afkomstig en hoeveel chromosomen telt deze cel?",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/dna-ontrafeld/karyogram.jpg",
+     "alt": "Karyogram van een menselijke cel: 22 paren autosomen in vier rijen en rechtsonder de geslachtschromosomen",
+     "bijschrift": "Karyogram met G-bandering. Foto: National Human Genome Research Institute, publiek domein, Wikimedia Commons."
+    }
+   ],
+   "waarom": "Er zijn 22 paren autosomen plus X en Y: een man met 46 chromosomen.",
+   "opties": [
+    "Een man met 46 chromosomen",
+    "Een vrouw met 46 chromosomen",
+    "Een man met 47 chromosomen",
+    "Een vrouw met 23 chromosomen"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "don-q267",
+   "les_nr": 1,
+   "onderwerp": "Karyogram",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Waarop rangschik je de chromosomen in zo'n karyogram, en waarvoor dient het bandenpatroon?",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/dna-ontrafeld/karyogram.jpg",
+     "alt": "Karyogram van een menselijke cel: 22 paren autosomen in vier rijen en rechtsonder de geslachtschromosomen",
+     "bijschrift": "Karyogram met G-bandering. Foto: National Human Genome Research Institute, publiek domein, Wikimedia Commons."
+    }
+   ],
+   "waarom": "Chromosomen worden op grootte en plaats van het centromeer geordend. Het bandenpatroon (G-bandering) is per chromosoom uniek en laat zien welke chromosomen homoloog zijn en of er stukken missen of verplaatst zijn.",
+   "kern": [
+    "Ordenen op grootte en positie van het centromeer",
+    "Het bandenpatroon is per chromosoom kenmerkend, zo herken je homologe paren en structurele afwijkingen"
+   ]
+  },
+  {
+   "id": "don-q268",
+   "les_nr": 3,
+   "onderwerp": "Chromatine",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "De zwarte pijlpunten wijzen naar de bolletjes, de witte naar de draad ertussen. Wat zijn die bolletjes?",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/dna-ontrafeld/chromatine.jpg",
+     "alt": "Elektronenmicroscopische foto van dunne draden met regelmatig verspreide bolletjes; pijlpunten wijzen naar bolletjes en naar de draad ertussen",
+     "bijschrift": "Ontrolde chromatine uit rode bloedcellen van een kip. Foto: Chris Woodcock (bewerking Gouttegd), CC BY-SA 3.0, Wikimedia Commons."
+    }
+   ],
+   "waarom": "Elk bolletje is een nucleosoom: DNA dat rond een kern van acht histonen gewonden is. Daartussen ligt linker-DNA.",
+   "opties": [
+    "Ribosomen",
+    "Nucleosomen: DNA rond een kern van histonen",
+    "Okazakifragmenten",
+    "Replicatiebellen"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q269",
+   "les_nr": 3,
+   "onderwerp": "Chromatine",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Welke uitspraken over deze 'kralen aan een snoer' kloppen?",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/dna-ontrafeld/chromatine.jpg",
+     "alt": "Elektronenmicroscopische foto van dunne draden met regelmatig verspreide bolletjes; pijlpunten wijzen naar bolletjes en naar de draad ertussen",
+     "bijschrift": "Ontrolde chromatine uit rode bloedcellen van een kip. Foto: Chris Woodcock (bewerking Gouttegd), CC BY-SA 3.0, Wikimedia Commons."
+    }
+   ],
+   "waarom": "Een nucleosoomkern bestaat uit acht histonen met ongeveer 146 bp DNA eromheen. Deze 10-nm-vezel is de eerste stap van verpakking; histon H1 helpt verder oprollen.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "De draad tussen de bolletjes is linker-DNA",
+      0
+     ],
+     [
+      "Elke kern bevat acht histoneiwitten",
+      0
+     ],
+     [
+      "Dit is de meest compacte vorm van DNA, zoals in een metafasechromosoom",
+      1
+     ],
+     [
+      "Positief geladen histonen binden het negatief geladen DNA",
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "don-q270",
+   "les_nr": 5,
+   "onderwerp": "Blauw-witselectie",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Je hebt een insert in de MCS binnen <i>lacZα</i> gekloneerd en uitgeplaat op ampicilline met X-gal. Welke kolonies pik je op?",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/dna-ontrafeld/blauw-wit.jpg",
+     "alt": "Petrischaal met veel kleine kolonies, een deel blauw en een deel wit",
+     "bijschrift": "Blauw-witselectie op een plaat met X-gal. Foto: Stefan Walkowski, CC BY-SA 4.0, Wikimedia Commons."
+    }
+   ],
+   "waarom": "Een insert onderbreekt lacZα: geen werkend β-galactosidase, dus X-gal wordt niet blauw. Witte kolonies hebben het plasmide mét insert.",
+   "opties": [
+    "De blauwe, want die hebben het plasmide",
+    "De witte, want daar onderbreekt een insert het lacZα-gen",
+    "Beide, want ze groeien allemaal op ampicilline",
+    "Geen van beide; je hebt eerst een PCR nodig"
+   ],
+   "correct": 1,
+   "valkuil": "Blauw betekent wel plasmide, maar zonder insert."
+  },
+  {
+   "id": "don-q271",
+   "les_nr": 5,
+   "onderwerp": "Blauw-witselectie",
+   "niveau": "analyseren",
+   "punten": 3,
+   "vraag": "Waarom groeien er op deze plaat alleen bacteriën met een plasmide, en waarom is een witte kolonie toch nog geen garantie voor het juiste construct?",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/dna-ontrafeld/blauw-wit.jpg",
+     "alt": "Petrischaal met veel kleine kolonies, een deel blauw en een deel wit",
+     "bijschrift": "Blauw-witselectie op een plaat met X-gal. Foto: Stefan Walkowski, CC BY-SA 4.0, Wikimedia Commons."
+    }
+   ],
+   "waarom": "Ampicilline doodt bacteriën zonder AmpR-plasmide. Wit betekent alleen dat lacZα kapot is: dat kan ook door een verkeerd of omgekeerd insert of een deletie. Controle met colony-PCR, restrictieanalyse of sequencing blijft nodig.",
+   "kern": [
+    "Ampicilline selecteert op het plasmide (AmpR)",
+    "Wit betekent alleen dat lacZα niet werkt, niet dat het goede insert erin zit",
+    "Controleer met colony-PCR, restrictieanalyse of sequencing"
+   ]
+  },
+  {
+   "id": "don-q272",
+   "les_nr": 6,
+   "onderwerp": "Transcriptie",
+   "niveau": "analyseren",
+   "punten": 2,
+   "vraag": "Op deze foto zie je ribosomale RNA-genen die tegelijk door veel RNA-polymerases worden overgeschreven. Waarom zijn de zijdraden bij 'End' lang en bij 'Begin' kort?",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/dna-ontrafeld/transcriptie-em.jpg",
+     "alt": "Elektronenmicroscopische foto van DNA-draden met daaraan zijdraden die van het ene naar het andere uiteinde langer worden, als kerstbomen",
+     "bijschrift": "Transcriptie van ribosomale RNA-genen. Foto: Hans-Heinrich Trepte, CC BY-SA 3.0, Wikimedia Commons."
+    }
+   ],
+   "waarom": "Elke zijdraad is een groeiend RNA-transcript. Polymerases die net bij de promotor (Begin) zijn gestart, hebben nog maar een kort stukje gemaakt; die bij het eind hebben bijna een volledig transcript.",
+   "kern": [
+    "De zijdraden zijn groeiende RNA-transcripten",
+    "Bij 'Begin' zijn de polymerases net gestart; richting 'End' hebben ze al een langer stuk RNA gemaakt"
+   ]
+  },
+  {
+   "id": "don-q273",
+   "les_nr": 6,
+   "onderwerp": "Transcriptie",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Rechtsboven op de foto staat een tweede 'kerstboom' zonder labels. Klik op de plek waar de transcriptie van dat gen begint.",
+   "waarom": "Waar de zijdraden het kortst zijn, zijn de polymerases net gestart: daar ligt de promotor. Dat is het smalle uiteinde bovenaan.",
+   "aanwijs": {
+    "afbeelding": {
+     "src": "img/toets/dna-ontrafeld/transcriptie-em.jpg",
+     "alt": "Elektronenmicroscopische foto van DNA-draden met daaraan zijdraden die van het ene naar het andere uiteinde langer worden, als kerstbomen"
+    },
+    "gebieden": [
+     {
+      "id": "a",
+      "x": 82,
+      "y": 2,
+      "w": 16,
+      "h": 14,
+      "label": "Smalle uiteinde bovenaan"
+     },
+     {
+      "id": "b",
+      "x": 82,
+      "y": 22,
+      "w": 16,
+      "h": 14,
+      "label": "Brede midden"
+     },
+     {
+      "id": "c",
+      "x": 80,
+      "y": 38,
+      "w": 18,
+      "h": 12,
+      "label": "Onderkant van de boom"
+     }
+    ],
+    "correct": "a"
+   }
+  },
+  {
+   "id": "don-q274",
+   "les_nr": 7,
+   "onderwerp": "Lac-operon",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "De blauwe kleur op deze plaat ontstaat doordat β-galactosidase X-gal splitst. Welke stof voeg je meestal ook aan de plaat toe zodat het <i>lac</i>-gen wordt aangezet, en hoe werkt die?",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/dna-ontrafeld/blauw-wit.jpg",
+     "alt": "Petrischaal met veel kleine kolonies, een deel blauw en een deel wit",
+     "bijschrift": "Blauw-witselectie op een plaat met X-gal. Foto: Stefan Walkowski, CC BY-SA 4.0, Wikimedia Commons."
+    }
+   ],
+   "waarom": "IPTG lijkt op allolactose: het bindt de lac-repressor, die loslaat van de operator. IPTG wordt zelf niet afgebroken, dus de inductie blijft.",
+   "opties": [
+    "Glucose, dat CAP activeert",
+    "IPTG, dat de repressor inactiveert en niet wordt afgebroken",
+    "Arabinose, dat AraC activeert",
+    "Ampicilline, dat de promotor opent"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q275",
+   "les_nr": 8,
+   "onderwerp": "Ribosomen",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Klik op het ruw endoplasmatisch reticulum, waar eiwitten met een signaalpeptide worden gemaakt.",
+   "waarom": "Het ruw ER bestaat uit evenwijdige membraanlagen bezet met ribosomen (de puntjes). Links in beeld liggen die lagen dicht op elkaar.",
+   "aanwijs": {
+    "afbeelding": {
+     "src": "img/toets/dna-ontrafeld/rer.jpg",
+     "alt": "Elektronenmicroscopische foto van een celkern met daaromheen evenwijdige membraanlagen bezet met puntjes"
+    },
+    "gebieden": [
+     {
+      "id": "a",
+      "x": 1,
+      "y": 10,
+      "w": 12,
+      "h": 80,
+      "label": "Evenwijdige membraanlagen links"
+     },
+     {
+      "id": "b",
+      "x": 25,
+      "y": 30,
+      "w": 35,
+      "h": 40,
+      "label": "Lichte kerninhoud"
+     },
+     {
+      "id": "c",
+      "x": 66,
+      "y": 52,
+      "w": 28,
+      "h": 40,
+      "label": "Donkere vlek rechtsonder"
+     }
+    ],
+    "correct": "a"
+   }
+  },
+  {
+   "id": "don-q276",
+   "les_nr": 8,
+   "onderwerp": "Ribosomen",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Deze alvleeskliercel zit vol ruw ER. Wat zegt dat over de eiwitten die deze cel vooral maakt?",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/dna-ontrafeld/rer.jpg",
+     "alt": "Elektronenmicroscopische foto van een celkern met daaromheen evenwijdige membraanlagen bezet met puntjes",
+     "bijschrift": "Kern en ruw endoplasmatisch reticulum in een alvleeskliercel. Foto: Louisa Howard, publiek domein, Wikimedia Commons."
+    }
+   ],
+   "waarom": "Een signaalpeptide brengt het ribosoom via SRP naar het ER. Eiwitten die zo gemaakt worden, worden uitgescheiden of komen in membranen terecht. De alvleesklier scheidt veel verteringsenzymen uit.",
+   "opties": [
+    "Vooral eiwitten die in het cytoplasma blijven",
+    "Vooral eiwitten die worden uitgescheiden, zoals verteringsenzymen",
+    "Vooral histonen voor de kern",
+    "Vooral mitochondriale eiwitten"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q277",
+   "les_nr": 10,
+   "onderwerp": "Mengsels",
+   "niveau": "toepassen",
+   "punten": 2,
+   "casus": "don-c19",
+   "vraag": "Bekijk de eerste marker linksboven in het voorbeeldmengprofiel (D8S1179). Hoeveel allelen zie je daar, en wat is het minimale aantal bijdragers dat daaruit volgt?",
+   "waarom": "Bij D8S1179 staan vijf allelen (10, 11, 13, 14, 15). Eén persoon heeft er hoogstens twee, dus minstens drie bijdragers.",
+   "opties": [
+    "Vier allelen, minimaal twee bijdragers",
+    "Vijf allelen, minimaal drie bijdragers",
+    "Vijf allelen, minimaal vijf bijdragers",
+    "Zes allelen, minimaal drie bijdragers"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q278",
+   "les_nr": 10,
+   "onderwerp": "Capillaire elektroforese",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Wat is de bundel dunne buisjes in het midden van deze geopende DNA-analyzer?",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/dna-ontrafeld/sequencer.jpg",
+     "alt": "Geopend apparaat met een bundel dunne buisjes, een spuit met polymeer en een houder voor een monsterplaat",
+     "bijschrift": "Binnenkant van een DNA-analyzer met 16 capillairen. Foto: Michael Pereckas, CC BY-SA 2.0, Wikimedia Commons."
+    }
+   ],
+   "waarom": "Het zijn de capillairen: dunne glazen buisjes gevuld met polymeer waarin de fragmenten op lengte scheiden. Met 16 capillairen analyseer je 16 monsters tegelijk.",
+   "opties": [
+    "Koelleidingen voor de laser",
+    "Capillairen met polymeer waarin de DNA-fragmenten op lengte scheiden",
+    "Slangen die de PCR-mix aanvoeren",
+    "Glasvezels die het licht naar de camera geleiden"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q279",
+   "les_nr": 10,
+   "onderwerp": "Capillaire elektroforese",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Welke uitspraken over dit apparaat en de meting kloppen?",
+   "afbeeldingen": [
+    {
+     "src": "img/toets/dna-ontrafeld/sequencer.jpg",
+     "alt": "Geopend apparaat met een bundel dunne buisjes, een spuit met polymeer en een houder voor een monsterplaat",
+     "bijschrift": "Binnenkant van een DNA-analyzer met 16 capillairen. Foto: Michael Pereckas, CC BY-SA 2.0, Wikimedia Commons."
+    }
+   ],
+   "waarom": "Met een hoge spanning lopen de negatieve fragmenten naar de anode. Een laser bij het detectievenster laat de fluorescente labels oplichten. Per capillair kun je meerdere kleuren tegelijk meten.",
+   "matrix": {
+    "kolommen": [
+     "juist",
+     "onjuist"
+    ],
+    "rijen": [
+     [
+      "Korte fragmenten komen eerder langs de detector dan lange",
+      0
+     ],
+     [
+      "De fragmenten worden gedetecteerd via fluorescente labels op de primers",
+      0
+     ],
+     [
+      "Elk capillair kan maar één kleur tegelijk meten",
+      1
+     ],
+     [
+      "De polymeeroplossing wordt per run vervangen vanuit de spuit",
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "don-q280",
+   "les_nr": 13,
+   "onderwerp": "Gist als gastheer",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "casus": "don-c27",
+   "vraag": "Aan twee gistcellen op de foto zit een kleiner bolletje vast. Wat zie je daar gebeuren?",
+   "waarom": "Bakkersgist deelt door knopvorming: de dochtercel groeit als knop aan de moedercel en snoert zich daarna af.",
+   "opties": [
+    "Conjugatie tussen twee cellen",
+    "Knopvorming (deling van de gistcel)",
+    "Sporenvorming",
+    "Celdood"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "don-q281",
+   "les_nr": 14,
+   "onderwerp": "Translocaties",
+   "niveau": "toepassen",
+   "punten": 1,
+   "casus": "don-c30",
+   "vraag": "Klik op de foto op het Philadelphia-chromosoom.",
+   "waarom": "Het Philadelphia-chromosoom is het verkorte chromosoom 22 (rechts in het paar 22). Het verlengde chromosoom 9 is het andere product van de translocatie.",
+   "aanwijs": {
+    "afbeelding": {
+     "src": "img/toets/dna-ontrafeld/philadelphia.jpg",
+     "alt": "Twee paren chromosomen, 9 en 22; bij elk paar wijst een pijlpunt naar het afwijkende chromosoom"
+    },
+    "gebieden": [
+     {
+      "id": "a",
+      "x": 18,
+      "y": 53,
+      "w": 10,
+      "h": 28,
+      "label": "Linker chromosoom 9"
+     },
+     {
+      "id": "b",
+      "x": 28,
+      "y": 53,
+      "w": 10,
+      "h": 28,
+      "label": "Rechter chromosoom 9"
+     },
+     {
+      "id": "c",
+      "x": 63,
+      "y": 63,
+      "w": 8,
+      "h": 18,
+      "label": "Linker chromosoom 22"
+     },
+     {
+      "id": "d",
+      "x": 71,
+      "y": 63,
+      "w": 8,
+      "h": 18,
+      "label": "Rechter chromosoom 22"
+     }
+    ],
+    "correct": "d"
+   }
+  }
+ ]
+}

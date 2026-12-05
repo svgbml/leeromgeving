@@ -207,8 +207,16 @@ function kaartSvg(delen, sel, gat) {
     ${labels}
     <text x="${CX}" y="126" text-anchor="middle" class="pl-k-mid">${delen.length ? `${somBp(delen)} bp` : "nog leeg"}</text>
     <text class="pl-svm" x="${CX}" y="142" text-anchor="middle" font-size="11">${meervoud(delen.length, "onderdeel", "onderdelen")}</text>
-    <text class="pl-svm pl-t-mute" x="${CX}" y="156" text-anchor="middle" font-size="10">leesrichting met de klok mee</text>
+    ${leesPijlen()}
   </svg>`;
+}
+
+// Twee kleine gebogen pijlen binnen de ring: de leesrichting (met de klok mee), zonder tekst die de ring raakt.
+function leesPijlen() {
+  const r = 58, punt = a => [CX + r * Math.sin(a * Math.PI / 180), CY - r * Math.cos(a * Math.PI / 180)].map(v => v.toFixed(1));
+  const boog = (van, tot) => { const [x1, y1] = punt(van), [x2, y2] = punt(tot); return `<path d="M${x1} ${y1}A${r} ${r} 0 0 1 ${x2} ${y2}" class="pl-k-pijl" marker-end="url(#pl-pijlkop)"/>`; };
+  return `<defs><marker id="pl-pijlkop" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="pl-k-pijlkop"/></marker></defs>
+    <g aria-hidden="true">${boog(30, 80)}${boog(210, 260)}</g>`;
 }
 
 // ---------- palet ----------

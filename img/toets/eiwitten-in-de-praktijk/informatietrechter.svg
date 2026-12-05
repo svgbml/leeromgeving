@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 400" width="620" height="400" font-family="Arial, Helvetica, sans-serif" font-size="14">
+  <title>Informatietrechter met vier lagen, van brede algemene theorie bovenaan naar het eigen experiment onderaan, laag A tot en met D</title>
+  <rect width="620" height="400" fill="#ffffff"/>
+  <polygon points="60,30 560,30 470,110 150,110" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+  <polygon points="150,110 470,110 410,190 210,190" fill="#bbdefb" stroke="#1565c0" stroke-width="2"/>
+  <polygon points="210,190 410,190 365,270 255,270" fill="#90caf9" stroke="#1565c0" stroke-width="2"/>
+  <polygon points="255,270 365,270 340,350 280,350" fill="#64b5f6" stroke="#1565c0" stroke-width="2"/>
+  <g font-weight="bold" font-size="22" fill="#0d47a1" text-anchor="middle">
+    <text x="310" y="78">A</text><text x="310" y="158">B</text><text x="310" y="238">C</text><text x="310" y="318">D</text>
+  </g>
+  <g font-size="13" fill="#37474f">
+    <text x="60" y="22">breed, kort</text>
+    <text x="440" y="330">smal, uitgebreid</text>
+  </g>
+  <text x="310" y="385" text-anchor="middle" font-size="12" fill="#546e7a">De lagen A–D zijn in de vraag beschreven; zet de beschrijvingen in de juiste laag.</text>
+</svg>

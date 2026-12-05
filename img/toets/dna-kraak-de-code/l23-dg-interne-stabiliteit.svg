@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 300" width="620" height="300" font-family="Arial, Helvetica, sans-serif" font-size="12">
+<rect width="620" height="300" fill="#f7fbfc"/>
+<text x="20" y="30" font-size="14" text-anchor="start" fill="#1b2b34" font-weight="bold">Interne stabiliteit: &#916;G per pentameer, van 5' naar 3'</text>
+<rect x="50" y="60" width="240" height="190" fill="#ffffff" stroke="#9fb4bf"/>
+<rect x="340" y="60" width="240" height="190" fill="#ffffff" stroke="#9fb4bf"/>
+<text x="170" y="54" font-size="12" text-anchor="middle" fill="#1b2b34" font-weight="bold">Primer X</text>
+<text x="460" y="54" font-size="12" text-anchor="middle" fill="#1b2b34" font-weight="bold">Primer Y</text>
+<line x1="50" y1="70" x2="290" y2="70" stroke="#dde7ec"/>
+<line x1="50" y1="123.3" x2="290" y2="123.3" stroke="#dde7ec"/>
+<line x1="50" y1="176.7" x2="290" y2="176.7" stroke="#dde7ec"/>
+<line x1="50" y1="230" x2="290" y2="230" stroke="#dde7ec"/>
+<line x1="340" y1="70" x2="580" y2="70" stroke="#dde7ec"/>
+<line x1="340" y1="123.3" x2="580" y2="123.3" stroke="#dde7ec"/>
+<line x1="340" y1="176.7" x2="580" y2="176.7" stroke="#dde7ec"/>
+<line x1="340" y1="230" x2="580" y2="230" stroke="#dde7ec"/>
+<text x="44" y="74" font-size="10" text-anchor="end" fill="#1b2b34">-4</text>
+<text x="44" y="127" font-size="10" text-anchor="end" fill="#1b2b34">-6</text>
+<text x="44" y="180" font-size="10" text-anchor="end" fill="#1b2b34">-8</text>
+<text x="44" y="234" font-size="10" text-anchor="end" fill="#1b2b34">-10</text>
+<text x="334" y="74" font-size="10" text-anchor="end" fill="#1b2b34">-4</text>
+<text x="334" y="127" font-size="10" text-anchor="end" fill="#1b2b34">-6</text>
+<text x="334" y="180" font-size="10" text-anchor="end" fill="#1b2b34">-8</text>
+<text x="334" y="234" font-size="10" text-anchor="end" fill="#1b2b34">-10</text>
+<polyline points="60,208.7 96.7,192.7 133.3,176.7 170,150 206.7,128.7 243.3,107.3 280,91.3" fill="none" stroke="#1b6ca8" stroke-width="2.5"/>
+<circle cx="60" cy="208.7" r="3" fill="#1b6ca8"/>
+<circle cx="96.7" cy="192.7" r="3" fill="#1b6ca8"/>
+<circle cx="133.3" cy="176.7" r="3" fill="#1b6ca8"/>
+<circle cx="170" cy="150" r="3" fill="#1b6ca8"/>
+<circle cx="206.7" cy="128.7" r="3" fill="#1b6ca8"/>
+<circle cx="243.3" cy="107.3" r="3" fill="#1b6ca8"/>
+<circle cx="280" cy="91.3" r="3" fill="#1b6ca8"/>
+<polyline points="350,91.3 386.7,107.3 423.3,128.7 460,150 496.7,176.7 533.3,192.7 570,208.7" fill="none" stroke="#a83232" stroke-width="2.5"/>
+<circle cx="350" cy="91.3" r="3" fill="#a83232"/>
+<circle cx="386.7" cy="107.3" r="3" fill="#a83232"/>
+<circle cx="423.3" cy="128.7" r="3" fill="#a83232"/>
+<circle cx="460" cy="150" r="3" fill="#a83232"/>
+<circle cx="496.7" cy="176.7" r="3" fill="#a83232"/>
+<circle cx="533.3" cy="192.7" r="3" fill="#a83232"/>
+<circle cx="570" cy="208.7" r="3" fill="#a83232"/>
+<text x="60" y="266" font-size="11" text-anchor="middle" fill="#1b2b34">5'</text>
+<text x="280" y="266" font-size="11" text-anchor="middle" fill="#1b2b34">3'</text>
+<text x="350" y="266" font-size="11" text-anchor="middle" fill="#1b2b34">5'</text>
+<text x="570" y="266" font-size="11" text-anchor="middle" fill="#1b2b34">3'</text>
+<text x="20" y="292" font-size="11" text-anchor="start" fill="#1b2b34">Verticale as: &#916;G in kcal/mol. Lager in het vlak betekent een sterker negatieve, dus stabielere, waarde.</text>
+</svg>

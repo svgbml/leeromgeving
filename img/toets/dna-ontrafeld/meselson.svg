@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" font-family="Arial,Helvetica,sans-serif">
+<rect width="420" height="260" fill="#fff"/>
+<rect x="42" y="40" width="36" height="170" rx="16" fill="#eef3fb" stroke="#222"/><text x="60" y="235" font-size="12" text-anchor="middle" fill="#222">Buis 1</text>
+<rect x="44" y="150" width="32" height="5" fill="#1f3b8c"/>
+<rect x="142" y="40" width="36" height="170" rx="16" fill="#eef3fb" stroke="#222"/><text x="160" y="235" font-size="12" text-anchor="middle" fill="#222">Buis 2</text>
+<rect x="144" y="130" width="32" height="5" fill="#1f3b8c"/>
+<rect x="242" y="40" width="36" height="170" rx="16" fill="#eef3fb" stroke="#222"/><text x="260" y="235" font-size="12" text-anchor="middle" fill="#222">Buis 3</text>
+<rect x="244" y="110" width="32" height="5" fill="#1f3b8c"/>
+<rect x="244" y="130" width="32" height="5" fill="#1f3b8c"/>
+<rect x="342" y="40" width="36" height="170" rx="16" fill="#eef3fb" stroke="#222"/><text x="360" y="235" font-size="12" text-anchor="middle" fill="#222">Buis 4</text>
+<rect x="344" y="110" width="32" height="5" fill="#1f3b8c"/>
+<rect x="344" y="150" width="32" height="5" fill="#1f3b8c"/>
+<text x="410" y="114" font-size="10" text-anchor="end" fill="#444">licht</text><text x="410" y="134" font-size="10" text-anchor="end" fill="#444">hybride</text><text x="410" y="154" font-size="10" text-anchor="end" fill="#444">zwaar</text>
+<text x="210" y="22" font-size="12" text-anchor="middle" fill="#222">boven = lage dichtheid, onder = hoge dichtheid</text></svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320" font-family="Arial, Helvetica, sans-serif" font-size="13" role="img" aria-label="Skeletformule met een hydroxylgroep, een ester, een aminogroep en een carboxylgroep, gemarkeerd A tot en met D">
+<rect width="560" height="320" fill="#f7fbfc"/>
+<line x1="73.9" y1="188.0" x2="112.0" y2="210.0" stroke="#1b2b34" stroke-width="2"/>
+<line x1="112.0" y1="210.0" x2="164.0" y2="180.0" stroke="#1b2b34" stroke-width="2"/>
+<line x1="164.0" y1="180.0" x2="216.0" y2="210.0" stroke="#1b2b34" stroke-width="2"/>
+<line x1="216.0" y1="210.0" x2="254.1" y2="188.0" stroke="#1b2b34" stroke-width="2"/>
+<line x1="281.9" y1="188.0" x2="320.0" y2="210.0" stroke="#1b2b34" stroke-width="2"/>
+<line x1="320.0" y1="210.0" x2="372.0" y2="180.0" stroke="#1b2b34" stroke-width="2"/>
+<line x1="372.0" y1="180.0" x2="424.0" y2="210.0" stroke="#1b2b34" stroke-width="2"/>
+<text x="60.0" y="185.0" font-size="15" text-anchor="middle" fill="#1b2b34" font-weight="bold">HO</text>
+<text x="268.0" y="185.0" font-size="15" text-anchor="middle" fill="#1b2b34" font-weight="bold">O</text>
+<line x1="213.0" y1="210.0" x2="213.0" y2="248.0" stroke="#1b2b34" stroke-width="2"/>
+<line x1="219.0" y1="210.0" x2="219.0" y2="248.0" stroke="#1b2b34" stroke-width="2"/>
+<text x="216.0" y="266.0" font-size="15" text-anchor="middle" fill="#1b2b34" font-weight="bold">O</text>
+<line x1="372.0" y1="180.0" x2="372.0" y2="142.0" stroke="#1b2b34" stroke-width="1.5"/>
+<text x="372.0" y="134.0" font-size="15" text-anchor="middle" fill="#1b2b34" font-weight="bold">NH₂</text>
+<line x1="421.0" y1="210.0" x2="421.0" y2="248.0" stroke="#1b2b34" stroke-width="2"/>
+<line x1="427.0" y1="210.0" x2="427.0" y2="248.0" stroke="#1b2b34" stroke-width="2"/>
+<text x="424.0" y="266.0" font-size="15" text-anchor="middle" fill="#1b2b34" font-weight="bold">O</text>
+<line x1="424.0" y1="210.0" x2="460.0" y2="188.0" stroke="#1b2b34" stroke-width="2"/>
+<text x="476.0" y="185.0" font-size="15" text-anchor="middle" fill="#1b2b34" font-weight="bold">OH</text>
+<rect x="34" y="162" width="50" height="34" fill="none" stroke="#b5532f" stroke-width="1.6" stroke-dasharray="5 4" rx="6"/>
+<circle cx="59.0" cy="150.0" r="11" fill="#b5532f"/>
+<text x="59.0" y="154.5" font-size="13" text-anchor="middle" fill="#fff" font-weight="bold">A</text>
+<rect x="194" y="130" width="96" height="132" fill="none" stroke="#b5532f" stroke-width="1.6" stroke-dasharray="5 4" rx="6"/>
+<circle cx="242.0" cy="118.0" r="11" fill="#b5532f"/>
+<text x="242.0" y="122.5" font-size="13" text-anchor="middle" fill="#fff" font-weight="bold">B</text>
+<rect x="346" y="106" width="52" height="46" fill="none" stroke="#b5532f" stroke-width="1.6" stroke-dasharray="5 4" rx="6"/>
+<circle cx="372.0" cy="94.0" r="11" fill="#b5532f"/>
+<text x="372.0" y="98.5" font-size="13" text-anchor="middle" fill="#fff" font-weight="bold">C</text>
+<rect x="404" y="160" width="100" height="120" fill="none" stroke="#b5532f" stroke-width="1.6" stroke-dasharray="5 4" rx="6"/>
+<circle cx="454.0" cy="148.0" r="11" fill="#b5532f"/>
+<text x="454.0" y="152.5" font-size="13" text-anchor="middle" fill="#fff" font-weight="bold">D</text>
+<text x="20.0" y="30.0" font-size="14" text-anchor="start" fill="#1b2b34" font-weight="bold">Een biomolecuul met vier gemarkeerde groepen (A t/m D)</text>
+</svg>

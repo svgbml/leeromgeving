@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" width="640" height="430" font-family="Arial, Helvetica, sans-serif" font-size="13">
+  <title>ELISA-standaardreeks: extinctie bij 450 nm tegen concentratie, met een rechte lijn door de eerste vijf punten en een afbuigend punt bij 400 ng/mL</title>
+  <rect width="640" height="430" fill="#ffffff"/>
+  <g stroke="#eceff1">
+    <line x1="80" y1="290" x2="600" y2="290"/><line x1="80" y1="210" x2="600" y2="210"/><line x1="80" y1="130" x2="600" y2="130"/><line x1="80" y1="50" x2="600" y2="50"/>
+    <line x1="205" y1="50" x2="205" y2="370"/><line x1="330" y1="50" x2="330" y2="370"/><line x1="455" y1="50" x2="455" y2="370"/><line x1="580" y1="50" x2="580" y2="370"/>
+  </g>
+  <line x1="80" y1="40" x2="80" y2="370" stroke="#37474f" stroke-width="1.5"/>
+  <line x1="80" y1="370" x2="600" y2="370" stroke="#37474f" stroke-width="1.5"/>
+  <g font-size="12" fill="#37474f" text-anchor="end">
+    <text x="74" y="374">0,0</text><text x="74" y="294">0,4</text><text x="74" y="214">0,8</text><text x="74" y="134">1,2</text><text x="74" y="54">1,6</text>
+  </g>
+  <g font-size="12" fill="#37474f" text-anchor="middle">
+    <text x="80" y="390">0</text><text x="205" y="390">100</text><text x="330" y="390">200</text><text x="455" y="390">300</text><text x="580" y="390">400</text>
+  </g>
+  <text x="26" y="210" fill="#37474f" transform="rotate(-90 26 210)" text-anchor="middle">extinctie (450 nm)</text>
+  <text x="340" y="414" fill="#37474f" text-anchor="middle">concentratie standaard (ng/mL)</text>
+  <!-- regressielijn over 0–200 ng/mL -->
+  <line x1="80" y1="358.8" x2="355" y2="163" stroke="#1565c0" stroke-width="2" stroke-dasharray="7 4"/>
+  <g fill="#1565c0">
+    <circle cx="80" cy="358" r="5"/><circle cx="111.25" cy="338" r="5"/><circle cx="142.5" cy="312" r="5"/>
+    <circle cx="205" cy="272" r="5"/><circle cx="330" cy="180" r="5"/>
+  </g>
+  <circle cx="580" cy="100" r="6" fill="#ffffff" stroke="#c62828" stroke-width="2.5"/>
+  <text x="572" y="88" fill="#c62828" text-anchor="end">400 ng/mL</text>
+  <text x="140" y="160" fill="#1565c0">y = 0,00445x + 0,056</text>
+  <text x="140" y="178" fill="#1565c0">R² = 0,9993 (punten 0–200)</text>
+</svg>

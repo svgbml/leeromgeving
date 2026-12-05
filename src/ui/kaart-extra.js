@@ -145,7 +145,8 @@ export function meldFoutLink(b) {
 export function meldVraagLink(it, k) {
   if (!it) return "";
   const regels = [
-    k ? herkomst(k) : `**Module:** ${app.mod?.titel || "–"}\n**Vraag:** uit een sjabloon, hoort bij geen kaart`,
+    it.bron ? `**Module:** ${app.mod?.titel || "–"}\n**Vraag-id:** ${it.vraag || it.id} (${it.bron === "officieel" ? "officiële oefentoets" : "toetsbank"})\n**Les:** ${it.lesNr ?? "–"}${it.onderwerp ? ` · ${it.onderwerp}` : ""}`
+      : k ? herkomst(k) : `**Module:** ${app.mod?.titel || "–"}\n**Vraag:** uit een sjabloon, hoort bij geen kaart`,
     `**Soort:** ${it.kind || "?"}${it.variant ? ` (${it.variant})` : ""}`,
     `\n**Vraag:**\n> ${plain(it.prompt || "")}`,
   ];
@@ -153,10 +154,10 @@ export function meldVraagLink(it, k) {
     regels.push(`\n**Antwoord volgens de app:** ${it.antwoordGetal} ${it.eenheid || ""}`);
     if (it.uitwerking) regels.push(`**Uitwerking:**\n> ${plain(it.uitwerking)}`);
   } else if (Array.isArray(it.opts) && it.opts.length) {
-    regels.push(`\n**Antwoordopties:**\n${it.opts.map(o => `- ${plain(o.text)}${o.id === it.goed ? "  <- juist volgens de app" : ""}`).join("\n")}`);
+    regels.push(`\n**Antwoordopties:**\n${it.opts.map(o => `- ${plain(o.text)}${o.id === (it.correct ?? it.goed) ? "  <- juist volgens de app" : ""}`).join("\n")}`);
   }
   const titel = `Fout in vraag: ${kort(plain(it.prompt || ""), 60)}`;
-  return meldKnop(titel, regels.join("\n"), "Meld deze vraag", { soort: "vraag", kaart: k?.id || "", module: app.mod?.titel || "" });
+  return meldKnop(titel, regels.join("\n"), "Meld deze vraag", { soort: "vraag", kaart: k?.id || (it.bron ? String(it.vraag || it.id) : ""), module: app.mod?.titel || "" });
 }
 
 // Eén keer koppelen (app.js): de meldknoppen staan in de begrippenlijst, de flashcards en de

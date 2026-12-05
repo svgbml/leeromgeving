@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 350" width="600" height="350" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="600" height="350" fill="#f7fbfc"/>
+<rect x="70" y="50" width="500" height="250" fill="#ffffff" stroke="#4a6572"/>
+<text x="70" y="30" font-weight="bold" fill="#1b2b34">Gemiddelde Q-score per positie in de read (Illumina, 150 bp)</text>
+<line x1="70.0" y1="300" x2="70.0" y2="305" stroke="#4a6572"/><text x="70.0" y="319" font-size="11" text-anchor="middle" fill="#1b2b34">1</text>
+<line x1="150.5" y1="300" x2="150.5" y2="305" stroke="#4a6572"/><text x="150.5" y="319" font-size="11" text-anchor="middle" fill="#1b2b34">25</text>
+<line x1="234.4" y1="300" x2="234.4" y2="305" stroke="#4a6572"/><text x="234.4" y="319" font-size="11" text-anchor="middle" fill="#1b2b34">50</text>
+<line x1="318.3" y1="300" x2="318.3" y2="305" stroke="#4a6572"/><text x="318.3" y="319" font-size="11" text-anchor="middle" fill="#1b2b34">75</text>
+<line x1="402.2" y1="300" x2="402.2" y2="305" stroke="#4a6572"/><text x="402.2" y="319" font-size="11" text-anchor="middle" fill="#1b2b34">100</text>
+<line x1="486.1" y1="300" x2="486.1" y2="305" stroke="#4a6572"/><text x="486.1" y="319" font-size="11" text-anchor="middle" fill="#1b2b34">125</text>
+<line x1="570.0" y1="300" x2="570.0" y2="305" stroke="#4a6572"/><text x="570.0" y="319" font-size="11" text-anchor="middle" fill="#1b2b34">150</text>
+<line x1="65" y1="300.0" x2="70" y2="300.0" stroke="#4a6572"/><text x="61" y="304.0" font-size="11" text-anchor="end" fill="#1b2b34">0</text>
+<line x1="65" y1="237.5" x2="70" y2="237.5" stroke="#4a6572"/><text x="61" y="241.5" font-size="11" text-anchor="end" fill="#1b2b34">10</text>
+<line x1="65" y1="175.0" x2="70" y2="175.0" stroke="#4a6572"/><text x="61" y="179.0" font-size="11" text-anchor="end" fill="#1b2b34">20</text>
+<line x1="65" y1="112.5" x2="70" y2="112.5" stroke="#4a6572"/><text x="61" y="116.5" font-size="11" text-anchor="end" fill="#1b2b34">30</text>
+<line x1="65" y1="50.0" x2="70" y2="50.0" stroke="#4a6572"/><text x="61" y="54.0" font-size="11" text-anchor="end" fill="#1b2b34">40</text>
+<text x="320.0" y="342" text-anchor="middle" fill="#1b2b34">positie in de read (bp)</text>
+<text x="22" y="175.0" text-anchor="middle" transform="rotate(-90 22 175.0)" fill="#1b2b34">gemiddelde Q-score</text>
+<line x1="70" y1="112.5" x2="570" y2="112.5" stroke="#7f8c8d" stroke-dasharray="6 4"/><text x="74" y="108.5" font-size="11" fill="#4a6572">Q30</text>
+<line x1="70" y1="175.0" x2="570" y2="175.0" stroke="#7f8c8d" stroke-dasharray="6 4"/><text x="74" y="171.0" font-size="11" fill="#4a6572">Q20</text>
+<polyline points="70.0,101.9 73.4,97.5 76.7,93.1 80.1,88.8 83.4,84.4 86.8,84.4 90.1,84.4 93.5,84.4 96.8,84.4 100.2,84.4 103.6,84.4 106.9,84.4 110.3,84.4 113.6,84.4 117.0,84.4 120.3,84.4 123.7,84.4 127.0,84.4 130.4,84.4 133.8,84.4 137.1,84.4 140.5,84.4 143.8,84.4 147.2,84.4 150.5,84.4 153.9,84.4 157.2,84.4 160.6,84.4 164.0,84.4 167.3,84.4 170.7,84.4 174.0,84.4 177.4,84.4 180.7,84.4 184.1,84.4 187.4,84.4 190.8,84.4 194.2,84.4 197.5,84.4 200.9,84.4 204.2,84.4 207.6,84.4 210.9,84.4 214.3,84.4 217.7,84.4 221.0,84.4 224.4,84.4 227.7,84.4 231.1,84.4 234.4,84.4 237.8,84.4 241.1,84.4 244.5,84.4 247.9,84.4 251.2,84.4 254.6,84.4 257.9,84.4 261.3,84.4 264.6,84.4 268.0,84.4 271.3,84.4 274.7,84.4 278.1,84.4 281.4,84.4 284.8,84.4 288.1,84.4 291.5,84.4 294.8,84.4 298.2,84.4 301.5,84.4 304.9,84.4 308.3,84.4 311.6,84.4 315.0,84.4 318.3,84.4 321.7,84.4 325.0,84.4 328.4,84.4 331.7,84.4 335.1,84.4 338.5,84.4 341.8,84.4 345.2,84.4 348.5,84.4 351.9,84.4 355.2,84.4 358.6,84.4 361.9,84.4 365.3,84.4 368.7,84.4 372.0,84.4 375.4,84.4 378.7,84.4 382.1,84.4 385.4,84.4 388.8,84.4 392.1,84.4 395.5,84.4 398.9,84.4 402.2,84.4 405.6,84.4 408.9,84.4 412.3,84.4 415.6,84.4 419.0,84.4 422.3,84.6 425.7,85.1 429.1,85.8 432.4,86.6 435.8,87.5 439.1,88.6 442.5,89.8 445.8,91.1 449.2,92.5 452.6,94.0 455.9,95.5 459.3,97.2 462.6,98.9 466.0,100.8 469.3,102.7 472.7,104.7 476.0,106.8 479.4,108.9 482.8,111.1 486.1,113.4 489.5,115.8 492.8,118.2 496.2,120.7 499.5,123.2 502.9,125.9 506.2,128.5 509.6,131.3 513.0,134.1 516.3,137.0 519.7,139.9 523.0,142.9 526.4,146.0 529.7,149.1 533.1,152.2 536.4,155.4 539.8,158.7 543.2,162.1 546.5,165.4 549.9,168.9 553.2,172.4 556.6,175.9 559.9,179.5 563.3,183.2 566.6,186.9 570.0,190.6" fill="none" stroke="#1f6fb4" stroke-width="2.5"/>
+<rect x="76.7" y="54.0" width="97.3" height="242.0" fill="none" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="5 3"/><text x="81.7" y="69.0" font-weight="bold" fill="#c0392b">A</text>
+<rect x="261.3" y="54.0" width="124.2" height="242.0" fill="none" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="5 3"/><text x="266.3" y="69.0" font-weight="bold" fill="#c0392b">B</text>
+<rect x="476.0" y="54.0" width="94.0" height="242.0" fill="none" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="5 3"/><text x="481.0" y="69.0" font-weight="bold" fill="#c0392b">C</text>
+</svg>

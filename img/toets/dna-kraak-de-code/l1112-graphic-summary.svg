@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="600" height="300" fill="#f7fbfc"/>
+<text x="300" y="20" font-size="14" text-anchor="middle" font-weight="bold" fill="#1b2b34">Graphic summary (schets): query van 500 nt</text>
+<rect x="100" y="35" width="480" height="14" fill="#546e7a"/>
+<text x="90" y="47" font-size="13" text-anchor="end" font-weight="normal" fill="#1b2b34">query</text>
+<line x1="100" y1="49" x2="100" y2="56" stroke="#1b2b34"/><text x="100" y="68" font-size="11" text-anchor="middle" font-weight="normal" fill="#1b2b34">1</text>
+<line x1="196" y1="49" x2="196" y2="56" stroke="#1b2b34"/><text x="196" y="68" font-size="11" text-anchor="middle" font-weight="normal" fill="#1b2b34">100</text>
+<line x1="292" y1="49" x2="292" y2="56" stroke="#1b2b34"/><text x="292" y="68" font-size="11" text-anchor="middle" font-weight="normal" fill="#1b2b34">200</text>
+<line x1="388" y1="49" x2="388" y2="56" stroke="#1b2b34"/><text x="388" y="68" font-size="11" text-anchor="middle" font-weight="normal" fill="#1b2b34">300</text>
+<line x1="484" y1="49" x2="484" y2="56" stroke="#1b2b34"/><text x="484" y="68" font-size="11" text-anchor="middle" font-weight="normal" fill="#1b2b34">400</text>
+<line x1="580" y1="49" x2="580" y2="56" stroke="#1b2b34"/><text x="580" y="68" font-size="11" text-anchor="middle" font-weight="normal" fill="#1b2b34">500</text>
+<text x="90" y="101" font-size="13" text-anchor="end" font-weight="normal" fill="#1b2b34">hit 1</text>
+<rect x="100" y="90" width="480" height="14" fill="#d32f2f"/>
+<text x="90" y="131" font-size="13" text-anchor="end" font-weight="normal" fill="#1b2b34">hit 2</text>
+<rect x="100" y="120" width="460" height="14" fill="#d32f2f"/>
+<text x="90" y="161" font-size="13" text-anchor="end" font-weight="normal" fill="#1b2b34">hit 3</text>
+<line x1="250" y1="157" x2="400" y2="157" stroke="#1b2b34" stroke-width="1"/>
+<rect x="100" y="150" width="150" height="14" fill="#b0249b"/>
+<rect x="400" y="150" width="180" height="14" fill="#b0249b"/>
+<text x="90" y="191" font-size="13" text-anchor="end" font-weight="normal" fill="#1b2b34">hit 4</text>
+<rect x="300" y="180" width="120" height="14" fill="#2e7d32"/>
+<text x="90" y="221" font-size="13" text-anchor="end" font-weight="normal" fill="#1b2b34">hit 5</text>
+<rect x="460" y="210" width="60" height="14" fill="#212121"/>
+<text x="20" y="252" font-size="12" text-anchor="start" font-weight="normal" fill="#1b2b34">Kleur = scoreklasse (bit-score van de HSP):</text>
+<rect x="20" y="264" width="26" height="12" fill="#212121"/><text x="52" y="275" font-size="12" text-anchor="start" font-weight="normal" fill="#1b2b34">&lt; 40</text>
+<rect x="132" y="264" width="26" height="12" fill="#1e40af"/><text x="164" y="275" font-size="12" text-anchor="start" font-weight="normal" fill="#1b2b34">40–50</text>
+<rect x="244" y="264" width="26" height="12" fill="#2e7d32"/><text x="276" y="275" font-size="12" text-anchor="start" font-weight="normal" fill="#1b2b34">50–80</text>
+<rect x="356" y="264" width="26" height="12" fill="#b0249b"/><text x="388" y="275" font-size="12" text-anchor="start" font-weight="normal" fill="#1b2b34">80–200</text>
+<rect x="468" y="264" width="26" height="12" fill="#d32f2f"/><text x="500" y="275" font-size="12" text-anchor="start" font-weight="normal" fill="#1b2b34">≥ 200</text>
+</svg>

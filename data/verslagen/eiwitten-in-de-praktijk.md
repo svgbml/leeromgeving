@@ -1,16 +1,168 @@
 # Eiwitten in de praktijk
 
-Jaar 1 · Periode 3 · 326 onderwerpen uit de collegeslides.
+Module Eiwitten, onmisbaar voor de cel · jaar 1, periode 3 · Biologie en Medisch Laboratoriumonderzoek
 
-*Dit verslag is samengesteld uit de kaarten van deze module, zodat je de stof achter elkaar kunt doorlezen. De bron staat bij elk onderdeel. Kaarten over de organisatie van de module (lesinfo) staan er niet in.*
+*Laatst bijgewerkt: 5 december 2026 — per les uitgewerkt in onderwerpen (kern, uitleg, voorbeeld, veelgemaakte fouten en controlevragen), met daaronder de collegeslides in steekwoorden.*
 
-## Les 1 – Eiwitten: vorm, functie en basisbiochemie
+Dit verslag volgt de lessen van de module. Per les staan eerst de onderwerpen in eigen woorden uitgewerkt: wat de kern is, hoe het werkt, een uitgewerkt voorbeeld of rekenvoorbeeld, de fouten die vaak gemaakt worden en een paar controlevragen om jezelf te toetsen. Daaronder staan de collegeslides in steekwoorden, zodat je kunt nagaan wat er in de les precies voorbijkwam.
+
+## **Lesoverzicht**
+
+| Les | Onderwerp | Leeruitkomst | Toetsonderdeel |
+| :-: | :-- | :-: | :-- |
+| 1 | Eiwitten: vorm, functie en basisbiochemie | LU1 | Theorietoets (Remindo), week 6 |
+| 2 | Hart, vaten en bloed | LU1 | Theorietoets (Remindo), week 6 |
+| 3 | Nieren en longen | LU1 | Theorietoets (Remindo), week 6 |
+| 4 | Neurologie | LU1 | Theorietoets (Remindo), week 6 |
+| 5 | Immunologie deel 1 | LU1 | Theorietoets (Remindo), week 6 |
+| 6 | Immunologie deel 2 | LU1 | Theorietoets (Remindo), week 6 |
+| 7 | Onderzoeksplan: informatietrechter | LU3 | Onderzoeksplan (week 8) en assessment |
+| 8 | Onderzoeksplan: doel en hypothese | LU3 | Onderzoeksplan (week 8) en assessment |
+| 9 | Onderzoeksplan: materiaal en methode | LU3 | Onderzoeksplan (week 8) en assessment |
+| 10 | ELISA-resultaten verwerken | LU2 | Praktijktoets (week 7) en posterpresentatie (week 8) |
+| 11 | Microscopiepreparaten fotograferen | LU2 | Posterpresentatie (week 8) |
+
+## **Opbouw en toetsing van de module**
+
+De module (15 EC) heeft drie leeruitkomsten:
+
+| Leeruitkomst | Inhoud | Toets | EC | Eerste kans | Tweede kans |
+| :-- | :-- | :-- | :-: | :-: | :-: |
+| LU1 Eiwitten, vorm en functie | Basisbiochemie van eiwitten en hun rol in bloed, hart en vaten, nieren en longen, zenuwstelsel en afweer; toepassen in een casus | Digitale kennistoets (Remindo) | 5 | week 6 | week 10 |
+| LU2 Eiwitten in de praktijk | Histotechniek, eiwitisolatie, Bradford, ELISA en SDS-PAGE; labjournaal | Praktijktoets en Engelstalige posterpresentatie | 4 | week 7–8 | week 8–9 |
+| LU3 Onderzoek voorbereiden, uitvoeren en uitwerken | Projecten biotechnologie, oncologie of infectieziekten | Onderzoeksplan, mondeling assessment en procesbeoordeling | 6 | week 8 | week 10 |
+
+Een paar praktische punten uit de weekplanning:
+
+- In week 4 komt een oefentoets voor LU1 beschikbaar in Remindo. Week 6 is de kennistoets op de pc; in week 9 is de inzage.
+- In de les over nieren en longen start een groepscasus (een patiënt, ‘casus John’), waaraan je met 3–4 studenten werkt; de eindpresentaties zijn in week 5.
+- De Bradford-bepaling in week 3 is formatief: een oefening voor de praktijktoets.
+- Alle toetsen worden individueel afgelegd.
+- Voorkennis die in de lessen terugkomt: de havo-examenstof over het zenuwstelsel (neurale regulatie) en de afweer. Lees ter voorbereiding de bijbehorende hoofdstukken uit Campbell (o.a. hoofdstuk 47 tot en met 49).
+
+## **Les 1 – Eiwitten: vorm, functie en basisbiochemie**
+
+### Waarom eiwitten?
+
+**Kern.** Eiwitten voeren de meeste processen in de cel uit. Ze zijn er in heel veel vormen, en die vorm bepaalt wat ze kunnen.
+
+Eiwitten maken meer dan de helft van de droge massa van een cel uit. Ze zijn enzym, transporteur, bouwstof, signaalstof, receptor of antilichaam. Daarom komen ze in elk vakgebied van het lab terug: in de biotechnologie (enzymen bij gisting en productie), de oncologie (ontregelde signaaleiwitten), de forensische analyse (eiwitten in sporen) en bij infectieziekten (toxines, antilichamen).
+
+| Functie | Voorbeeld | Wat het doet |
+| :-- | :-- | :-- |
+| Katalyse | amylase, lactaatdehydrogenase | versnelt een reactie |
+| Transport | hemoglobine, membraantransporters | vervoert stoffen |
+| Opslag | ovalbumine, ferritine | slaat aminozuren of ijzer op |
+| Structuur | collageen, keratine | geeft stevigheid |
+| Beweging | actine, myosine | spiercontractie |
+| Signalering | insuline, receptoren | geeft boodschappen door |
+| Afweer | antilichamen | herkent ziekteverwekkers |
+
+**Veelgemaakte fout.** Denken dat ‘eiwit’ vooral voeding is. In de cel gaat het om de functie van specifieke eiwitten, en die hangt af van hun 3D-vorm.
+
+**Controlevragen**
+
+1. Noem vier functies van eiwitten met een voorbeeld.
+2. Waarom is een eiwit dat verkeerd gevouwen is meestal niet meer werkzaam?
+
+### Aminozuren en de peptidebinding
+
+**Kern.** Een eiwit is een keten van aminozuren (polypeptide), gekoppeld met peptidebindingen. De 20 aminozuren verschillen alleen in hun zijketen.
+
+Elk aminozuur heeft een centraal koolstofatoom met een aminogroep, een carboxylgroep, een waterstofatoom en een zijketen (R-groep). Bij een condensatiereactie reageert de carboxylgroep van het ene aminozuur met de aminogroep van het volgende: er ontstaat een peptidebinding en er komt één watermolecuul vrij. De keten heeft een begin met een vrije aminogroep (N-terminus) en een eind met een vrije carboxylgroep (C-terminus); eiwitten worden van N naar C gemaakt en opgeschreven.
+
+| Groep zijketens | Eigenschap | Voorbeelden |
+| :-- | :-- | :-- |
+| Apolair (hydrofoob) | mijdt water, zit vaak binnenin | valine, leucine, fenylalanine |
+| Polair, ongeladen | vormt H-bruggen | serine, threonine, asparagine |
+| Zuur (negatief bij pH 7) | ionbindingen | aspartaat, glutamaat |
+| Basisch (positief bij pH 7) | ionbindingen | lysine, arginine, histidine |
+
+Negen aminozuren zijn essentieel: die kan het lichaam niet zelf maken en moeten uit de voeding komen.
+
+**Rekenvoorbeeld.** Een keten van 150 aminozuren heeft 149 peptidebindingen; bij de vorming kwamen 149 watermoleculen vrij. Met een gemiddelde restmassa van 110 Da weegt het eiwit ongeveer 150 × 110 = 16 500 Da = 16,5 kDa.
+
+**Veelgemaakte fout.** n peptidebindingen bij n aminozuren tellen; het zijn er n − 1.
+
+**Controlevragen**
+
+1. Welke groepen reageren bij het vormen van een peptidebinding, en wat komt er vrij?
+2. Hoeveel aminozuren heeft een eiwit van ongeveer 44 kDa?
+3. Waarom zit een valine meestal binnenin een eiwit en een lysine aan de buitenkant?
+
+### De vier structuurniveaus
+
+**Kern.** De volgorde van aminozuren (primair) bepaalt de lokale vouwing (secundair), de 3D-vorm (tertiair) en de samenwerking van ketens (quaternair).
+
+| Niveau | Wat | Bijeengehouden door |
+| :-- | :-- | :-- |
+| Primair | volgorde van aminozuren | peptidebindingen (covalent) |
+| Secundair | alfa-helix, bèta-sheet, random coil | H-bruggen tussen C=O en N–H van de backbone |
+| Tertiair | 3D-vorm van één keten | hydrofobe interacties, H-bruggen, ionbindingen, disulfidebruggen tussen zijketens |
+| Quaternair | meerdere ketens samen | dezelfde interacties, maar tussen ketens |
+
+In een alfa-helix vormt de C=O van een aminozuur een waterstofbrug met de N–H van het aminozuur vier plaatsen verder in dezelfde keten. In een bèta-sheet liggen stukken keten naast elkaar (parallel of antiparallel) en lopen de waterstofbruggen tussen die stukken. De belangrijkste drijvende kracht van de tertiaire vouwing is het hydrofobe effect: apolaire zijketens verzamelen zich in de kern, weg van het water. Disulfidebruggen tussen twee cysteïnes zijn de enige covalente bindingen die de vouwing vastzetten.
+
+**Voorbeeld: sikkelcelanemie.** In β-globine staat op positie 6 valine in plaats van glutamaat. Die ene ruil in de primaire structuur legt een hydrofoob plekje op het oppervlak. In de zuurstofarme vorm haken hemoglobinemoleculen daardoor aan elkaar tot vezels, en de rode bloedcel wordt sikkelvormig.
+
+**Veelgemaakte fouten.**
+
+- De secundaire structuur toeschrijven aan zijketens; het gaat om de backbone.
+- Denken dat elk eiwit een quaternaire structuur heeft; alleen eiwitten met meer dan één keten (hemoglobine, LDH) hebben die.
+
+**Controlevragen**
+
+1. Welke bindingen verbreek je als je een eiwit kookt, en welke niet?
+2. Leg uit waarom één aminozuurverandering de functie van een eiwit kan veranderen.
+3. Hoeveel subeenheden heeft hemoglobine?
+
+### Vouwing, denaturatie en de omgeving
+
+**Kern.** Een eiwit vouwt in zijn natuurlijke omgeving in de juiste vorm. Warmte, pH, zout en oplosmiddelen kunnen die vorm verstoren (denaturatie).
+
+In de cel helpen chaperonnes nieuwe of beschadigde eiwitten bij het vouwen. Bij denaturatie gaat de 3D-vorm verloren maar blijft de primaire structuur intact. Vaak is het onomkeerbaar, omdat ontvouwen eiwitten met hun hydrofobe delen aan elkaar gaan plakken.
+
+De pH bepaalt de lading van zure en basische zijketens. Bij de pH gelijk aan het iso-elektrisch punt (pI) is de nettolading nul en is het eiwit het minst oplosbaar; boven de pI is het negatief, eronder positief. Een sterke pH-verandering verbreekt ionbindingen en waterstofbruggen.
+
+**Voorbeeld.** Een protease uit wasmiddel is het actiefst bij 50 °C. Bij 70 °C denatureert het en na afkoelen blijft de activiteit laag: de denaturatie is onomkeerbaar.
+
+**Veelgemaakte fout.** Zeggen dat bij denaturatie ‘de peptidebindingen breken’. Dat is hydrolyse, iets anders.
+
+**Controlevragen**
+
+1. Wat is de nettolading van een eiwit met pI 5 bij pH 7?
+2. Waarom vouwt een gekookt eiwit niet terug als het afkoelt?
+
+### Regulatie, modificatie en signalering
+
+**Kern.** Cellen zetten eiwitten snel aan of uit met chemische modificaties, en geven signalen door met cascades van eiwit-eiwitinteracties.
+
+- **Fosforylering:** een kinase zet een fosfaatgroep op serine, threonine of tyrosine; een fosfatase haalt hem eraf. De lading en vaak de vorm veranderen, dus ook de activiteit.
+- **Andere modificaties:** glycosylering (suikers), acetylering, en het afknippen van een stuk keten bij de activatie van verteringsenzymen.
+- **Membraaneiwitten en signalen:** een hormoon bindt een receptor; bij een G-eiwitgekoppelde receptor (GPCR) wordt via een G-eiwit het enzym adenylaatcyclase actief, dat veel cAMP (second messenger) maakt. cAMP activeert proteïnekinase A, dat weer veel doeleiwitten fosforyleert. Omdat elke stap een enzym is, wordt het signaal versterkt (amplificatie).
+
+**Controlevragen**
+
+1. Waarom heeft een kleine hoeveelheid hormoon via een GPCR toch een groot effect?
+2. Welk enzym haalt een fosfaatgroep van een eiwit af?
+
+### Bioinformatica: van DNA naar eiwit
+
+**Kern.** Sequenties van genen en eiwitten zoek je op in databanken en vergelijk je met software; ook dat in-silico-werk is onderzoek.
+
+In de les werk je met NCBI, een van de grote databanken (naast bijvoorbeeld UniProt). Je zoekt de sequentie van een eiwit op, vergelijkt die met BLAST met verwante eiwitten en kijkt welke stukken geconserveerd zijn. Zo zie je ook wat het effect kan zijn van een mutatie op het eiwit. Leg vast welke databank, welke zoekterm en welke instellingen je gebruikte, zodat iemand anders je resultaat kan herhalen.
+
+**Controlevraag.** Waarom is een aminozuur dat in alle verwante soorten hetzelfde is, waarschijnlijk belangrijk voor de functie?
+
+### Collegeslides in steekwoorden
+
+*Hieronder de inhoud van de collegeslides van deze les, in steekwoorden, met de bron bij elk onderdeel.*
 
 46 onderdelen · Theorietoets.
 
-### Eiwitten: vorm, functie en basisbiochemie
+#### Eiwitten: vorm, functie en basisbiochemie
 
-#### Proteinen / Eiwitten
+**Proteinen / Eiwitten**
 
 - Meer dan 50% van de droge massa van de meeste cellen bestaat uit eiwit
 
@@ -18,7 +170,7 @@ Jaar 1 · Periode 3 · 326 onderwerpen uit de collegeslides.
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 4.*
 
-#### Waarom eiwitten?
+**Waarom eiwitten?**
 
 - De uitvoerders van de meeste biologische processen. En daarom binnen alle vakgebieden relevant.
 
@@ -36,7 +188,7 @@ Jaar 1 · Periode 3 · 326 onderwerpen uit de collegeslides.
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 5.*
 
-#### Protein functions
+**Protein functions**
 
 - Enzymatic proteins
 
@@ -84,7 +236,7 @@ Jaar 1 · Periode 3 · 326 onderwerpen uit de collegeslides.
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 6.*
 
-#### Function: Coordination of an organism’s
+**Function: Coordination of an organism’s**
 
 - activities
 
@@ -180,7 +332,7 @@ Jaar 1 · Periode 3 · 326 onderwerpen uit de collegeslides.
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 7.*
 
-#### Structuur van eiwitten
+**Structuur van eiwitten**
 
 - Voor het uitvoeren van een specifieke functie is een specifieke structuur nodig.
 
@@ -192,7 +344,7 @@ Jaar 1 · Periode 3 · 326 onderwerpen uit de collegeslides.
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 8.*
 
-#### Protein Structure and Function
+**Protein Structure and Function**
 
 - The specific activities of proteins result from their intricate three-dimensional architecture
 
@@ -202,7 +354,7 @@ Jaar 1 · Periode 3 · 326 onderwerpen uit de collegeslides.
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 9.*
 
-#### Eiwitten zijn poly-peptiden
+**Eiwitten zijn poly-peptiden**
 
 - Eiwitten zijn (onvertakte) polymeren gebouwd uit een set van 20 amino zuren
 
@@ -216,7 +368,7 @@ Jaar 1 · Periode 3 · 326 onderwerpen uit de collegeslides.
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 10.*
 
-#### Peptides
+**Peptides**
 
 - Hier wordt een 3e aminozuur
 
@@ -228,7 +380,7 @@ Jaar 1 · Periode 3 · 326 onderwerpen uit de collegeslides.
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 12.*
 
-#### Amino acid
+**Amino acid**
 
 - subunits
 
@@ -258,7 +410,7 @@ Jaar 1 · Periode 3 · 326 onderwerpen uit de collegeslides.
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 13.*
 
-#### Polypeptiden terminologie
+**Polypeptiden terminologie**
 
 - Peptide = kort aminozuur polymeer
 
@@ -276,7 +428,7 @@ Jaar 1 · Periode 3 · 326 onderwerpen uit de collegeslides.
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 14.*
 
-#### 2e orde binding: waterstofbruggen tussen de carboxyl en aminogroepen van de ‘backbone’
+**2e orde binding: waterstofbruggen tussen de carboxyl en aminogroepen van de ‘backbone’**
 
 - De R groepen doen nog niet mee!
 
@@ -292,7 +444,7 @@ Jaar 1 · Periode 3 · 326 onderwerpen uit de collegeslides.
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 15.*
 
-#### 2e orde structuur: beta (pleated) sheet
+**2e orde structuur: beta (pleated) sheet**
 
 - β Sheets: Plaatvormige ruimtelijke structuur
 
@@ -312,7 +464,7 @@ Jaar 1 · Periode 3 · 326 onderwerpen uit de collegeslides.
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 16.*
 
-#### Random Coils
+**Random Coils**
 
 - Weinig eiwitten bestaan alleen uit -helix of - pleated sheet
 
@@ -322,7 +474,7 @@ Jaar 1 · Periode 3 · 326 onderwerpen uit de collegeslides.
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 18.*
 
-#### Eiwit structuur: 3e orde
+**Eiwit structuur: 3e orde**
 
 - Bij de 3° structuur worden er verbindingen aangelegd tussen de restgroepen
 
@@ -332,7 +484,7 @@ Jaar 1 · Periode 3 · 326 onderwerpen uit de collegeslides.
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 19.*
 
-#### De 20 fundamentele aminozuren
+**De 20 fundamentele aminozuren**
 
 - Nonpolar side chains; hydrophobic
 
@@ -390,7 +542,7 @@ Jaar 1 · Periode 3 · 326 onderwerpen uit de collegeslides.
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 20.*
 
-#### Essentieel vs niet essentieel
+**Essentieel vs niet essentieel**
 
 - Niet essentiële kunnen gemaakt worden door het lichaam
 
@@ -400,7 +552,7 @@ Jaar 1 · Periode 3 · 326 onderwerpen uit de collegeslides.
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 25.*
 
-#### Terug naar de 3e orde:
+**Terug naar de 3e orde:**
 
 - Bij de 3° structuur worden er verbindingen aangelegd tussen de restgroepen
 
@@ -420,7 +572,7 @@ Jaar 1 · Periode 3 · 326 onderwerpen uit de collegeslides.
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 26.*
 
-#### De 3D organisatie van elk atoom in het eiwit molecuul
+**De 3D organisatie van elk atoom in het eiwit molecuul**
 
 - Omvat de peptidebinding, de zijketens maar ook niet aminozuur atomen zoals inorganische co-factoren (e.g. metaalionen) en organische co-factoren (vitamines of derivaten hiervan) .
 
@@ -432,7 +584,7 @@ Jaar 1 · Periode 3 · 326 onderwerpen uit de collegeslides.
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 28.*
 
-#### Tertiary Structure
+**Tertiary Structure**
 
 - Quaternary Structure
 
@@ -444,9 +596,9 @@ Jaar 1 · Periode 3 · 326 onderwerpen uit de collegeslides.
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 29.*
 
-### From DNA to protein
+#### From DNA to protein
 
-#### A single change can
+**A single change can**
 
 - have a big effect.
 
@@ -460,7 +612,7 @@ Jaar 1 · Periode 3 · 326 onderwerpen uit de collegeslides.
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 33.*
 
-#### Hands - on
+**Hands - on**
 
 - Tijd om aan het werk te gaan.
 
@@ -470,7 +622,7 @@ Jaar 1 · Periode 3 · 326 onderwerpen uit de collegeslides.
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 34.*
 
-#### Waarom bioinformatica?
+**Waarom bioinformatica?**
 
 - What is bioinformatics ?
 
@@ -490,7 +642,7 @@ Jaar 1 · Periode 3 · 326 onderwerpen uit de collegeslides.
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 35.*
 
-#### The National Center for Biotechnology Information (NCBI)
+**The National Center for Biotechnology Information (NCBI)**
 
 - Created in 1988 as a part of the
 
@@ -510,7 +662,7 @@ Jaar 1 · Periode 3 · 326 onderwerpen uit de collegeslides.
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 36.*
 
-#### NCBI, een van de vele databases
+**NCBI, een van de vele databases**
 
 - Veel bioinformatica toepassingen zijn gratis publiek toegankelijk en ook gebruiksvriendelijk gemaakt
 
@@ -528,7 +680,7 @@ Jaar 1 · Periode 3 · 326 onderwerpen uit de collegeslides.
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 37.*
 
-#### NCBI
+**NCBI**
 
 - Database wordt regelmatig bijgewerkt
 
@@ -544,7 +696,7 @@ Jaar 1 · Periode 3 · 326 onderwerpen uit de collegeslides.
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 39.*
 
-#### In silico onderzoek is ook onderzoek!
+**In silico onderzoek is ook onderzoek!**
 
 - Computerwerk is ook deel van laboratoriumonderzoek
 
@@ -566,7 +718,7 @@ Jaar 1 · Periode 3 · 326 onderwerpen uit de collegeslides.
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 40.*
 
-#### De sequentie van de aanwezige aminozuren bepalen de vouwing en daarmee mede de 3-D structuur van een eiwit
+**De sequentie van de aanwezige aminozuren bepalen de vouwing en daarmee mede de 3-D structuur van een eiwit**
 
 - De functie van een eiwit wordt bepaald door zijn 3-D structuur.
 
@@ -576,7 +728,7 @@ Jaar 1 · Periode 3 · 326 onderwerpen uit de collegeslides.
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 42.*
 
-#### Eiwit modificaties
+**Eiwit modificaties**
 
 - Elke vorm van modificatie kan de structuur en daarmee de functie van een eiwit beïnvloeden.
 
@@ -596,7 +748,7 @@ Jaar 1 · Periode 3 · 326 onderwerpen uit de collegeslides.
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 43.*
 
-#### Eiwitactiviteit wordt in cellen vaak gereguleerd door (chemische) modificaties
+**Eiwitactiviteit wordt in cellen vaak gereguleerd door (chemische) modificaties**
 
 - Veel van deze modificaties worden pas NA de translatie (RNA>Eiwit) aangebracht:
 
@@ -606,7 +758,7 @@ Jaar 1 · Periode 3 · 326 onderwerpen uit de collegeslides.
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 44.*
 
-#### Vouwing van eiwitten
+**Vouwing van eiwitten**
 
 - Hollow
 
@@ -626,21 +778,21 @@ Jaar 1 · Periode 3 · 326 onderwerpen uit de collegeslides.
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 45.*
 
-#### Een eiwit en zijn omgeving
+**Een eiwit en zijn omgeving**
 
 De (3D) structuur van een eiwit is passend bij zijn locatie en functie.
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 49.*
 
-### Eiwitten: vorm, functie en basisbiochemie
+#### Eiwitten: vorm, functie en basisbiochemie
 
-#### Enzym interactie met substraat: ‘lock and key’
+**Enzym interactie met substraat: ‘lock and key’**
 
 Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 51.*
 
-#### Wat beïnvloedt de structuur van een eiwit?
+**Wat beïnvloedt de structuur van een eiwit?**
 
 - De vouwing van een eiwit wordt mede bepaald door de primaire structuur:
 
@@ -652,7 +804,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 52.*
 
-#### pH, [zout] , Temperatuur etc. kunnen een eiwit doen veranderen.
+**pH, [zout] , Temperatuur etc. kunnen een eiwit doen veranderen.**
 
 - Zure augurken, Yoghurt, Ceviche (vis ‘gegaard’ in zuur)
 
@@ -664,7 +816,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 53.*
 
-#### Eiwit structuur
+**Eiwit structuur**
 
 - Denaturatie
 
@@ -684,7 +836,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 54.*
 
-#### pH en lading
+**pH en lading**
 
 - pH oplossing > dan pKa van ioniseerbare groep  groep in basische vorm (gedeprotoneerd / anion, -)
 
@@ -694,9 +846,9 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 55.*
 
-### Normal protein
+#### Normal protein
 
-#### Eiwit – interactie
+**Eiwit – interactie**
 
 - Eiwit interactie met andere moleculen
 
@@ -716,7 +868,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 60.*
 
-#### Eiwit interacties van membraan-eiwitten
+**Eiwit interacties van membraan-eiwitten**
 
 - Enzymes
 
@@ -744,7 +896,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 61.*
 
-#### Signaling: Cascades of molecular interactions relay signals from receptors to target molecules in the cell
+**Signaling: Cascades of molecular interactions relay signals from receptors to target molecules in the cell**
 
 - Plasma membrane
 
@@ -766,9 +918,9 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 62.*
 
-### Second messengers, combination GPCR
+#### Second messengers, combination GPCR
 
-#### Amplification
+**Amplification**
 
 - Reception
 
@@ -808,7 +960,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 68.*
 
-#### Wat hebben we geleerd?
+**Wat hebben we geleerd?**
 
 - Eiwit structuur
 
@@ -824,9 +976,9 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx, slide 69.*
 
-### Kernvraag
+#### Kernvraag
 
-#### Noem vier functies die eiwitten in een organisme kunnen hebben, met van elk een voorbeeld.
+**Noem vier functies die eiwitten in een organisme kunnen hebben, met van elk een voorbeeld.**
 
 - Katalyse: enzymen versnellen reacties, bijvoorbeeld amylase dat zetmeel splitst.
 
@@ -852,7 +1004,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx.*
 
-#### Welke interacties bepalen de tertiaire structuur van een eiwit?
+**Welke interacties bepalen de tertiaire structuur van een eiwit?**
 
 - Hydrofobe interacties: apolaire zijketens zoeken elkaar op in de kern, weg van het water. Dit is de belangrijkste drijvende kracht.
 
@@ -876,7 +1028,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx.*
 
-#### Welke omstandigheden kunnen een eiwit denatureren, en wat gebeurt er dan precies?
+**Welke omstandigheden kunnen een eiwit denatureren, en wat gebeurt er dan precies?**
 
 - Hitte: de thermische beweging verbreekt de waterstofbruggen en hydrofobe interacties die de vouwing bij elkaar houden.
 
@@ -890,13 +1042,108 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-1_Eiwitten, vorm functie en basis biochemie- studenten.pptx.*
 
-## Les 2 – Hart, vaten en bloed
+## **Les 2 – Hart, vaten en bloed**
+
+### Transport in een groot lichaam
+
+**Kern.** Diffusie werkt alleen over korte afstanden; een groot dier heeft daarom een bloedsomloop die stoffen snel door het lichaam pompt.
+
+De tijd die diffusie kost, neemt toe met het kwadraat van de afstand. Over een paar micrometer (van capillair naar cel) gaat het snel, over centimeters zou het uren tot dagen duren. Het hart pompt bloed door de vaten (bulkstroom); pas in de capillairen gaat de uitwisseling met de weefsels weer via diffusie.
+
+### De dubbele bloedsomloop en het hart
+
+**Kern.** Zoogdieren hebben een kleine bloedsomloop (rechterkamer → longen → linkerboezem) en een grote bloedsomloop (linkerkamer → lichaam → rechterboezem).
+
+Route van het bloed, beginnend in de rechterboezem:
+
+1. Rechterboezem (via de holle aders, zuurstofarm)
+2. Rechterkamer
+3. Longslagader (zuurstofarm!)
+4. Longcapillairen: CO₂ eruit, O₂ erin
+5. Longaders (zuurstofrijk) → linkerboezem
+6. Linkerkamer → aorta → slagaders → capillairen in de organen → aders → holle aders
+
+Kleppen tussen boezems en kamers (AV-kleppen) en bij de uitgang van de kamers (halvemaanvormige kleppen) zorgen dat het bloed maar één kant op stroomt. De linkerkamer heeft de dikste wand, omdat die het bloed met hoge druk door de hele grote circulatie moet pompen.
+
+**Hartcyclus.** In de systole trekken de kamers samen en wordt bloed weggepompt; in de diastole ontspant het hart en vult het zich.
+
+**Rekenvoorbeeld.** Hartminuutvolume = hartfrequentie × slagvolume. In rust: 70 × 70 mL = 4,9 L/min. Bij inspanning: 150 × 110 mL = 16,5 L/min.
+
+**Veelgemaakte fout.** ‘Slagaders vervoeren zuurstofrijk bloed.’ Een slagader voert bloed van het hart af; de longslagader vervoert juist zuurstofarm bloed.
+
+**Controlevragen**
+
+1. Welke weg legt een rode bloedcel af van de holle ader tot de aorta?
+2. Bereken het slagvolume bij 18 L/min en 160 slagen per minuut.
+
+### Het hartritme
+
+**Kern.** Het hart maakt zijn eigen ritme in de SA-knoop; het zenuwstelsel stelt het tempo bij.
+
+1. De SA-knoop (pacemaker) in de rechterboezem depolariseert spontaan.
+2. De impuls loopt over de boezems, die samentrekken.
+3. De AV-knoop vertraagt de impuls ongeveer 0,1 s, zodat de boezems leeg kunnen lopen.
+4. Via de bundel van His en de Purkinjevezels trekken de kamers van de punt naar boven samen.
+
+De sympathicus (noradrenaline, en adrenaline uit het bijniermerg) verhoogt de frequentie en de kracht; de parasympathicus (nervus vagus, acetylcholine) verlaagt de frequentie. Op een ECG zie je deze elektrische activiteit terug.
+
+**Controlevraag.** Wat zou er gebeuren als de AV-knoop de impuls niet vertraagt?
+
+### Bloedvaten, bloeddruk en stroomsnelheid
+
+**Kern.** De bouw van een vat past bij de druk en de functie. De druk daalt van aorta naar holle aders; de stroomsnelheid is het laagst in de capillairen, omdat hun totale doorsnede het grootst is.
+
+| Vat | Bouw | Druk | Functie |
+| :-- | :-- | :-- | :-- |
+| Slagader | dikke elastische wand met glad spierweefsel | hoog, schommelt (120/80 mmHg) | bloed van het hart af |
+| Arteriool | spierlaag die de doorsnede regelt | daalt sterk | verdeelt bloed over capillairbedden |
+| Capillair | één laag endotheel | laag, gelijkmatig | uitwisseling met weefsel |
+| Ader | dunne wand, kleppen | laag | bloed terug naar het hart, geholpen door spierpomp |
+
+Bloeddruk noteer je als systolisch/diastolisch, bijvoorbeeld 120/80 mmHg. Bij een meting met een manchet hoor je de eerste tonen bij de systolische druk en verdwijnen ze bij de diastolische druk. Drukreceptoren in de aorta en halsslagaders (baroreceptoren) geven een daling door aan de hersenstam, die het hart sneller laat kloppen en de arteriolen vernauwt. Bij staan trekt de zwaartekracht bloed naar de benen; kleppen in de aders en de spierpomp helpen het terug.
+
+**Uitwisseling in de capillairen.** Aan het begin van een capillair is de bloeddruk hoger dan de osmotische druk van de plasma-eiwitten, dus vocht gaat het weefsel in. Aan het eind is de bloeddruk lager en gaat een deel terug. Het overschot gaat via de lymfevaten terug naar het bloed. Te weinig albumine in het bloed leidt tot oedeem.
+
+**Veelgemaakte fout.** ‘In de capillairen stroomt het bloed snel, want ze zijn smal.’ Het gaat om de totale doorsnede van alle capillairen samen, en die is enorm.
+
+**Controlevragen**
+
+1. Waarom schommelt de druk in de aorta wel en in de capillairen niet?
+2. Waarom ontstaat oedeem als het albuminegehalte in het bloed daalt?
+
+### Bloed
+
+**Kern.** Bloed bestaat uit plasma met opgeloste stoffen en uit cellen: rode bloedcellen, witte bloedcellen en bloedplaatjes.
+
+- Plasma (ongeveer 55%): water, zouten, plasma-eiwitten (albumine, stollingsfactoren, antilichamen), voedingsstoffen, hormonen, afvalstoffen.
+- Rode bloedcellen: vervoer van O₂ (en deels CO₂) met hemoglobine; bij zoogdieren zonder kern.
+- Witte bloedcellen: afweer (zie les 5 en 6).
+- Bloedplaatjes: stolling.
+
+### Hormonen en signalering
+
+**Kern.** Cellen communiceren met signaalstoffen over korte afstand (paracrien, autocrien) of lange afstand via het bloed (endocrien). Het type receptor hangt af van de oplosbaarheid van het hormoon.
+
+| | Wateroplosbaar hormoon | Vetoplosbaar hormoon |
+| :-- | :-- | :-- |
+| Voorbeelden | adrenaline, insuline, ADH | steroïdhormonen (cortisol, aldosteron), schildklierhormoon |
+| Receptor | in het celmembraan | in cytoplasma of kern |
+| Werking | via second messengers en een cascade | het complex werkt als transcriptiefactor |
+| Snelheid | seconden tot minuten | uren |
+
+De fight-or-flightreactie is een voorbeeld: adrenaline laat het hart sneller kloppen, de luchtwegen verwijden en glycogeen in de lever afbreken.
+
+**Controlevraag.** Waarom werkt adrenaline sneller dan cortisol?
+
+### Collegeslides in steekwoorden
+
+*Hieronder de inhoud van de collegeslides van deze les, in steekwoorden, met de bron bij elk onderdeel.*
 
 46 onderdelen · Theorietoets.
 
-### Hart, vaten en bloed
+#### Hart, vaten en bloed
 
-#### Voor
+**Voor**
 
 - kennis
 
@@ -904,7 +1151,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 3.*
 
-#### Transport of substances throughout the body
+**Transport of substances throughout the body**
 
 - Main transport routes
 
@@ -918,7 +1165,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 5.*
 
-#### Diffusion
+**Diffusion**
 
 - Diffusion time is proportional to the square of the distance
 
@@ -932,9 +1179,9 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 6.*
 
-### Similarities in cardiovascular systems
+#### Similarities in cardiovascular systems
 
-#### Mammalian circulation (1)
+**Mammalian circulation (1)**
 
 - Blood begins its flow with the right ventricle pumping blood to the lungs
 
@@ -946,7 +1193,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 9.*
 
-#### Mammalian circulation (2)
+**Mammalian circulation (2)**
 
 - The aorta provides blood to the heart through the coronary arteries
 
@@ -956,7 +1203,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 10.*
 
-#### The Mammalian Heart: A Closer Look
+**The Mammalian Heart: A Closer Look**
 
 - A closer look at the mammalian heart provides a better understanding of double circulation
 
@@ -966,9 +1213,9 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 11.*
 
-### Ventraal aanzicht
+#### Ventraal aanzicht
 
-#### Cycle of contraction
+**Cycle of contraction**
 
 - The heart contracts and relaxes in a rhythmic cycle called the cardiac cycle
 
@@ -986,7 +1233,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 14.*
 
-#### Atrial and
+**Atrial and**
 
 - ventricular diastole
 
@@ -1016,7 +1263,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 17.*
 
-#### Control of blood flow
+**Control of blood flow**
 
 - Four valves prevent backflow of blood in the heart
 
@@ -1026,7 +1273,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 18.*
 
-#### Rate & output
+**Rate & output**
 
 - The heart rate, also called the pulse, is the number of beats per minute
 
@@ -1036,7 +1283,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 19.*
 
-#### Maintaining the Heart’s Rhythmic Beat
+**Maintaining the Heart’s Rhythmic Beat**
 
 - Some cardiac muscle cells are self-excitable, meaning they contract without any signal from the nervous system
 
@@ -1048,7 +1295,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 20.*
 
-#### Pulse from node to ventricular muscle tissue
+**Pulse from node to ventricular muscle tissue**
 
 - Impulses from the SA node travel to the atrioventricular (AV) node
 
@@ -1058,7 +1305,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 21.*
 
-#### Sympatisch en parasympathisch
+**Sympatisch en parasympathisch**
 
 - The pacemaker is regulated by two portions of the nervous system: the sympathetic and parasympathetic divisions parts of the autonomic nervous system
 
@@ -1070,7 +1317,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 24.*
 
-#### Blood vessel structure and function
+**Blood vessel structure and function**
 
 - Patterns of blood pressure and flow reflect the structure and arrangement of blood vessels
 
@@ -1082,7 +1329,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 25.*
 
-#### Artery
+**Artery**
 
 - Red blood cells
 
@@ -1102,7 +1349,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 28.*
 
-#### Blood Flow Velocity
+**Blood Flow Velocity**
 
 - Physical laws governing the movement of fluids through pipes affect blood flow and blood pressure
 
@@ -1114,7 +1361,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 29.*
 
-#### Vessels
+**Vessels**
 
 - Capillaries have thin walls, the endothelium plus its basal lamina, to facilitate the exchange of materials
 
@@ -1128,7 +1375,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 31.*
 
-#### Blood pressure
+**Blood pressure**
 
 - Blood flows from areas of higher pressure to areas of lower pressure
 
@@ -1138,9 +1385,9 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 32.*
 
-### Hart, vaten en bloed
+#### Hart, vaten en bloed
 
-#### Changes in Blood Pressure During the Cardiac Cycle
+**Changes in Blood Pressure During the Cardiac Cycle**
 
 - Systolic pressure is the pressure in the arteries during ventricular systole; it is the highest pressure in the arteries
 
@@ -1154,7 +1401,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 33.*
 
-#### Regulation of Blood Pressure
+**Regulation of Blood Pressure**
 
 - Blood pressure is determined by cardiac output and peripheral resistance due to constriction of arterioles
 
@@ -1166,7 +1413,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 34.*
 
-#### Blood Pressure and Gravity
+**Blood Pressure and Gravity**
 
 - Blood pressure is generally measured for an artery in the arm at the same height as the heart
 
@@ -1176,7 +1423,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 35.*
 
-#### Blood Pressure Measurement
+**Blood Pressure Measurement**
 
 - Blood pressure reading: 120/70 (of a 20 year old)
 
@@ -1200,7 +1447,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 36.*
 
-#### \| 37
+**\| 37**
 
 - Fainting is caused by inadequate blood flow to the head
 
@@ -1214,7 +1461,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 37.*
 
-#### Capillary function
+**Capillary function**
 
 - Blood flows through only 5-10% of the body’s capillaries at a time
 
@@ -1224,7 +1471,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 39.*
 
-#### Blood in capillary beds
+**Blood in capillary beds**
 
 - Two mechanisms regulate distribution of blood in capillary beds
 
@@ -1236,7 +1483,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 40.*
 
-#### \| 42
+**\| 42**
 
 - The exchange of substances between the blood and interstitial fluid takes place across the thin endothelial walls of the capillaries
 
@@ -1248,7 +1495,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 42.*
 
-#### Fluid Return by the Lymphatic System
+**Fluid Return by the Lymphatic System**
 
 - The lymphatic system returns fluid that leaks out from the capillary beds
 
@@ -1260,7 +1507,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 43.*
 
-#### \| 44
+**\| 44**
 
 - Lymph nodes are organs that filter lymph and play an important role in the body’s defense (contains immune cells)
 
@@ -1268,9 +1515,9 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 44.*
 
-### | 45
+#### | 45
 
-#### Blood components contribute to exchange, transport, and defense
+**Blood components contribute to exchange, transport, and defense**
 
 - The closed circulatory systems of vertebrates contain blood, a specialized connective tissue
 
@@ -1280,7 +1527,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 46.*
 
-#### Rode bloedcellen (erythrocyten) zorgen voor transport van zuurstof en koolstofdioxide
+**Rode bloedcellen (erythrocyten) zorgen voor transport van zuurstof en koolstofdioxide**
 
 - Meest voorkomende cellen in het bloed (90%)
 
@@ -1290,9 +1537,9 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 48.*
 
-### Chemical Signals in Animals
+#### Chemical Signals in Animals
 
-#### Eiwit – interactie
+**Eiwit – interactie**
 
 - Eiwit interactie met andere moleculen
 
@@ -1312,7 +1559,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 50.*
 
-#### Eiwit interacties van membraan-eiwitten
+**Eiwit interacties van membraan-eiwitten**
 
 - Enzymes
 
@@ -1340,7 +1587,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 51.*
 
-#### Signaling: Cascades of molecular interactions relay signals from receptors to target molecules in the cell
+**Signaling: Cascades of molecular interactions relay signals from receptors to target molecules in the cell**
 
 - Plasma membrane
 
@@ -1362,9 +1609,9 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 52.*
 
-### Second messengers, combination GPCR
+#### Second messengers, combination GPCR
 
-#### Amplification
+**Amplification**
 
 - Reception
 
@@ -1404,7 +1651,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 57.*
 
-#### \| 58
+**\| 58**
 
 - Two systems coordinate communication throughout the body: the endocrine system and the nervous system
 
@@ -1416,7 +1663,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 58.*
 
-#### Paracrine and Autocrine Signaling
+**Paracrine and Autocrine Signaling**
 
 - Local regulators are molecules that act over short distances, reaching target cells solely by diffusion
 
@@ -1428,7 +1675,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 60.*
 
-#### Water-soluble hormones
+**Water-soluble hormones**
 
 - Secreted by exocytosis
 
@@ -1530,7 +1777,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 61.*
 
-#### External signalling: short – long distance
+**External signalling: short – long distance**
 
 - Long-distance signaling
 
@@ -1568,7 +1815,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 62.*
 
-#### Hormones and other signaling molecules bind to target receptors, triggering specific response pathways
+**Hormones and other signaling molecules bind to target receptors, triggering specific response pathways**
 
 - Animals use chemical signals to communicate in diverse ways
 
@@ -1580,7 +1827,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 63.*
 
-#### Fight / flight response
+**Fight / flight response**
 
 - Adrenaline zorgt voor een aantal fysiologische reacties in het lichaam.
 
@@ -1588,7 +1835,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 64.*
 
-#### Flash back….
+**Flash back….**
 
 - The specific activities of proteins result from their intricate three-dimensional architecture
 
@@ -1598,9 +1845,9 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx, slide 66.*
 
-### Kernvraag
+#### Kernvraag
 
-#### Waarom volstaat diffusie niet voor transport in een groot organisme, en wat is daarvoor de oplossing?
+**Waarom volstaat diffusie niet voor transport in een groot organisme, en wat is daarvoor de oplossing?**
 
 - De tijd die diffusie kost loopt op met het kwadraat van de afstand: over micrometers is het snel, over centimeters duurt het uren tot dagen.
 
@@ -1612,7 +1859,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx.*
 
-#### Beschrijf de dubbele circulatie van een zoogdier: welke route legt het bloed af vanaf de rechterboezem?
+**Beschrijf de dubbele circulatie van een zoogdier: welke route legt het bloed af vanaf de rechterboezem?**
 
 - Rechterboezem naar rechterkamer, en via de longslagader naar de longen: daar wordt CO2 afgegeven en O2 opgenomen (de kleine of longcirculatie).
 
@@ -1624,7 +1871,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx.*
 
-#### Hoe ontstaat het ritme van het hart en welke rol spelen de sympathicus en parasympathicus daarin?
+**Hoe ontstaat het ritme van het hart en welke rol spelen de sympathicus en parasympathicus daarin?**
 
 - De sinusknoop (SA-knoop) in de rechterboezem depolariseert spontaan en is de pacemaker; de prikkel verspreidt zich over de boezems.
 
@@ -1636,7 +1883,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx.*
 
-#### Waarom is de bloedstroomsnelheid in de capillairen het laagst, terwijl ze de smalste vaten zijn?
+**Waarom is de bloedstroomsnelheid in de capillairen het laagst, terwijl ze de smalste vaten zijn?**
 
 - De stroomsnelheid wordt bepaald door de totale doorsnede van alle vaten bij elkaar, niet door de diameter van één vat.
 
@@ -1660,13 +1907,103 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_1-2_ Hart - vaten en bloed.pptx.*
 
-## Les 3 – Nieren en longen
+## **Les 3 – Nieren en longen**
+
+### Osmoregulatie
+
+**Kern.** Het lichaam houdt de osmolariteit van het bloed rond 290–300 mOsm/L. Water verplaatst zich door osmose naar de kant met de hoogste osmolariteit.
+
+In een hypertone omgeving verliest een cel water en krimpt; in een hypotone omgeving neemt hij water op en zwelt (en kan een dierlijke cel barsten). Dieren lossen hun stikstofhoudend afval op verschillende manieren op: waterdieren scheiden vaak ammoniak uit, zoogdieren ureum, vogels en reptielen urinezuur (dat weinig water kost).
+
+### De nier en het nefron
+
+**Kern.** Het nefron filtert het bloed en neemt daarna bijna alles wat nuttig is weer terug. Van ongeveer 180 L voorurine per dag blijft zo’n 1,5 L urine over.
+
+| Deel | Wat gebeurt er |
+| :-- | :-- |
+| Glomerulus + kapsel van Bowman | filtratie: water, zouten, glucose, aminozuren en ureum gaan het kapsel in; cellen en grote eiwitten blijven in het bloed |
+| Proximale tubulus | terugname van ongeveer twee derde van water en zout, en normaal alle glucose en aminozuren; secretie van onder andere H⁺ |
+| Dalende tak lis van Henle | doorlaatbaar voor water, niet voor zout: water gaat het zoute merg in |
+| Opstijgende tak lis van Henle | ondoorlaatbaar voor water; NaCl wordt (actief) naar buiten gepompt, het merg wordt zout |
+| Distale tubulus | fijnregeling van Na⁺, K⁺ en pH; hier werkt aldosteron |
+| Verzamelbuis | concentratie van de urine; hier werkt ADH |
+
+Doordat de opstijgende tak zout zonder water afgeeft, ontstaat in het niermerg een oplopende zoutgradiënt (tegenstroomprincipe). In de verzamelbuis, die door dat zoute merg loopt, kan daardoor water uit de urine worden onttrokken. Ureum dat uit de verzamelbuis lekt, draagt ook bij aan de hoge osmolariteit diep in het merg. Een dier met een lange lis (zoals een woestijnmuis of kameel) kan zeer geconcentreerde urine maken.
+
+**Rekenvoorbeeld.** Filtratie 125 mL/min × 60 × 24 = 180 L per dag. Urine 1,5 L: (180 − 1,5)/180 = 99,2% van het water wordt teruggeresorbeerd.
+
+**Veelgemaakte fouten.**
+
+- Denken dat ADH op de lis van Henle werkt; het werkt op de verzamelbuis (en het laatste deel van de distale tubulus).
+- Glucose in de urine bij diabetes uitleggen als ‘de nier lekt’; de transporters in de proximale tubulus zijn verzadigd.
+
+**Controlevragen**
+
+1. Welk deel van het nefron is ondoorlaatbaar voor water en waarom is dat nodig?
+2. Waarom vind je bij onbehandelde diabetes glucose in de urine?
+
+### Hormonale regeling: ADH en RAAS
+
+**Kern.** ADH regelt vooral de osmolariteit, het RAAS vooral het bloedvolume en de bloeddruk. Samen houden ze water en zout in balans.
+
+**ADH.** Bij een hoge osmolariteit (zweten, weinig drinken) geeft de hypofyse meer ADH af. ADH laat in de verzamelbuis aquaporines in het membraan inbouwen: meer water terug, minder en geconcentreerde urine, en je krijgt dorst. Alcohol remt ADH, waardoor je meer plast.
+
+**RAAS.**
+
+1. Lage bloeddruk of weinig doorstroming in de nier → het juxtaglomerulaire apparaat geeft renine af.
+2. Renine zet angiotensinogeen (uit de lever) om in angiotensine I.
+3. ACE (vooral in de longen) zet dat om in angiotensine II.
+4. Angiotensine II vernauwt arteriolen en laat de bijnier aldosteron afgeven; het stimuleert ook dorst en ADH-afgifte.
+5. Aldosteron laat de distale tubulus en de verzamelbuis meer Na⁺ terugnemen; water volgt en de bloeddruk stijgt.
+
+Veel bloeddrukverlagers grijpen hier in, zoals ACE-remmers en angiotensine-receptorblokkers.
+
+**Controlevraag.** Een hardloper zweet veel en zijn bloeddruk daalt. Welke twee hormonale systemen worden actief, en wat is het effect op de urine?
+
+### Longen en gaswisseling
+
+**Kern.** In de longblaasjes (alveoli) diffunderen O₂ en CO₂ over een heel dun en heel groot oppervlak tussen lucht en bloed.
+
+Lucht gaat via luchtpijp, bronchiën en bronchiolen naar de alveoli. Die hebben geen trilhaartjes, dus vuil dat zo diep komt, moet door macrofagen worden opgeruimd. Zoogdieren ademen met onderdruk: het middenrif trekt samen en zakt, de borstholte wordt groter en lucht stroomt naar binnen. Uitademen in rust is passief.
+
+| Volume | Betekenis | Typische waarde |
+| :-- | :-- | :-- |
+| Teugvolume (ademvolume) | lucht per rustige ademhaling | ≈ 0,5 L |
+| Vitale capaciteit | maximale in- min maximale uitademing | ≈ 4–5 L |
+| Restvolume | lucht die na maximaal uitademen achterblijft | ≈ 1–1,5 L |
+
+**Rekenvoorbeeld.** Een spirogram schommelt in rust tussen 2,4 en 2,9 L, de maximale inademing komt tot 5,8 L en de maximale uitademing tot 1,2 L. Teugvolume = 0,5 L; vitale capaciteit = 4,6 L; restvolume = 1,2 L. Bij 12 ademhalingen per minuut is het ademminuutvolume 0,5 × 12 = 6 L/min.
+
+**Controlevraag.** Waarom wordt niet alle ingeademde lucht ververst in de alveoli?
+
+### Transport van zuurstof en koolstofdioxide
+
+**Kern.** Hemoglobine vervoert O₂ en laat het makkelijker los waar het nodig is (Bohr-effect). CO₂ gaat vooral als bicarbonaat door het bloed.
+
+- Elk hemoglobinemolecuul (vier subeenheden met elk een heemgroep) bindt tot vier O₂. De binding is coöperatief: als er één O₂ zit, binden de volgende makkelijker.
+- Bohr-effect: bij een lagere pH (meer CO₂, melkzuur) daalt de affiniteit; de curve schuift naar rechts en werkende spieren krijgen extra zuurstof.
+- CO₂: ongeveer 70% als HCO₃⁻ (gevormd in de rode bloedcel door koolzuuranhydrase), de rest gebonden aan hemoglobine of opgelost.
+
+### Regeling van de ademhaling
+
+**Kern.** De ademhaling wordt vooral geregeld op het CO₂-gehalte (de pH) van het bloed, door het ademcentrum in de hersenstam.
+
+Een stijgend CO₂ verlaagt de pH van bloed en hersenvloeistof. Sensoren in het verlengde merg merken dat en het ademcentrum laat sneller en dieper ademen. Sensoren in de aorta en halsslagaders meten ook O₂; een laag zuurstofgehalte wordt pas bij een sterke daling een belangrijke prikkel. Dit is negatieve terugkoppeling (homeostase).
+
+**Controlevragen**
+
+1. Waarom is het Bohr-effect nuttig voor een spier die hard werkt?
+2. Wat is de belangrijkste prikkel om sneller te ademen?
+
+### Collegeslides in steekwoorden
+
+*Hieronder de inhoud van de collegeslides van deze les, in steekwoorden, met de bron bij elk onderdeel.*
 
 50 onderdelen · Theorietoets.
 
-### Nieren en longen
+#### Nieren en longen
 
-#### A Balancing Act
+**A Balancing Act**
 
 - Physiological systems of animals operate in a fluid environment
 
@@ -1678,7 +2015,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 3.*
 
-#### Osmosis
+**Osmosis**
 
 - Osmosis is the diffusion (passive transport of water) across a selectively permeable membrane
 
@@ -1686,7 +2023,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 4.*
 
-#### Solutes
+**Solutes**
 
 - Water
 
@@ -1706,7 +2043,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 5.*
 
-#### Osmosis and Osmolarity
+**Osmosis and Osmolarity**
 
 - Water enters and leaves cells by osmosis
 
@@ -1716,9 +2053,9 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 7.*
 
-### Osmosis and Osmolarity
+#### Osmosis and Osmolarity
 
-#### Osmoregulatory Challenges and Mechanisms
+**Osmoregulatory Challenges and Mechanisms**
 
 - Osmoconformers, consisting only of some marine animals, are iso-osmotic with their surroundings and do not regulate their osmolarity
 
@@ -1730,7 +2067,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 9.*
 
-#### Kidneys
+**Kidneys**
 
 - Kidneys, the excretory organs of vertebrates, function in both excretion and osmoregulation
 
@@ -1740,7 +2077,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 10.*
 
-#### Renalcortex
+**Renalcortex**
 
 - Kidney Structure
 
@@ -1766,7 +2103,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 12.*
 
-#### Loop ofHenle
+**Loop ofHenle**
 
 - Nephron Organization
 
@@ -1804,7 +2141,7 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 14.*
 
-#### 200 µm
+**200 µm**
 
 Blood vessels from a human kidney.Arterioles and peritubular capillariesappear pink; glomeruli appear yellow.
 
@@ -1812,7 +2149,7 @@ Blood vessels from a human kidney.Arterioles and peritubular capillariesappear p
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 15.*
 
-#### Proximal tubule
+**Proximal tubule**
 
 - Distal tubule
 
@@ -1886,7 +2223,7 @@ Blood vessels from a human kidney.Arterioles and peritubular capillariesappear p
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 16.*
 
-#### Solute Gradients and Water Conservation
+**Solute Gradients and Water Conservation**
 
 - The mammalian kidney’s ability to conserve water is a key terrestrial adaptation
 
@@ -1896,9 +2233,9 @@ Blood vessels from a human kidney.Arterioles and peritubular capillariesappear p
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 17.*
 
-### Nieren
+#### Nieren
 
-#### Fysiologie van de nieren is complex
+**Fysiologie van de nieren is complex**
 
 - Vorm volgt functie.. Het ontwerp van de nieren door een natuurkundige bril…..
 
@@ -1910,7 +2247,7 @@ Blood vessels from a human kidney.Arterioles and peritubular capillariesappear p
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 18.*
 
-#### 1,200
+**1,200**
 
 - 1,200
 
@@ -1986,7 +2323,7 @@ Blood vessels from a human kidney.Arterioles and peritubular capillariesappear p
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 19.*
 
-#### Mammals
+**Mammals**
 
 - The juxtamedullary (dichtbij de medulla) nephron is key to water conservation in terrestrial animals
 
@@ -1996,7 +2333,7 @@ Blood vessels from a human kidney.Arterioles and peritubular capillariesappear p
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 22.*
 
-#### Hormonal circuits link kidney function, water balance, and blood pressure
+**Hormonal circuits link kidney function, water balance, and blood pressure**
 
 Mammals can control the volume and osmolarity of urine in response to changes in salt intake and water availability
 
@@ -2004,7 +2341,7 @@ Mammals can control the volume and osmolarity of urine in response to changes in
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 23.*
 
-#### Homeostatic Regulation of the Kidney
+**Homeostatic Regulation of the Kidney**
 
 - A combination of nervous and hormonal controls manages the osmoregulatory functions of the mammalian kidney
 
@@ -2012,7 +2349,7 @@ Mammals can control the volume and osmolarity of urine in response to changes in
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 24.*
 
-#### Anti-diuretic Hormone
+**Anti-diuretic Hormone**
 
 - Antidiuretic hormone (anti = tegen, diuretic = urine dus anti urine= water vasthouden), ADH, is also called vasopressin (vaso = vat, pressin = druk)
 
@@ -2024,7 +2361,7 @@ Mammals can control the volume and osmolarity of urine in response to changes in
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 25.*
 
-#### Blood osmolarityincreases(such as aftersweating profusely).
+**Blood osmolarityincreases(such as aftersweating profusely).**
 
 - NORMALBLOOD OSMOLARITY(300 mOsm/L)
 
@@ -2052,7 +2389,7 @@ Mammals can control the volume and osmolarity of urine in response to changes in
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 26.*
 
-#### ADHreceptor
+**ADHreceptor**
 
 - ADH
 
@@ -2086,7 +2423,7 @@ Mammals can control the volume and osmolarity of urine in response to changes in
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 29.*
 
-#### The Renin-Angiotensin-Aldosterone System
+**The Renin-Angiotensin-Aldosterone System**
 
 - A drop in blood pressure near the glomerulus causes the juxtaglomerular apparatus (JGA) to release the enzyme renin
 
@@ -2096,7 +2433,7 @@ Mammals can control the volume and osmolarity of urine in response to changes in
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 30.*
 
-#### NORMALBLOOD PRESSUREAND VOLUME
+**NORMALBLOOD PRESSUREAND VOLUME**
 
 - Blood pressure orblood volume drops(for example, due todehydration or blood loss).
 
@@ -2134,7 +2471,7 @@ Mammals can control the volume and osmolarity of urine in response to changes in
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 31.*
 
-#### Angiotensin II
+**Angiotensin II**
 
 - Raises blood pressure and decreases blood flow to the kidneys
 
@@ -2146,7 +2483,7 @@ Mammals can control the volume and osmolarity of urine in response to changes in
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 35.*
 
-#### Drugs
+**Drugs**
 
 - Angiotensin inhibitors are used to reduce blood pressure
 
@@ -2160,9 +2497,9 @@ Mammals can control the volume and osmolarity of urine in response to changes in
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 36.*
 
-### Nieren en longen
+#### Nieren en longen
 
-#### Coordination of ADH and RAAS Activity
+**Coordination of ADH and RAAS Activity**
 
 - ADH and RAAS both increase water reabsorption, but only RAAS will respond to a decrease in blood volume
 
@@ -2174,15 +2511,15 @@ Mammals can control the volume and osmolarity of urine in response to changes in
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 37.*
 
-### Longen
+#### Longen
 
-#### Diffusion
+**Diffusion**
 
 Plaatje van biologielessen.nl ook hier weer de natuurkundige bril.. Vorm volgt functie
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 39.*
 
-#### Respiratory Surfaces
+**Respiratory Surfaces**
 
 - In the lungs of (land) Animals require large, moist respiratory surfaces for exchange of gases between their cells and air
 
@@ -2192,7 +2529,7 @@ Plaatje van biologielessen.nl ook hier weer de natuurkundige bril.. Vorm volgt f
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 41.*
 
-#### Lungs
+**Lungs**
 
 - Lungs are an infolding of the body surface
 
@@ -2212,7 +2549,7 @@ Plaatje van biologielessen.nl ook hier weer de natuurkundige bril.. Vorm volgt f
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 45.*
 
-#### INTERSTITIAL
+**INTERSTITIAL**
 
 - FLUID
 
@@ -2246,7 +2583,7 @@ Plaatje van biologielessen.nl ook hier weer de natuurkundige bril.. Vorm volgt f
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 46.*
 
-#### Gas exchange takes place in alveoli, air sacs at the tips of bronchioles
+**Gas exchange takes place in alveoli, air sacs at the tips of bronchioles**
 
 - Oxygen diffuses through the moist film of the epithelium and into capillaries
 
@@ -2256,7 +2593,7 @@ Plaatje van biologielessen.nl ook hier weer de natuurkundige bril.. Vorm volgt f
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 47.*
 
-#### Alveoli lack cilia and are susceptible to contamination
+**Alveoli lack cilia and are susceptible to contamination**
 
 - Secretions called surfactants coat the surface of the alveoli and keep them open.
 
@@ -2266,9 +2603,9 @@ Plaatje van biologielessen.nl ook hier weer de natuurkundige bril.. Vorm volgt f
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 48.*
 
-### Longweefsel onder de microscoop
+#### Longweefsel onder de microscoop
 
-#### Breathing ventilates the lungs
+**Breathing ventilates the lungs**
 
 The process that ventilates the lungs is breathing, the alternate inhalation and exhalation of air
 
@@ -2276,7 +2613,7 @@ The process that ventilates the lungs is breathing, the alternate inhalation and
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 50.*
 
-#### How a Mammal Breathes
+**How a Mammal Breathes**
 
 - Mammals ventilate their lungs by negative pressure breathing, which pulls air into the lungs
 
@@ -2292,9 +2629,9 @@ The process that ventilates the lungs is breathing, the alternate inhalation and
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 51.*
 
-### Vitale capaciteit
+#### Vitale capaciteit
 
-#### The maximum tidal volume (adem volume) is the vital capacity (vitale capaciteit)
+**The maximum tidal volume (adem volume) is the vital capacity (vitale capaciteit)**
 
 After exhalation, a residual volume of air remains in the lungs (rest volume)
 
@@ -2302,13 +2639,13 @@ After exhalation, a residual volume of air remains in the lungs (rest volume)
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 54.*
 
-#### Adaptations for gas exchange include pigments that bind and transport gases
+**Adaptations for gas exchange include pigments that bind and transport gases**
 
 The metabolic demands of many organisms require that the blood transport large quantities of O2 and CO2
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 55.*
 
-#### Coordination of Circulation and Gas Exchange
+**Coordination of Circulation and Gas Exchange**
 
 - Blood arriving in the lungs has a low partial pressure of O2 and a high partial pressure of CO2 relative to air in the alveoli
 
@@ -2318,7 +2655,7 @@ The metabolic demands of many organisms require that the blood transport large q
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 56.*
 
-#### Exhaled air
+**Exhaled air**
 
 - Inhaled air
 
@@ -2386,9 +2723,9 @@ The metabolic demands of many organisms require that the blood transport large q
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 57.*
 
-### Respiratory Pigments
+#### Respiratory Pigments
 
-#### Hemoglobin
+**Hemoglobin**
 
 - Iron
 
@@ -2404,9 +2741,9 @@ The metabolic demands of many organisms require that the blood transport large q
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 59.*
 
-### Longen
+#### Longen
 
-#### Gasuitwisseling tussen bloed, weefsel en longen
+**Gasuitwisseling tussen bloed, weefsel en longen**
 
 - Body tissue
 
@@ -2520,7 +2857,7 @@ The metabolic demands of many organisms require that the blood transport large q
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 62.*
 
-#### O2, CO2 en pH
+**O2, CO2 en pH**
 
 - Hoe meer O2 beschikbaar (partiele zuurstof druk), hoe meer O2 kan binden aan hemoglobine en hoe hoger de O2-verzadiging (O2 saturation) van hemoglobine wordt.
 
@@ -2534,7 +2871,7 @@ The metabolic demands of many organisms require that the blood transport large q
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 63.*
 
-#### Bohr Shift
+**Bohr Shift**
 
 - CO2  meer koolzuur  lagere pH
 
@@ -2546,7 +2883,7 @@ The metabolic demands of many organisms require that the blood transport large q
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 64.*
 
-#### Control of Breathing in Humans
+**Control of Breathing in Humans**
 
 - In humans, the main breathing control centers are in two regions of the brain, the medulla oblongata and the pons
 
@@ -2560,13 +2897,13 @@ The metabolic demands of many organisms require that the blood transport large q
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 66.*
 
-#### Sensors in the aorta and carotid arteries (halsslagader) monitor O2 and CO2 concentrations in the blood
+**Sensors in the aorta and carotid arteries (halsslagader) monitor O2 and CO2 concentrations in the blood**
 
 These sensors exert secondary control over breathing
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 67.*
 
-#### Homeostasis:
+**Homeostasis:**
 
 - Blood pH of about 7.4
 
@@ -2618,7 +2955,7 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 68.*
 
-#### Feedback Regulation
+**Feedback Regulation**
 
 - A negative feedback loop inhibits a response by reducing the initial stimulus, thus preventing excessive pathway activity
 
@@ -2626,7 +2963,7 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx, slide 69.*
 
-### Kernvraag
+#### Kernvraag
 
 **Wat is het verschil tussen osmolariteit en de concentratie van één opgeloste stof, en waarom is dat voor een cel belangrijk?**
 
@@ -2640,7 +2977,7 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx.*
 
-#### Hoe maakt de lis van Henle geconcentreerde urine mogelijk?
+**Hoe maakt de lis van Henle geconcentreerde urine mogelijk?**
 
 - Het afdalende deel is goed doorlaatbaar voor water maar niet voor zout: water verlaat de lis naar het steeds zoutere merg, dus de voorurine wordt geconcentreerd.
 
@@ -2652,7 +2989,7 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx.*
 
-#### Wat doet ADH, wanneer komt het vrij en wat is het effect op de nier?
+**Wat doet ADH, wanneer komt het vrij en wat is het effect op de nier?**
 
 - Stijgt de osmolariteit van het bloed, bijvoorbeeld na fors zweten, dan merken osmoreceptoren in de hypothalamus dat en komt ADH (antidiuretisch hormoon) vrij uit de hypofyse.
 
@@ -2664,7 +3001,7 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx.*
 
-#### Beschrijf het RAAS: wat zet het in gang en wat doet angiotensine II?
+**Beschrijf het RAAS: wat zet het in gang en wat doet angiotensine II?**
 
 - Daalt de bloeddruk of het bloedvolume, dan geeft de nier renine af; renine zet angiotensinogeen om in angiotensine I, dat door ACE wordt omgezet in angiotensine II.
 
@@ -2676,7 +3013,7 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx.*
 
-#### Wat is het bohr-effect en waarom is het functioneel voor het weefsel?
+**Wat is het bohr-effect en waarom is het functioneel voor het weefsel?**
 
 - Bij een lagere pH (meer CO2, meer H⁺) schuift de zuurstofbindingscurve van hemoglobine naar rechts: de affiniteit voor O2 wordt lager.
 
@@ -2688,13 +3025,102 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk2_Nieren en Longen_MG.pptx.*
 
-## Les 4 – Neurologie
+## **Les 4 – Neurologie**
+
+### Bouw van het zenuwstelsel
+
+**Kern.** Het centrale zenuwstelsel (hersenen en ruggenmerg) verwerkt informatie; het perifere zenuwstelsel brengt signalen erheen en ervandaan.
+
+| Deel | Onderdelen | Functie |
+| :-- | :-- | :-- |
+| CZS | grote hersenen, kleine hersenen, hersenstam, ruggenmerg | verwerken, integreren, aansturen |
+| PZS afferent | sensorische neuronen | prikkels van receptoren naar het CZS |
+| PZS efferent, animaal | motorische neuronen naar skeletspieren | bewuste bewegingen |
+| PZS efferent, autonoom | sympathicus, parasympathicus, enterisch | hart, gladde spieren, klieren, darm |
+
+- **Grote hersenen:** bewuste waarneming, denken, taal, geheugen, vrijwillige beweging; de hersenschors is opgedeeld in gespecialiseerde gebieden.
+- **Kleine hersenen:** coördinatie en evenwicht.
+- **Hersenstam:** ademhaling, hartslag, bloeddruk en het doorgeven van signalen.
+- **Ruggenmerg:** geleiding tussen hersenen en lichaam en eenvoudige reflexen.
+
+**Voorbeeld.** Het historische geval van een spoorwegarbeider (Phineas Gage) bij wie een ijzeren staaf door de frontaalkwab ging: hij overleefde, maar zijn persoonlijkheid veranderde. Dat liet zien dat hersenfuncties regionaal gespecialiseerd zijn.
+
+**Controlevraag.** Welk deel van het zenuwstelsel regelt je hartslag zonder dat je erover nadenkt?
+
+### Neuronen en gliacellen
+
+**Kern.** Een neuron ontvangt signalen met dendrieten, telt ze op bij de axonheuvel en geeft een actiepotentiaal door via het axon. Gliacellen ondersteunen de neuronen.
+
+Typen neuronen: sensorische neuronen, schakelneuronen (interneuronen) en motorische neuronen. Gliacellen: astrocyten (ondersteuning, ionbalans, bloed-hersenbarrière), oligodendrocyten (myeline in het CZS), Schwanncellen (myeline in het PZS) en microglia (afweer en opruimen).
+
+### Rustpotentiaal en actiepotentiaal
+
+**Kern.** In rust is de binnenkant van een neuron ongeveer −70 mV. Bij een actiepotentiaal stroomt eerst Na⁺ naar binnen en daarna K⁺ naar buiten.
+
+**Rustpotentiaal.** De Na⁺/K⁺-pomp pompt 3 Na⁺ naar buiten en 2 K⁺ naar binnen. In rust staan vooral K⁺-lekkanalen open; K⁺ lekt naar buiten en grote negatieve ionen blijven binnen.
+
+**Fasen van de actiepotentiaal**
+
+1. Een prikkel depolariseert de membraan tot de drempel (≈ −55 mV).
+2. Spanningsafhankelijke Na⁺-kanalen openen: Na⁺ stroomt in, tot ≈ +40 mV (depolarisatie).
+3. Na⁺-kanalen inactiveren, K⁺-kanalen openen: K⁺ stroomt uit (repolarisatie).
+4. De K⁺-kanalen sluiten traag: kort onder −70 mV (undershoot, hyperpolarisatie).
+5. Terug naar de rustpotentiaal.
+
+Tijdens de refractaire periode kunnen de Na⁺-kanalen niet meteen opnieuw open; daardoor loopt de impuls maar één kant op.
+
+| | Gegradeerde potentiaal | Actiepotentiaal |
+| :-- | :-- | :-- |
+| Grootte | hangt af van de prikkel | altijd even groot (alles-of-niets) |
+| Verloop | dooft uit met de afstand | plant zich zonder verlies voort |
+| Optellen | ja (summatie) | nee; sterkere prikkel = hogere frequentie |
+
+**Voorbeeld.** Lidocaïne blokkeert spanningsafhankelijke Na⁺-kanalen: de snelle depolarisatie blijft uit, er ontstaan geen actiepotentialen en de pijnprikkel bereikt de hersenen niet.
+
+**Veelgemaakte fout.** ‘Een sterkere prikkel geeft een hogere piek.’ Nee: de piek is altijd even hoog; de frequentie stijgt.
+
+**Controlevragen**
+
+1. Welke kanalen zijn open tijdens de repolarisatie?
+2. Waarom kan een actiepotentiaal niet terug over het axon lopen?
+
+### Snelle geleiding: myeline
+
+**Kern.** Myeline isoleert het axon; de actiepotentiaal springt van knoop van Ranvier naar knoop (saltatoire geleiding) en gaat daardoor veel sneller.
+
+Alleen in de knopen van Ranvier zitten Na⁺-kanalen en kan de membraan depolariseren. Een andere evolutionaire oplossing voor snelle geleiding is een dikker axon, zoals de reuzenaxonen van inktvissen. Bij multiple sclerose wordt de myeline in het CZS aangetast en verloopt de geleiding trager of valt uit.
+
+### De chemische synaps
+
+**Kern.** Bij een synaps wordt het elektrische signaal omgezet in een chemisch signaal (neurotransmitter) en weer terug.
+
+1. De actiepotentiaal bereikt het axonuiteinde; Ca²⁺-kanalen openen.
+2. Ca²⁺ laat blaasjes met neurotransmitter versmelten met het membraan (exocytose).
+3. De neurotransmitter diffundeert door de synapsspleet en bindt receptoren op de postsynaptische cel.
+4. Ionkanalen openen: een EPSP (depolarisatie, naar de drempel toe) of een IPSP (hyperpolarisatie, ervan af).
+5. De neurotransmitter wordt afgebroken (zoals acetylcholine door acetylcholinesterase) of heropgenomen.
+
+**Summatie.** Eén EPSP is meestal te klein. Temporele summatie: dezelfde synaps vuurt snel achter elkaar. Ruimtelijke summatie: verschillende synapsen tegelijk. Een IPSP kan het effect van EPSP’s tenietdoen.
+
+**Rekenvoorbeeld.** Rust −70 mV, drempel −55 mV, EPSP +5 mV, IPSP −10 mV. Drie EPSP’s tegelijk: −55 mV → actiepotentiaal. Drie EPSP’s en één IPSP: −65 mV → geen actiepotentiaal.
+
+**Voorbeeld: antidepressiva.** SSRI’s zoals paroxetine blokkeren de heropname van serotonine; serotonine blijft langer in de spleet en de postsynaptische receptoren worden langer gestimuleerd. Veel psychoactieve stoffen werken zo op de synaps: ze bootsen een neurotransmitter na, blokkeren een receptor of beïnvloeden afgifte, afbraak of heropname.
+
+**Controlevragen**
+
+1. Welk ion zorgt dat de blaasjes hun neurotransmitter afgeven?
+2. Wat is het verschil tussen temporele en ruimtelijke summatie?
+3. Wat doet een SSRI precies in de synaps?
+
+### Collegeslides in steekwoorden
+
+*Hieronder de inhoud van de collegeslides van deze les, in steekwoorden, met de bron bij elk onderdeel.*
 
 43 onderdelen · Theorietoets.
 
-### Basic anatomy of the nerve system
+#### Basic anatomy of the nerve system
 
-#### The vertebrate brain is regionally specialized
+**The vertebrate brain is regionally specialized**
 
 - The forebrain has activities including processing of olfactory input (smell), regulation of sleep, learning, and any complex processing
 
@@ -2706,9 +3132,9 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 5.*
 
-### Phineas Gage’s skull injury
+#### Phineas Gage’s skull injury
 
-#### Grote hersenen (cerebrum)
+**Grote hersenen (cerebrum)**
 
 - 2 hemisferen (hersenhelften)
 
@@ -2720,7 +3146,7 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 11.*
 
-#### Cerebellum (kleine hersenen) Cerebellum: functie
+**Cerebellum (kleine hersenen) Cerebellum: functie**
 
 - Cerebellum (kleine hersenen)Cerebellum: functie
 
@@ -2742,7 +3168,7 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 12.*
 
-#### Hersenstam (truncus cerebri)
+**Hersenstam (truncus cerebri)**
 
 - Middenhersenen = mesencephalon
 
@@ -2764,9 +3190,9 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 13.*
 
-### Ruggemerg
+#### Ruggemerg
 
-#### Organization of the Vertebrate Nervous System
+**Organization of the Vertebrate Nervous System**
 
 - The spinal cord conveys information to and from the brain and generates basic patterns of locomotion
 
@@ -2778,7 +3204,7 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 18.*
 
-#### Many animals have a complex nervous system that consists of;
+**Many animals have a complex nervous system that consists of;**
 
 - A central nervous system (CNS) where integration takes place; this includes the brain and a nerve cord (ruggenmerg)
 
@@ -2790,7 +3216,7 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 20.*
 
-#### Peripheral nervous system
+**Peripheral nervous system**
 
 - The PNS has two efferent components: the motor system and the autonomic nervous system
 
@@ -2804,7 +3230,7 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 21.*
 
-#### The Peripheral Nervous System, Continued
+**The Peripheral Nervous System, Continued**
 
 - The autonomic nervous system has sympathetic and parasympathetic divisions
 
@@ -2816,9 +3242,9 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 22.*
 
-### Nerves and impulses
+#### Nerves and impulses
 
-#### Overview: Lines of Communication
+**Overview: Lines of Communication**
 
 - Neurons are nerve cells that transfer information within the body
 
@@ -2832,7 +3258,7 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 27.*
 
-#### Processing of signals
+**Processing of signals**
 
 - Interpreting signals in the nervous system involves sorting a complex set of paths and connections
 
@@ -2846,7 +3272,7 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 28.*
 
-#### Microglia
+**Microglia**
 
 - Astrocyte
 
@@ -2864,7 +3290,7 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 30.*
 
-#### Types of neurons
+**Types of neurons**
 
 - Sensors detect external stimuli and internal conditions and transmit information along sensory neurons
 
@@ -2874,7 +3300,7 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 31.*
 
-#### Glial cells
+**Glial cells**
 
 - Glial cells support the nerves in their function (e.g. support, nutrition)
 
@@ -2882,7 +3308,7 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 32.*
 
-#### Presynapticcell
+**Presynapticcell**
 
 - Postsynaptic cell
 
@@ -2906,7 +3332,7 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 35.*
 
-#### Formation of the Resting Potential
+**Formation of the Resting Potential**
 
 - Sodium (Na+ ) and Potassium (K+) are transported across a membrane.
 
@@ -2922,7 +3348,7 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 37.*
 
-#### Hyperpolarization and Depolarization
+**Hyperpolarization and Depolarization**
 
 - When gated K+ channels open, K+ diffuses out, making the inside of the cell more negative
 
@@ -2932,7 +3358,7 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 40.*
 
-#### Depolarization
+**Depolarization**
 
 - Opening other types of ion channels triggers a depolarization, a reduction in the magnitude of the membrane potential
 
@@ -2942,9 +3368,9 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 41.*
 
-### Creating a signal
+#### Creating a signal
 
-#### Start of a pulse: Na+
+**Start of a pulse: Na+**
 
 - When an action potential is generated
 
@@ -2954,7 +3380,7 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 44.*
 
-#### Passing the threshold
+**Passing the threshold**
 
 - The proteins that form the channels are sensitive to electric charges
 
@@ -2964,7 +3390,7 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 46.*
 
-#### Action potential …
+**Action potential …**
 
 - The influx of Na+ results in a net positive potential.
 
@@ -2976,7 +3402,7 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 48.*
 
-#### Undershoot
+**Undershoot**
 
 - Amount of K+ going out of the cell is so large that an even stronger negative potential is formed.
 
@@ -2986,7 +3412,7 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 50.*
 
-#### Refractory period
+**Refractory period**
 
 - K+ channels are closed
 
@@ -2998,7 +3424,7 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 52.*
 
-#### Graded Potentials and Action Potentials
+**Graded Potentials and Action Potentials**
 
 - Graded potentials are changes in polarization where the magnitude of the change varies with the strength of the stimulus
 
@@ -3008,7 +3434,7 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 55.*
 
-#### Stimulus
+**Stimulus**
 
 - Threshold
 
@@ -3074,7 +3500,7 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 56.*
 
-#### Strong depolarizing stimulus
+**Strong depolarizing stimulus**
 
 - Threshold
 
@@ -3100,7 +3526,7 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 58.*
 
-#### Conduction of Action Potentials
+**Conduction of Action Potentials**
 
 - At the site where the action potential is generated, usually the axon hillock, an electrical current depolarizes the neighboring region of the axon membrane
 
@@ -3110,7 +3536,7 @@ These sensors exert secondary control over breathing
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 61.*
 
-#### Evolutionary Adaptation of Axon Structure
+**Evolutionary Adaptation of Axon Structure**
 
 - The speed of an action potential increases with the axon’s diameter
 
@@ -3128,9 +3554,9 @@ Action potentials in myelinated axons jump between the nodes of Ranvier in a pro
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 64.*
 
-### Passing on a signal to the next cell
+#### Passing on a signal to the next cell
 
-#### Neurons communicate with other cells at synapses
+**Neurons communicate with other cells at synapses**
 
 - At electrical synapses, the electrical current flows from one neuron to another
 
@@ -3150,7 +3576,7 @@ Action potentials in myelinated axons jump between the nodes of Ranvier in a pro
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 68.*
 
-#### Signaling via vesicles
+**Signaling via vesicles**
 
 - The presynaptic neuron synthesizes and packages the neurotransmitter in synaptic vesicles located in the synaptic terminal
 
@@ -3160,7 +3586,7 @@ Action potentials in myelinated axons jump between the nodes of Ranvier in a pro
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 70.*
 
-#### Generation of Postsynaptic Potentials
+**Generation of Postsynaptic Potentials**
 
 - Direct synaptic transmission involves binding of neurotransmitters to ligand-gated ion channels in the postsynaptic cell
 
@@ -3176,13 +3602,13 @@ Action potentials in myelinated axons jump between the nodes of Ranvier in a pro
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 71.*
 
-#### Zoek eens op hoe antidepressiva zoals seroxat werken….
+**Zoek eens op hoe antidepressiva zoals seroxat werken….**
 
 Zoek een figuur waarin dit te zien is en presenteer dit
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 72.*
 
-#### Summation of Postsynaptic Potentials
+**Summation of Postsynaptic Potentials**
 
 - Most neurons have many synapses on their dendrites and cell body
 
@@ -3198,7 +3624,7 @@ Zoek een figuur waarin dit te zien is en presenteer dit
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 74.*
 
-#### Summation of signals
+**Summation of signals**
 
 - If two EPSPs are produced in rapid succession, an effect called temporal summation occurs
 
@@ -3208,13 +3634,13 @@ Zoek een figuur waarin dit te zien is en presenteer dit
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 75.*
 
-#### Through summation, an Inhibitory (remmend) PSP can counter the effect of an EPSP
+**Through summation, an Inhibitory (remmend) PSP can counter the effect of an EPSP**
 
 The summed effect of EPSPs and IPSPs determines whether an axon hillock will reach threshold and generate an action potential
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 77.*
 
-#### Possible categories of psychoactive drugs
+**Possible categories of psychoactive drugs**
 
 - Depressants
 
@@ -3236,7 +3662,7 @@ The summed effect of EPSPs and IPSPs determines whether an axon hillock will rea
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 78.*
 
-#### Signaling to other tissues using hormones
+**Signaling to other tissues using hormones**
 
 - In stead of a local signal using a synapse, a neural signal can be used to release hormones for long distance signaling.
 
@@ -3244,9 +3670,9 @@ The summed effect of EPSPs and IPSPs determines whether an axon hillock will rea
 
 *Bron: 2526_wk3_Neurologie.pptx, slide 79.*
 
-### Kernvraag
+#### Kernvraag
 
-#### Hoe ontstaat de rustpotentiaal van een neuron en hoeveel bedraagt die ongeveer?
+**Hoe ontstaat de rustpotentiaal van een neuron en hoeveel bedraagt die ongeveer?**
 
 - De natrium-kaliumpomp verplaatst actief 3 Na⁺ naar buiten en 2 K⁺ naar binnen, waardoor binnen weinig Na⁺ en veel K⁺ zit en buiten omgekeerd.
 
@@ -3258,7 +3684,7 @@ The summed effect of EPSPs and IPSPs determines whether an axon hillock will rea
 
 *Bron: 2526_wk3_Neurologie.pptx.*
 
-#### Beschrijf de fasen van een actiepotentiaal en welke ionkanalen daarbij open en dicht gaan.
+**Beschrijf de fasen van een actiepotentiaal en welke ionkanalen daarbij open en dicht gaan.**
 
 - Bereikt een depolarisatie de drempelwaarde (ongeveer −55 mV), dan gaan spanningsafhankelijke Na⁺-kanalen open: Na⁺ stroomt naar binnen en de potentiaal schiet omhoog tot ongeveer +30 mV.
 
@@ -3270,7 +3696,7 @@ The summed effect of EPSPs and IPSPs determines whether an axon hillock will rea
 
 *Bron: 2526_wk3_Neurologie.pptx.*
 
-#### Wat is het verschil tussen een gegradeerde potentiaal en een actiepotentiaal?
+**Wat is het verschil tussen een gegradeerde potentiaal en een actiepotentiaal?**
 
 - Een gegradeerde potentiaal varieert in grootte met de sterkte van de prikkel en dooft uit over afstand; hij werkt dus alleen lokaal, in dendrieten en het cellichaam.
 
@@ -3282,7 +3708,7 @@ The summed effect of EPSPs and IPSPs determines whether an axon hillock will rea
 
 *Bron: 2526_wk3_Neurologie.pptx.*
 
-#### Waarom gaat de geleiding over een gemyeliniseerd axon veel sneller, en hoe heet dat mechanisme?
+**Waarom gaat de geleiding over een gemyeliniseerd axon veel sneller, en hoe heet dat mechanisme?**
 
 - De myelineschede isoleert het axon, zodat er langs het beschede deel geen ladingverlies naar buiten optreedt en de stroom snel doorschiet.
 
@@ -3294,7 +3720,7 @@ The summed effect of EPSPs and IPSPs determines whether an axon hillock will rea
 
 *Bron: 2526_wk3_Neurologie.pptx.*
 
-#### Wat gebeurt er in een chemische synaps vanaf de aankomst van de actiepotentiaal?
+**Wat gebeurt er in een chemische synaps vanaf de aankomst van de actiepotentiaal?**
 
 - De actiepotentiaal depolariseert de synaptische eindknop, waardoor spanningsafhankelijke Ca²⁺-kanalen opengaan en Ca²⁺ naar binnen stroomt.
 
@@ -3306,13 +3732,87 @@ The summed effect of EPSPs and IPSPs determines whether an axon hillock will rea
 
 *Bron: 2526_wk3_Neurologie.pptx.*
 
-## Les 5 – Immunologie deel 1
+## **Les 5 – Immunologie deel 1**
+
+### Eisen aan een afweersysteem en de eerste verdedigingslinie
+
+**Kern.** Het afweersysteem moet lichaamseigen van lichaamsvreemd onderscheiden, snel reageren en ziekteverwekkers opruimen. De eerste linie bestaat uit barrières.
+
+| Barrière | Voorbeelden |
+| :-- | :-- |
+| Fysiek | huid, slijmvliezen met slijm en trilharen |
+| Chemisch | zuur zweet en maagzuur, lysozym in tranen en speeksel, antimicrobiële peptiden |
+| Biologisch | de normale bacteriële flora die ziekteverwekkers verdringt |
+
+### Aangeboren (innate) afweer
+
+**Kern.** De aangeboren afweer reageert snel en niet-specifiek op kenmerken die veel ziekteverwekkers delen, en heeft geen geheugen.
+
+Fagocyten herkennen bacteriën met Toll-like receptoren (TLR’s), die bijvoorbeeld lipopolysacchariden of flagelline herkennen. Ze nemen de bacterie op (fagocytose) en verteren hem in een lysosoom.
+
+| Cel | Taak |
+| :-- | :-- |
+| Neutrofiel | talrijkste witte bloedcel, als eerste ter plaatse, fagocyteert |
+| Macrofaag | grote fagocyt in weefsels, presenteert antigeen |
+| Dendritische cel | neemt antigeen op en presenteert het in de lymfeklier aan T-cellen |
+| Eosinofiel | afweer tegen parasieten |
+| NK-cel | doodt cellen zonder (genoeg) MHC I, zoals virus-geïnfecteerde cellen en tumorcellen |
+| Mestcel | geeft histamine af bij ontsteking |
+
+Daarnaast zijn er antimicrobiële eiwitten: interferonen (waarschuwen buurcellen bij een virusinfectie) en het complementsysteem (maakt bacteriën herkenbaar en prikt gaten in hun membraan).
+
+**Ontstekingsreactie.** Mestcellen geven histamine af en macrofagen cytokinen. De bloedvaten verwijden en worden lekker: rood, warm, gezwollen en pijnlijk. Neutrofielen en monocyten komen naar de plek van infectie.
+
+**Veelgemaakte fout.** Denken dat ‘aangeboren’ betekent dat het niet effectief is. De meeste infecties worden door deze afweer al opgeruimd; ook ongewervelden hebben alleen aangeboren afweer.
+
+**Controlevragen**
+
+1. Noem drie barrières van de eerste linie.
+2. Hoe veroorzaakt histamine de zwelling bij een ontsteking?
+
+### Adaptieve afweer: herkenning
+
+**Kern.** B- en T-cellen hebben elk een receptor voor één specifiek antigeen. De enorme diversiteit ontstaat door herschikking van gensegmenten.
+
+- **Antigeen:** molecuul dat een specifieke reactie oproept. **Epitoop:** het stukje waaraan de receptor bindt.
+- **Diversiteit:** tijdens de rijping knipt elke B- of T-cel willekeurig één V-, (D-) en J-segment aan elkaar. Bijvoorbeeld 40 V × 25 D × 6 J = 6000 zware ketens en 40 V × 5 J = 200 lichte ketens geeft 1,2 miljoen combinaties; door onnauwkeurig koppelen nog veel meer.
+- **B-celreceptor** bindt antigeen in zijn oorspronkelijke vorm. **T-celreceptor** herkent alleen een peptide dat op een MHC-molecuul wordt gepresenteerd.
+
+### Adaptieve afweer: T-cellen
+
+**Kern.** Cytotoxische T-cellen doden geïnfecteerde cellen die een vreemd peptide op MHC I tonen; T-helpercellen herkennen MHC II op antigeenpresenterende cellen en sturen de rest aan.
+
+| | Cytotoxische T-cel | T-helpercel |
+| :-- | :-- | :-- |
+| Co-receptor | CD8 | CD4 |
+| Herkent | peptide op MHC I | peptide op MHC II |
+| MHC zit op | vrijwel alle cellen met een kern | antigeenpresenterende cellen (dendritische cel, macrofaag, B-cel) |
+| Actie | perforine en granzymen → apoptose van de doelcel | cytokinen die B-cellen en cytotoxische T-cellen activeren |
+
+**Veelgemaakte fout.** CD4 en CD8 omwisselen. Ezelsbruggetje: 4 × 2 = 8 en 8 × 1 = 8: CD4 hoort bij MHC II, CD8 bij MHC I.
+
+**Controlevragen**
+
+1. Hoe ‘laat’ een virus-geïnfecteerde cel zien dat hij besmet is?
+2. Waarom ontsnapt een cel zonder MHC I toch niet altijd aan de afweer?
+
+### Adaptieve afweer: B-cellen en antilichamen
+
+**Kern.** Een B-cel die zijn antigeen bindt en hulp krijgt van een T-helpercel, deelt en wordt plasmacel (maakt antilichamen) of geheugencel.
+
+Antilichamen werken door neutralisatie (virussen en toxines blokkeren), opsonisatie (bacteriën bedekken zodat fagocyten ze beter opnemen), agglutinatie (antigenen aan elkaar koppelen) en complementactivatie. Ze werken vooral tegen ziekteverwekkers buiten de cellen (humorale afweer); T-cellen ruimen de geïnfecteerde cellen op (cellulaire afweer).
+
+**Controlevraag.** Waarom is de T-helpercel nodig voor zowel de humorale als de cellulaire afweer?
+
+### Collegeslides in steekwoorden
+
+*Hieronder de inhoud van de collegeslides van deze les, in steekwoorden, met de bron bij elk onderdeel.*
 
 38 onderdelen · Theorietoets.
 
-### Immunologie deel 1
+#### Immunologie deel 1
 
-#### Eisen aan een goed
+**Eisen aan een goed**
 
 - functionerend afweersysteem
 
@@ -3326,7 +3826,7 @@ The summed effect of EPSPs and IPSPs determines whether an axon hillock will rea
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 3.*
 
-#### First line of defence: fysieke- en chemische barrieren
+**First line of defence: fysieke- en chemische barrieren**
 
 - Huid: barriere, huidflora, talg en zweetklieren (pH 3-5)
 
@@ -3338,7 +3838,7 @@ The summed effect of EPSPs and IPSPs determines whether an axon hillock will rea
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 5.*
 
-#### 3 barrieres
+**3 barrieres**
 
 - 1e lijn: fysieke barriere (huid, slijmvliezen, maag etc) vergelijking met stadsmuur
 
@@ -3348,9 +3848,9 @@ The summed effect of EPSPs and IPSPs determines whether an axon hillock will rea
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 6.*
 
-### overview
+#### overview
 
-#### Recognition and Response
+**Recognition and Response**
 
 - Pathogens, agents that cause disease, infect a wide range of animals, including humans
 
@@ -3364,7 +3864,7 @@ The summed effect of EPSPs and IPSPs determines whether an axon hillock will rea
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 10.*
 
-#### Innate Immunity
+**Innate Immunity**
 
 - Innate immunity is present before any exposure to pathogens and is effective from the time of birth
 
@@ -3376,7 +3876,7 @@ The summed effect of EPSPs and IPSPs determines whether an axon hillock will rea
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 12.*
 
-#### Innate Immunity of Invertebrates
+**Innate Immunity of Invertebrates**
 
 - In insects, an exoskeleton made of chitin forms the first barrier to pathogens
 
@@ -3386,7 +3886,7 @@ The summed effect of EPSPs and IPSPs determines whether an axon hillock will rea
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 13.*
 
-#### Waarom leren over invertebraten?
+**Waarom leren over invertebraten?**
 
 - Veel elementaire processen vertonen overeenkomsten
 
@@ -3396,7 +3896,7 @@ The summed effect of EPSPs and IPSPs determines whether an axon hillock will rea
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 15.*
 
-#### The immune system of mammals is the best understood of the vertebrates
+**The immune system of mammals is the best understood of the vertebrates**
 
 - Innate defenses include barrier defenses, phagocytosis, antimicrobial peptides (AMPs)
 
@@ -3408,7 +3908,7 @@ The summed effect of EPSPs and IPSPs determines whether an axon hillock will rea
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 16.*
 
-#### Cellular Innate Defenses
+**Cellular Innate Defenses**
 
 - Pathogens entering the mammalian body are subject to phagocytosis
 
@@ -3426,7 +3926,7 @@ The summed effect of EPSPs and IPSPs determines whether an axon hillock will rea
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 19.*
 
-#### Phagocytic cells
+**Phagocytic cells**
 
 - There are two main types of phagocytic cells in the mammalian body
 
@@ -3442,7 +3942,7 @@ The summed effect of EPSPs and IPSPs determines whether an axon hillock will rea
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 21.*
 
-#### Neutrofielen en Macrofagen
+**Neutrofielen en Macrofagen**
 
 - Neutrofielen;
 
@@ -3470,9 +3970,9 @@ The summed effect of EPSPs and IPSPs determines whether an axon hillock will rea
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 22.*
 
-### Video: bacterial fagocytosis
+#### Video: bacterial fagocytosis
 
-#### Eosinofielen en dendritische cellen
+**Eosinofielen en dendritische cellen**
 
 - Eosinofielen; (1,5%) De belangrijkste functie van eosinofiele granulocyten is het vernietigen van "grotere" parasieten. Dit doen ze door eerst aan de parasiet te binden en vervolgens de celwand te beschadigen door middel van enzymen en oxidatieve reacties. Daarnaast ruimt hij ook antigeen-antilichaam complex op. Weinig fagocyterende capaciteit
 
@@ -3488,7 +3988,7 @@ The summed effect of EPSPs and IPSPs determines whether an axon hillock will rea
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 26.*
 
-#### Natural Killer cellen
+**Natural Killer cellen**
 
 - Natural Killer cellen;
 
@@ -3504,9 +4004,9 @@ The summed effect of EPSPs and IPSPs determines whether an axon hillock will rea
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 27.*
 
-### Interferon
+#### Interferon
 
-#### Cellular Innate Defenses: NK cell
+**Cellular Innate Defenses: NK cell**
 
 Cellular innate defenses in vertebrates also involve natural killer cells
 
@@ -3514,7 +4014,7 @@ Cellular innate defenses in vertebrates also involve natural killer cells
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 29.*
 
-#### Antimicrobial Peptides (AMPs) and Proteins
+**Antimicrobial Peptides (AMPs) and Proteins**
 
 - Peptides and proteins function in innate defense by attacking pathogens or impeding their reproduction
 
@@ -3524,7 +4024,7 @@ Cellular innate defenses in vertebrates also involve natural killer cells
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 30.*
 
-#### Complement system
+**Complement system**
 
 - ±30 proteins circulating in blood plasma
 
@@ -3540,9 +4040,9 @@ Cellular innate defenses in vertebrates also involve natural killer cells
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 31.*
 
-### Interferon filmpje
+#### Interferon filmpje
 
-#### Inflammatory Responses: mast cells
+**Inflammatory Responses: mast cells**
 
 - The inflammatory response, such as pain and swelling, is brought about by molecules released upon injury of infection
 
@@ -3554,7 +4054,7 @@ Cellular innate defenses in vertebrates also involve natural killer cells
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 35.*
 
-#### Inflammatory Responses
+**Inflammatory Responses**
 
 - Inflammation can be either local or systemic (throughout the body)
 
@@ -3566,7 +4066,7 @@ Cellular innate defenses in vertebrates also involve natural killer cells
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 36.*
 
-#### Histamines and cytokines
+**Histamines and cytokines**
 
 - released. Capillaries dilate.
 
@@ -3622,9 +4122,9 @@ Cellular innate defenses in vertebrates also involve natural killer cells
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 39.*
 
-### PART II, The adaptive immune system
+#### PART II, The adaptive immune system
 
-#### Adaptive immunity defends against infection of body fluids and body cells
+**Adaptive immunity defends against infection of body fluids and body cells**
 
 - The defenses provided by B and T lymphocytes can be divided into humoral response and the cell-mediated response
 
@@ -3638,7 +4138,7 @@ Cellular innate defenses in vertebrates also involve natural killer cells
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 47.*
 
-#### In adaptive immunity, receptors provide pathogen-specific recognition
+**In adaptive immunity, receptors provide pathogen-specific recognition**
 
 - The adaptive response relies on two types of lymphocytes, or white blood cells
 
@@ -3648,7 +4148,7 @@ Cellular innate defenses in vertebrates also involve natural killer cells
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 48.*
 
-#### What triggers the adaptive response?
+**What triggers the adaptive response?**
 
 - Antigens are substances that can elicit a response from a B or T cell
 
@@ -3658,7 +4158,7 @@ Cellular innate defenses in vertebrates also involve natural killer cells
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 50.*
 
-#### Antibody diversity through Immunoglobulin gene rearrangement
+**Antibody diversity through Immunoglobulin gene rearrangement**
 
 - DNA coding for antibody consists of multiple segments:
 
@@ -3678,7 +4178,7 @@ Cellular innate defenses in vertebrates also involve natural killer cells
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 52.*
 
-#### The small accessible part of an antigen that binds to an antigen receptor is called an epitope
+**The small accessible part of an antigen that binds to an antigen receptor is called an epitope**
 
 - Each individual B or T cell is specialized to recognize a specific type of molecule
 
@@ -3690,9 +4190,9 @@ Cellular innate defenses in vertebrates also involve natural killer cells
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 53.*
 
-### Antigen receptors
+#### Antigen receptors
 
-#### T cells bind to antigen fragments displayed or presented on a host cell
+**T cells bind to antigen fragments displayed or presented on a host cell**
 
 - These antigen fragments are bound to cell-surface proteins called MHC (major histocompatibility complex) molecules
 
@@ -3722,7 +4222,7 @@ Cellular innate defenses in vertebrates also involve natural killer cells
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 57.*
 
-#### Cytotoxic T Cells: A Response to Infected Cells
+**Cytotoxic T Cells: A Response to Infected Cells**
 
 - Cytotoxic T cells use toxic proteins to kill cells infected by viruses or other intracellular pathogens
 
@@ -3734,9 +4234,9 @@ Cellular innate defenses in vertebrates also involve natural killer cells
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 58.*
 
-### Animation: Cytotoxic T Cells
+#### Animation: Cytotoxic T Cells
 
-#### T helper cellen
+**T helper cellen**
 
 - APCs contain MHCII proteins.
 
@@ -3748,17 +4248,17 @@ Cellular innate defenses in vertebrates also involve natural killer cells
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 63.*
 
-### Update casus John
+#### Update casus John
 
-#### Geen vragen gesteld in week 4-5?
+**Geen vragen gesteld in week 4-5?**
 
 Tijdens de les krijgen ze te horen dat de patiënt overleden is. Wat wil jij weten?
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 66.*
 
-### Animation: Helper T Cells
+#### Animation: Helper T Cells
 
-#### Helper T Cells: A Response to Nearly All Antigens
+**Helper T Cells: A Response to Nearly All Antigens**
 
 - A type of T cell called a helper T-cell triggers both the humoral and cell-mediated immune responses
 
@@ -3766,7 +4266,7 @@ Tijdens de les krijgen ze te horen dat de patiënt overleden is. Wat wil jij wet
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 71.*
 
-#### B Cells and Antibodies: A Response to Extracellular Pathogens
+**B Cells and Antibodies: A Response to Extracellular Pathogens**
 
 The humoral response is characterized by secretion of antibodies by B cells
 
@@ -3774,7 +4274,7 @@ The humoral response is characterized by secretion of antibodies by B cells
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 75.*
 
-#### Activation of B cells
+**Activation of B cells**
 
 - An activated B cell divides repeatedly and gives rise to thousands of identical plasma cells
 
@@ -3788,7 +4288,7 @@ The humoral response is characterized by secretion of antibodies by B cells
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 76.*
 
-#### Antigen-
+**Antigen-**
 
 - presenting
 
@@ -3832,7 +4332,7 @@ The humoral response is characterized by secretion of antibodies by B cells
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 79.*
 
-#### Antibody Function
+**Antibody Function**
 
 - Antibodies do not kill pathogens, but instead they mark pathogens for destruction
 
@@ -3844,9 +4344,9 @@ The humoral response is characterized by secretion of antibodies by B cells
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx, slide 81.*
 
-### Kernvraag
+#### Kernvraag
 
-#### Noem de drie barrières van de eerste verdedigingslinie en geef van elk een voorbeeld.
+**Noem de drie barrières van de eerste verdedigingslinie en geef van elk een voorbeeld.**
 
 - Fysieke barrières: de huid met zijn dode hoornlaag, en slijmvliezen met trilhaardragend epitheel dat vuil naar buiten werkt.
 
@@ -3858,7 +4358,7 @@ The humoral response is characterized by secretion of antibodies by B cells
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx.*
 
-#### Wat is het verschil tussen de aangeboren (innate) en de adaptieve immuniteit?
+**Wat is het verschil tussen de aangeboren (innate) en de adaptieve immuniteit?**
 
 - De aangeboren immuniteit herkent algemene patronen die veel pathogenen delen, reageert binnen minuten tot uren en is bij ieder mens hetzelfde; denk aan fagocyten, NK-cellen, complement en ontsteking.
 
@@ -3870,7 +4370,7 @@ The humoral response is characterized by secretion of antibodies by B cells
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx.*
 
-#### Hoe ontstaat de enorme diversiteit aan antilichamen, terwijl ons genoom maar beperkt is?
+**Hoe ontstaat de enorme diversiteit aan antilichamen, terwijl ons genoom maar beperkt is?**
 
 - De immunoglobulinegenen liggen in losse segmenten (V, D en J); tijdens de ontwikkeling van een B-cel worden die willekeurig gecombineerd (gen-rearrangement).
 
@@ -3882,7 +4382,7 @@ The humoral response is characterized by secretion of antibodies by B cells
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx.*
 
-#### Wat is het verschil tussen een cytotoxische T-cel en een T-helpercel, en welk MHC-type gebruiken ze?
+**Wat is het verschil tussen een cytotoxische T-cel en een T-helpercel, en welk MHC-type gebruiken ze?**
 
 - Een cytotoxische T-cel (CD8) herkent antigeenfragmenten op MHC klasse I, dat op bijna alle cellen zit, en doodt geïnfecteerde of afwijkende cellen.
 
@@ -3894,13 +4394,94 @@ The humoral response is characterized by secretion of antibodies by B cells
 
 *Bron: 2526_wk4_Immunologie_Deel 1.pptx.*
 
-## Les 6 – Immunologie deel 2
+## **Les 6 – Immunologie deel 2**
+
+### Rijping en zelftolerantie
+
+**Kern.** B-cellen rijpen in het beenmerg, T-cellen in de thymus. Cellen die sterk op lichaamseigen moleculen reageren, worden daar opgeruimd.
+
+Zo ontstaat zelftolerantie. Gaat dit mis, dan kan een auto-immuunziekte ontstaan (bijvoorbeeld diabetes type 1). Rijpe lymfocyten circuleren door bloed en lymfe en verzamelen zich in lymfeklieren, milt en tonsillen, waar ze antigeen tegenkomen.
+
+### Klonale selectie en geheugen
+
+**Kern.** Alleen de lymfocyten met de passende receptor worden geactiveerd en vermeerderd (klonale selectie). Er blijven geheugencellen over, waardoor een tweede infectie sneller en sterker wordt bestreden.
+
+| | Primaire respons | Secundaire respons |
+| :-- | :-- | :-- |
+| Start | na ongeveer een week | binnen enkele dagen |
+| Hoogte | laag | veel hoger (vaak 10–100×) |
+| Klasse | eerst vooral IgM | vooral IgG |
+| Bron | naïeve B-cellen | geheugen-B-cellen |
+
+**Voorbeeld.** Een proefdier krijgt op dag 0 antigeen A en op dag 28 opnieuw A én voor het eerst B. Tegen A volgt een snelle, hoge secundaire respons; tegen B een trage, lage primaire respons. Het geheugen is specifiek.
+
+### Antilichamen: bouw en klassen
+
+**Kern.** Een antilichaam bestaat uit twee zware en twee lichte ketens, verbonden met disulfidebruggen. De variabele uiteinden binden het antigeen; het constante deel bepaalt de klasse.
+
+| Klasse | Kenmerk |
+| :-- | :-- |
+| IgM | pentameer, eerst gemaakt bij een primaire respons, goed in agglutinatie en complementactivatie |
+| IgG | meest voorkomend in bloed, passeert de placenta |
+| IgA | in slijm, speeksel, tranen en moedermelk |
+| IgE | bindt aan mestcellen, rol bij allergie en parasieten |
+| IgD | vooral als receptor op naïeve B-cellen |
+
+**Antilichamen als gereedschap.** Monoklonale antilichamen (één kloon, één epitoop) zijn de basis van tests als ELISA, immunohistochemie en zwangerschapstests (zie LU2). Een hoog specifiek IgM wijst op een recente infectie, alleen IgG eerder op een oudere infectie of vaccinatie.
+
+### Actieve en passieve immuniteit
+
+**Kern.** Bij actieve immuniteit maakt je lichaam zelf antilichamen en geheugencellen; bij passieve immuniteit krijg je kant-en-klare antilichamen.
+
+| | Actief | Passief |
+| :-- | :-- | :-- |
+| Natuurlijk | na een doorgemaakte infectie | IgG via de placenta, IgA via moedermelk |
+| Kunstmatig | vaccinatie | injectie met antilichamen (antiserum) |
+| Duur | lang, met geheugen | kort, geen geheugen |
+
+**Groepsimmuniteit.** Als genoeg mensen immuun zijn, kan een ziekteverwekker zich nauwelijks verspreiden en worden ook niet-gevaccineerden beschermd. Bij een zeer besmettelijke ziekte als mazelen moet ongeveer 95% immuun zijn; zakt de vaccinatiegraad daaronder, dan komen uitbraken terug.
+
+### Afstoting, bloedgroepen en transplantatie
+
+**Kern.** Bij een bloedtransfusie gaat het om antilichamen tegen bloedgroepantigenen op rode bloedcellen; bij een orgaantransplantatie vooral om T-cellen tegen vreemde MHC-moleculen.
+
+| Bloedgroep | Antigeen op rode bloedcel | Antilichamen in plasma | Mag rode bloedcellen krijgen van |
+| :-- | :-- | :-- | :-- |
+| A | A | anti-B | A, O |
+| B | B | anti-A | B, O |
+| AB | A en B | geen | A, B, AB, O |
+| O | geen | anti-A en anti-B | O |
+
+Bij een transplantatie wordt gezocht naar een donor met zoveel mogelijk dezelfde MHC-moleculen (bij de mens HLA). Omdat een perfecte match zelden lukt, krijgt de ontvanger immunosuppressiva.
+
+**Veelgemaakte fout.** Bij een transfusie naar de antilichamen van de donor kijken in plaats van naar de antigenen op de donorcellen en de antilichamen van de ontvanger.
+
+### Wanneer de afweer misgaat: allergie en kanker
+
+**Kern.** Bij een allergie reageert het afweersysteem met IgE op een onschuldig antigeen; bij kanker moet het afweersysteem tumorcellen herkennen die op eigen cellen lijken.
+
+1. Eerste blootstelling: B-cellen maken IgE tegen het allergeen, dat zich op mestcellen zet.
+2. Volgende blootstelling: het allergeen verbindt IgE-moleculen op de mestcel.
+3. De mestcel geeft histamine af: vaatverwijding, lekkage, slijm, jeuk.
+4. Bij een reactie in het hele lichaam kan anafylactische shock ontstaan; behandeling met adrenaline.
+
+NK-cellen en cytotoxische T-cellen kunnen tumorcellen doden; tumoren ontsnappen soms door minder MHC I te tonen of de afweer te remmen. Nieuwe behandelingen zetten het eigen afweersysteem weer tegen de tumor in.
+
+**Controlevragen**
+
+1. Waarom lijkt de reactie op een nieuw antigeen op dag 28 op een primaire respons?
+2. Van welke donoren mag iemand met bloedgroep B rode bloedcellen krijgen?
+3. Waarom helpt een antihistaminicum tegen hooikoorts?
+
+### Collegeslides in steekwoorden
+
+*Hieronder de inhoud van de collegeslides van deze les, in steekwoorden, met de bron bij elk onderdeel.*
 
 24 onderdelen · Theorietoets.
 
-### Immunopathologie
+#### Immunopathologie
 
-#### B Cell and T Cell Development
+**B Cell and T Cell Development**
 
 - The adaptive immune system has four major characteristics
 
@@ -3916,7 +4497,7 @@ The humoral response is characterized by secretion of antibodies by B cells
 
 *Bron: 2526_wk5_Immunologie_Deel 2.pptx, slide 4.*
 
-#### Origin of Self-Tolerance
+**Origin of Self-Tolerance**
 
 - Antigen receptors are generated by random rearrangement of DNA
 
@@ -3928,7 +4509,7 @@ The humoral response is characterized by secretion of antibodies by B cells
 
 *Bron: 2526_wk5_Immunologie_Deel 2.pptx, slide 5.*
 
-#### Remember? Antibody diversity through Immunoglobulin gene rearrangement
+**Remember? Antibody diversity through Immunoglobulin gene rearrangement**
 
 - DNA coding for antibody consists of multiple segments:
 
@@ -3946,7 +4527,7 @@ The humoral response is characterized by secretion of antibodies by B cells
 
 *Bron: 2526_wk5_Immunologie_Deel 2.pptx, slide 6.*
 
-#### Proliferation of B and T Cells
+**Proliferation of B and T Cells**
 
 - Once activated, a B or T cell undergoes multiple cell divisions (clonal selection) to produce a clone of identical cells
 
@@ -3958,7 +4539,7 @@ The humoral response is characterized by secretion of antibodies by B cells
 
 *Bron: 2526_wk5_Immunologie_Deel 2.pptx, slide 7.*
 
-#### The human lymphatic system
+**The human lymphatic system**
 
 - Many cellular innate (and adaptive) defenses involve the lymphatic system.
 
@@ -3972,9 +4553,9 @@ The humoral response is characterized by secretion of antibodies by B cells
 
 *Bron: 2526_wk5_Immunologie_Deel 2.pptx, slide 9.*
 
-### Summary
+#### Summary
 
-#### Helper T Cells: A Response to Nearly All Antigens
+**Helper T Cells: A Response to Nearly All Antigens**
 
 - A type of T cell called a helper T-cell triggers both the humoral and cell-mediated immune responses
 
@@ -3988,7 +4569,7 @@ The humoral response is characterized by secretion of antibodies by B cells
 
 *Bron: 2526_wk5_Immunologie_Deel 2.pptx, slide 12.*
 
-#### Activation of B Cells
+**Activation of B Cells**
 
 - An activated B cell divides repeatedly and gives rise to thousands of identical plasma cells
 
@@ -4002,7 +4583,7 @@ The humoral response is characterized by secretion of antibodies by B cells
 
 *Bron: 2526_wk5_Immunologie_Deel 2.pptx, slide 13.*
 
-#### B Cells and Antibodies: A Response to Extracellular Pathogens
+**B Cells and Antibodies: A Response to Extracellular Pathogens**
 
 The humoral response is characterized by secretion of antibodies by B cells
 
@@ -4010,7 +4591,7 @@ The humoral response is characterized by secretion of antibodies by B cells
 
 *Bron: 2526_wk5_Immunologie_Deel 2.pptx, slide 15.*
 
-#### Antigen-
+**Antigen-**
 
 - presenting
 
@@ -4054,9 +4635,9 @@ The humoral response is characterized by secretion of antibodies by B cells
 
 *Bron: 2526_wk5_Immunologie_Deel 2.pptx, slide 16.*
 
-### Clonal selection
+#### Clonal selection
 
-#### Antibody Function
+**Antibody Function**
 
 - Antibodies do not kill pathogens, but instead they mark pathogens for destruction
 
@@ -4068,9 +4649,9 @@ The humoral response is characterized by secretion of antibodies by B cells
 
 *Bron: 2526_wk5_Immunologie_Deel 2.pptx, slide 21.*
 
-### Effect of antibodies in humoral response
+#### Effect of antibodies in humoral response
 
-#### Different antibodies
+**Different antibodies**
 
 - B cells can express five different forms (or classes) of immunoglobulin (Ig) with similar antigen-binding specificity but different heavy chain C regions
 
@@ -4078,9 +4659,9 @@ The humoral response is characterized by secretion of antibodies by B cells
 
 *Bron: 2526_wk5_Immunologie_Deel 2.pptx, slide 23.*
 
-### Different antibodies
+#### Different antibodies
 
-#### Immunological Memory
+**Immunological Memory**
 
 - Immunological memory is responsible for long-term protections against diseases
 
@@ -4096,7 +4677,7 @@ The humoral response is characterized by secretion of antibodies by B cells
 
 *Bron: 2526_wk5_Immunologie_Deel 2.pptx, slide 25.*
 
-#### Summary of the Humoral and Cell-Mediated Immune Responses
+**Summary of the Humoral and Cell-Mediated Immune Responses**
 
 - Both the humoral and cell-mediated responses can include primary and secondary immune responses
 
@@ -4104,7 +4685,7 @@ The humoral response is characterized by secretion of antibodies by B cells
 
 *Bron: 2526_wk5_Immunologie_Deel 2.pptx, slide 28.*
 
-#### Active and Passive Immunity
+**Active and Passive Immunity**
 
 - Active immunity develops naturally, a pathogen invades the body and elicits a primary or secondary immune response, eg vaccination
 
@@ -4116,7 +4697,7 @@ The humoral response is characterized by secretion of antibodies by B cells
 
 *Bron: 2526_wk5_Immunologie_Deel 2.pptx, slide 29.*
 
-#### Antibodies as Tools
+**Antibodies as Tools**
 
 - Antibodies produced by an animal after exposure to an antigen are the products of many different clones of plasma cells
 
@@ -4130,9 +4711,9 @@ The humoral response is characterized by secretion of antibodies by B cells
 
 *Bron: 2526_wk5_Immunologie_Deel 2.pptx, slide 30.*
 
-### Herd immunity is not effective if >5% is unvaccinated
+#### Herd immunity is not effective if >5% is unvaccinated
 
-#### Immune Rejection
+**Immune Rejection**
 
 - Cells transferred from one person to another can be attacked by immune defenses
 
@@ -4140,7 +4721,7 @@ The humoral response is characterized by secretion of antibodies by B cells
 
 *Bron: 2526_wk5_Immunologie_Deel 2.pptx, slide 33.*
 
-#### Blood Groups
+**Blood Groups**
 
 - Antigens on red blood cells determine whether a person has blood type A (A antigen), B (B antigen), AB (both A and B antigens), or O (neither antigen)
 
@@ -4152,7 +4733,7 @@ The humoral response is characterized by secretion of antibodies by B cells
 
 *Bron: 2526_wk5_Immunologie_Deel 2.pptx, slide 34.*
 
-#### Tissue and Organ Transplants
+**Tissue and Organ Transplants**
 
 - MHC molecules are different among genetically nonidentical individuals
 
@@ -4162,7 +4743,7 @@ The humoral response is characterized by secretion of antibodies by B cells
 
 *Bron: 2526_wk5_Immunologie_Deel 2.pptx, slide 36.*
 
-#### Chances of successful transplantation increase if donor and recipient MHC tissue types are well matched
+**Chances of successful transplantation increase if donor and recipient MHC tissue types are well matched**
 
 - Immunosuppressive drugs facilitate transplantation
 
@@ -4172,15 +4753,15 @@ The humoral response is characterized by secretion of antibodies by B cells
 
 *Bron: 2526_wk5_Immunologie_Deel 2.pptx, slide 37.*
 
-### Video: Leukocyte Adhesion and Rolling
+#### Video: Leukocyte Adhesion and Rolling
 
-#### Allergies: role of IgE
+**Allergies: role of IgE**
 
 EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less swelling
 
 *Bron: 2526_wk5_Immunologie_Deel 2.pptx, slide 40.*
 
-#### The immuunsystem and cancer
+**The immuunsystem and cancer**
 
 - When adaptive immunity is inactivated, the frequency of certain cancers increases
 
@@ -4194,9 +4775,9 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: 2526_wk5_Immunologie_Deel 2.pptx, slide 41.*
 
-### Kernvraag
+#### Kernvraag
 
-#### Wat is zelftolerantie en hoe ontstaat die tijdens de ontwikkeling van B- en T-cellen?
+**Wat is zelftolerantie en hoe ontstaat die tijdens de ontwikkeling van B- en T-cellen?**
 
 - Zelftolerantie betekent dat het immuunsysteem niet reageert op de eigen lichaamsmoleculen.
 
@@ -4220,7 +4801,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: 2526_wk5_Immunologie_Deel 2.pptx.*
 
-#### Waarom moet bij een bloedtransfusie en bij een orgaantransplantatie op verschillende dingen worden gelet?
+**Waarom moet bij een bloedtransfusie en bij een orgaantransplantatie op verschillende dingen worden gelet?**
 
 - Bij bloed gaat het om de bloedgroepantigenen (ABO en resus) op de rode bloedcellen; tegen de antigenen die je zelf niet hebt, heb je al antilichamen, dus een verkeerde groep geeft direct agglutinatie en hemolyse.
 
@@ -4232,13 +4813,72 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: 2526_wk5_Immunologie_Deel 2.pptx.*
 
-## Les 7 – Onderzoeksplan: informatietrechter
+## **Les 7 – Onderzoeksplan: informatietrechter**
+
+### Waarom een onderzoeksplan?
+
+**Kern.** Het onderzoeksplan is je voorbereiding op een geslaagde uitvoering én je verantwoording naar de opdrachtgever.
+
+Schrijven helpt je om gestructureerd voor te bereiden, vast te leggen wat je deed en zag, en uit te leggen wat het betekent. Zo weet je wat je moet doen, werk je snel en gericht, kan jij of een ander het experiment herhalen en kun je je conclusies onderbouwen tegenover een leidinggevende of opdrachtgever.
+
+In LU3 kies je een project: biotechnologie (bijvoorbeeld *E. coli* als eiwitfabriek voor een cashewallergeen), oncologie (in welk stadium van kanker een cel zich bevindt) of infectieziekten (wanneer een bacterie toxines maakt). Het onderzoeksplan lever je in week 8 in; daarna volgt een mondeling assessment.
+
+### Opbouw van het onderzoeksplan
+
+| Onderdeel | Inhoud |
+| :-- | :-- |
+| Omslag | titel en auteurs, beknopt |
+| Titelblad | titel, namen, begeleider, opdrachtgever, instelling, datum, plaats |
+| Inhoudsopgave | |
+| Inleiding | aanleiding, doelstelling en hypothese van het hele onderzoek |
+| Theoretische achtergrond | literatuurstudie, ook over nieuwe technieken |
+| Maatschappelijke verantwoording | nut en duurzaamheid (SDG’s) |
+| Experimentele opzet | samenhang van de experimenten, aantallen en controles |
+| Flowschema | visueel overzicht van het hele onderzoek |
+| Protocollen | materiaal en methode, per protocol de uitvoerende student; niet dubbel opnemen |
+| Tijdsplanning | per duo in dagdelen |
+| Literatuurlijst | alle bronnen |
+| Bijlagen | samenvatting veiligheidsvoorschriften, originele protocollen |
+
+**Titel.** Kies een informatieve titel, niet ‘Project periode 3’ maar bijvoorbeeld ‘Productie van een cashewallergeen in *E. coli* en detectie met ELISA’.
+
+### De theoretische achtergrond en de informatietrechter
+
+**Kern.** Een goede theoretische achtergrond (TA) geeft alle informatie die nodig is om het onderzoek te begrijpen, niet meer en niet minder, en loopt van algemeen naar specifiek: de trechter.
+
+Eisen aan een goede TA:
+
+- sluit aan bij de voorkennis van de lezer;
+- neemt de lezer stap voor stap mee, met samenhang (trechteren: breed beginnen met korte stukken, smal en uitgebreid eindigen);
+- gebruikt verschillende betrouwbare bronnen, en per stuk theorie is herleidbaar uit welke bron het komt;
+- laat zien dat je de theorie zelf begrijpt;
+- is in één eigen stijl geschreven (geen knip- en plakwerk).
+
+**Structuur.** Hoofdstuk 2 met paragrafen 2.1, 2.2 en zo nodig subparagrafen 2.1.1; geen sub-sub-paragrafen. Binnen een paragraaf werk je met alinea’s.
+
+**Voorbeeld van een trechter (cashewproject).**
+
+1. Voedselallergie: wat het is en hoe IgE en mestcellen erbij betrokken zijn.
+2. Allergenen in cashewnoten en het allergeen van dit project.
+3. Eiwitproductie in *E. coli*.
+4. De ELISA waarmee je het eiwit aantoont, tot en met de dataverwerking.
+
+**Veelgemaakte fouten.** Te breed beginnen en blijven hangen (geschiedenis van de ontdekking van antilichamen), technieken beschrijven die je niet gebruikt, en stukken letterlijk uit bronnen overnemen.
+
+**Controlevragen**
+
+1. Welke onderdelen staan in de inleiding van het onderzoeksplan?
+2. Wat betekent ‘trechteren’ in een theoretische achtergrond?
+
+### Collegeslides in steekwoorden
+
+*Hieronder de inhoud van de collegeslides van deze les, in steekwoorden, met de bron bij elk onderdeel.*
 
 11 onderdelen · Project.
 
-### Presentaties van de opdrachten
+#### Presentaties van de opdrachten
 
-#### Waarom schrijven?
+**Waarom schrijven?**
 
 - Om:
 
@@ -4266,7 +4906,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 2 Theorie onderzoeksplan - Algemeen_informatie trechter.pptx, slide 6.*
 
-### Het onderzoeksplan
+#### Het onderzoeksplan
 
 - Waarom?
 
@@ -4276,7 +4916,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 2 Theorie onderzoeksplan - Algemeen_informatie trechter.pptx, slide 8.*
 
-#### Opdracht – 10 min
+**Opdracht – 10 min**
 
 - Maak samen met je labpartner een trechter voor de theorie in jullie TA
 
@@ -4292,7 +4932,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 2 Theorie onderzoeksplan - Algemeen_informatie trechter.pptx, slide 10.*
 
-#### Opbouw onderzoeksplan
+**Opbouw onderzoeksplan**
 
 - Omslag
 
@@ -4324,7 +4964,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 2 Theorie onderzoeksplan - Algemeen_informatie trechter.pptx, slide 11.*
 
-#### Omslag
+**Omslag**
 
 - De informatie op de omslag hoeft niet even uitgebreid te zijn als die op de titelpagina
 
@@ -4340,7 +4980,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 2 Theorie onderzoeksplan - Algemeen_informatie trechter.pptx, slide 17.*
 
-#### Titelblad
+**Titelblad**
 
 - Informatieve (korte) titel die aansluit op het onderwerp van het verslag
 
@@ -4350,9 +4990,9 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 2 Theorie onderzoeksplan - Algemeen_informatie trechter.pptx, slide 18.*
 
-### Theoretische achtergrond
+#### Theoretische achtergrond
 
-#### Een goede Theoretische Achtergrond (TA)
+**Een goede Theoretische Achtergrond (TA)**
 
 - Geeft alle informatie die nodig is om het onderzoek te begrijpen, niet meer en niet minder(!)
 
@@ -4370,7 +5010,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 2 Theorie onderzoeksplan - Algemeen_informatie trechter.pptx, slide 23.*
 
-#### Structuur TA
+**Structuur TA**
 
 - 2 Theoretische achtergrond Hoofdstuk
 
@@ -4390,7 +5030,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 2 Theorie onderzoeksplan - Algemeen_informatie trechter.pptx, slide 25.*
 
-#### Experiment specifiek beschrijven in TA
+**Experiment specifiek beschrijven in TA**
 
 - Van algemene uitleg naar experiment gerelateerde uitleg
 
@@ -4402,9 +5042,9 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 2 Theorie onderzoeksplan - Algemeen_informatie trechter.pptx, slide 26.*
 
-### Kernvraag
+#### Kernvraag
 
-#### Waarvoor dient een onderzoeksplan, en welke onderdelen bevat het?
+**Waarvoor dient een onderzoeksplan, en welke onderdelen bevat het?**
 
 - Het is dé voorbereiding op een geslaagde uitvoering: je weet wat je gaat doen, in welke volgorde, en je kunt gericht en efficiënt werken.
 
@@ -4416,7 +5056,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 2 Theorie onderzoeksplan - Algemeen_informatie trechter.pptx.*
 
-#### Waaraan moet een goede theoretische achtergrond voldoen, en wat is de informatietrechter?
+**Waaraan moet een goede theoretische achtergrond voldoen, en wat is de informatietrechter?**
 
 - Hij geeft precies de informatie die nodig is om het onderzoek te begrijpen, niet meer en niet minder, en sluit aan bij de voorkennis van de lezer.
 
@@ -4428,13 +5068,72 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 2 Theorie onderzoeksplan - Algemeen_informatie trechter.pptx.*
 
-## Les 8 – Onderzoeksplan: doel en hypothese
+## **Les 8 – Onderzoeksplan: doel en hypothese**
+
+### Doelstelling: onderzoek en experiment
+
+**Kern.** De doelstelling van het onderzoek gaat over het geheel; elk experiment heeft een eigen, kleiner doel. Samen moeten de experimentdoelen het onderzoeksdoel dekken.
+
+Voorbeeld: onderzoeksdoel ‘bepalen onder welke omstandigheden *S. aureus* enterotoxine maakt’; experimentdoel ‘de enterotoxineconcentratie in het medium bepalen met ELISA na 24 uur groei bij 25 en 37 °C’. Een ander voorbeeld van een experimentdoel: ethanol isoleren uit bloedplasma.
+
+### Een goede hypothese
+
+**Kern.** Een hypothese is een op voorkennis gebaseerde verwachting van de uitkomst. Hij moet aannemelijk, gekoppeld aan het doel, specifiek en meetbaar zijn, en geen open deur.
+
+| Hypothese | Oordeel |
+| :-- | :-- |
+| ‘Het experiment gaat lukken.’ | open deur; geen verwachting over de uitkomst |
+| ‘We kunnen het percentage CO-Hb bepalen.’ | dit is een doel, geen verwachting |
+| ‘De ethanolconcentratie ligt tussen x en y promille, omdat …’ | goed: concreet, meetbaar, onderbouwd |
+| ‘Bij 37 °C is na 24 uur meer enterotoxine dan bij 25 °C, omdat de groei sneller is.’ | goed |
+
+Een hypothese moet ook fout kunnen blijken. Een verworpen hypothese is een resultaat, geen mislukt onderzoek.
+
+### Bronnen zoeken en beoordelen
+
+**Kern.** Zoek betrouwbare, herleidbare bronnen: vakartikelen en vakboeken. Wikipedia is een startpunt, geen bron.
+
+- Oriënteer je breed (leerboek, Wikipedia; de Engelse versie geeft vaak betere literatuur en de vaktermen).
+- Zoek gericht in Google Scholar of Kaluga.
+- Beoordeel: wie is de auteur, is het gepubliceerd in een vaktijdschrift, is het recent, sluit het aan bij jouw onderwerp?
+- Gebruik bronnen uit de literatuurlijst van Wikipedia alleen als je ze zelf hebt gelezen.
+
+### Plagiaat, citeren en parafraseren
+
+**Kern.** Alles wat niet van jou is, moet je als zodanig aangeven. Doe je dat niet, dan is het plagiaat, ook als het onbewust gebeurt.
+
+Uitgangspunt is het auteursrecht: intellectueel werk is automatisch beschermd, en de auteur bepaalt wie het mag kopiëren en verspreiden.
+
+| | Citeren | Parafraseren |
+| :-- | :-- | :-- |
+| Wat | korte tekst letterlijk overnemen | idee van een ander in eigen woorden |
+| Aanhalingstekens | ja | nee |
+| Bronvermelding | ja | ja |
+| Wanneer | alleen als de letterlijke tekst er echt toe doet | de normale manier in een TA |
+
+**Verwijssystemen.** Harvard: (auteur, jaar) in de tekst, literatuurlijst op alfabet. IEEE: [nummer] in de tekst, literatuurlijst op volgorde van voorkomen. Kies één systeem en pas het overal consequent toe. Verwijs naar het artikel of boek zelf, niet naar de link waar je het PDF-bestand vond. Bij een website: auteur of organisatie, titel, URL en datum van raadplegen.
+
+### Duurzaamheid: SDG’s en systeemdenken
+
+**Kern.** In de maatschappelijke verantwoording laat je zien hoe je project samenhangt met duurzame ontwikkeling.
+
+De 17 Sustainable Development Goals van de VN (169 subdoelen, ondertekend door 193 lidstaten) lopen tot 2030. Je onderzoekt welke SDG’s je project raakt, bijvoorbeeld via de toepassing (gezondheid, voedselveiligheid) of de productie (materiaal, energie, afval). Er is vaak geen goed of fout, zolang je het onderbouwt. Systeemdenken betekent dat je naar de hele levenscyclus van een product kijkt, van grondstof tot afval; in het lab gaat de grootste impact vaak over ‘spullen’ (wegwerpplastic, koeling, chemisch afval).
+
+**Controlevragen**
+
+1. Waarom is ‘we gaan de concentratie bepalen’ geen hypothese?
+2. Wat moet je doen als je een zin van een website wilt gebruiken?
+3. Noem een SDG die past bij een project over voedselvergiftiging, en leg het verband.
+
+### Collegeslides in steekwoorden
+
+*Hieronder de inhoud van de collegeslides van deze les, in steekwoorden, met de bron bij elk onderdeel.*
 
 28 onderdelen · Project.
 
-### Onderzoeksplan: doel en hypothese
+#### Onderzoeksplan: doel en hypothese
 
-#### Inloop
+**Inloop**
 
 - Kijk naar de lokaalindeling
 
@@ -4456,7 +5155,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 3 - Theorie onderzoeksplan - Doel en hypothese.pptx, slide 2.*
 
-#### Opbouw onderzoeksplan
+**Opbouw onderzoeksplan**
 
 - Omslag
 
@@ -4488,7 +5187,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 3 - Theorie onderzoeksplan - Doel en hypothese.pptx, slide 6.*
 
-#### Doelstellingen formuleren
+**Doelstellingen formuleren**
 
 - Doelstellingen kun je opstellen voor zowel een:
 
@@ -4504,7 +5203,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 3 - Theorie onderzoeksplan - Doel en hypothese.pptx, slide 9.*
 
-#### Hypotheses formuleren
+**Hypotheses formuleren**
 
 - Een hypothese (Grieks: veronderstelling)
 
@@ -4514,7 +5213,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 3 - Theorie onderzoeksplan - Doel en hypothese.pptx, slide 11.*
 
-#### Wat is een goede hypothese?
+**Wat is een goede hypothese?**
 
 - Geen onzin
 
@@ -4538,7 +5237,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 3 - Theorie onderzoeksplan - Doel en hypothese.pptx, slide 12.*
 
-#### Hypotheses formuleren - oefening
+**Hypotheses formuleren - oefening**
 
 - Zijn onderstaande hypotheses goed?
 
@@ -4550,7 +5249,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 3 - Theorie onderzoeksplan - Doel en hypothese.pptx, slide 13.*
 
-#### Opdracht – 15 min
+**Opdracht – 15 min**
 
 - Pak de doelen en hypothesen van het project uit periode 2 erbij.
 
@@ -4562,7 +5261,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 3 - Theorie onderzoeksplan - Doel en hypothese.pptx, slide 14.*
 
-#### Een goede TA…
+**Een goede TA…**
 
 - Geeft alle informatie die nodig is om het onderzoek te begrijpen, niet meer en niet minder(!)
 
@@ -4580,9 +5279,9 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 3 - Theorie onderzoeksplan - Doel en hypothese.pptx, slide 16.*
 
-### Bronnen
+#### Bronnen
 
-#### Wikipedia
+**Wikipedia**
 
 - Prima bron om je te oriënteren op een onderwerp.
 
@@ -4598,7 +5297,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 3 - Theorie onderzoeksplan - Doel en hypothese.pptx, slide 18.*
 
-#### Kaluga / Google Scholar
+**Kaluga / Google Scholar**
 
 - Jullie hebben al informatie gezocht in het project:
 
@@ -4612,7 +5311,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 3 - Theorie onderzoeksplan - Doel en hypothese.pptx, slide 19.*
 
-#### Opdracht – 10 min
+**Opdracht – 10 min**
 
 - Kies nu elk 1 algemeen onderwerp van je theoretische achtergrond uit.
 
@@ -4628,7 +5327,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 3 - Theorie onderzoeksplan - Doel en hypothese.pptx, slide 20.*
 
-#### Uitgangspunt:
+**Uitgangspunt:**
 
 - Al het intellectueel werk van een persoon (of
 
@@ -4642,9 +5341,9 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 3 - Theorie onderzoeksplan - Doel en hypothese.pptx, slide 22.*
 
-### Plagiaat
+#### Plagiaat
 
-#### Wat betekent dit voor je rapport?
+**Wat betekent dit voor je rapport?**
 
 - Je zult duidelijk moeten aangeven wat eigen werk is
 
@@ -4656,7 +5355,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 3 - Theorie onderzoeksplan - Doel en hypothese.pptx, slide 25.*
 
-#### Hoe doe je dit?
+**Hoe doe je dit?**
 
 - In je teksten citeren wat niet je eigen woorden zijn
 
@@ -4670,7 +5369,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 3 - Theorie onderzoeksplan - Doel en hypothese.pptx, slide 26.*
 
-#### Citeren
+**Citeren**
 
 - Het weergeven van korte, letterlijke tekst van een andere auteur
 
@@ -4680,7 +5379,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 3 - Theorie onderzoeksplan - Doel en hypothese.pptx, slide 27.*
 
-#### Parafraseren
+**Parafraseren**
 
 - Het weergeven van andermans stelling of idee in eigen bewoording (langere stukken tekst)
 
@@ -4690,7 +5389,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 3 - Theorie onderzoeksplan - Doel en hypothese.pptx, slide 28.*
 
-#### Wetenschappelijk artikel
+**Wetenschappelijk artikel**
 
 - IEEE2006 [getal]
 
@@ -4720,7 +5419,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 3 - Theorie onderzoeksplan - Doel en hypothese.pptx, slide 29.*
 
-#### Boek
+**Boek**
 
 - IEEE2006 [getal]
 
@@ -4748,7 +5447,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 3 - Theorie onderzoeksplan - Doel en hypothese.pptx, slide 30.*
 
-#### Website
+**Website**
 
 - IEEE2006 [getal]
 
@@ -4776,9 +5475,9 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 3 - Theorie onderzoeksplan - Doel en hypothese.pptx, slide 31.*
 
-### Bronnen
+#### Bronnen
 
-#### Samenvatting
+**Samenvatting**
 
 - Op twee plaatsen:
 
@@ -4802,7 +5501,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 3 - Theorie onderzoeksplan - Doel en hypothese.pptx, slide 33.*
 
-### SDGs en projecten
+#### SDGs en projecten
 
 **Stel je voor dat je opnieuw geboren wordt. Je weet niet wat voor persoon je zal zijn. Je bent dus onder meer onwetend over het jaartal, het**
 
@@ -4812,7 +5511,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 3 - Theorie onderzoeksplan - Doel en hypothese.pptx, slide 36.*
 
-#### Gedachte-experiment,
+**Gedachte-experiment,**
 
 - “Welke waarden streef jij na in de wereld van morgen?”
 
@@ -4824,7 +5523,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 3 - Theorie onderzoeksplan - Doel en hypothese.pptx, slide 37.*
 
-#### Wat zijn de SDG's?
+**Wat zijn de SDG's?**
 
 - Mondiale doelen - Doelstellingen voor wereldwijde duurzame ontwikkeling
 
@@ -4838,9 +5537,9 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 3 - Theorie onderzoeksplan - Doel en hypothese.pptx, slide 38.*
 
-### Systeemdenken
+#### Systeemdenken
 
-#### Vraag:
+**Vraag:**
 
 - Waar maken wij de grootste negatieve impact mee in de wereld?
 
@@ -4850,9 +5549,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 3 - Theorie onderzoeksplan - Doel en hypothese.pptx, slide 47.*
 
-### Vervolg Theoretische achtergrond
-
-#### v
+#### Vervolg Theoretische achtergrond
 
 - Onderzoek de mogelijke verbanden tussen het project wat je gaat uitvoeren en de SDG's
 
@@ -4864,9 +5561,9 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 3 - Theorie onderzoeksplan - Doel en hypothese.pptx, slide 48.*
 
-### Kernvraag
+#### Kernvraag
 
-#### Wat is het verschil tussen de doelstelling van een onderzoek en die van een experiment?
+**Wat is het verschil tussen de doelstelling van een onderzoek en die van een experiment?**
 
 - De doelstelling van het onderzoek beschrijft wat je met het geheel wilt bereiken, bijvoorbeeld het bevestigen van de herkomst van honing.
 
@@ -4878,7 +5575,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 3 - Theorie onderzoeksplan - Doel en hypothese.pptx.*
 
-#### Waaraan moet een goede hypothese voldoen?
+**Waaraan moet een goede hypothese voldoen?**
 
 - Hij is aannemelijk en gebaseerd op beschikbare feiten en theorie, dus op je theoretische achtergrond en niet op een gok.
 
@@ -4892,7 +5589,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 3 - Theorie onderzoeksplan - Doel en hypothese.pptx.*
 
-#### Wat is het verschil tussen citeren en parafraseren, en wat moet je in beide gevallen doen?
+**Wat is het verschil tussen citeren en parafraseren, en wat moet je in beide gevallen doen?**
 
 - Citeren is het letterlijk weergeven van een korte tekst van een andere auteur; dat zet je altijd tussen aanhalingstekens.
 
@@ -4904,13 +5601,63 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 3 - Theorie onderzoeksplan - Doel en hypothese.pptx.*
 
-## Les 9 – Onderzoeksplan: materiaal en methode
+## **Les 9 – Onderzoeksplan: materiaal en methode**
+
+### De experimentele opzet
+
+**Kern.** In de experimentele opzet beschrijf je de samenhang van alle experimenten: wat je doet en hoe, in welke volgorde, met welke aantallen en controles, en hoe je analyseert.
+
+Per experiment beschrijf je doel, methode, controles en analyse, in doorlopende tekst.
+
+**Voorbeeld.** Om te bepalen of *S. aureus* enterotoxine maakt, wordt een kweek gecentrifugeerd en het supernatant in seriële verdunningen met ELISA onderzocht. Als positieve controle gaat een monster met zuiver enterotoxine mee, als negatieve controle niet-beënt kweekmedium. De concentraties worden met een kalibratielijn berekend.
+
+**Veelgemaakte fout.** De protocollen overschrijven in plaats van de samenhang en de keuzes (aantallen, controles) uit te leggen.
+
+### Flowschema
+
+**Kern.** Een flowschema is een visueel overzicht van de stappen van je onderzoek en van welk monster met welke techniek wordt geanalyseerd.
+
+Voordelen: je werkt efficiënter, je kunt anderen makkelijk uitleggen wat je doet en knelpunten worden zichtbaar. Gebruik duidelijke termen; plaatjes mogen maar zijn niet verplicht (een tekenprogramma voor biologische schema’s kan helpen).
+
+**Voorbeeld (enterotoxine):** kweek → centrifugeren → supernatant → seriële verdunningen → ELISA met standaardreeks en controles → extinctie meten → concentratie berekenen.
+
+### Protocollen en pipetteerschema
+
+**Kern.** Een gegeven protocol is vaak geschreven voor één monster. Dat origineel gaat in de bijlage; in je plan zet je de versie die is aangepast aan jouw aantallen.
+
+1. Tel het aantal reacties: monsters + standaarden + controles (× 2 bij duplo).
+2. Neem extra: bij kleine aantallen één reactie, bij grote aantallen 10–15%.
+3. Bereken per component hoeveel er in de mastermix gaat.
+4. Maak een pipetteerschema (in Excel kun je het snel aanpassen).
+
+**Rekenvoorbeeld.** 20 monsters, 7 standaarden en 4 controles in duplo = 62 wells. Met 10–15% extra maak je mix voor ongeveer 70 reacties. Bij 100 µL per well met het tweede antilichaam 1 : 5000: 70 × 100 µL = 7,0 mL, waarvan 7000 / 5000 = 1,4 µL antilichaam. Zo’n klein volume pipetteer je beter via een tussenverdunning.
+
+### Tijdsplanning en veiligheid
+
+**Kern.** De tijdsplanning zet het flowschema per duo in dagdelen in de tijd. De veiligheidsanalyse beschrijft per chemicalie de risico’s en maatregelen.
+
+Houd in de planning rekening met wachttijden (incubaties, overnachtkweken) en de beschikbaarheid van apparatuur. In de veiligheidsanalyse (bekend uit Biomoleculen) staan:
+
+- een beschrijving van het experiment;
+- per stof de naam, het CAS-nummer, de H-zinnen en een link naar het veiligheidsinformatieblad;
+- of er een veiliger alternatief is;
+- of de stof een CMR-stof is (H340, H350, H360, H361, H362) of een zeer zorgwekkende stof (ZZS);
+- in welke categorie de stof valt; stoffen in de zwaarste categorie (explosief, H200–H205) worden niet besteld.
+
+**Controlevragen**
+
+1. Wat is het verschil tussen de experimentele opzet en een protocol?
+2. Voor hoeveel reacties maak je mastermix bij 12 monsters, 6 standaarden en 3 controles in duplo met 10% extra?
+
+### Collegeslides in steekwoorden
+
+*Hieronder de inhoud van de collegeslides van deze les, in steekwoorden, met de bron bij elk onderdeel.*
 
 13 onderdelen · Project.
 
-### Onderzoeksplan: materiaal en methode
+#### Onderzoeksplan: materiaal en methode
 
-#### Inloop
+**Inloop**
 
 - Kijk naar de lokaalindeling
 
@@ -4928,7 +5675,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 4 Theorie onderzoeksplan - Materiaal en methode _Eiwit.pptx, slide 2.*
 
-#### Opbouw onderzoeksplan
+**Opbouw onderzoeksplan**
 
 - Omslag
 
@@ -4960,7 +5707,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 4 Theorie onderzoeksplan - Materiaal en methode _Eiwit.pptx, slide 5.*
 
-### Experimentele opzet
+#### Experimentele opzet
 
 - Wat ga je doen en hoe?
 
@@ -4972,7 +5719,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 4 Theorie onderzoeksplan - Materiaal en methode _Eiwit.pptx, slide 6.*
 
-#### Voorbeeld Experimentele opzet
+**Voorbeeld Experimentele opzet**
 
 - “Om te bepalen of de bacterie S. aureus het enterotoxine eiwit heeft geproduceerd wordt er uit een bacteriekweek na centrifugeren het supernatant genomen. Vervolgens worden hiervan seriële verdunningen met ELISA geanalyseerd.
 
@@ -4988,9 +5735,9 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 4 Theorie onderzoeksplan - Materiaal en methode _Eiwit.pptx, slide 7.*
 
-### Flowschema
+#### Flowschema
 
-#### Flowschema gehele onderzoek
+**Flowschema gehele onderzoek**
 
 - Visuele weergave van de stappen van je onderzoek
 
@@ -5004,7 +5751,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 4 Theorie onderzoeksplan - Materiaal en methode _Eiwit.pptx, slide 9.*
 
-#### Voorbeeld jaar 3 project
+**Voorbeeld jaar 3 project**
 
 - Flowschema
 
@@ -5020,7 +5767,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 4 Theorie onderzoeksplan - Materiaal en methode _Eiwit.pptx, slide 10.*
 
-#### Ook handig voor meer eenvoudige projecten
+**Ook handig voor meer eenvoudige projecten**
 
 - Overzichtelijk maken van handelingen
 
@@ -5032,9 +5779,9 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 4 Theorie onderzoeksplan - Materiaal en methode _Eiwit.pptx, slide 11.*
 
-### Meer met Minder periode 2
+#### Meer met Minder periode 2
 
-#### Tips
+**Tips**
 
 - Voor een flow diagram:
 
@@ -5046,7 +5793,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 4 Theorie onderzoeksplan - Materiaal en methode _Eiwit.pptx, slide 16.*
 
-### Protocollen
+#### Protocollen
 
 - Gegeven protocol vaak voor 1 sample  Bijlage
 
@@ -5056,7 +5803,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 4 Theorie onderzoeksplan - Materiaal en methode _Eiwit.pptx, slide 18.*
 
-#### Voorbeeld ELISA
+**Voorbeeld ELISA**
 
 - Bereken hoeveel reacties
 
@@ -5080,9 +5827,9 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 4 Theorie onderzoeksplan - Materiaal en methode _Eiwit.pptx, slide 19.*
 
-### Tijdsplanning
+#### Tijdsplanning
 
-#### Veiligheidsanalyse (Uit module Biomoleculen)
+**Veiligheidsanalyse (Uit module Biomoleculen)**
 
 - Geef een gedetailleerde beschrijving van het experiment.
 
@@ -5112,9 +5859,9 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 4 Theorie onderzoeksplan - Materiaal en methode _Eiwit.pptx, slide 23.*
 
-### Kernvraag
+#### Kernvraag
 
-#### Wat beschrijf je in de experimentele opzet van een onderzoeksplan?
+**Wat beschrijf je in de experimentele opzet van een onderzoeksplan?**
 
 - Wat je gaat doen en hoe, en wat je met welke opeenvolgende experimenten wilt bereiken: de samenhang van het geheel.
 
@@ -5126,7 +5873,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 4 Theorie onderzoeksplan - Materiaal en methode _Eiwit.pptx.*
 
-#### Je hebt voor een ELISA 20 monsters plus controles. Hoe bepaal je hoeveel reacties je aan mastermix maakt?
+**Je hebt voor een ELISA 20 monsters plus controles. Hoe bepaal je hoeveel reacties je aan mastermix maakt?**
 
 - Tel eerst alle reacties: het aantal monsters plus alle controles die je meeneemt.
 
@@ -5138,13 +5885,92 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Week 4 Theorie onderzoeksplan - Materiaal en methode _Eiwit.pptx.*
 
-## Les 10 – ELISA-resultaten verwerken
+## **Les 10 – ELISA-resultaten verwerken**
+
+### ELISA: principe en plaatindeling
+
+**Kern.** Een ELISA toont een antigeen (of antilichaam) aan met een antilichaam dat gekoppeld is aan een enzym; de kleur die het enzym maakt, is een maat voor de hoeveelheid.
+
+Bij een sandwich-ELISA zit een vangantilichaam aan de plaat. Na blokkeren (vrije plekken bezetten) en het monster bindt het antigeen; een tweede antilichaam met HRP bindt het antigeen; HRP zet TMB om in een blauw product, dat na het stoppen met zuur geel wordt en bij 450 nm wordt gemeten. Tussen elke stap wordt gewassen.
+
+De plaat deel je logisch in: rijen met de standaardreeks (in duplo), rijen met de monsters in verschillende verdunningen (bijvoorbeeld onverdund, 5× en 100×) en wells voor de controles.
+
+### Controles: wat ze laten zien
+
+**Kern.** Zonder controles kun je een hoge of lage extinctie niet toeschrijven aan je antigeen.
+
+| Controle | Verwacht | Wat het controleert |
+| :-- | :-- | :-- |
+| Blanco (geen antigeen, geen antilichamen, wel substraat) | laag | achtergrond van plaat, buffer en substraat |
+| Zonder coating, zonder blokstap, met beide antilichamen | hoog | binding van het 2e aan het 1e antilichaam en het maximale signaal |
+| Zonder coating, met blokstap, met beide antilichamen | laag | of de blokstap werkt |
+| Antigeen zonder 1e antilichaam | laag | aspecifieke binding van het 2e antilichaam |
+| Alleen enzym-antilichaam en substraat | hoog | of het enzym (HRP) en het substraat werken |
+| Positieve controle (bekend antigeen) | hoog | of de test het antigeen kan aantonen |
+| Negatieve controle (monster zonder antigeen) | laag | of het monstermateriaal zelf signaal geeft |
+
+**Voorbeeld.** Is de negatieve controle 0,61 terwijl de blanco 0,05 is, dan is er signaal zonder antigeen (slecht blokkeren of wassen, vervuiling): ook de monsters zijn dan te hoog en niet betrouwbaar.
+
+### Kalibratielijn en concentratie
+
+**Kern.** Zet de concentratie van de standaarden (x) uit tegen de extinctie (y), gebruik alleen het lineaire deel, en reken met de vergelijking de concentratie van je monster uit. Vergeet de verdunningsfactor niet.
+
+| Standaard (ng/mL) | 0 | 25 | 50 | 100 | 200 | 400 |
+| :-- | :-: | :-: | :-: | :-: | :-: | :-: |
+| Extinctie (450 nm) | 0,06 | 0,16 | 0,29 | 0,49 | 0,95 | 1,35 |
+
+Bij 400 ng/mL buigt de lijn af (verzadiging); door de punten 0–200 gaat de lijn y = 0,00445x + 0,056 met R² = 0,9993.
+
+**Rekenvoorbeeld.** Monster A is 5× verdund en geeft 0,42. x = (0,42 − 0,056)/0,00445 = 81,8 ng/mL in de well; × 5 = 409 ng/mL. Een monster met extinctie 1,25 ligt buiten de standaardreeks: niet extrapoleren, maar verder verdunnen en opnieuw meten.
+
+**Eisen aan de grafiek.** Logische assen met titels en eenheden, alleen het lineaire gebied, vergelijking en R² in de grafiek.
+
+### R²: hoe goed past de lijn?
+
+**Kern.** R² is het deel van de spreiding in de y-waarden dat door de lijn wordt verklaard: R² = (SST − SSR)/SST = 1 − SSR/SST.
+
+- SST (totale kwadratensom): som van (gemeten y − gemiddelde y)².
+- SSR (residuele kwadratensom): som van (gemeten y − voorspelde y)².
+- Hoe kleiner SSR ten opzichte van SST, hoe beter de lijn past.
+
+**Rekenvoorbeeld uit de les.** Bij een reeks met SST = 0,761 en SSR = 0,027: R² = 1 − 0,027/0,761 = 0,965. De extinctie wordt dus voor 96,5% verklaard door de concentratie.
+
+**Veelgemaakte fout.** Een hoge R² zien als bewijs dat je monsters goed zijn. R² zegt alleen iets over hoe goed de standaarden op de lijn liggen.
+
+### Meetniveaus en categorische data
+
+**Kern.** Het meetniveau bepaalt welke berekeningen en toetsen zinvol zijn.
+
+| Meetniveau | Kenmerk | Voorbeeld | Wat mag |
+| :-- | :-- | :-- | :-- |
+| Nominaal | alleen onderscheid | bloedgroep, positief/negatief | tellen, percentages |
+| Ordinaal | volgorde | kleuring zwak/matig/sterk | + hoger/lager |
+| Interval | gelijke afstanden, geen absoluut nulpunt | temperatuur in °C, geboortejaar | + gemiddelde, spreiding |
+| Ratio | absoluut nulpunt | concentratie, extinctie, temperatuur in K | + verhoudingen |
+
+**Chi-kwadraattoets.** Bij categorische uitslagen (positief/negatief) in twee groepen zet je de aantallen in een kruistabel. Verwacht aantal = rijtotaal × kolomtotaal / totaal. Voorbeeld: groep A 30 positief/20 negatief, groep B 15/35: verwacht 22,5 positief en 27,5 negatief per groep; χ² ≈ 9,1 bij df = 1, groter dan 3,84, dus het verschil is significant (α = 0,05).
+
+### SDS-PAGE: eiwitten op grootte scheiden
+
+**Kern.** Met SDS en een reductor worden eiwitten ontvouwen en negatief geladen; in de gel lopen kleine eiwitten verder dan grote.
+
+Met een marker maak je een ijklijn van log(molecuulmassa) tegen de relatieve looptafstand (Rf). Een eiwit uit meerdere subeenheden laat de massa van de losse subeenheden zien: lactaatdehydrogenase (LDH, ongeveer 140 kDa) geeft een band van ongeveer 35 kDa, omdat het een tetrameer is.
+
+**Controlevragen**
+
+1. Waarom neem je het punt van 400 ng/mL niet mee in de lijn?
+2. Bereken de concentratie van een 10× verdund monster met extinctie 0,61.
+3. Welke toets gebruik je bij positief/negatief-uitslagen in twee groepen?
+
+### Collegeslides in steekwoorden
+
+*Hieronder de inhoud van de collegeslides van deze les, in steekwoorden, met de bron bij elk onderdeel.*
 
 23 onderdelen · Praktijk.
 
-### ELISA-resultaten verwerken
+#### ELISA-resultaten verwerken
 
-#### \| 2
+**\| 2**
 
 - ELISA: Een laboratoriumtechniek voor de detectie van antigenen/antilichamen.
 
@@ -5154,7 +5980,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Resultaat verwerking ELISA.pptx, slide 2.*
 
-#### \| 4
+**\| 4**
 
 - Plaat indeling
 
@@ -5176,7 +6002,7 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Resultaat verwerking ELISA.pptx, slide 4.*
 
-#### Controles: welke en waarom?
+**Controles: welke en waarom?**
 
 - Rij | Coating | Blok | 1e Ab | 2e Ab | TMB | Verwacht signal (hoog of laag) | Controle waarop
 
@@ -5200,13 +6026,13 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 *Bron: Resultaat verwerking ELISA.pptx, slide 5.*
 
-#### Concentratie bepalen
+**Concentratie bepalen**
 
 Concentratie zegt iets over de hoeveelheid van de te bepalen stof in een monster  kwantitatief - Kalibratielijn (standaard, concentratie bepaling van een eiwit)
 
 *Bron: Resultaat verwerking ELISA.pptx, slide 9.*
 
-#### Resultaat verwerking:
+**Resultaat verwerking:**
 
 - Zet de meetwaarden in een logische tabel
 
@@ -5214,7 +6040,7 @@ Concentratie zegt iets over de hoeveelheid van de te bepalen stof in een monster
 
 *Bron: Resultaat verwerking ELISA.pptx, slide 10.*
 
-#### Maak een kalibratielijn van de standaard reeks
+**Maak een kalibratielijn van de standaard reeks**
 
 - Zet de concentratie (x-as) uit tegen de extinctie (y-as): - pak het lineaire gebied
 
@@ -5224,7 +6050,7 @@ Concentratie zegt iets over de hoeveelheid van de te bepalen stof in een monster
 
 *Bron: Resultaat verwerking ELISA.pptx, slide 11.*
 
-#### R2 :Verklaarde variantie door het model
+**R2 :Verklaarde variantie door het model**
 
 - R2 = Een index om te bepalen hoe goed jouw model past bij de verzamelde data. Dus: hoe goed komt de voorspelde data uit het model overeen met jouw waargenomen data? Hoe hoger de R2 hoe meer de variantie in de data voorspeld wordt door het model.
 
@@ -5256,7 +6082,7 @@ Concentratie zegt iets over de hoeveelheid van de te bepalen stof in een monster
 
 *Bron: Resultaat verwerking ELISA.pptx, slide 13.*
 
-#### Verklaarde en onverklaarde variantie door het model
+**Verklaarde en onverklaarde variantie door het model**
 
 - Totale variantie ten opzichte van het gemiddelde (SSTotaal ) bestaat uit 2 delen:
 
@@ -5282,7 +6108,7 @@ Concentratie zegt iets over de hoeveelheid van de te bepalen stof in een monster
 
 *Bron: Resultaat verwerking ELISA.pptx, slide 14.*
 
-#### SST berekenen
+**SST berekenen**
 
 - Concentratie Blauw (mmol/L) | Extincties
 
@@ -5332,7 +6158,7 @@ Concentratie zegt iets over de hoeveelheid van de te bepalen stof in een monster
 
 *Bron: Resultaat verwerking ELISA.pptx, slide 16.*
 
-#### SSResidual berekenen
+**SSResidual berekenen**
 
 - Concentratie Blauw (mmol/L) | Extincties | Voorspelling y = 0,022x-0,0373
 
@@ -5366,7 +6192,7 @@ Concentratie zegt iets over de hoeveelheid van de te bepalen stof in een monster
 
 *Bron: Resultaat verwerking ELISA.pptx, slide 17.*
 
-#### Bereken R2 voor de kalibratielijn Zie Excelsheet in BS tabblad “R^2 berekening”.
+**Bereken R2 voor de kalibratielijn Zie Excelsheet in BS tabblad “R^2 berekening”.**
 
 - waarbij:
 
@@ -5378,7 +6204,7 @@ Concentratie zegt iets over de hoeveelheid van de te bepalen stof in een monster
 
 *Bron: Resultaat verwerking ELISA.pptx, slide 19.*
 
-### ELISA standaardreeks – bereken de R2
+#### ELISA standaardreeks – bereken de R2
 
 - A | B | C | D | E | F | blanco
 
@@ -5388,9 +6214,9 @@ Concentratie zegt iets over de hoeveelheid van de te bepalen stof in een monster
 
 *Bron: Resultaat verwerking ELISA.pptx, slide 21.*
 
-### Voorbeeld Kalibratielijn
+#### Voorbeeld Kalibratielijn
 
-#### Conclusies
+**Conclusies**
 
 - Wat is de R2 van de standaardreeks? Is er nauwkeurig gewerkt?
 
@@ -5398,7 +6224,7 @@ Concentratie zegt iets over de hoeveelheid van de te bepalen stof in een monster
 
 *Bron: Resultaat verwerking ELISA.pptx, slide 23.*
 
-#### Discussie
+**Discussie**
 
 - Komen de resultaten overeen met je hypotheses? Waarom wel/niet?
 
@@ -5408,7 +6234,7 @@ Concentratie zegt iets over de hoeveelheid van de te bepalen stof in een monster
 
 *Bron: Resultaat verwerking ELISA.pptx, slide 24.*
 
-#### Herhaling categorische data
+**Herhaling categorische data**
 
 - Categorische data is nominaal of ordinaal
 
@@ -5428,7 +6254,7 @@ Concentratie zegt iets over de hoeveelheid van de te bepalen stof in een monster
 
 *Bron: Resultaat verwerking ELISA.pptx, slide 25.*
 
-#### Wat waren ook alweer de meetniveaus?
+**Wat waren ook alweer de meetniveaus?**
 
 - Nominaal:
 
@@ -5464,7 +6290,7 @@ Concentratie zegt iets over de hoeveelheid van de te bepalen stof in een monster
 
 *Bron: Resultaat verwerking ELISA.pptx, slide 26.*
 
-#### Meetniveau’s samenvatting
+**Meetniveau’s samenvatting**
 
 - Meetniveau Voorbeeld | Nominaal Sekse godsdienst | Ordinaal Beoordeling docenten Frequentie drankgebruik | Interval Geboortejaar Temperatuur (°C) | Ratio Salaris Lichaamslengte Temperatuur (K)
 
@@ -5478,7 +6304,7 @@ Concentratie zegt iets over de hoeveelheid van de te bepalen stof in een monster
 
 *Bron: Resultaat verwerking ELISA.pptx, slide 27.*
 
-#### ELISA en categorische data
+**ELISA en categorische data**
 
 - 2 behandelgroepen, A en B
 
@@ -5498,17 +6324,17 @@ Concentratie zegt iets over de hoeveelheid van de te bepalen stof in een monster
 
 *Bron: Resultaat verwerking ELISA.pptx, slide 28.*
 
-### | 33
+#### | 33
 
-#### Eiwitgrootte bepaalt de migratie
+**Eiwitgrootte bepaalt de migratie**
 
 relatie afstand-molecuulgewicht in een SDS-PAGE gel.
 
 *Bron: Resultaat verwerking ELISA.pptx, slide 34.*
 
-### Kernvraag
+#### Kernvraag
 
-#### Welke controles neem je mee in een ELISA en wat controleert elk van die wells?
+**Welke controles neem je mee in een ELISA en wat controleert elk van die wells?**
 
 - Standaardreeks: voor de kalibratielijn, en een well zonder coating maar met beide antilichamen toont de binding van het tweede aan het eerste antilichaam en het maximale signaal.
 
@@ -5544,13 +6370,59 @@ relatie afstand-molecuulgewicht in een SDS-PAGE gel.
 
 *Bron: Resultaat verwerking ELISA.pptx.*
 
-## Les 11 – Microscopiepreparaten fotograferen
+## **Les 11 – Microscopiepreparaten fotograferen**
+
+### Een goede microscoopfoto
+
+**Kern.** Een microscoopfoto moet scherp zijn, de juiste kleuren hebben (witbalans) en vergezeld gaan van de informatie die nodig is om hem te interpreteren.
+
+Leg altijd vast:
+
+- de **totale vergroting**: objectief × oculair (40× × 10× = 400×), ook in de bestandsnaam;
+- de **histologische kleuring** (bijvoorbeeld HE of IHC);
+- het **orgaan** waarvan de coupe komt;
+- het **dier** waarvan het materiaal komt, vooral als het niet humaan is.
+
+**Witbalans.** Stel de witbalans in op een leeg stuk van het preparaat; anders krijgt de foto een gele (of blauwe) zweem en kun je de kleuring niet goed beoordelen.
+
+### Schaalstreep en afmetingen
+
+**Kern.** Een schaalstreep groeit mee met de foto en blijft dus kloppen, ook op een poster; een vergrotingsfactor klopt alleen bij één afdrukformaat.
+
+**Rekenvoorbeeld.** Op een afdruk is een schaalstreep van 50 µm 2,0 cm lang; een cel is 5,0 cm. 1 cm ≙ 25 µm, dus de cel is 125 µm. De vergroting van die afdruk is 20 000 µm / 50 µm = 400×.
+
+### Do’s en don’ts voor poster en verslag
+
+| Wel | Niet |
+| :-- | :-- |
+| foto’s bijsnijden tot het relevante gebied | een volle foto met veel lege ruimte |
+| de beschrijving in de tekst van het resultatenhoofdstuk | een lange figuurlegenda als vervanging van de tekst |
+| één vorm per resultaat | een figuur én een tabel voor hetzelfde resultaat |
+| een negatieve controle naast de kleuring (bij IHC zonder primair antilichaam) | alleen de mooiste kleuring laten zien |
+
+Een goed voorbeeld uit eerdere jaren: drie seriële coupes van borstkankerweefsel met IHC tegen HER2/neu, waarbij in elke coupe precies hetzelfde groepje tumorcellen is teruggevonden, met links de negatieve controle zonder primair antilichaam.
+
+### Kleuringen herkennen
+
+**Kern.** Bij een HE-kleuring kleurt hematoxyline de kernen blauw-paars en eosine het cytoplasma en bindweefsel roze.
+
+Hematoxyline bindt aan zure, basofiele structuren (DNA en RNA); eosine aan basische, acidofiele structuren (eiwitten in cytoplasma, spiervezels, collageen). Bij immunohistochemie maakt een antilichaam één specifiek eiwit zichtbaar, vaak bruin (DAB) met een blauwe tegenkleuring van de kernen.
+
+**Controlevragen**
+
+1. Wat is de totale vergroting bij een 10×-objectief en 10×-oculair?
+2. Waarom is een schaalstreep beter dan alleen een vergroting?
+3. Welke kleur hebben de kernen bij een HE-kleuring, en waarom?
+
+### Collegeslides in steekwoorden
+
+*Hieronder de inhoud van de collegeslides van deze les, in steekwoorden, met de bron bij elk onderdeel.*
 
 4 onderdelen · Praktijk.
 
-### Microscopiepreparaten fotograferen
+#### Microscopiepreparaten fotograferen
 
-#### Tips
+**Tips**
 
 - Noteer altijd de vergrotingsfactor (zet dat in de bestandsnaam..)
 
@@ -5568,7 +6440,7 @@ relatie afstand-molecuulgewicht in een SDS-PAGE gel.
 
 *Bron: week 3 LU2 tips_foto_mic_preparaten_NEW.pptx, slide 2.*
 
-#### Don’ts
+**Don’ts**
 
 Maak GEEN “tabel/ figuur legenda’s, een dergelijke beschrijving zet je in de tekst van het resultatenhoofdstuk waarin je de resultaten beschrijft. Het is overbodig om een figuur EN een tabel te gebruiken om 1 resultaat te laten zien.
 
@@ -5576,17 +6448,17 @@ Maak GEEN “tabel/ figuur legenda’s, een dergelijke beschrijving zet je in de
 
 *Bron: week 3 LU2 tips_foto_mic_preparaten_NEW.pptx, slide 3.*
 
-#### Do’s
+**Do’s**
 
-- Nog een mooi voorbeeld gemaakt door onze eigen studenten (Brian Zantboer en Iris van Tetering, IHC met anti her2neu op borstkanker). Meest linkse plaatje is de neg controle waarbij het primaire ab niet is toegevoegd.
+- Nog een mooi voorbeeld gemaakt door studenten (IHC met anti-HER2/neu op borstkanker). Meest linkse plaatje is de neg controle waarbij het primaire ab niet is toegevoegd.
 
 - De legenda is niet toegevoegd maar kijk een hoe knap ze in deze 3 losse (seriele) coupes ze elke keer weer hetzelfde gebied met het zelfde groepje tumor cellen hebben gevonden.
 
 *Bron: week 3 LU2 tips_foto_mic_preparaten_NEW.pptx, slide 9.*
 
-### Kernvraag
+#### Kernvraag
 
-#### Wat moet je altijd vastleggen bij een microscopiefoto van een preparaat?
+**Wat moet je altijd vastleggen bij een microscopiefoto van een preparaat?**
 
 - De totale vergroting, niet alleen die van het objectief: bij een 40× objectief en een 10× oculair is de totale vergroting 400×. Zet die ook in de bestandsnaam.
 
@@ -5597,4 +6469,3 @@ Maak GEEN “tabel/ figuur legenda’s, een dergelijke beschrijving zet je in de
 > **Aanvulling.** Zet de beschrijving in de tekst van je resultatenhoofdstuk, niet als figuurlegenda, en gebruik niet een figuur én een tabel voor hetzelfde resultaat.
 
 *Bron: week 3 LU2 tips_foto_mic_preparaten_NEW.pptx.*
-

@@ -6,7 +6,7 @@
   "iteraties": 310000,
   "zout": "Ice4JlKdKKjMUSW6QPMqLg=="
  },
- "controle": "9NWnSLpzYfV2+A1DiPVYh6+ctt88htqubJjUQ2QYkBUi1umscaBjP21UqQc=",
+ "controle": "4jZtQBCrK89EFMm5CmiQQcYPmBQcCnsZpK1+pvakfv5MfxM780taHAvmGk0=",
  "bestanden": {
   "data/protocollen/biomoleculen-labveiligheid-00.md": "data/beveiligd/5d3af757801b8ed587e4.enc",
   "data/protocollen/biomoleculen-labveiligheid-01.md": "data/beveiligd/69c5905f914fbeee0aea.enc",
@@ -64,6 +64,12 @@
   "data/rubrics/werkbespreking-biomoleculen.json": "data/beveiligd/bc3e9678fe913a8ca40d.enc",
   "data/opdrachtwijzer/dna-kraak-de-code.json": "data/beveiligd/4d63615c583822185cab.enc",
   "data/oefentoetsen/ANALYSE-toets-1.md": "data/beveiligd/e1a4389879cdce326098.enc",
-  "data/oefentoetsen/dna-kraak-de-code-toets-1.json": "data/beveiligd/864a01af5e182bb5f4f6.enc"
+  "data/oefentoetsen/biomoleculen-labveiligheid-slides.json": "data/beveiligd/f7914b09d4a2d3ff4f7d.enc",
+  "data/oefentoetsen/de-cel-slides.json": "data/beveiligd/dceb4d0f2bfb22ceea47.enc",
+  "data/oefentoetsen/dna-kraak-de-code-slides.json": "data/beveiligd/e8b08c302c429adc2370.enc",
+  "data/oefentoetsen/dna-kraak-de-code-toets-1.json": "data/beveiligd/864a01af5e182bb5f4f6.enc",
+  "data/oefentoetsen/dna-ontrafeld-slides.json": "data/beveiligd/b7ea6049fb0ac15b9f88.enc",
+  "data/oefentoetsen/eiwitten-in-de-praktijk-slides.json": "data/beveiligd/b218c007e2024ee28e57.enc",
+  "data/oefentoetsen/eiwitten-in-interactie-slides.json": "data/beveiligd/4375e12d8d8e672eead3.enc"
  }
 }

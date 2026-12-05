@@ -444,7 +444,7 @@ Maak GEEN “tabel/ figuur legenda’s, een dergelijke beschrijving zet je in de
 
 #### Do’s
 
-- Nog een mooi voorbeeld gemaakt door onze eigen studenten (Brian Zantboer en Iris van Tetering, IHC met anti her2neu op borstkanker). Meest linkse plaatje is de neg controle waarbij het primaire ab niet is toegevoegd.
+- Nog een mooi voorbeeld gemaakt door studenten (IHC met anti-HER2/neu op borstkanker). Meest linkse plaatje is de neg controle waarbij het primaire ab niet is toegevoegd.
 
 - De legenda is niet toegevoegd maar kijk een hoe knap ze in deze 3 losse (seriele) coupes ze elke keer weer hetzelfde gebied met het zelfde groepje tumor cellen hebben gevonden.
 

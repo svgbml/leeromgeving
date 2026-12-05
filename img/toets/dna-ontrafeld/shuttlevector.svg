@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" font-family="Arial,Helvetica,sans-serif">
+<rect width="400" height="340" fill="#fff"/>
+<circle cx="200" cy="170" r="110" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M219.1,61.7 A110,110 0 0 1 284.3,99.3" stroke="#bfe0c7" stroke-width="16" fill="none"/>
+<text x="270" y="53" font-size="12" text-anchor="middle" fill="#222">pUC-ori</text>
+<path d="M303.4,132.4 A110,110 0 0 1 270.7,254.3" stroke="#f4b6b6" stroke-width="16" fill="none"/>
+<text x="335" y="210" font-size="12" text-anchor="middle" fill="#222">AmpR</text>
+<path d="M237.6,273.4 A110,110 0 0 1 162.4,273.4" stroke="#d9d2f2" stroke-width="16" fill="none"/>
+<text x="200" y="314" font-size="12" text-anchor="middle" fill="#222">2µ-ori</text>
+<path d="M136.9,260.1 A110,110 0 0 1 91.7,150.9" stroke="#f6e0b5" stroke-width="16" fill="none"/>
+<text x="71" y="228" font-size="12" text-anchor="middle" fill="#222">URA3</text>
+<path d="M104.7,115.0 A110,110 0 0 1 129.3,85.7" stroke="#cfe3f7" stroke-width="16" fill="none"/>
+<text x="93" y="84" font-size="12" text-anchor="middle" fill="#222">promoter</text>
+<path d="M132.3,83.3 A110,110 0 0 1 148.4,72.9" stroke="#999" stroke-width="16" fill="none"/>
+<text x="124" y="57" font-size="12" text-anchor="middle" fill="#222">MCS</text>
+<path d="M151.8,71.1 A110,110 0 0 1 180.9,61.7" stroke="#cfe3f7" stroke-width="16" fill="none"/>
+<text x="157" y="41" font-size="12" text-anchor="middle" fill="#222">terminator</text>
+<text x="200" y="170" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">shuttlevector</text><text x="200" y="188" font-size="12" text-anchor="middle" fill="#222">ca. 5,9 kb</text></svg>

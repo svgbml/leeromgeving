@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Arial,Helvetica,sans-serif">
+<rect width="640" height="420" fill="#fff"/>
+<text x="135" y="22" font-size="13" text-anchor="middle" font-weight="bold" fill="#222">D3S1358</text>
+<text x="325" y="22" font-size="13" text-anchor="middle" font-weight="bold" fill="#222">vWA</text>
+<text x="515" y="22" font-size="13" text-anchor="middle" font-weight="bold" fill="#222">FGA</text>
+<text x="8" y="60" font-size="13" font-weight="bold" fill="#222">Spoor</text>
+<line x1="40" y1="140" x2="630" y2="140" stroke="#555"/>
+<path d="M97,140 L103,70 L109,140" fill="none" stroke="#1f6fd1" stroke-width="2"/>
+<rect x="91" y="144" width="24" height="16" fill="#fff" stroke="#999"/><text x="103" y="156" font-size="11" text-anchor="middle" fill="#222">14</text>
+<path d="M140,140 L146,78 L152,140" fill="none" stroke="#1f6fd1" stroke-width="2"/>
+<rect x="134" y="144" width="24" height="16" fill="#fff" stroke="#999"/><text x="146" y="156" font-size="11" text-anchor="middle" fill="#222">16</text>
+<path d="M282,140 L288,70 L294,140" fill="none" stroke="#1a9b4b" stroke-width="2"/>
+<rect x="276" y="144" width="24" height="16" fill="#fff" stroke="#999"/><text x="288" y="156" font-size="11" text-anchor="middle" fill="#222">15</text>
+<path d="M338,140 L344,78 L350,140" fill="none" stroke="#1a9b4b" stroke-width="2"/>
+<rect x="332" y="144" width="24" height="16" fill="#fff" stroke="#999"/><text x="344" y="156" font-size="11" text-anchor="middle" fill="#222">18</text>
+<path d="M472,140 L478,70 L484,140" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="466" y="144" width="24" height="16" fill="#fff" stroke="#999"/><text x="478" y="156" font-size="11" text-anchor="middle" fill="#222">21</text>
+<path d="M509,140 L515,78 L521,140" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="503" y="144" width="24" height="16" fill="#fff" stroke="#999"/><text x="515" y="156" font-size="11" text-anchor="middle" fill="#222">23</text>
+<text x="8" y="185" font-size="13" font-weight="bold" fill="#222">Verdachte A</text>
+<line x1="40" y1="265" x2="630" y2="265" stroke="#555"/>
+<path d="M97,265 L103,195 L109,265" fill="none" stroke="#1f6fd1" stroke-width="2"/>
+<rect x="91" y="269" width="24" height="16" fill="#fff" stroke="#999"/><text x="103" y="281" font-size="11" text-anchor="middle" fill="#222">14</text>
+<path d="M140,265 L146,203 L152,265" fill="none" stroke="#1f6fd1" stroke-width="2"/>
+<rect x="134" y="269" width="24" height="16" fill="#fff" stroke="#999"/><text x="146" y="281" font-size="11" text-anchor="middle" fill="#222">16</text>
+<path d="M282,265 L288,195 L294,265" fill="none" stroke="#1a9b4b" stroke-width="2"/>
+<rect x="276" y="269" width="24" height="16" fill="#fff" stroke="#999"/><text x="288" y="281" font-size="11" text-anchor="middle" fill="#222">15</text>
+<path d="M319,265 L325,203 L331,265" fill="none" stroke="#1a9b4b" stroke-width="2"/>
+<rect x="313" y="269" width="24" height="16" fill="#fff" stroke="#999"/><text x="325" y="281" font-size="11" text-anchor="middle" fill="#222">17</text>
+<path d="M472,265 L478,195 L484,265" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="466" y="269" width="24" height="16" fill="#fff" stroke="#999"/><text x="478" y="281" font-size="11" text-anchor="middle" fill="#222">21</text>
+<path d="M509,265 L515,203 L521,265" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="503" y="269" width="24" height="16" fill="#fff" stroke="#999"/><text x="515" y="281" font-size="11" text-anchor="middle" fill="#222">23</text>
+<text x="8" y="310" font-size="13" font-weight="bold" fill="#222">Verdachte B</text>
+<line x1="40" y1="390" x2="630" y2="390" stroke="#555"/>
+<path d="M97,390 L103,320 L109,390" fill="none" stroke="#1f6fd1" stroke-width="2"/>
+<rect x="91" y="394" width="24" height="16" fill="#fff" stroke="#999"/><text x="103" y="406" font-size="11" text-anchor="middle" fill="#222">14</text>
+<path d="M140,390 L146,328 L152,390" fill="none" stroke="#1f6fd1" stroke-width="2"/>
+<rect x="134" y="394" width="24" height="16" fill="#fff" stroke="#999"/><text x="146" y="406" font-size="11" text-anchor="middle" fill="#222">16</text>
+<path d="M282,390 L288,320 L294,390" fill="none" stroke="#1a9b4b" stroke-width="2"/>
+<rect x="276" y="394" width="24" height="16" fill="#fff" stroke="#999"/><text x="288" y="406" font-size="11" text-anchor="middle" fill="#222">15</text>
+<path d="M338,390 L344,328 L350,390" fill="none" stroke="#1a9b4b" stroke-width="2"/>
+<rect x="332" y="394" width="24" height="16" fill="#fff" stroke="#999"/><text x="344" y="406" font-size="11" text-anchor="middle" fill="#222">18</text>
+<path d="M472,390 L478,320 L484,390" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="466" y="394" width="24" height="16" fill="#fff" stroke="#999"/><text x="478" y="406" font-size="11" text-anchor="middle" fill="#222">21</text>
+<path d="M509,390 L515,328 L521,390" fill="none" stroke="#222" stroke-width="2"/>
+<rect x="503" y="394" width="24" height="16" fill="#fff" stroke="#999"/><text x="515" y="406" font-size="11" text-anchor="middle" fill="#222">23</text>
+</svg>

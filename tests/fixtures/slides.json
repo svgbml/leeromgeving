@@ -1,0 +1,18 @@
+{
+  "versie": 1,
+  "module": "biomoleculen-labveiligheid",
+  "toelichting": "Kleine versleutelde-bank-fixture: foto's als data:-URI, en een casus-id dat ook in de openbare fixture voorkomt.",
+  "casussen": [
+    { "id": "fx-c01", "titel": "Een foto uit de slides", "lessen": [2], "tekst": "<p>Bekijk de foto.</p>",
+      "afbeeldingen": [{ "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==", "alt": "Een pixel als stand-in voor een slidefoto" }] }
+  ],
+  "vragen": [
+    { "id": "fs-q01", "les_nr": 2, "onderwerp": "Slidefoto", "casus": "fx-c01", "punten": 1,
+      "vraag": "Wat zie je op de foto?", "opties": ["Een pixel", "Een olifant"], "correct": 0 },
+    { "id": "fs-q02", "les_nr": 2, "onderwerp": "Slidefoto", "casus": "fx-c01",
+      "vraag": "Beschrijf de foto.", "kern": ["één pixel"] },
+    { "id": "fs-q03", "les_nr": 2, "onderwerp": "Slidefoto", "punten": 1,
+      "vraag": "Klik op de pixel.", "aanwijs": { "afbeelding": { "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==", "alt": "Een pixel" },
+        "gebieden": [{ "id": "a", "x": 0, "y": 0, "w": 50, "h": 100, "label": "links" }, { "id": "b", "x": 50, "y": 0, "w": 50, "h": 100, "label": "rechts" }], "correct": "a" } }
+  ]
+}

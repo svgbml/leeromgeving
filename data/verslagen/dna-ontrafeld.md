@@ -1,4272 +1,1722 @@
-# DNA ontrafeld
+# **Samenvatting DNA ontrafeld – Moleculaire genetica**
 
-Jaar 1 · Periode 4 · 302 onderwerpen uit de collegeslides.
+Module DNA ontrafeld · Jaar 1, periode 4 · Leeruitkomst 1 (theorie) met de twee themalessen uit het project · Biologie en Medisch Laboratoriumonderzoek, Avans
 
-*Dit verslag is samengesteld uit de kaarten van deze module, zodat je de stof achter elkaar kunt doorlezen. De bron staat bij elk onderdeel. Kaarten over de organisatie van de module (lesinfo) staan er niet in.*
+*Laatst bijgewerkt: 5 december 2026 — alle lessen per onderwerp herschreven en aangevuld, met uitgewerkte voorbeelden, veelgemaakte fouten en controlevragen.*
 
-## Les 1 – Moleculaire genetica
+Dit verslag zet de stof van de module achter elkaar, in eigen woorden. Elke les is opgedeeld in onderwerpen. Per onderwerp vind je eerst de kern in een of twee zinnen, daarna de uitleg, waar het helpt een tabel of stappenplan, een uitgewerkt voorbeeld, de fouten die vaak gemaakt worden en een paar controlevragen met kort antwoord. Bij twijfel over een datum of de toetsstof gaat Brightspace voor.
 
-1 onderdeel · Theorietoets.
+## **Lesoverzicht**
 
-### Moleculaire Genetica: Week 6
+| Les | Onderwerp | Week | Toetsonderdeel |
+| :-: | :-- | :-: | :-- |
+| 1 | Moleculaire genetica: ophalen voorkennis | 1 | Casustoets LU1 (basiskennis) |
+| 2 | DNA-extractie en de functie van chemicaliën | 1 | Casustoets LU1 |
+| 3 | DNA-replicatie | 1 | Casustoets LU1 |
+| 4 | DNA-technieken: PCR | 2 | Casustoets LU1 |
+| 5 | Vectoren en restrictie-enzymen | 2 | Casustoets LU1 |
+| 6 | Transcriptie | 3 | Casustoets LU1 |
+| 7 | Genregulatie | 3 | Casustoets LU1 |
+| 8 | Translatie | 3 | Casustoets LU1 |
+| 9 | Formatieve toets (thuis, geen slides) | 4 | Oefening |
+| 10 | Bespreking toets, STR-analyse en capillaire gelelektroforese | 5 | Casustoets LU1 |
+| 11 | Genetica 1: Mendel en uitbreidingen | 5 | Casustoets LU1 |
+| 12 | Genetica 2: geslachtsgebonden overerving, koppeling, populatiegenetica | 6 | Casustoets LU1 |
+| 13 | Themales Biotechnologie (project, LU3) | 4 | Themales |
+| 14 | Themales Oncologie (project, LU3) | 4 | Themales |
 
-#### Vandaag: welke kennis hebben we al in huis?
+In de weekplanner van Brightspace heet de laatste LU1-bijeenkomst "Les 13 – Voorbereiding casustoets". In deze leeromgeving dragen de twee themalessen uit het project de nummers 13 en 14, omdat daar wel slides bij horen.
 
-We hebben een Wooclap gemaakt met 20 vragen om jullie kennis te testen
+## **Les 1 – Moleculaire genetica**
 
-*Bron: Les 01 - Moleculaire genetica.pptx, slide 12.*
+### **Waar de les over gaat**
 
-## Les 2 – DNA-extractie
+De eerste les zet de module neer en haalt op wat je al weet over DNA, genen, chromosomen en de seksuele levenscyclus. Er is een Wooclap met twintig vragen om je voorkennis te testen. Die voorkennis wordt in de rest van de module bekend verondersteld: de casustoets vraagt er niet los naar, maar je hebt hem bij bijna elke vraag nodig.
 
-15 onderdelen · Theorietoets.
+### **Opzet van LU1 en de toetsing**
 
-### De eerste stap bij DNA experimenten
+**Kern.** LU1 Moleculaire genetica is de theorielijn van de module. Je sluit hem af met één summatieve casustoets in Remindo, waarin ook datavaardigheden worden getoetst.
 
-- Isoleer materiaal waarin de region-of-interest ligt (gen/promoter/identificatie site)
+**Officiële leeruitkomst, samengevat.** Je kunt de opzet en uitkomst van een basaal moleculair-genetisch experiment verklaren met de basisprincipes van (populatie)genetica, replicatie, transcriptie en translatie, en je kunt de resultaten met statistiek analyseren en interpreteren.
 
-- Isoleer materiaal waarin je dit DNA kunt inbrengen.
+| Onderdeel | Wat | EC | Beoordeling |
+| :-- | :-- | :-: | :-- |
+| LU1 Moleculaire genetica | Casustoets in Remindo, inclusief datavaardigheden | 5 | Cijfer, minimaal 5,5 |
+| LU2 DNA in de praktijk | Praktijktoets en praktijkverslag (PCR en gradiënt-PCR, met restrictiekaart in de bijlage) | 4 | Praktijktoets vld/nvd, verslag cijfer |
+| LU3 Onderzoek | Presentatie onderzoeksplan en assessment op het eindverslag | 6 | vld/nvd en assessment |
 
-- Geschikt voor: Identificatie, genetisch onderzoek en modificatie
+**Planning van LU1.**
 
-*Bron: Les 02 - DNA extractie.pptx, slide 5.*
+- Week 1 tot en met 6: de bijeenkomsten, steeds een college van 1 tot 2,5 uur. Theorie en praktijk lopen gelijk op.
+- Week 4: de formatieve toets (les 9), die je thuis maakt. De oefentoets "moleculaire genetica" bevat ook open vragen die je zelf nakijkt.
+- Week 5: de formatieve toets wordt nabesproken aan het begin van les 10.
+- Week 7: de summatieve casustoets in Remindo. Week 8: inzage. Week 9: herkansing.
+- Huiswerk loopt via opdrachten in Mastering Biology. Het studieboek is *Biology: A Global Approach* (Campbell), Global Edition.
 
-### gDNA extractie zoogdieren en isolatie technieken
+**Let op.** De introductieslide van les 1 noemt drie formatieve toetsen, de weekplanner in Brightspace maar één (les 9 in week 4). Ga uit van de weekplanner en de aankondigingen. Datums kunnen in de loop van de periode verschuiven: in 2025-26 werd een geplande toetsdag geschrapt omdat alle onderwijs op die dag verviel. Volg daarom altijd de aankondigingen in Brightspace.
 
-#### Lyseren
+**Veelgemaakte fouten.**
 
-- Samenstelling van de lysis buffer hangt af van het type extractie
+- Denken dat de themalessen biotechnologie en oncologie niet tellen. Ze horen bij het project (LU3), maar de technieken die erin voorkomen (cDNA, PCR, kloneren, mutaties) zijn gewone LU1-stof.
+- Ingeschreven staan voor de herkansing en denken dat je moet herkansen. Bij een voldoende voor de eerste kans hoeft dat niet; de inschrijving is een administratieve stap.
 
-- Chemicaliën | Functie
+**Controlevragen.**
 
-- SDS (anionisch zeep; sodium dodecyl sulphate) | Denatureerd eiwitten door by binding aan interne “hydrofobe kernen”.
+- Hoeveel EC levert LU1 op en hoe wordt het getoetst? *(5 EC, met een casustoets in Remindo die ook datavaardigheden toetst.)*
+- In welke week maak je de formatieve toets en wat is het doel ervan? *(Week 4, thuis, om te oefenen; hij telt niet mee.)*
 
-- Β- mercaptoethanol/DTT | Verbreken disulfide bindingen
+### **DNA, genen en chromosomen: de basis**
 
-- Proteinase K | Catalyseert gehydroliseerde eiwit bindingen
+**Kern.** DNA is een dubbele helix van twee antiparallelle strengen nucleotiden, met A tegenover T en G tegenover C. Een gen is een stuk DNA met de informatie voor een functioneel product, en ligt op een vaste plek (locus) op een chromosoom.
 
-- RNAse A | Catalyseert het opbreken van P–O5′ bindingen in RNA
+**Uitleg.** Een nucleotide bestaat uit een fosfaatgroep, de suiker deoxyribose en een stikstofbase. De suiker heeft genummerde koolstofatomen; het fosfaat zit aan het 5′-koolstofatoom en aan het 3′-koolstofatoom zit een vrije OH-groep. Daardoor heeft elke streng een richting, van 5′ naar 3′. De twee strengen lopen tegengesteld (antiparallel) en worden bij elkaar gehouden door waterstofbruggen: twee tussen A en T, drie tussen G en C. Daarom is GC-rijk DNA stabieler en smelt het bij een hogere temperatuur.
 
-- Tris-HCl | Aanhouden stabiele pH
+In een eukaryote cel zit het DNA in de kern, opgewonden rond histonen en verdeeld over chromosomen. De mens heeft 46 chromosomen: 22 paar autosomen en één paar geslachtschromosomen (XX of XY). Van elk paar komt er één van de moeder en één van de vader; zo'n paar heet homoloog. Cellen met twee sets heten diploïd (2n), geslachtscellen met één set haploïd (n).
 
-- EDTA | Chelaterende component die bindt aan calcium (inhibeert enzymen)
+| Begrip | Betekenis |
+| :-- | :-- |
+| Gen | Stuk DNA dat codeert voor een eiwit of een functioneel RNA |
+| Allel | Een variant van een gen |
+| Locus | De vaste plaats van een gen of marker op een chromosoom |
+| Genoom | Alle erfelijke informatie van een organisme |
+| Karyogram | Geordend beeld van alle chromosomen van een cel |
+| Homozygoot / heterozygoot | Twee gelijke / twee verschillende allelen op een locus |
 
-- Fenol (neutrale pH, apolaire oplossing) | Denatureert eiwit en verwijdert fosfolipiden
+**Voorbeeld.** Een streng is 5′-ATGCCG-3′. De complementaire streng is 3′-TACGGC-5′, en die schrijf je volgens afspraak van 5′ naar 3′ op: 5′-CGGCAT-3′.
 
-- Guanidine-HCL/Guanidine-iso-thiocyanate | Denatures protein by binding to polar parts of protein
+**Veelgemaakte fouten.**
 
-*Bron: Les 02 - DNA extractie.pptx, slide 12.*
+- De complementaire streng opschrijven zonder hem om te draaien. Een sequentie zonder 5′ en 3′ is in deze module altijd 5′→3′.
+- Gen en allel door elkaar halen: iedereen heeft het gen voor de ABO-bloedgroep, maar niet iedereen dezelfde allelen.
 
-### gDNA extractie methode
+**Controlevragen.**
 
-#### Solid-phase (vaste-fase) extractie
+- Waarom smelt een DNA-fragment met 60% GC bij een hogere temperatuur dan een fragment met 40% GC? *(GC-paren hebben drie waterstofbruggen in plaats van twee en stapelen sterker.)*
+- Geef de complementaire streng van 5′-GATTACA-3′ in de juiste notatie. *(5′-TGTAATC-3′.)*
 
-- Hypertone buffer
+### **De seksuele levenscyclus en meiose**
 
-- + ethanol
+**Kern.** Bij geslachtelijke voortplanting maakt meiose uit een diploïde cel vier haploïde gameten die genetisch van elkaar verschillen; bevruchting maakt er weer een diploïde zygote van.
 
-- Hypotonebuffer
+**Uitleg.** In meiose I gaan de homologe chromosomen uit elkaar, in meiose II de zusterchromatiden. Variatie ontstaat op drie manieren:
 
-- of water
+1. Crossing-over in profase I wisselt stukken uit tussen homologe chromosomen, waardoor nieuwe combinaties van allelen op één chromosoom ontstaan.
+2. Onafhankelijke verdeling: in metafase I ligt elk homoloog paar willekeurig ten opzichte van de andere paren, wat bij de mens 2²³ (ruim acht miljoen) combinaties geeft.
+3. Willekeurige bevruchting: welke eicel met welke zaadcel samengaat, is toeval.
 
-- Chaotrofisch zout
+| | Mitose | Meiose |
+| :-- | :-- | :-- |
+| Doel | Groei, herstel, ongeslachtelijke voortplanting | Vorming van gameten |
+| Aantal delingen | Eén | Twee |
+| Resultaat | Twee diploïde, identieke cellen | Vier haploïde, verschillende cellen |
+| Paring van homologen en crossing-over | Nee | Ja, in profase I |
 
-- + RNAse
+**Voorbeeld.** Een organisme met 2n = 6 heeft drie homologe paren. Zonder crossing-over kan het al 2³ = 8 verschillende gameten maken.
 
-- Component | Functie
+**Veelgemaakte fouten.**
 
-- Guanidine-HCL/Guanidine-HCL-iso-thiocyanaat (Chaotropisch zout) | Verstoort de interactie van nucleïne zuren met water Denatureert eiwit door binding aan polaire delen van het eiwit
+- Denken dat de chromosoomhalvering in meiose II gebeurt. Het aantal chromosomen halveert in meiose I, wanneer de homologen uit elkaar gaan.
+- Zusterchromatiden en homologe chromosomen verwarren: zusterchromatiden zijn identieke kopieën na replicatie, homologen komen van verschillende ouders.
 
-*Bron: Les 02 - DNA extractie.pptx, slide 14.*
+**Controlevragen.**
 
-#### Organisch extractie
+- Hoeveel verschillende gameten kan een cel met 2n = 8 maken door onafhankelijke verdeling alleen? *(2⁴ = 16.)*
+- In welke fase vindt crossing-over plaats en waarom is dat belangrijk voor les 12? *(Profase I; het is de oorzaak van recombinatie tussen gekoppelde genen, waarmee je genkaarten maakt.)*
 
-- Component | Function
+### **Van DNA naar eiwit: de rode draad van de module**
 
-- NaCl | Precipiteert cel resten + neutraliseert DNA backbone (vermijd vorming van nucleïne zuur/eiwit binding)
+**Kern.** De informatie stroomt van DNA naar RNA (transcriptie) en van RNA naar eiwit (translatie). Replicatie kopieert het DNA voor de volgende celgeneratie.
 
-- Chloroform (apolair, oplossing met hogere dichtheid) | Zorgt voor fase scheiding en het oplossen van apolaire eiwitten/vetten/cel resten
+**Uitleg.** Bijna elke les sluit aan op dit schema. Les 3 gaat over de kopieerstap (replicatie), les 4 bootst die kopieerstap na in een buisje (PCR), les 6 en 7 gaan over het maken van RNA en hoe de cel dat regelt, les 8 over het vertalen naar eiwit. Les 10 tot en met 12 gebruiken die kennis om variatie tussen mensen te meten en overerving te verklaren.
 
-- Isoamylalcohol | Stabiliseert interfase voor een zuivere DNA extractie en voorkomt het ontstaan van het giftige (!) gas fosgeen
+| Proces | Matrijs | Product | Enzym |
+| :-- | :-- | :-- | :-- |
+| Replicatie | DNA | DNA | DNA-polymerase |
+| Transcriptie | DNA (template-streng) | RNA | RNA-polymerase |
+| Translatie | mRNA | Polypeptide | Ribosoom |
+| Reverse transcriptie | RNA | cDNA | Reverse transcriptase |
 
-- Isopropanol/ethanol + natrium acetaat | Verwijdert de watermantel rond de fosfaatgroep van geneutraliseerd DNA (door Na+)
+**Controlevragen.**
 
-*Bron: Les 02 - DNA extractie.pptx, slide 15.*
+- Welk proces bootst PCR na? *(Replicatie, maar dan van één gekozen stuk DNA.)*
+- Welk enzym gebruik je om van mRNA weer DNA te maken, en in welke themales komt dat terug? *(Reverse transcriptase; in de themales biotechnologie, bij het maken van cDNA.)*
 
-#### Uitzouten
+### **Bronnen bij Les 1**
 
-- Oplosbaarheid polaire deeltjes neemt af door afscherming lading
+Slides "Les 01 – Moleculaire genetica"; Brightspace-pagina's Leeruitkomsten, Studielast en Weekplanner; aankondigingen in de cursus (oefentoets week 4, herkansing).
 
-- Component | Functie
+## **Les 2 – DNA-extractie**
 
-- Natrium citraat ­ | Vangt ionen (Mg2+) weg en inactiveert daarmee DNAse
+### **Waar de les over gaat**
 
-- NaCl | Precipiteert cel resten + neutraliseert DNA backbone (vermijd vorming van nucleïne zuur/eiwit binding)
+Elk DNA-experiment begint met het isoleren van DNA. Je isoleert het materiaal waarin je gebied van interesse ligt (een gen, een promoter, een identificatieplek) en vaak ook het DNA waarin je dat stuk later wilt inbrengen, zoals een plasmide. De les gaat over de stappen van een extractie, de functie van elke chemicalie, de verschillen tussen isolatiemethoden en de controle van het resultaat. Het sluit direct aan op de eerste twee dagdelen van DNA in de praktijk: DNA uit wangslijmvliescellen en plasmide-DNA (pGEM-T met het leptinegen) uit *E. coli*.
 
-- Ethanol/Isopropanol | Verwijdert de watermantel rond de fosfaatgroep van geneutraliseerd DNA (door Na+)
+### **De drie fasen van een extractie**
 
-> **Aanvulling.** Deze techniek moeten ze kennen van vorig jaar.
+**Kern.** Elke DNA-extractie doorloopt dezelfde drie fasen: cellen openbreken (lyseren), het DNA scheiden van eiwit, vet en RNA, en het DNA neerslaan of elueren in een schone buffer.
 
-*Bron: Les 02 - DNA extractie.pptx, slide 16.*
+**Uitleg.** Wat je in elke fase toevoegt, hangt af van het materiaal en de methode, maar het doel per fase blijft gelijk.
 
-#### DNA extractie uit planten
+1. **Lyseren.** Een detergens lost de membranen op, een protease breekt eiwitten af en RNase breekt RNA af. EDTA remt DNasen door de metaalionen weg te vangen die die enzymen nodig hebben.
+2. **Scheiden.** Eiwitten, vetten en celresten worden verwijderd: door ze neer te slaan met zout, door ze in een organische fase op te lossen, of door het DNA juist aan een vaste drager te binden en de rest weg te wassen.
+3. **Neerslaan of elueren.** Met alcohol en zout slaat het DNA neer, waarna je het oplost in water of TE-buffer. Bij een kolom maak je het DNA los met een buffer met weinig zout.
 
-- Component | Functie
+**Veelgemaakte fouten.**
 
-- Β-mercaptoethanol | Verwijderen van tannines en polyfenolen + denatureren eiwitten door verbreken van disulfide bindingen
+- De fasen door elkaar halen: proteinase K hoort bij het lyseren, niet bij het neerslaan.
+- Vergeten dat RNA meekomt. Zonder RNase-stap meet je later met de spectrofotometer ook RNA mee en schat je de DNA-concentratie te hoog.
 
-- PVP (Polyvinylpyrolidon) | Verwijderen van fenol verbindingen (onder PVP  polyfenolen binden aan DNA)
+**Controlevragen.**
 
-- CTAB (kationische detergent; cetyltrimethylammonium bromide) | Eiwit denaturatie en precipiteren van vetten en polysaccharide met chloroform
+- Waarom remt EDTA de afbraak van DNA? *(DNasen hebben Mg²⁺ nodig; EDTA bindt die ionen.)*
+- In welke fase gebruik je ethanol, en waarom pas dan? *(In de laatste fase, om het DNA neer te slaan; eerder zou het DNA samen met het vuil neerslaan.)*
 
-- Chloroform, fenol, isoamylalcohol, ethanol+natrium acetaat | Zelfde als direct hierboven
+### **Chemicaliën en hun functie**
 
-> **Aanvulling.** https://geneticeducation.co.in/ctab-dna-extraction-buffer-for-plant-dna-extraction/
+**Kern.** Je moet bij elke stof kunnen zeggen wat hij doet. Bij de toets gaat het bijna altijd om de functie, niet om de naam alleen.
 
-*Bron: Les 02 - DNA extractie.pptx, slide 20.*
+| Stof | Functie in eigen woorden |
+| :-- | :-- |
+| SDS (anionisch detergens) | Lost membranen op en ontvouwt eiwitten door aan hun hydrofobe delen te binden |
+| β-mercaptoethanol of DTT | Verbreekt zwavelbruggen in eiwitten; bij planten ruimt het ook polyfenolen en tannines op |
+| Proteinase K | Protease: knipt peptidebindingen, ook in DNasen en histonen |
+| RNase A | Breekt RNA af |
+| Tris-HCl | Buffer, houdt de pH stabiel |
+| EDTA | Bindt tweewaardige metaalionen (Mg²⁺, Ca²⁺) en remt zo DNasen |
+| Natriumcitraat | Vangt eveneens Mg²⁺ weg en remt DNasen |
+| Fenol | Denatureert eiwitten en neemt vetten op in de organische fase |
+| Chloroform | Zwaar, apolair oplosmiddel: zorgt voor een scherpe fasescheiding en lost vet en eiwit op |
+| Isoamylalcohol | Houdt de grenslaag tussen de fasen stabiel en remt schuimvorming |
+| Guanidine-HCl of guanidinethiocyanaat (chaotroop zout) | Verstoort de waterstructuur rond DNA en eiwit: eiwit ontvouwt en DNA kan aan silica binden |
+| NaCl | Neutraliseert de negatieve fosfaatgroepen en helpt eiwit- en celresten neerslaan |
+| Natriumacetaat | Levert Na⁺ voor het neutraliseren van het DNA bij de alcoholprecipitatie |
+| Ethanol of isopropanol | Haalt de watermantel weg rond het geneutraliseerde DNA, zodat het neerslaat |
+| CTAB (kationisch detergens) | Bij planten: lyseert en vormt complexen met polysachariden, die met chloroform worden verwijderd |
+| PVP | Bij planten: bindt polyfenolen, zodat die niet aan het DNA blijven plakken |
 
-#### Plasmide isolatie
+**Uitleg bij de precipitatie.** DNA lost goed op in water omdat de negatief geladen fosfaatgroepen omringd zijn door een mantel van watermoleculen. Positieve ionen (Na⁺) neutraliseren die lading; alcohol verlaagt daarna de polariteit van de oplossing, waardoor de watermantel verdwijnt en het DNA neerslaat. Zout zonder alcohol is dus niet genoeg, en alcohol zonder zout ook niet.
 
-- qiagen.com
+**Veelgemaakte fouten.**
 
-- Cel lysis:
+- Zeggen dat ethanol het DNA "denatureert". Ethanol laat het DNA neerslaan; de dubbele helix blijft intact.
+- Fenol bij een verkeerde pH gebruiken: bij een zure pH gaat DNA mee naar de organische fase. Voor DNA gebruik je fenol bij een neutrale tot licht basische pH.
 
-- SDS, Proteinase K, NaOH, lysozym
+**Controlevragen.**
 
-- Denaturatie van DNA
+- Waarom voeg je natriumacetaat toe vóór de ethanol? *(Na⁺ moet eerst de fosfaatgroepen neutraliseren; anders slaat het DNA slecht neer.)*
+- Welke twee stoffen uit de tabel remmen DNasen, en op welke manier? *(EDTA en natriumcitraat, allebei door Mg²⁺ weg te vangen.)*
 
-- NaOH: denaturatie van DNA en hydrolys van RNA
+### **Drie isolatiemethoden vergeleken**
 
-- Neutraliseren lysaat:
+**Kern.** Vaste-fase-extractie, organische extractie en uitzouten verschillen in hoe ze het DNA van de rest scheiden. Elke methode heeft een eigen balans tussen zuiverheid, snelheid, kosten en veiligheid.
 
-- Kac (zuur): precipiteert gedenatureerd eiwit samen met genomisch DNA en SDS
+| | Vaste fase (silicakolom of beads) | Organische extractie (fenol-chloroform) | Uitzouten |
+| :-- | :-- | :-- | :-- |
+| Principe | DNA bindt bij een hoge concentratie chaotroop zout aan silica; wassen met ethanol; elueren met water of een buffer met weinig zout | Eiwit en vet gaan naar de organische fase, DNA blijft in de waterfase en wordt daarna met alcohol neergeslagen | Bij een hoge zoutconcentratie slaan eiwitten neer; wegcentrifugeren, daarna DNA neerslaan met alcohol |
+| Zuiverheid | Goed | Zeer goed | Redelijk |
+| Snelheid en automatisering | Snel, goed te automatiseren | Bewerkelijk | Redelijk snel |
+| Veiligheid | Veilig | Fenol en chloroform zijn giftig, werk in de zuurkast | Veilig |
+| Kosten | Duurder (kit) | Goedkoop | Goedkoop |
 
-- (Eiwitten verwijderen: fenol extractie)
+**Uitleg.** Bij de kolom zijn drie buffers belangrijk: een bindbuffer met chaotroop zout en ethanol (DNA bindt), een wasbuffer met ethanol (zouten en eiwitresten eruit, DNA blijft zitten) en een elutiebuffer zonder zout (DNA komt los). Uitzouten werkt omdat een hoge ionsterkte de lading van eiwitten afschermt, waardoor hun oplosbaarheid daalt.
 
-- Concentreren DNA:
+**Voorbeeld.** Een forensisch lab dat honderden wangslijmmonsters per dag verwerkt, kiest voor beads of kolommen in een robot. Een onderzoeker die uit een kleine hoeveelheid oud bot zo zuiver mogelijk DNA wil halen, kiest soms nog voor fenol-chloroform.
 
-- Ethanol precipitatie (in de aanwezigheid van zout)
+**Veelgemaakte fouten.**
 
-- Onthoudt dit voor……. de puzzel
+- De elutiebuffer verwisselen met de wasbuffer. Wassen gebeurt mét ethanol zodat het DNA blijft binden; elueren gebeurt zonder zout.
+- Denken dat het DNA bij organische extractie in de onderste laag zit. Chloroform is zwaarder dan water, dus de organische fase ligt onder; het DNA zit in de bovenste waterfase.
 
-> **Aanvulling.** http://engineerbiology.org/wiki/20.109(S21):M1D4 Deze techniek moeten ze kennen van vorig jaar.
+**Controlevragen.**
 
-*Bron: Les 02 - DNA extractie.pptx, slide 21.*
+- Waarom bindt DNA aan silica in een bindbuffer, maar niet meer in water? *(Het chaotrope zout en de ethanol verstoren de watermantel, waardoor DNA aan silica hecht; zonder zout herstelt de watermantel en laat het DNA los.)*
+- Noem één voordeel en één nadeel van uitzouten ten opzichte van fenol-chloroform. *(Voordeel: veilig en goedkoop. Nadeel: minder zuiver DNA.)*
 
-#### En dan heb je DNA, maar….
+### **DNA uit planten**
 
-- Hoeveel is het?
+**Kern.** Plantencellen hebben een stevige celwand en bevatten veel polysachariden en polyfenolen. Een plantenextractie heeft daarom een mechanische stap en een paar extra stoffen nodig.
 
-- Is het zuiver?
+**Uitleg.** De celwand breek je mechanisch: het weefsel invriezen in vloeibare stikstof en fijnmalen met vijzel en stamper. CTAB lyseert en vormt complexen met polysachariden. β-Mercaptoethanol en PVP houden polyfenolen weg, die anders oxideren, aan het DNA binden en het bruin en onbruikbaar maken. Daarna volgt een chloroformextractie en een alcoholprecipitatie, net als bij dierlijk materiaal.
 
-- Is het intact of gedegradeerd (stuk)?
+**Controlevragen.**
 
-- Spectrofotometrische analyse (hoeveel, zuiver?)
+- Waarom maal je plantenweefsel in vloeibare stikstof? *(De celwand moet mechanisch kapot, en de kou houdt enzymen inactief zodat het DNA niet wordt afgebroken.)*
+- Wat gebeurt er met je DNA als je de PVP vergeet? *(Polyfenolen binden aan het DNA; het extract kleurt bruin en remt een latere PCR.)*
 
-- Agarose gelelektroforese (hoeveel, intact?)
+### **Plasmide-isolatie met alkalische lysis**
 
-*Bron: Les 02 - DNA extractie.pptx, slide 23.*
+**Kern.** Bij een plasmide-isolatie wil je het kleine, circulaire plasmide en juist niet het grote bacteriële chromosoom. Alkalische lysis scheidt die twee door verschil in terugvouwgedrag.
 
-#### Spectrofotometrie
+**Stappen.**
 
-- Op basis van absorptie bij bepaalde golflengten kun je de samenstelling en concentratie van het DNA extract inschatten
+1. **Resuspenderen** van de bacteriepellet in een buffer met RNase.
+2. **Lyseren** met NaOH en SDS: de cellen gaan open, eiwitten ontvouwen en al het DNA wordt enkelstrengs.
+3. **Neutraliseren** met zuur kaliumacetaat: het kleine plasmide vouwt snel en correct terug, omdat de twee strengen in elkaar verstrengeld bleven. Het lange chromosomale DNA kan dat niet en slaat samen met het SDS-eiwitcomplex neer als witte vlokken.
+4. **Centrifugeren**: het plasmide blijft in de bovenstaande vloeistof.
+5. **Opzuiveren** op een kolom of met een alcoholprecipitatie.
 
-- Alles over de metingen bij 230nm, 260nm en 280nm met behulp van het nanodrop systeem
+**Veelgemaakte fouten.**
 
-*Bron: Les 02 - DNA extractie.pptx, slide 24.*
+- Na de NaOH-stap stevig schudden of vortexen. Dan breekt het chromosomale DNA in stukjes die wél oplossen en je plasmidepreparaat verontreinigen. Zwenk voorzichtig.
+- De lysis te lang laten duren: het plasmide raakt dan onherstelbaar gedenatureerd.
 
-#### Agarose gelelektroforese
+**Controlevragen.**
 
-- De felheid (intensiteit) zegt iets over de hoeveelheid DNA
+- Waarom slaat chromosomaal DNA bij de neutralisatie neer en het plasmide niet? *(Het lange chromosomale DNA kan niet goed terugvouwen en raakt verstrikt in het SDS-eiwitneerslag; het compacte plasmide herstelt snel.)*
+- Welke stof in de procedure zorgt dat er geen RNA in je preparaat zit? *(RNase in de resuspensiebuffer.)*
 
-- De positie op de gel zegt iets over de grootte van het fragment
+### **Controle: hoeveel, hoe zuiver, hoe intact?**
 
-- Beide moet je afzetten tegen een standaard waarde, de Molmarker (moleculaire marker) bestaande uit DNA fragmenten van bekende grootte en concentratie
+**Kern.** Na de extractie wil je drie dingen weten: de hoeveelheid DNA, de zuiverheid en of het DNA intact is. De spectrofotometer (bijvoorbeeld een NanoDrop) geeft hoeveelheid en zuiverheid, de agarosegel geeft grootte en integriteit.
 
-- Explainer
+**Spectrofotometrie.** Nucleïnezuren absorberen licht bij 260 nm, eiwitten (door aromatische aminozuren) vooral bij 280 nm, en zouten, fenol en guanidine bij 230 nm.
 
-*Bron: Les 02 - DNA extractie.pptx, slide 25.*
+| Meting | Betekenis | Richtwaarde voor zuiver DNA |
+| :-- | :-- | :-- |
+| A260 | Concentratie; een A260 van 1 komt overeen met ongeveer 50 µg/ml dubbelstrengs DNA | Liefst tussen 0,1 en 1 voor een betrouwbare meting |
+| A260/A280 | Verontreiniging met eiwit (of fenol) | Ongeveer 1,8; lager wijst op eiwit, rond 2,0 wijst op RNA |
+| A260/A230 | Verontreiniging met zout, guanidine, fenol of koolhydraat | Ongeveer 2,0 tot 2,2; lager wijst op resten reagentia |
 
-### Typisch voor plasmide DNA: Check construct
+**Rekenvoorbeeld.** Je meet een tienvoudig verdund extract: A260 = 0,25 en A280 = 0,14.
+- Concentratie in de cuvet: 0,25 × 50 µg/ml = 12,5 µg/ml.
+- In het onverdunde extract: 12,5 × 10 = 125 µg/ml, ofwel 125 ng/µl.
+- Ratio: 0,25 / 0,14 = 1,79, dus nauwelijks eiwitverontreiniging.
 
-#### Terug naar DNA extractie
+**Agarosegelelektroforese.** DNA is negatief geladen en loopt naar de pluspool. Korte fragmenten lopen verder dan lange. De positie van een band zegt iets over de grootte, de helderheid iets over de hoeveelheid; allebei lees je af tegen een marker (ladder) met fragmenten van bekende grootte en hoeveelheid. Intact genomisch DNA geeft één hoge, scherpe band; afgebroken DNA geeft een uitgesmeerde veeg naar beneden. Een plasmide geeft vaak meer banden, omdat hetzelfde plasmide als superspiraal (loopt het verst), lineair en open circulair (loopt het minst ver) kan voorkomen.
 
-- Pak de protocollen erbij van de eerste twee dagdelen DNA in de praktijk
+**Veelgemaakte fouten.**
 
-- Schrijf voor elke stap op wat de functie is van de chemicaliën die je gebruikt
+- Alleen op de concentratie letten. Een hoge opbrengst met een A260/A230 van 0,8 kan een PCR laten mislukken door resten guanidine of fenol.
+- Drie plasmidebanden uitleggen als drie verschillende plasmiden.
+- De verdunningsfactor vergeten bij het terugrekenen naar het extract.
 
-*Bron: Les 02 - DNA extractie.pptx, slide 27.*
+**Controlevragen.**
 
-#### Puzzel DNA extractie
+- Een extract heeft A260/A280 = 1,55. Wat is er waarschijnlijk misgegaan? *(Er zit nog eiwit of fenol in; de eiwitverwijdering of het wassen was onvoldoende.)*
+- Een onverdund monster geeft A260 = 0,8. Hoeveel ng/µl DNA bevat het? *(0,8 × 50 = 40 µg/ml = 40 ng/µl.)*
+- Waarom heb je zowel de spectrofotometer als de gel nodig? *(De spectrofotometer ziet geen afbraak, de gel ziet geen zout- of fenolresten.)*
 
-- Maak de puzzel in groepen van 4
+### **Bronnen bij Les 2**
 
-- Jullie krijgen een stapeltje vellen op volgorde van i -> viii (de Romeinse nummers staan op achterzijde)
+Slides "Les 02 – DNA extractie"; dagdelen 1 en 2 van DNA in de praktijk (wangslijmvlies en plasmide-isolatie) als toepassing.
 
-- Hierop staan aan de voorzijde bestanddelen die gebruikt worden in een DNA extractie methode die deze les is behandeld.
+## **Les 3 – DNA-replicatie**
 
-- Koppel deze in deze volgorde aan hun functie (2e stapel vellen) en noteer de lettercode die hier uit ontstaat (zie achterzijde functievellen) die hieruit volgt.
+### **Waar de les over gaat**
 
-- Kom naar me toe als je de antwoorden hebt.
+Voordat een cel deelt, moet het complete genoom precies één keer gekopieerd worden. De les behandelt het bewijs voor semiconservatieve replicatie, de enzymen bij de replicatievork, het verschil tussen leading en lagging strand, de nauwkeurigheid van het proces en het probleem aan de uiteinden van lineaire chromosomen. Wat je hier leert, komt in les 4 terug: PCR is replicatie in een buisje.
 
-- We doen dan een check of je de code hebt gekraakt.
+### **Drie modellen en het experiment van Meselson en Stahl**
 
-- Een fout antwoord betekent 1 minuut opgeteld bij je eindtijd, of collectief een liedje zingen voor de klas, of trakteren op een zelf gebakken lekkernij in de volgende les
+**Kern.** Replicatie is semiconservatief: elke nieuwe dubbele helix bestaat uit één oude en één nieuwe streng. Meselson en Stahl toonden dat aan door DNA te labelen met zware en lichte stikstof en het op dichtheid te scheiden.
 
-- Wie het eerst klaar is krijgt de oneindige roem voor een dag
+**Uitleg.** Er waren drie modellen. Conservatief: de oude helix blijft heel en er komt een geheel nieuwe bij. Semiconservatief: elke streng dient als matrijs voor een nieuwe. Dispersief: oude en nieuwe stukken zitten door elkaar in beide strengen.
 
-*Bron: Les 02 - DNA extractie.pptx, slide 28.*
+Meselson en Stahl kweekten *E. coli* lang op een medium met ¹⁵N, zodat al het DNA zwaar was. Daarna zetten ze de bacteriën over op ¹⁴N en isoleerden na elke replicatieronde DNA. Ze scheidden het in een dichtheidsgradiënt van cesiumchloride met een ultracentrifuge.
 
-### Kernvraag
+| Model | Verwachting na 1 ronde op ¹⁴N | Verwachting na 2 rondes |
+| :-- | :-- | :-- |
+| Conservatief | Een zware en een lichte band | Een zware en een lichte band (meer licht) |
+| Semiconservatief | Alleen een tussenband (hybride) | Een tussenband en een lichte band, half om half |
+| Dispersief | Alleen een tussenband | Eén band, tussen tussen en licht in |
+| **Gevonden** | **Alleen een tussenband** | **Een tussenband en een lichte band** |
 
-#### Welke drie stappen doorloopt elke DNA-extractie, los van de gekozen methode?
+Na één ronde viel het conservatieve model af, na twee rondes ook het dispersieve.
 
-- Lyseren: de cellen openbreken met detergens (dat de membranen oplost) en meestal een protease, zodat het DNA vrijkomt uit de cel en van zijn eiwitten.
+**Veelgemaakte fouten.**
 
-- Scheiden: het DNA van eiwitten, lipiden en RNA scheiden, bijvoorbeeld door uitzouten, organische extractie of binding aan een vaste fase.
+- Denken dat één ronde al genoeg was voor het bewijs. Na één ronde passen zowel het semiconservatieve als het dispersieve model.
+- Zwaar en licht omdraaien: het DNA begint zwaar (¹⁵N) en de nieuwe strengen zijn licht (¹⁴N).
 
-- Opzuiveren en elueren: wassen om resten reagentia kwijt te raken en het DNA in een geschikte buffer of water opnemen.
+**Controlevragen.**
 
-> **Aanvulling.** Bij plantmateriaal komt er een stap bij: de celwand moet eerst mechanisch worden gebroken, bijvoorbeeld door vermalen in vloeibare stikstof.
+- Welk model viel af na de tweede ronde, en waarom? *(Het dispersieve: dat voorspelt één band, maar er waren er twee.)*
+- Wat verwacht je semiconservatief na drie rondes? *(Een kwart hybride en drie kwart licht DNA.)*
 
-*Bron: Les 02 - DNA extractie.pptx.*
+### **Het startpunt: origin, helicase, topoisomerase en SSB's**
 
-#### Wat is het verschil tussen solid-phase extractie, organische extractie en uitzouten?
+**Kern.** Replicatie begint op vaste plekken, de origins of replication. Daar wordt de helix geopend tot een replicatiebel met aan beide kanten een replicatievork.
 
-- Solid-phase (vaste-fase) extractie: DNA bindt bij hoge zoutconcentratie aan silica in een kolom of aan beads, waarna je wast en met een laagzoutbuffer elueert. Snel, schoon en goed te automatiseren.
+**Uitleg.** Een bacterie heeft één origin op zijn circulaire chromosoom; een eukaryoot chromosoom heeft er honderden tot duizenden, zodat het genoom op tijd af is. Bij eukaryoten wordt de plek van een origin minder door één vaste sequentie bepaald dan door de organisatie van het chromatine.
 
-- Organische extractie: met fenol-chloroform scheid je de fase; eiwitten gaan naar de organische fase en het DNA blijft in de waterfase, waarna je het met alcohol neerslaat. Zeer zuiver, maar met gevaarlijke chemicaliën.
+| Eiwit | Wat het doet |
+| :-- | :-- |
+| Helicase | Verbreekt de waterstofbruggen en opent de helix bij de vork |
+| Topoisomerase | Haalt de extra winding (supercoiling) voor de vork weg door het DNA te knippen, te laten draaien en weer te plakken |
+| Single-strand binding proteins (SSB's) | Bedekken het enkelstrengs DNA, zodat het niet terugpaart, geen haarspelden vormt en niet wordt afgebroken |
 
-- Uitzouten: met een hoge zoutconcentratie laat je de eiwitten neerslaan, je centrifugeert die weg en slaat daarna het DNA neer met alcohol. Goedkoop en veilig, maar minder zuiver.
+Denk aan een touw: trek je de twee strengen aan één kant uit elkaar, dan draait het touw verderop steeds strakker. Topoisomerase ontspant dat.
 
-> **Aanvulling.** Plasmide-isolatie werkt anders: daar gebruik je alkalische lysis, waarbij het grote chromosomale DNA neerslaat en het kleine circulaire plasmide in oplossing blijft.
+**Controlevragen.**
 
-*Bron: Les 02 - DNA extractie.pptx.*
+- Wat zou er gebeuren zonder topoisomerase? *(De spanning voor de vork loopt op tot de helicase niet verder kan; de replicatie stopt.)*
+- Waarom hebben eukaryote chromosomen veel origins? *(Ze zijn zeer lang en eukaryote polymerasen zijn trager; met één origin duurt de replicatie veel te lang.)*
 
-#### Je hebt DNA geïsoleerd. Hoe controleer je met spectrofotometrie én met gelelektroforese of het bruikbaar is?
+### **Primase, DNA-polymerase en de twee strengen**
 
-- Spectrofotometrie geeft de opbrengst: de extinctie bij 260 nm is een maat voor de concentratie, en de ratio’s A260/A280 (ongeveer 1,8) en A260/A230 vertellen of er eiwit of reagentia achterbleven.
+**Kern.** DNA-polymerase kan alleen nucleotiden toevoegen aan een bestaand 3′-OH-uiteinde en bouwt dus altijd in de richting 5′→3′. Daardoor wordt de ene streng continu gemaakt (leading strand) en de andere in stukjes (lagging strand, okazakifragmenten).
 
-- Gelelektroforese geeft de integriteit: intact genomisch DNA loopt als één hoge band, terwijl gedegradeerd DNA een uitgesmeerde veeg laag in de gel geeft.
+**Uitleg.** Primase legt een korte RNA-primer neer met een vrij 3′-uiteinde. DNA-polymerase III verlengt die primer. Op de leading strand loopt de synthese met de vork mee, dus één primer is genoeg. Op de lagging strand loopt de synthese van de vork af; elke keer dat de vork een stuk verder is, komt er een nieuwe primer en een nieuw okazakifragment. DNA-polymerase I vervangt de RNA-primers door DNA, en DNA-ligase sluit de laatste fosfodiesterbinding tussen de fragmenten. Een schuifklem (sliding clamp) houdt het polymerase op het DNA.
 
-- Je hebt dus beide nodig: de spectrofotometer ziet geen fragmentatie en de gel zegt niets over verontreiniging met zout of fenol.
+| Eiwit | Functie | Leading | Lagging |
+| :-- | :-- | :-: | :-: |
+| Primase | RNA-primer leggen | Eén keer | Voor elk fragment |
+| DNA-polymerase III | Primer verlengen, 5′→3′ | Continu | Per fragment |
+| DNA-polymerase I | RNA-primer vervangen door DNA | Ja | Ja, vaak |
+| DNA-ligase | Fragmenten aan elkaar sluiten | Nauwelijks | Ja |
+| Sliding clamp | Polymerase vasthouden | Ja | Ja |
 
-> **Aanvulling.** Een hoge concentratie met een slechte A260/A280 kan een PCR alsnog laten mislukken, doordat resten eiwit of fenol het polymerase inhiberen.
+**Snelheid.** Een bacterie bouwt zo'n 600 tot 1000 nucleotiden per seconde in, de mens ongeveer 50. Er zijn meer dan twaalf eiwitten bij betrokken.
 
-*Bron: Les 02 - DNA extractie.pptx.*
+**Voorbeeld.** De template-streng bij de vork is 3′-TACGGA-5′. De nieuwe streng wordt 5′-ATGCCT-3′ en groeit aan zijn 3′-kant, dus in de richting waarin de template naar 5′ loopt.
 
-## Les 3 – DNA-replicatie
+**Veelgemaakte fouten.**
 
-18 onderdelen · Theorietoets.
+- Zeggen dat polymerase "van 3′ naar 5′ bouwt". De nieuwe streng groeit 5′→3′; het polymerase leest de template 3′→5′.
+- Vergeten dat er ook op de leading strand een primer nodig is.
+- Ligase en primase verwarren: ligase plakt, primase start.
 
-### Replicatie
+**Controlevragen.**
 
-#### Matthew Meselson en Franklin Stahl waren degene die deze modellen onderzochten
+- Waarom kan DNA-polymerase niet zelf een streng beginnen? *(Het heeft een vrij 3′-OH nodig om een nucleotide aan te koppelen; dat levert de primer.)*
+- Welk enzym is op de lagging strand veel drukker dan op de leading strand, en waarom? *(Ligase en ook primase, omdat de lagging strand uit veel losse fragmenten bestaat.)*
 
-- Ze labelden de bouwstenen (nucleotiden) van de oude DNA strengen met een zware stikstof isotoop en nieuwe DNA strengen met een lichtere isotoop.
+### **Proofreading en herstel**
 
-- DNA replicatie – drie modellen
+**Kern.** Replicatie is zeer nauwkeurig omdat het polymerase zijn eigen werk controleert en reparatie-enzymen achteraf fouten en schade herstellen.
 
-*Bron: Les 03 - DNA replicatie.pptx, slide 13.*
+| Mechanisme | Wanneer | Hoe |
+| :-- | :-- | :-- |
+| Proofreading | Tijdens de synthese | Het polymerase herkent een verkeerd ingebouwde base, knipt hem weg (3′→5′-exonuclease) en bouwt opnieuw |
+| Mismatch-reparatie | Direct na de replicatie | Eiwitten herkennen een verkeerd gepaarde base in de nieuwe streng en vervangen dat stukje |
+| Nucleotide-excisieherstel | Bij schade, bijvoorbeeld door uv of chemicaliën | Een nuclease knipt het beschadigde stuk uit, polymerase vult aan en ligase sluit |
 
-### DNA replicatie – het experiment
+DNA raakt beschadigd door straling (uv, röntgen), chemicaliën (onder andere in sigarettenrook) en spontane veranderingen. Een defect in deze systemen leidt tot meer mutaties; in les 14 zie je dat bij xeroderma pigmentosum, waar nucleotide-excisieherstel niet werkt.
 
-#### HET EXPERIMENT
+**Controlevragen.**
 
-- Bacteriën werden opgegroeid in een groeimedium met 15N (zware isotoop)
+- Wat is het verschil tussen proofreading en mismatch-reparatie? *(Proofreading gebeurt door het polymerase zelf tijdens het inbouwen; mismatch-reparatie is een apart systeem dat achteraf fouten herstelt.)*
+- Welk herstelsysteem verwijdert uv-schade? *(Nucleotide-excisieherstel.)*
 
-- Bacteriën werden vervolgens overgezet naar een medium met 14N (lichtere isotoop)
+### **Het eindprobleem en telomeren**
 
-- DNA werd geïsoleerd en vervolgens gecentrifugeerd na de eerste replicatieronde
+**Kern.** Aan het uiteinde van een lineair chromosoom kan de lagging strand niet helemaal worden afgemaakt. Daardoor wordt het chromosoom bij elke ronde een stukje korter; telomeren vangen dat op.
 
-- Na de tweede replicatieronde werd DNA nogmaals geïsoleerd gecentrifugeerd
+**Uitleg.** Als de laatste RNA-primer aan het uiteinde is verwijderd, is er geen 3′-OH meer waaraan polymerase het gat kan opvullen. Er blijft een enkelstrengs uitsteeksel over dat wordt afgebroken. Telomeren zijn lange reeksen van een korte herhaling (bij de mens TTAGGG) zonder coderende informatie; ze worden ingekort in plaats van genen. Korter wordende telomeren hangen samen met veroudering: zijn ze te kort, dan stopt de cel met delen of gaat in apoptose. Het enzym telomerase verlengt telomeren met een eigen RNA-matrijs en is actief in stamcellen, geslachtscellen en de meeste kankercellen. Bacteriën hebben dit probleem niet, omdat hun chromosoom rond is.
 
-- RESULTAAT
+**Veelgemaakte fouten.**
 
-- Mindere dichtheid
+- Denken dat de leading strand ingekort wordt. Het probleem zit bij de lagging strand, waar de laatste primer niet vervangen kan worden.
 
-- Zwaardere dichtheid
+**Controlevragen.**
 
-> **Aanvulling.** Laat de studenten voorspellen welk resultaat je zou verwachten voor ieder model. Misschien moet je hint geven als het niet lukt.
+- Waarom is telomerase actief in de meeste tumorcellen? *(Zonder telomerase raken de telomeren op en stopt de deling; tumorcellen omzeilen die grens.)*
+- Waarom hebben bacteriën geen telomeren nodig? *(Hun chromosoom is circulair en heeft geen uiteinden.)*
 
-*Bron: Les 03 - DNA replicatie.pptx, slide 14.*
+### **Bronnen bij Les 3**
 
-### Replicatie
+Slides "Les 03 – DNA replicatie"; Campbell, hoofdstuk over DNA-replicatie.
 
-#### DNA Replicatie in detail
+## **Les 4 – DNA-technieken: PCR**
 
-- DNA wordt ontzettend snel én accuraat gesynthetiseerd
+### **Waar de les over gaat**
 
-- Bacteriën: 600-1000 nucleotiden per seconde
+De polymerasekettingreactie (PCR) vermenigvuldigt een gekozen stuk DNA miljarden keren. De techniek heeft de moleculaire biologie, de diagnostiek en het forensisch onderzoek ingrijpend veranderd. De les behandelt het principe, de rol van elk bestanddeel, het rekenwerk rond een PCR (pipetteerschema, aantal kopieën, contaminatie) en het ontwerpen van primers. In het practicum voer je zelf een PCR van het leptinegen uit en later een gradiënt-PCR om de beste annealingtemperatuur te vinden; daar gaat ook je praktijkverslag over.
 
-- De mens: 50 nucleotiden per seconde
+### **Wat PCR is en waarvoor je het gebruikt**
 
-- Bij het replicatie proces van DNA zijn meer dan 12 enzymen betrokken
+**Kern.** PCR bootst DNA-replicatie na in een buisje, maar alleen voor het stuk tussen twee primers. Na elke cyclus is dat stuk (in theorie) verdubbeld.
 
-> **Aanvulling.** Studenten gedurende 10 sec G, A, T, C laten noteren
+**Toepassingen.**
 
-*Bron: Les 03 - DNA replicatie.pptx, slide 23.*
+| Doel | Voorbeeld |
+| :-- | :-- |
+| Aantonen dat een sequentie aanwezig is | Een virus of bacterie in een patiëntmonster |
+| Variatie meten | STR-lengtes in het forensisch onderzoek (les 10), mutaties |
+| Een stuk DNA verder gebruiken | Een gen vermeerderen om het te kloneren (les 5 en 13), sequencen |
 
-#### De Origin of replication
+**5′ en 3′.** De nummers verwijzen naar de koolstofatomen in de suiker. Een nieuwe nucleotide wordt alleen aan de vrije 3′-OH-groep gekoppeld; daarom loopt elke synthese 5′→3′, in de cel en in de PCR.
 
-DNA replicatie begint op een specifieke locatie op het DNA die de “Origin of replication” (ori) wordt genoemd.De site van de Ori wordt niet gespecificeerd door een bepaalde sequenctie, maar meer door de specifieke organisatie van het chromatine.Op deze locatie worden de twee dubbele strands uit elkaar gehaald waarbij een “Replication Bubble wordt gevormd”.
+**Controlevragen.**
 
-*Bron: Les 03 - DNA replicatie.pptx, slide 24.*
+- Waarom heet PCR een kettingreactie? *(Elk product dient in de volgende cyclus weer als matrijs, zodat de hoeveelheid exponentieel groeit.)*
 
-#### Bij het proces van DNA replicatie zijn veel enzymen betrokken.
+### **De cyclus: denatureren, annealen, verlengen**
 
-- Het eindresultaat is een volledige dubbelstrengs DNA replicatie.
+**Kern.** Een standaard-PCR bestaat uit 25 tot 40 cycli van drie temperatuurstappen. Een thermocycler wisselt die temperaturen automatisch.
 
-- DNA ReplicatieSynthese van een nieuwe DNA keten met als template een reeds bestaande DNA keten
+| Stap | Temperatuur | Duur | Wat er gebeurt |
+| :-- | :-- | :-- | :-- |
+| Initiële denaturatie (optioneel) | 92–95 °C | 1–5 min | Template volledig enkelstrengs, polymerase geactiveerd |
+| Denaturatie | 92–95 °C | 15–60 s | Waterstofbruggen breken, de strengen gaan uit elkaar |
+| Annealing | 42–72 °C, meestal 50–65 °C | 30–60 s | De primers hechten aan hun complementaire plek |
+| Extensie | 72 °C | 1–4 min (ongeveer 1 min per kb) | Het polymerase verlengt de primers |
+| Laatste extensie (optioneel) | 72 °C | 5–10 min | Alle producten worden afgemaakt |
 
-- “Wat was ook alweer de functie van een enzym?”
+**Waarom Taq?** Vroeger moesten buisjes van waterbad naar waterbad, en moest er na elke denaturatie nieuw polymerase bij. Het polymerase uit *Thermus aquaticus*, een bacterie uit de hete bronnen van Yellowstone, is actief bij 72 °C en overleeft 95 °C. Daardoor kun je alles in één buisje doen.
 
-*Bron: Les 03 - DNA replicatie.pptx, slide 27.*
+**De annealingtemperatuur.** Die kies je een paar graden onder de smelttemperatuur (Tm) van de primers. Te laag: primers plakken ook op plekken die maar deels passen, en je krijgt extra banden. Te hoog: de primers hechten nauwelijks en je krijgt weinig of geen product. Met een gradiënt-PCR test je in één run een reeks annealingtemperaturen naast elkaar.
 
-#### Door de actie van Helicase vindt “supercoiling =
+**Veelgemaakte fouten.**
 
-- overwinding” plaats.
+- De annealingtemperatuur gelijk zetten aan de extensietemperatuur. Annealing ligt bij de Tm van de primers, extensie bij de optimumtemperatuur van het polymerase.
+- Denken dat een hogere annealingtemperatuur altijd beter is. Specifieker wel, maar boven de Tm verdwijnt je product.
 
-- Deze overwinding wordt opgelost door Topoisomerase.
+**Controlevragen.**
 
-- -> Dit enzym knipt het DNA voor de replicatievork, ontwindt het, en plakt het weer
+- Je ziet na een PCR veel aspecifieke banden. Wat pas je als eerste aan? *(De annealingtemperatuur verhogen.)*
+- Hoe lang kies je de extensietijd voor een product van 2 kb met Taq? *(Ongeveer 2 minuten.)*
 
-- aan elkaar.
+### **De bestanddelen van een PCR-mix**
 
-- DNA ReplicatieTopoisomerase
+**Kern.** Een PCR heeft een template, twee primers, dNTP's, een thermostabiel polymerase, Mg²⁺ en een buffer nodig. Elk bestanddeel heeft een eigen functie.
 
-- “Denk aan een touw dat je probeert te ontrafelen door aan twee van de strengen van het touw te trekken”
+| Bestanddeel | Functie | Gangbare eindconcentratie |
+| :-- | :-- | :-- |
+| Template-DNA | Bevat de doelsequentie | In theorie is één kopie genoeg; meer kopieën geeft betrouwbaarder resultaat |
+| Forward primer | Bindt aan de antisense streng en levert het startpunt aan de ene kant | 0,1–1 µM |
+| Reverse primer | Bindt aan de sense streng aan de andere kant | 0,1–1 µM |
+| dNTP's | Bouwstenen; de energie voor de binding komt uit de twee fosfaten die afgesplitst worden | 200 µM van elk |
+| Taq-polymerase | Bouwt de nieuwe strengen 5′→3′ | 1 U per 50 µl |
+| MgCl₂ | Cofactor van het polymerase | 1,5–2 mM |
+| Tris-HCl | Buffer, pH rond 8,3 | 10–20 mM |
+| KCl | Neutraliseert de lading van de DNA-ruggengraat en helpt de primers hechten | 25–50 mM |
+| Tween | Detergens; vangt resten SDS op en stabiliseert het enzym | Ongeveer 0,05% |
 
-*Bron: Les 03 - DNA replicatie.pptx, slide 29.*
+**Waarom dNTP's en geen dNMP's?** Bij het inbouwen wordt een pyrofosfaat (twee fosfaten) afgesplitst. Die binding levert de energie voor de nieuwe fosfodiesterbinding. Een dNMP heeft maar één fosfaat en kan dus niet worden ingebouwd.
 
-**Enkel strengs DNA is gevoelig voor re-annealing, afbraak door nucleases en de vorming van secundaire structuren.**
+**Het twee-magnesiummechanisme.** In het actieve centrum zitten twee Mg²⁺-ionen. Het ene maakt het 3′-OH van de groeiende keten reactiever, zodat de zuurstof de volgende nucleotide kan aanvallen. Het andere houdt de fosfaatgroepen van de binnenkomende dNTP vast en helpt het pyrofosfaat los te laten. Zonder Mg²⁺ werkt het polymerase niet; met te veel Mg²⁺ wordt het minder kieskeurig en krijg je aspecifieke producten.
 
-- Single strand binding proteins worden ingebouwd om dit te voorkomen
+**Veelgemaakte fouten.**
 
-- Start DNA ReplicatieSingle strand binding proteins
+- Mg²⁺ zien als bouwsteen. Het is een cofactor en wordt niet ingebouwd.
+- Te veel primer toevoegen "voor de zekerheid": dat geeft meer primer-dimeren.
 
-*Bron: Les 03 - DNA replicatie.pptx, slide 30.*
+**Controlevragen.**
 
-**“Nieuw” DNA wordt gesynthetiseerd door een enzym dat heet DNA Polymerase 3. DNA-polymerase kan de synthese van een polynucleotide niet initi**
+- Wat gebeurt er als je de MgCl₂ vergeet? *(Het polymerase is inactief; er ontstaat geen product.)*
+- Waarom voeg je Taq-polymerase als laatste toe aan de mix? *(Zodat het enzym zo kort mogelijk bij kamertemperatuur actief is en geen aspecifieke producten of primer-dimeren maakt, en zodat je het dure enzym niet verspilt bij een pipetteerfout.)*
 
-Start DNA ReplicatiePrimase en DNA polymerase 3
+### **Rekenen: het pipetteerschema**
 
-*Bron: Les 03 - DNA replicatie.pptx, slide 31.*
+**Kern.** Je rekent elk volume uit met C₁ · V₁ = C₂ · V₂. Links en rechts van het isgelijkteken moeten de eenheden gelijk zijn.
 
-### Start DNA ReplicatieSamenvattend
+**Uitgewerkt voorbeeld (eindvolume 50 µl).**
 
-**De RNA primer wordt aan het 3’ uiteinde verlengd doordat DNA Polymerase 3 nieuwe DNA bouwstenen (A,T, G, C) inbouwt.**
+| Stof | Voorraad | Gewenst in de mix | Berekening | Volume (µl) |
+| :-- | :-- | :-- | :-- | :-: |
+| gDNA | 23,8 ng/µl | 50 ng in totaal | 50 / 23,8 | 2,1 |
+| Taq-buffer | 10× | 1× | 50 × 1 / 10 | 5 |
+| MgCl₂ | 25 mM | 2 mM | 50 × 2 / 25 | 4 |
+| dNTP's | 10 mM | 0,2 mM | 50 × 0,2 / 10 | 1 |
+| Forward primer | 5 µM | 0,5 µM | 50 × 0,5 / 5 | 5 |
+| Reverse primer | 5 µM | 0,5 µM | 50 × 0,5 / 5 | 5 |
+| Taq-polymerase | 5 U/µl | 1 U | 1 / 5 | 0,2 |
+| MQ-water | | aanvullen tot 50 µl | 50 − 22,3 | 27,7 |
+| **Totaal** | | | | **50** |
 
-- De nieuwe streng in dezelfde richting als de replicatievork gesynthetiseerd wordt noemen we de Leading strand
+Voor een mastermix vermenigvuldig je alles met het aantal reacties plus één extra, zodat je niet tekortkomt door pipetteerverlies.
 
-- “DNA synthese vindt ALTIJD plaats in de richting van 5’  3’ ”
+**Controlevragen.**
 
-- DNA ReplicatieLeading strand
+- Je hebt een primervoorraad van 10 µM en wilt 0,4 µM in 25 µl. Hoeveel pipetteer je? *(25 × 0,4 / 10 = 1 µl.)*
+- Je zet acht reacties van 50 µl in. Hoeveel 10×-buffer gaat er in de mastermix met één extra? *(9 × 5 = 45 µl.)*
 
-*Bron: Les 03 - DNA replicatie.pptx, slide 33.*
+### **Exponentiële groei en het aantal kopieën**
 
-#### Parental DNA
+**Kern.** Vanaf de derde cyclus ontstaan producten met precies de lengte tussen de primers; daarna verdubbelt hun aantal per cyclus. Na n cycli heb je theoretisch 2ⁿ keer zo veel.
 
-- Origin of replication
+**Template- en ampliconamplificatie.** In de eerste cycli kopieer je het lange originele template; die kopieën zijn aan één kant nog te lang. Pas in cyclus 3 verschijnen de eerste dubbelstrengs producten die aan beide kanten door de primers worden begrensd. Het aantal lange kopieën groeit lineair, het aantal korte amplicons exponentieel, dus na 30 cycli bestaat het product vrijwel alleen uit amplicons van de juiste lengte. Op den duur raken primers en dNTP's op en vlakt de groei af (plateau).
 
-- RNA primer
+**Rekenen met kopieën.** De sleutelformules:
 
-- Sliding clamp
+- mol = massa (g) / molmassa (g/mol)
+- kopieën = mol × 6,022 · 10²³
+- molmassa dsDNA ≈ lengte (bp) × 650 g/mol
 
-- DNA pol III
+**Uitgewerkt voorbeeld.** Hoeveel kopieën zitten er in 10 ag van een plasmide van 3400 bp?
+- Molmassa: 3400 × 650 = 2,21 · 10⁶ g/mol.
+- mol: 10 · 10⁻¹⁸ / 2,21 · 10⁶ = 4,52 · 10⁻²⁴ mol.
+- Kopieën: 4,52 · 10⁻²⁴ × 6,022 · 10²³ ≈ 2,7 kopieën.
 
-- DNA pol III starts tosynthesize leadingstrand.
+| Monster | Uitkomst |
+| :-- | :-- |
+| 1 diploïde humane cel (2 kopieën van 3,3 · 10⁹ bp) | 7,1 pg DNA (haploïd 3,6 pg) |
+| 500 fg humaan genomisch DNA | 0,14 genoomkopie: te weinig voor een betrouwbare PCR |
+| 10 ag plasmide van 3400 bp | 2,7 kopieën |
+| 1 ag PCR-product van 399 bp | 2,3 kopieën |
 
-- Continuouselongation in the5′ to 3′ direction
+**Contaminatie, uitgerekend.** Een PCR van 30 cycli met één startkopie geeft theoretisch 2³⁰ ≈ 1,1 · 10⁹ moleculen in 50 µl. Eén microliter bevat dan ongeveer 2,1 · 10⁷ kopieën. Om die te verdunnen tot één molecuul per microliter heb je 2,1 · 10⁷ µl nodig: ruim 21 liter. Eén spatje PCR-product op je werkplek is dus genoeg om de volgende PCR vals-positief te maken. Daarom werk je met gescheiden ruimtes voor vóór en na de PCR, filtertips en altijd een negatieve controle zonder template.
 
-> **Aanvulling.** Figure 16.15b Synthesis of the leading strand during DNA replication (part 2)
+**Veelgemaakte fouten.**
 
-*Bron: Les 03 - DNA replicatie.pptx, slide 34.*
+- Vergeten dat een diploïde cel twee kopieën van het genoom heeft.
+- Het aantal cycli verwarren met het aantal kopieën: 30 cycli is 2³⁰, niet 30 × 2.
+- Rekenen met enkelstrengs molmassa (ongeveer 330 g/mol per nucleotide) terwijl het om dubbelstrengs DNA gaat.
 
-### Lagging strand
+**Controlevragen.**
 
-#### 5′
+- Hoeveel kopieën heb je theoretisch na 25 cycli uit 100 startkopieën? *(100 × 2²⁵ ≈ 3,4 · 10⁹.)*
+- Waarom laat een PCR in de praktijk minder dan 2ⁿ product zien? *(De efficiëntie is minder dan 100%, en reagentia raken op.)*
 
-- Templatestrand
+### **Primers en primerontwerp**
 
-- Origin ofreplication
+**Kern.** Een primer is een kort, synthetisch, enkelstrengs DNA-stukje dat complementair is aan het template en een vrij 3′-OH heeft. De twee primers bepalen samen welk stuk je vermeerdert.
 
-- Primase makes
+**Ontwerpregels.**
 
-- RNA primer.
+| Eis | Richtwaarde | Waarom |
+| :-- | :-- | :-- |
+| Lengte | 18–25 nucleotiden | Lang genoeg om uniek te zijn in het genoom, kort genoeg om efficiënt te hechten |
+| GC-gehalte | 40–60% | Stabiele binding zonder dat de Tm te hoog wordt |
+| Tm van beide primers | Binnen een paar graden van elkaar | Eén annealingtemperatuur moet voor beide werken |
+| 3′-uiteinde | Eindigt bij voorkeur op G of C (GC-clamp), maar niet meer dan drie G/C op rij | Stevige start voor het polymerase |
+| Geen zelfbinding | Geen haarspelden of primer-dimeren | Anders vermeerdert de PCR primerstukjes in plaats van het doel |
+| Specificiteit | Controleren met BLAST | De primer mag niet ook elders in het genoom passen |
 
-- Op de lagging strand worden meerdere RNA primers geplaatst. De stukken tussen de RNA primers worden door DNA Polymerase 3 opgevuld met nucleotiden.
+Een vuistregel voor korte primers is de regel van Wallace: Tm ≈ 2 × (A+T) + 4 × (G+C).
 
-> **Aanvulling.** Figure 16.15b-1 Synthesis of the lagging strand (part 2, step 1)
+**Uitgewerkt voorbeeld.** Je wilt dit fragment (sense-streng) vermeerderen met primers van 10 nucleotiden (in de praktijk te kort, hier om te oefenen):
 
-*Bron: Les 03 - DNA replicatie.pptx, slide 39.*
+5′-AGCTCTGGACCTCGGCAGTTAGCTAATCTGGACCATCT-3′
 
-### Proofreading en reparatie
+- **Forward primer**: de eerste tien basen van de sense-streng, 5′-AGCTCTGGAC-3′. Die bindt aan de antisense streng.
+- **Reverse primer**: het reverse complement van de laatste tien basen (TGGACCATCT), dus 5′-AGATGGTCCA-3′. Die bindt aan de sense-streng.
 
-#### Proofreading en Reparatie van DNA
+**Veelgemaakte fouten.**
 
-- DNA-polymerasen proeflezen nieuw gemaakt DNA en vervangen eventuele onjuiste nucleotide
+- De reverse primer alleen complementair maken en niet omdraaien. Elke primer schrijf je 5′→3′.
+- De reverse primer overnemen van het einde van de sense-streng zonder complement: die zou aan dezelfde streng binden als de forward primer en niets opleveren.
 
-- Bij een mismatch van DNA corrigeren reparatie-enzymen fouten in de basen
+**Controlevragen.**
 
-- DNA kan beschadigd raken door blootstelling aan schadelijke chemische of fysische agentia zoals sigarettenrook en röntgenstraling; het kan ook spontane veranderingen ondergaan
+- Bereken met de regel van Wallace de Tm van 5′-AGCTCTGGAC-3′. *(A+T = 4, G+C = 6, dus 2×4 + 4×6 = 32 °C.)*
+- Je negatieve controle (geen template) geeft een band van 40 bp. Wat is dat waarschijnlijk? *(Primer-dimeren: de primers hebben aan elkaar gehecht en zijn verlengd.)*
+- En als de negatieve controle een band geeft van dezelfde grootte als je product? *(Contaminatie met template of eerder PCR-product.)*
 
-- Bij nucleotide-excisieherstel worden beschadigde stukken DNA verwijderd en vervangen door een nuclease
+### **Bronnen bij Les 4**
 
-*Bron: Les 03 - DNA replicatie.pptx, slide 53.*
+Slides "Les 04 – DNA technieken – PCR"; huiswerkvragen 5, 6, 8 en 10 uit de les; online cursus *Basic molecular biology*, module PCR en real-time PCR (CDC), als huiswerk na de les.
 
-### Replicatie
+## **Les 5 – Vectoren en restrictie-enzymen**
 
-#### Replicatie van de uiteinden van ons DNA
+### **Waar de les over gaat**
 
-- Limitaties van DNA polymerase zorgen voor een probleem bij replicatie van de uiteindes van ons DNA.
+In periode 1 maakte je al kennis met plasmiden en restrictie-enzymen. Deze les gaat dieper in op wat plasmiden zijn, waarom ze in de biotechnologie onmisbaar zijn, hoe restrictie-enzymen werken en hoe je met een restrictiekaart voorspelt welke fragmenten je op een gel ziet. Er is ook ruimte voor ethiek: hoe ver mag genetische modificatie gaan? In het practicum knip je lambda-DNA met een restrictie-enzym en vergelijk je de gel met een restrictiekaart die je in Photo51 maakt; die kaart komt in de bijlage van je praktijkverslag.
 
-- Aangezien er geen manier is om in de richting van 5’ het uiteinde van onze chromosomen te repliceren komen we in een situatie dat er stuk een enkelstrengs DNA ontstaat.
+### **Plasmiden: DNA naast het chromosoom**
 
-- Dit stuk wordt er afgeknipt door het enzym DNA-nuclease.
+**Kern.** Een plasmide is een klein, circulair, dubbelstrengs DNA-molecuul dat los van het chromosoom in een cel zit en zichzelf repliceert dankzij een eigen origin of replication.
 
-- Gevolg: Het DNA wordt korter bij elke cyclus van DNA-replicatie.
+**Kenmerken.**
 
-*Bron: Les 03 - DNA replicatie.pptx, slide 57.*
+- **Zelfreplicerend** door een eigen ori. Een chromosoom komt één tot twee keer per cel voor; een plasmide kan 10 tot honderden keren aanwezig zijn (hoog- of laagkopie).
+- **Draagbare genen**: bijvoorbeeld resistentie tegen een antibioticum, extra stofwisselingsroutes of virulentiefactoren.
+- **Overdraagbaar** tussen bacteriën via conjugatie. Zo verspreidt antibioticumresistentie zich snel.
 
-#### Ends of parentalDNA strands
+Ook mensen hebben circulair DNA, namelijk in de mitochondriën. Dat is geen plasmide maar wel een vergelijkbare vorm.
 
-- Lagging strand
+**Toepassing.** Omdat de genetische code universeel is, kun je een gen uit het ene organisme in een ander tot expressie brengen. Het gen voor GFP (groen fluorescerend eiwit) komt uit een kwal, maar maakt bacteriën, planten en dieren groen fluorescerend. Onderzoekers gebruiken het om te zien in welke weefsels een gen actief is. In het practicum transformeer je *E. coli* met pGLO, een plasmide met GFP achter een promoter die door arabinose wordt aangezet.
 
-- Parental strand
+**Een kloneervector heeft minimaal:**
 
-- RNA primer
+| Onderdeel | Functie |
+| :-- | :-- |
+| Origin of replication (ori) | Het plasmide wordt gekopieerd in de gastheer |
+| Selectiemarker (bijvoorbeeld ampicillineresistentie) | Alleen cellen met plasmide groeien op een plaat met antibioticum |
+| Multiple cloning site (MCS) | Een reeks unieke knipplaatsen waar je je insert in zet |
+| Vaak: promoter, reporter of lacZα | Expressie van het insert of blauw-witselectie |
 
-- Last fragment
+**Controlevragen.**
 
-- Next-to-lastfragment
+- Waarom groeit een getransformeerde bacterie wel en een niet-getransformeerde niet op een ampicillineplaat? *(Alleen de getransformeerde cel heeft het resistentiegen van het plasmide.)*
+- Wat is het verschil tussen een hoog- en een laagkopieplasmide, en wanneer kies je welk? *(Hoogkopie geeft veel DNA en veel product; laagkopie kies je als het genproduct giftig is voor de cel.)*
 
-- Lagging strand
+### **Ethiek van genetische modificatie**
 
-- Leading strand
+**Kern.** Bij genetische modificatie verander je met experimentele methoden de erfelijke eigenschappen van een organisme: je brengt DNA in, je haalt het weg, of je zet expressie aan of uit. De vraag is niet alleen wat kan, maar ook wat mag.
 
-- Removal of primers andreplacement with DNAwhere a 3′ end is available
+**Uitleg.** In de les komen voorbeelden voorbij die in het nieuws zijn geweest: een kip zonder veren, een doorzichtige kikker (dierproeven zonder de kikker open te snijden) en een muis met op zijn rug een uit menselijke cellen gekweekt oor. Daarnaast worden stellingen besproken, zoals een verplicht DNA-profiel bij de geboorte voor de opsporing, en het aanpassen van embryo's met CRISPR-Cas om een ziekte te voorkomen tegenover het kiezen van oogkleur of intelligentie.
 
-> **Aanvulling.** Figure 16.20a Shortening of the ends of linear DNA molecules (part 1)
+Bij zo'n discussie helpt het om argumenten te ordenen: wat is het doel (ziekte voorkomen of verbeteren), wie draagt het risico, is het omkeerbaar, wordt het doorgegeven aan volgende generaties, en wie beslist erover.
 
-*Bron: Les 03 - DNA replicatie.pptx, slide 58.*
+**Controlevragen.**
 
-### Telomeren
+- Waarom vinden veel mensen het corrigeren van een ziekteveroorzakende mutatie in een embryo anders dan het kiezen van oogkleur? *(Het eerste voorkomt ziekte, het tweede is verbetering zonder medische noodzaak; beide worden wel doorgegeven aan het nageslacht.)*
 
-#### Uiteinden van ons DNA: Telomeren
+### **Restrictie-enzymen: herkomst, naam en werking**
 
-- Uiteindes van DNA worden telomeren genoemd
+**Kern.** Restrictie-enzymen (restrictie-endonucleasen) herkennen een korte, specifieke sequentie in dubbelstrengs DNA en verbreken op een vaste plek de fosfodiesterbindingen in beide strengen.
 
-- Telomeren bevatten geen coderend materiaal maar herhalende sequenties
+**Herkomst.** In de jaren vijftig zag men dat bacteriën het DNA van binnendringende virussen (bacteriofagen) afbraken, terwijl hun eigen DNA heel bleef: gastheergestuurde restrictie. Het eigen DNA is beschermd doordat een methyltransferase de herkenningsplaatsen methyleert.
 
-- Korter wordende telomeren zijn geassocieerd met de symptomen van ouder worden
+**Naamgeving.** EcoRI: *E* voor het geslacht *Escherichia*, *co* voor de soort *coli*, *R* voor de stam (RY13) en *I* voor het eerste enzym dat uit die stam is beschreven. HindIII komt uit *Haemophilus influenzae* stam Rd, het derde enzym.
 
-*Bron: Les 03 - DNA replicatie.pptx, slide 60.*
+**Herkenningssequentie.** Meestal 4, 6 of 8 baseparen lang (soms langer) en vaak palindromisch: lees je beide strengen van 5′ naar 3′, dan staat er hetzelfde. EcoRI herkent 5′-GAATTC-3′; de andere streng leest 5′→3′ ook GAATTC.
 
-### Kernvraag
+**Hoe vaak knipt een enzym?** Bij een willekeurige sequentie met gelijke basenverdeling komt een herkenningsplaats van n baseparen gemiddeld eens per 4ⁿ baseparen voor. Een 4-cutter knipt dus gemiddeld eens per 256 bp, een 6-cutter eens per 4096 bp.
 
-#### Wat toonden Meselson en Stahl aan, en hoe deden ze dat?
+**Controlevragen.**
 
-- Ze lieten E. coli eerst groeien op een medium met de zware stikstofisotoop ¹⁵N en daarna op gewoon ¹⁴N, en scheidden het DNA per generatie op dichtheid in een cesiumchloridegradiënt.
+- Waarom knipt EcoRI het chromosoom van zijn eigen bacterie niet? *(De herkenningsplaatsen in het eigen DNA zijn gemethyleerd.)*
+- Hoeveel knipplaatsen verwacht je gemiddeld voor een 6-cutter in het genoom van lambda (48,5 kb)? *(48 502 / 4096 ≈ 12; in werkelijkheid hangt het af van de sequentie.)*
 
-- Na één generatie was al het DNA van tussenliggende dichtheid (hybride), en na twee generaties was de helft hybride en de helft licht.
+### **Sticky ends en blunt ends**
 
-- Dat sluit conservatieve en dispersieve replicatie uit en bewijst semiconservatieve replicatie: elke dochterhelix bestaat uit één oude en één nieuwe streng.
+**Kern.** Knipt een enzym de twee strengen versprongen, dan blijft er een enkelstrengs uitsteeksel over (sticky end); knipt het recht tegenover elkaar, dan zijn de uiteinden blunt.
 
-> **Aanvulling.** Bij conservatieve replicatie had je na één generatie meteen een zware én een lichte band moeten zien, en geen hybride band.
+| Enzym | Herkenningsplaats en knip (5′→3′, bovenste streng) | Soort uiteinde | Overhang |
+| :-- | :-- | :-- | :-- |
+| EcoRI | G↓AATTC | Sticky | 5′-overhang AATT |
+| BamHI | G↓GATCC | Sticky | 5′-overhang GATC |
+| HindIII | A↓AGCTT | Sticky | 5′-overhang AGCT |
+| PstI | CTGCA↓G | Sticky | 3′-overhang TGCA |
+| HaeIII | GG↓CC | Blunt | Geen |
+| SmaI | CCC↓GGG | Blunt | Geen |
 
-*Bron: Les 03 - DNA replicatie.pptx.*
+**Waarom het ertoe doet bij kloneren.** Sticky ends van hetzelfde enzym passen op elkaar, zodat insert en vector efficiënt en in een vaste oriëntatie ligeren (vooral als je met twee verschillende enzymen knipt). Blunt ends passen op elk ander blunt uiteinde: ligatie is mogelijk, maar minder efficiënt en zonder vaste richting. Knip je vector en insert met één enzym, dan kan de vector ook weer met zichzelf sluiten; defosforyleren van de vector voorkomt dat.
 
-#### Noem vier enzymen die bij de DNA-replicatie betrokken zijn en wat elk doet.
+**Uitgewerkt voorbeeld.** PstI knipt 5′-CTGCA↓G-3′. Op de andere streng staat ook 5′-CTGCA↓G-3′, zodat elk fragment eindigt op een uitstekend 3′-stuk TGCA. Teken het: boven 5′-...CTGCA en G...-3′, onder 3′-...G en ACGTC...-5′.
 
-- Helicase: windt de dubbele helix bij de replicatievork open; topoisomerase (gyrase) lost de supercoiling op die daarbij ontstaat.
+**Veelgemaakte fouten.**
 
-- Single-strand binding proteins: dekken het enkelstrengs DNA af, zodat het niet opnieuw aneelt of wordt afgebroken.
+- De overhang verkeerd aflezen. Bij een 5′-overhang steekt het 5′-uiteinde uit; bij PstI juist het 3′-uiteinde.
+- De herkenningsplaats van BamHI fout onthouden. Het is GGATCC; een sequentie als GGATTC is geen palindroom en wordt niet herkend.
 
-- Primase: legt een korte RNA-primer, want DNA-polymerase kan niet van niets beginnen.
+**Controlevragen.**
 
-- DNA-polymerase: verlengt de primer in de 5′→3′-richting; ligase plakt daarna de fragmenten aan elkaar.
+- Welke enzymen uit de tabel leveren uiteinden die je aan elkaar kunt ligeren, ook al zijn het verschillende enzymen? *(HaeIII en SmaI: blunt ends passen op elk ander blunt uiteinde. De sticky ends in de tabel passen alleen op uiteinden van hetzelfde enzym.)*
+- Waarom kies je bij kloneren liever twee verschillende enzymen? *(Het insert gaat er dan in één richting in en de vector kan niet met zichzelf sluiten.)*
 
-> **Aanvulling.** Omdat polymerase alleen aan een 3′-uiteinde kan verlengen, loopt één streng continu (leading) en de andere in stukjes (lagging, de okazakifragmenten).
+### **Restrictiekaarten en fragmenten op de gel**
 
-*Bron: Les 03 - DNA replicatie.pptx.*
+**Kern.** Een restrictiekaart geeft aan waar een enzym knipt. Daaruit voorspel je het aantal en de grootte van de fragmenten: n knipplaatsen geven in lineair DNA n + 1 fragmenten en in circulair DNA n fragmenten.
 
-#### Waarom bestaan telomeren, en wat gebeurt er met ze bij elke celdeling?
+**Uitleg.** De fragmenten tellen samen altijd op tot de totale lengte. Op een agarosegel lopen kleine fragmenten het verst. De afgelegde afstand is ongeveer evenredig met de logaritme van de lengte, dus bepaal je de grootte met een ijklijn van de marker op semi-logaritmisch papier (of in software).
 
-- De lagging strand kan aan het uiteinde van een lineair chromosoom niet volledig worden aangevuld: na verwijdering van de laatste RNA-primer blijft er een stukje enkelstrengs over.
+**Uitgewerkt voorbeeld: lambda-DNA.** Bacteriofaag lambda heeft een lineair genoom van 48 502 bp.
 
-- Elke replicatieronde verkort het chromosoomuiteinde daardoor een stukje; telomeren zijn repetitieve sequenties die als opoffering dienen, zodat er geen coderend DNA verloren gaat.
+| Enzym | Aantal knipplaatsen | Fragmenten (bp, afgerond) |
+| :-- | :-: | :-- |
+| HindIII | 7 | 23 130 · 9416 · 6557 · 4361 · 2322 · 2027 · 564 · 125 |
+| EcoRI | 5 | 21 226 · 7421 · 5804 · 5643 · 4878 · 3530 |
 
-- Zijn de telomeren te kort, dan stopt de cel met delen of gaat in apoptose; het enzym telomerase kan telomeren verlengen en is actief in stamcellen, geslachtscellen en veel tumorcellen.
+Zeven knipplaatsen in lineair DNA geven acht fragmenten. Op een gewone gel zie je het fragment van 125 bp vaak niet: het is klein en bevat weinig DNA, dus kleurt zwak. De banden van 5804 en 5643 bp bij EcoRI liggen zo dicht bij elkaar dat ze op een 0,8%-gel als één dikke band kunnen lopen. Lambda/HindIII wordt om die reden ook als marker gebruikt.
 
-> **Aanvulling.** Bacteriën hebben dit probleem niet: hun circulaire chromosoom heeft geen uiteinden.
+**Een plasmide knippen.** Een plasmide van 5000 bp met EcoRI-plaatsen op positie 400 en 3100 geeft twee fragmenten: 3100 − 400 = 2700 bp en 5000 − 2700 = 2300 bp.
 
-*Bron: Les 03 - DNA replicatie.pptx.*
+**Veelgemaakte fouten.**
 
-## Les 4 – DNA-technieken: PCR
+- Bij een circulair plasmide n + 1 fragmenten verwachten.
+- Vergeten dat een ongeknipt plasmide meerdere banden geeft (superspiraal, open circulair) die niet met de lineaire marker overeenkomen.
+- Concluderen dat een fragment ontbreekt, terwijl het van de gel is gelopen of te zwak kleurt.
 
-20 onderdelen · Theorietoets.
+**Controlevragen.**
 
-### “De” PCR test
+- Een lineair stuk DNA van 10 kb heeft drie BamHI-plaatsen. Hoeveel fragmenten verwacht je? *(Vier.)*
+- Je knipt een plasmide van 4,2 kb met één enzym en ziet één band van 4,2 kb. Hoeveel knipplaatsen zijn er? *(Eén: het plasmide is gelineariseerd.)*
+- Waarom gebruik je een hoger percentage agarose om fragmenten van 200 en 300 bp te scheiden? *(Een dichtere gel scheidt kleine fragmenten beter.)*
 
-#### Wat is PCR? En waarvoor wordt het gebruikt?
+### **Bronnen bij Les 5**
 
-- Polymerase Chain Reaction
+Slides "Les 05 – Vectoren en restrictie-enzymen"; New England Biolabs als naslag voor herkenningsplaatsen; voorbereidingsopdracht restrictieanalyse lambda-DNA uit DNA in de praktijk. Correctie: in een oefentabel in de slides staat de herkenningsplaats van BamHI als GGATTC; dat moet GGATCC zijn.
 
-- Toepassingen?
+## **Les 6 – Transcriptie**
 
-- Aantonen door vermenigvuldigen van specifieke stukken DNA
+### **Waar de les over gaat**
 
-- Aanwezigheid
+Genen bevatten de instructies voor eiwitten, maar eiwitten worden niet rechtstreeks van DNA gemaakt. RNA is de tussenstap. De les behandelt de bouw en soorten RNA, de drie fasen van de transcriptie, de verschillen tussen prokaryoten en eukaryoten, de bewerking van pre-mRNA en het overschrijven van een DNA-sequentie naar mRNA. Aan het begin herhaal je de replicatie met een figuur waarin je tien eiwitten en onderdelen benoemt.
 
-- Variaties
+### **RNA: bouw en soorten**
 
-- Gebruiken van specifieke stukken DNA
+**Kern.** RNA is een meestal enkelstrengs nucleïnezuur met ribose en uracil. Het vouwt zich tot secundaire structuren en komt in een cel in verschillende soorten met verschillende functies voor.
 
-*Bron: Les 04 - DNA technieken - PCR.pptx, slide 5.*
+| | DNA | RNA |
+| :-- | :-- | :-- |
+| Suiker | Deoxyribose | Ribose (met een extra 2′-OH, daardoor minder stabiel) |
+| Basen | A, T, G, C | A, U, G, C |
+| Strengen | Meestal dubbelstrengs | Meestal enkelstrengs, vouwt op zichzelf (haarspelden, stam-lussen) |
+| Lengte en levensduur | Lang en stabiel | Korter, vaak kortlevend |
 
-### Polymerase
+Een cel bevat ongeveer 10 tot 30 pg RNA.
 
-#### Polymerase chain reaction
+| Soort | Aandeel | Functie |
+| :-- | :-- | :-- |
+| rRNA (bij eukaryoten 18S, 5,8S, 28S en 5S) | 80–85% | Bouwsteen en katalytisch deel van het ribosoom |
+| tRNA, snRNA, microRNA en ander klein RNA | Ongeveer 15% | Aanvoer van aminozuren, splicing, regulatie van genexpressie |
+| mRNA | 1–5% | Boodschapper met de code voor een eiwit |
 
-- Enorme invloed op Moleculaire Biologie
+**mRNA in onderzoek en praktijk.** Welke mRNA's een cel maakt, verschilt per celtype en per moment. Daar maken toepassingen gebruik van: genexpressie-onderzoek naar de functie van genen, expressieprofielen als aanwijzing voor kanker, mRNA-vaccins die het immuunsysteem trainen, en forensisch onderzoek waarin het mRNA-profiel van een spoor laat zien of het om bloed, speeksel of ander weefsel gaat. Elk weefsel heeft een eigen patroon van actieve genen.
 
-- (maar dan ook echt)
+**Controlevragen.**
 
-- Toegepast bij alle recombinant DNA technieken
+- Waarom is RNA chemisch minder stabiel dan DNA? *(De 2′-OH-groep van ribose kan de eigen ruggengraat aanvallen en breken.)*
+- Welke RNA-soort komt het meest voor, en waarom is dat logisch? *(rRNA: een cel heeft enorm veel ribosomen nodig.)*
 
-- Grootschalig ingezet bij klinische toepassingen met grote aantallen samples
+### **Prokaryoot en eukaryoot vergeleken**
 
-- Een revolutie in de forensische opsporing en biologisch onderzoek
+**Kern.** Bij prokaryoten gebeuren transcriptie en translatie tegelijk in het cytoplasma. Bij eukaryoten scheidt het kernmembraan ze, en wordt het RNA eerst bewerkt.
 
-- Etc…
+| | Prokaryoot | Eukaryoot |
+| :-- | :-- | :-- |
+| Plaats | Cytoplasma | Kern (transcriptie), cytoplasma (translatie) |
+| RNA-polymerase | Eén soort, met sigmafactor | Drie soorten; RNA-polymerase II maakt mRNA |
+| Promoterherkenning | Sigmafactor bindt −10 en −35 | Transcriptiefactoren binden eerst, bijvoorbeeld aan de TATA-box |
+| Product | Direct bruikbaar mRNA, vaak met meerdere genen | Pre-mRNA dat nog bewerkt moet worden |
+| Translatie | Kan al starten tijdens de transcriptie | Pas na export uit de kern |
 
-*Bron: Les 04 - DNA technieken - PCR.pptx, slide 6.*
+### **De drie fasen van de transcriptie**
 
-### Reminder: DNA-> nucleotiden
+**Kern.** Transcriptie verloopt in initiatie, elongatie en terminatie. RNA-polymerase leest de template-streng 3′→5′ en bouwt RNA 5′→3′, zonder primer.
 
-#### Nomenclatuur
+1. **Initiatie.** RNA-polymerase bindt aan de promoter, stroomopwaarts van het startpunt van transcriptie (+1). Bij eukaryoten kan RNA-polymerase II alleen binden als er eerst transcriptiefactoren op de promoter zitten; veel genen hebben een TATA-box rond positie −25 waar die factoren aan binden. Samen vormen ze het transcriptie-initiatiecomplex. Het polymerase opent de helix over een korte afstand.
+2. **Elongatie.** Het polymerase schuift over het DNA, opent steeds een stukje helix en bouwt ribonucleotiden in die complementair zijn aan de template. Achter het polymerase sluit de helix zich weer. Meerdere polymerasen kunnen achter elkaar hetzelfde gen afschrijven.
+3. **Terminatie.** Bij bacteriën vormt het nieuwe RNA door een GC-rijk stuk een stam-lusstructuur (haarspeld), gevolgd door een reeks U's, waardoor het polymerase loslaat; bij andere genen helpt het eiwit rho. Bij eukaryoten schrijft het polymerase voorbij een polyadenylatiesignaal (AAUAAA in het RNA); eiwitten binden daar en knippen het pre-mRNA ongeveer 10 tot 35 nucleotiden verderop los. Er komt dan een poly-A-staart aan.
 
-- Bij een DNA streng wordt vaak verwezen naar het 5' en 3' uiteinde. Dat is een verwijzing naar de koolstofposities in de koolstof ringstructuur.
+**Veelgemaakte fouten.**
 
-- Aan de 3' kant kan een nieuwe nucleotide worden gekoppeld aan de vrije OH-groep
+- Denken dat RNA-polymerase een primer nodig heeft. Dat is juist een verschil met DNA-polymerase.
+- De TATA-box aan het RNA-polymerase laten binden. Het zijn de transcriptiefactoren die daar binden; het polymerase volgt.
 
-*Bron: Les 04 - DNA technieken - PCR.pptx, slide 9.*
+**Controlevragen.**
 
-### PCR amplificatie
+- Welk eiwit herkent bij *E. coli* de promoter? *(De sigmafactor van het RNA-polymerase, bijvoorbeeld σ70.)*
+- Wat is het signaal voor terminatie bij eukaryoten? *(Het polyadenylatiesignaal AAUAAA, waarna het pre-mRNA wordt geknipt.)*
 
-#### PCR amplificatie: Template vs amplicon amplificatie (1)
+### **RNA-processing bij eukaryoten**
 
-PCR amplificatie:Template vs amplicon amplificatie (1)
+**Kern.** Een eukaryoot pre-mRNA krijgt een 5′-cap, een poly-A-staart en wordt gespliced voordat het als rijp mRNA de kern uit mag.
 
-*Bron: Les 04 - DNA technieken - PCR.pptx, slide 12.*
+| Bewerking | Wat | Waarom |
+| :-- | :-- | :-- |
+| 5′-cap | Een gemodificeerd guanine-nucleotide aan het 5′-uiteinde | Bescherming tegen exonucleasen, export uit de kern, binding van het ribosoom |
+| Poly-A-staart | 50 tot 250 A's aan het 3′-uiteinde | Bescherming, export, levensduur van het mRNA |
+| Splicing | Intronen eruit, exonen aan elkaar, door het spliceosoom (snRNA's met eiwitten) | Een doorlopend leesraam voor de translatie |
 
-#### PCR amplificatie: Template vs amplicon amplificatie (2)
+**Exonen en intronen.** Exonen blijven in het rijpe mRNA. Ze coderen meestal voor eiwit, maar het eerste en laatste exon bevatten ook de niet-vertaalde stukken (5′-UTR en 3′-UTR). Intronen zijn niet-coderend en worden verwijderd. Door alternatieve splicing, waarbij per celtype andere exonen worden behouden, kan één gen meerdere eiwitten opleveren.
 
-PCR amplificatie:Template vs amplicon amplificatie (2)
+**Veelgemaakte fouten.**
 
-*Bron: Les 04 - DNA technieken - PCR.pptx, slide 13.*
+- UTR's verwarren met intronen. UTR's zitten in het rijpe mRNA en worden niet vertaald; intronen zijn uit het mRNA verwijderd.
+- Denken dat bacteriën intronen uitsplicen. Bacteriële genen hebben vrijwel nooit intronen, en bacteriën hebben geen spliceosoom. Daarom kloneer je een eukaryoot gen voor bacteriële expressie als cDNA (les 13).
 
-#### PCR amplificatie: een revolutie uit onverwachte hoek
+**Controlevragen.**
 
-- Thermus aquaticus uit Yellowstone Park
+- Een pre-mRNA heeft vier exonen. Hoeveel intronen zitten ertussen? *(Drie.)*
+- Wat gebeurt er met een mRNA zonder cap in het cytoplasma? *(Het wordt snel afgebroken en nauwelijks vertaald.)*
 
-- TAQ DNA polymerase:
+### **Template-streng en coding-streng: mRNA uitschrijven**
 
-- Bouwt nieuwe nucleotiden (Extension)
+**Kern.** Het mRNA is complementair aan de template-streng en heeft dezelfde sequentie als de coding-streng, met U in plaats van T. De sequentie van een gen wordt altijd genoteerd als de coding-streng.
 
-- Actief bij hoge temperaturen
+**Stappenplan.**
 
-- Stabiel bij nog hogere temperaturen
+1. Kijk welke streng je krijgt: template of coding?
+2. Coding-streng gegeven: vervang T door U, klaar.
+3. Template-streng gegeven: schrijf hem van 3′ naar 5′, maak het complement (met U voor A) en lees het resultaat van 5′ naar 3′.
 
-- PCR amplificatie:een revolutie uit onverwachte hoek
+**Uitgewerkte voorbeelden.**
 
-*Bron: Les 04 - DNA technieken - PCR.pptx, slide 15.*
+| Gegeven | Stappen | mRNA (5′→3′) |
+| :-- | :-- | :-- |
+| Template 5′-GATCATCGAG-3′ | Omdraaien: 3′-GAGCTACTAG-5′; complement | 5′-CUCGAUGAUC-3′ |
+| Template 3′-GATTCGATGA-5′ | Staat al 3′→5′; direct complement | 5′-CUAAGCUACU-3′ |
+| Coding 5′-CATGTGTACA-3′ | T wordt U | 5′-CAUGUGUACA-3′ |
+| Template 5′-CATGTGTACA-3′ | Omdraaien: 3′-ACATGTGTAC-5′; complement | 5′-UGUACACAUG-3′ |
 
-### De fysica van de PCR
+Let op het verschil tussen de laatste twee regels: dezelfde letters, maar een andere streng, geven een ander mRNA. In de slides staat bij opdracht 3 "template" in de vraag, terwijl de uitwerking de sequentie als coding-streng behandelt. Lees dus altijd goed wat je krijgt.
 
-#### De Fysica van de PCR Een “standaard” PCR
+**Veelgemaakte fouten.**
 
-- 25 - 40 cycles van elk 3 stappen.
+- Het complement van de template opschrijven zonder om te draaien, waardoor je mRNA 3′→5′ staat.
+- T laten staan in RNA.
 
-- DNA denaturatie 15-60” @ 92C
+**Controlevragen.**
 
-- Primer annealing, 30-60” @ 42-72C
+- Schrijf het mRNA bij de coding-streng 5′-ATGGCT-3′. *(5′-AUGGCU-3′.)*
+- Schrijf het mRNA bij de template-streng 5′-TTCAGC-3′. *(5′-GCUGAA-3′.)*
 
-- Primer extensie, 1-4’ @ 72C
+### **Bronnen bij Les 6**
 
-- Optioneel:
+Slides "Les 06 – Transcriptie"; Campbell, hoofdstuk over genexpressie.
 
-- Verlengde denaturatie stap, eerste cycle, 1-5’
+## **Les 7 – Genregulatie**
 
-- Verlengde extensie stap aan het einde, 5-10’
+### **Waar de les over gaat**
 
-*Bron: Les 04 - DNA technieken - PCR.pptx, slide 19.*
+Alle cellen van een organisme hebben dezelfde genen, maar niet alle genen staan altijd aan. Een levercel en een spiercel verschillen doordat ze andere genen tot expressie brengen, en een bacterie maakt alleen enzymen voor lactoseafbraak als er lactose is. De les begint met stellingen ("alle genen moeten altijd actief zijn", "mutaties zijn altijd schadelijk") en behandelt dan regulatie bij bacteriën (operons, negatieve en positieve controle, mutaties) en bij eukaryoten (promoterelementen, enhancers, chromatine).
 
-#### Hoe krijgen we die temperatuurverschillen voor elkaar?
+### **Waarom genen gereguleerd worden**
 
-- Oorspronkelijk arbeidsintensief….. Samples steeds verplaatsen naar een ander waterbad.
+**Kern.** Genexpressie kost energie en grondstoffen. Een cel zet genen aan wanneer het product nodig is, en uit wanneer het niet nodig is.
 
-- Nu geautomatiseerd met thermocyclers
+**Uitleg.** *E. coli* K12 heeft een genoom van ongeveer 4,6 miljoen bp met ongeveer 4600 genen; bakkersgist (*Saccharomyces cerevisiae*) heeft ongeveer 12 miljoen bp met ongeveer 6500 genen. Het RNA-polymerase moet in zo'n genoom de juiste startplekken vinden en weten wanneer het moet beginnen. Daarvoor heeft elk gen regulatoire sequenties.
 
-*Bron: Les 04 - DNA technieken - PCR.pptx, slide 20.*
+| Element | Plaats | Rol |
+| :-- | :-- | :-- |
+| Promoter | Stroomopwaarts van +1 | Bindingsplaats van RNA-polymerase |
+| Transcriptiestartpunt (+1) | Begin van het transcript | Eerste nucleotide van het RNA |
+| Operator | In of naast de promoter (bacterie) | Bindingsplaats van een repressor |
+| Activatorbindingsplaats | Vlak bij de promoter | Bindingsplaats van een activator |
+| Terminator | Achter het gen | Einde van de transcriptie, laatste nucleotide van het RNA |
 
-### Functie van de stoffen
+**De bacteriële promoter.** Het RNA-polymerase van *E. coli* bestaat uit twee α-, een β-, een β′- en een σ-subeenheid. Sigma-70 herkent de promoters van huishoudgenen aan twee consensussequenties: TTGACA rond positie −35 en TATAAT (de Pribnow-box) rond −10. Hoe meer een promoter op die consensus lijkt, hoe sterker hij is.
 
-#### Functie van de stoffen HW vraag 5
+**Controlevragen.**
 
-- FW primer – bindt specifiek aan targetDNA op template DNA; Startpunt voor DNA synthese.
+- Waarom is de stelling "alle cellen hebben dezelfde genen, dus dezelfde functie" onjuist? *(Ze hebben dezelfde genen, maar brengen er verschillende van tot expressie.)*
+- Wat doet de σ-factor? *(Hij laat het RNA-polymerase de −10- en −35-sequentie van een promoter herkennen.)*
 
-- RV primer - bindt specifiek aan targetDNA op coding DNA; Startpunt voor DNA synthese.
+### **Het operon en het lac-operon**
 
-- MgCl2 – cofactor Taq polymerase
+**Kern.** Een operon is een cluster genen achter één promoter die samen worden afgeschreven tot één polycistronisch mRNA. Operons komen vooral voor bij bacteriën.
 
-- dNTPs – triphosphaat nucleotides; worden ingebouwd tijdens extensie fase door Taq polymerase.
+**Het lac-operon.** Deze genen heeft *E. coli* nodig om op lactose te groeien.
 
-- Taq DNA polymerase – enzym wat de dNTP’s koppelt aan leading strand.
+| Gen | Product | Functie |
+| :-- | :-- | :-- |
+| lacI (eigen promoter, voor het operon) | Lac-repressor | Bindt aan de operator en blokkeert transcriptie |
+| lacZ | β-galactosidase | Splitst lactose in glucose en galactose; maakt ook allolactose |
+| lacY | Permease | Transporteert lactose de cel in |
+| lacA | Transacetylase | Acetyleert bijproducten (ontgifting) |
 
-- Tris-HCl – buffer. Nodig voor werking Taq polymerase
+**Regulatie.** Zonder lactose zit de repressor op de operator en kan het polymerase niet doorlezen. Komt er lactose, dan wordt een deel omgezet in allolactose. Dat bindt aan de repressor, die van vorm verandert en de operator loslaat. Het polymerase maakt nu één lacZYA-mRNA met drie leesramen, die elk een eigen startcodon en ribosoombindingsplaats hebben.
 
-- KCl – neutraliseert lading van DNA backbone.
+**De paradox.** Als het operon uit staat, is er toch geen permease en geen β-galactosidase om allolactose te maken? Het antwoord is lekkende expressie: de repressor laat af en toe even los, zodat er altijd een paar moleculen van beide enzymen in de cel zijn. Genoeg om de eerste lactose binnen te halen en om te zetten.
 
-- Tween – neutraliseert SDS contaminatie
+**Controlevragen.**
 
-- Waarom het je dNTPs en niet dNMP nodig in PCR?
+- Wat is de inducer van het lac-operon? *(Allolactose; in het lab ook IPTG, dat niet wordt afgebroken.)*
+- Waarom heeft het lac-operon toch een beetje expressie zonder lactose? *(Lekkende expressie: de repressor bindt niet permanent.)*
 
-*Bron: Les 04 - DNA technieken - PCR.pptx, slide 23.*
+### **Negatieve controle: inductie en repressie**
 
-#### PCR pipetteerschema Hw vr 6
+**Kern.** Bij negatieve controle zet een repressor het gen uit. Er zijn twee varianten: inductie (een substraat haalt de repressor weg) en repressie (een eindproduct activeert de repressor).
 
-- Je wil een PCR reactie inzetten.
+| | Enzyminductie | Enzymrepressie |
+| :-- | :-- | :-- |
+| Voorbeeld | lac-operon (afbraak van lactose) | arg-operon (synthese van arginine) |
+| Type route | Katabool: afbraak of opname van een energiebron | Anabool: aanmaak van een bouwsteen |
+| Effectormolecuul | Inducer (allolactose) | Corepressor (arginine) |
+| Repressor zonder effector | Actief, zit op de operator | Inactief, zit niet op de operator |
+| Gen staat aan als | Het substraat er is | Het eindproduct ontbreekt |
 
-- a. Bereken hoeveel μl je van elk nodig hebt (Let op de eenheden!).
+**Uitleg bij arg.** De ArgR-repressor bindt alleen aan zijn operator als er arginine aan gebonden is. Is er genoeg arginine in de cel, dan stopt de synthese en verspilt de cel geen energie. Daalt de concentratie, dan laat arginine los, laat de repressor de operator vrij en start de synthese weer. Het trp-operon voor tryptofaan werkt op dezelfde manier.
 
-- b. Waarom voeg je het Taq polymerase als laatste toe?
+**Controlevragen.**
 
-- Tatoeëer deze formule op je arm!
+- Waarom is het logisch dat een syntheseroute door het eindproduct wordt uitgezet? *(Als het product er al is, is aanmaak verspilling.)*
+- Wat is een corepressor? *(Een molecuul dat aan de repressor moet binden om hem actief te maken.)*
 
-- Links en rechts van “=“ is de eenheid hetzelfde
+### **Positieve controle en katabole repressie**
 
-- Stock-oplossing | reactiemix | Volume (μl)
+**Kern.** Bij positieve controle helpt een activator het RNA-polymerase binden aan een zwakke promoter. Het lac-operon staat onder negatieve én positieve controle.
 
-- gDNA | 23,8 ng/μl | 50 ng totaal | 2,1
+**Het mal-operon.** De promoter van de maltose-genen bindt het RNA-polymerase te zwak. Het activatoreiwit MalT bindt aan zijn activatorplaats, maar alleen als er maltose aanwezig is, en trekt het polymerase dan naar de promoter. Zo worden maltose-afbrekende enzymen alleen gemaakt als er maltose is.
 
-- Taq buffer | 10x geconcentreerd | 1x (niet-geconcentreerd) | 5
+**Glucose eerst: CRP en cAMP.** Glucose is de favoriete energiebron. Is er glucose, dan is het cAMP-niveau laag. Is glucose op, dan stijgt cAMP, bindt het aan het CRP-eiwit (ook CAP genoemd) en bindt dat complex vlak voor de lac-promoter, waardoor transcriptie sterk toeneemt. Dit heet katabole repressie. Bij een mengsel van glucose en lactose gebruikt de bacterie eerst de glucose, stopt even en schakelt dan over: diauxische groei.
 
-- MgCl2 | 25 mM | 2mM | 4
+| Glucose | Lactose | cAMP-CRP gebonden | Repressor op operator | Lac-transcriptie |
+| :-: | :-: | :-: | :-: | :-- |
+| Aanwezig | Afwezig | Nee | Ja | Uit |
+| Aanwezig | Aanwezig | Nee | Nee | Laag |
+| Afwezig | Afwezig | Ja | Ja | Uit |
+| Afwezig | Aanwezig | Ja | Nee | Hoog |
 
-- DNTPs | 10 mM | 0,2 mM | 1
+**Global control.** Een regulon is een groep operons die door hetzelfde regulatoreiwit worden aangestuurd. Bij global control reageert een cel op een omgevingssignaal (zoals de energietoestand) door de transcriptie van veel genen in meerdere regulons tegelijk aan te passen. CRP is daar een voorbeeld van.
 
-- Primer FW | 5 μM | 0,5 μM | 5
+**Controlevragen.**
 
-- Primer RV | 5 μM | 0,5 μM | 5
+- Waarom is de lac-transcriptie laag als er zowel glucose als lactose is? *(De repressor is wel weg, maar zonder cAMP-CRP bindt het polymerase de zwakke promoter slecht.)*
+- Wat is het verschil tussen een inducer en een activator? *(Een inducer is een klein effectormolecuul; een activator is een eiwit dat aan DNA bindt.)*
 
-- Mq | 27,7
+### **Mutaties in regulatiesystemen**
 
-- Taq polymerase | 5U/μl | 1U | 0,2
+**Kern.** Valt een repressor of zijn operator uit, dan staat het gen altijd aan (constitutief). Valt een activator of zijn bindingsplaats uit, dan staat het gen altijd uit.
 
-- Total | 50
+| Mutatie | Gevolg | Waarom |
+| :-- | :-- | :-- |
+| lacI knock-out | Lac-operon constitutief aan | Geen repressor meer |
+| Lac-operator volledig gemuteerd | Lac-operon constitutief aan | De repressor kan niet meer binden |
+| argR knock-out | Argininesynthese altijd aan, ook bij overmaat | Geen repressor |
+| malT knock-out | Mal-operon altijd uit, bacterie groeit niet op maltose | Geen activator |
+| MalT-bindingsplaats gemuteerd | Mal-operon altijd uit | De activator kan niet binden |
 
-*Bron: Les 04 - DNA technieken - PCR.pptx, slide 24.*
+Het verschil tussen een mutatie in het regulatoreiwit en een mutatie in de bindingsplaats: het eiwit kan meerdere operons aansturen, dus een defect eiwit raakt ze allemaal. Een kapotte bindingsplaats raakt alleen het operon waar die plaats bij hoort.
 
-### De fysica van de PCR
+**Controlevragen.**
 
-#### Template calculaties: hoeveel kopieën zitten in je epje HW vr 8
+- Een *E. coli*-mutant maakt β-galactosidase, ook zonder lactose. Noem twee mogelijke mutaties. *(Een defecte lacI-repressor of een operator waaraan de repressor niet meer bindt.)*
+- Wat gebeurt er met een malT-mutant op een plaat met alleen maltose? *(Hij groeit niet.)*
 
-- Je wil bepalen hoeveel DNA je nodig hebt voor het inzetten van een PCR. Je realiseert je dat er veel verschil zit in de grootte van de verschillende typen DNA (menselijk DNA is groter dan plasmide DNA en dat is weer groter dan een PCR product). Je wil daarom berekenen hoeveel moleculen (ook wel kopieën genoemd) DNA er in de volgende DNA monsters aanwezig zijn:
+### **Transcriptiefactoren**
 
-- 1 humane cel
+**Kern.** Regulatoreiwitten die aan DNA binden en de transcriptie beïnvloeden heten transcriptiefactoren. Het zijn allostere eiwitten: een effectormolecuul verandert hun vorm en daarmee hun binding aan DNA.
 
-- 500 fg (femtogram, (10-15)) humaan genomisch DNA
+| Transcriptiefactor | Type controle | Effect | Effector |
+| :-- | :-- | :-- | :-- |
+| Repressor | Negatief | Blokkeert binding of doorgang van het polymerase: expressie uit | Inducer haalt hem weg, corepressor zet hem vast |
+| Activator | Positief | Helpt het polymerase binden: expressie aan | Een signaalmolecuul (bijvoorbeeld maltose, cAMP) maakt hem actief |
 
-- 10 ag (attogram (10-18)) plasmide DNA met een grootte van 3400 bp.
+### **Genregulatie bij eukaryoten**
 
-- 1 ag PCR product met een grootte van 399 bp.
+**Kern.** Eukaryote genen worden complexer gereguleerd. De promoter bestaat uit een kernpromoter en nabije elementen, er zijn verre enhancers en silencers, en het DNA zit verpakt in chromatine.
 
-- Je hebt hiervoor naast je gezonde verstand de volgende gegevens beschikbaar:
+**Opbouw.**
 
-- Het gemiddelde molecuulgewicht (MW) van 1 basepaar (bp) is 650 g/mol (Dalton).
+- **Kernpromoter** (ongeveer −35 tot +32 rond het startpunt): hier binden algemene transcriptiefactoren (TFIIA tot TFIIH), die RNA-polymerase II naar het startpunt leiden.
+- **Proximale promoterelementen**: dichtbij, binden regulerende transcriptiefactoren die direct contact maken met het polymerasecomplex.
+- **Enhancers en silencers**: soms duizenden basenparen verderop, of zelfs achter het gen. Ze binden activatoren of repressoren. Om het polymerase te bereiken, moet het DNA een lus vormen; cohesine helpt bij dat buigen en een Mediator-complex legt het contact.
+- **Chromatine**: het DNA zit om histonen gewonden. Zolang het strak verpakt is, kan het polymerase de promoter niet bereiken. Histonmodificaties (zoals acetylering) maken het chromatine losser en het gen toegankelijk.
 
-- Eén Dalton (Da) weegt 1,67 x 10-24 gram.
+Daarbovenop komen nog regulatie via alternatieve splicing, de levensduur van het mRNA, de translatie en de modificatie van het eiwit.
 
-- De grootte van het haploïde humane genoom is 3,300,000,000 bp = 3,3 x 109 bp.
+**Veelgemaakte fouten.**
 
-- Getal van Avogadro (aantal moleculen per mol) is 6,022 x 1023 mol-1
+- Enhancers als onderdeel van de kernpromoter zien. Ze liggen op afstand en werken via DNA-lussen.
+- Denken dat eukaryoten operons gebruiken zoals bacteriën. Eukaryote genen hebben vrijwel altijd elk een eigen promoter.
 
-*Bron: Les 04 - DNA technieken - PCR.pptx, slide 27.*
+**Controlevragen.**
 
-#### Reken met eenheden
+- Waarom moet DNA buigen voor een enhancer kan werken? *(De factoren op de enhancer moeten fysiek contact maken met het polymerasecomplex op de promoter.)*
+- Hoe maakt acetylering van histonen een gen beter afleesbaar? *(Het chromatine wordt losser, zodat transcriptiefactoren en polymerase erbij kunnen.)*
 
-- Onthoudt de volgende formules. MOLECULEN = KOPIEËN
+### **Bronnen bij Les 7**
 
-- Mol= kopieën/(kopieën/mol)
+Slides "Les 07 – Genregulatie, extra uitleg"; Campbell, hoofdstuk over regulatie van genexpressie.
 
-- Mol= g/(g/mol)
+## **Les 8 – Translatie**
 
-- 1 humane diploide cel bevat 2 kopieën (een van je moeder en een van je vader). Sperma-/eicel = haploid.
+### **Waar de les over gaat**
 
-- Mol = 2/6,022*10^23 = 3,32*10^-24
+Na de transcriptie vertaalt het ribosoom de mRNA-code in een eiwit. De les herhaalt eerst de rol van de cap en de poly-A-staart en volgt dan het mRNA naar het ribosoom. Daarna komen tRNA, de genetische code, de drie fasen van translatie, polyribosomen, modificatie na translatie en de soorten mutaties aan bod.
 
-- g= 3,32*10^-24*(3,3*10^9*650) = 7,12*10^-12 gram = 7,12 picogram diploid cel, 3,56 pg haploid cel
+### **Van kern naar ribosoom**
 
-- 500 fg (femtogram, (10-15)) humaan genomisch DNA
+**Kern.** Rijp mRNA gaat via de kernporiën naar het cytoplasma. Ribosomen vrij in het cytoplasma maken eiwitten voor gebruik in de cel; ribosomen op het ruw endoplasmatisch reticulum maken eiwitten voor membranen, organellen en secretie.
 
-- Mol = 500*10^-15/(3,3*10^9*650) = 2,33*10^-25 mol
+**Uitleg.** Een eiwit dat de cel uit moet, begint met een signaalpeptide. Zodra dat uit het ribosoom komt, wordt het herkend en wordt het hele ribosoom naar het ER-membraan gebracht; het eiwit wordt dan tijdens de synthese het ER in geschoven. Na de translatie volgen vaak nog modificaties, zoals het afknippen van stukken of het toevoegen van suikergroepen.
 
-- Kopieën = 2,33*10^-25*6,022*10^23 = 0,14 kopie DNA
+### **Ribosoom en tRNA**
 
-- 10 ag (attogram (10-18)) plasmide DNA met een grootte van 3400 bp.
+**Kern.** Het ribosoom bestaat uit rRNA en eiwitten, in een kleine en een grote subeenheid. tRNA's brengen de aminozuren en lezen met hun anticodon de codons op het mRNA.
 
-- Mol = 10*10^-18/(650*3400) = 4,52*10^-24 mol
+**Uitleg.** Prokaryote en eukaryote ribosomen verschillen in grootte (70S tegenover 80S) en in hun rRNA's; daar maken sommige antibiotica gebruik van. Een tRNA vouwt zich tot een klaverbladvorm met aan het ene uiteinde het anticodon en aan het 3′-uiteinde de plaats voor het aminozuur. Het juiste aminozuur wordt aan het juiste tRNA gekoppeld door een aminoacyl-tRNA-synthetase, met energie uit ATP. Er is één synthetase per aminozuur. De synthetasen zijn dus de eigenlijke "vertalers" van de code.
 
-- Kopieën = 4,52*10^-24*6,022*10^23 = 2,72 kopieën plasmide
+**Controlevragen.**
 
-- 1 ag PCR product met een grootte van 399 bp.
+- Welk enzym zorgt dat het tRNA met anticodon AAA lysine draagt? *(Het lysyl-tRNA-synthetase.)*
+- Waarom remmen sommige antibiotica bacteriële eiwitsynthese zonder de onze te raken? *(Bacteriële ribosomen (70S) zijn anders gebouwd dan die van ons cytoplasma (80S).)*
 
-- Mol = 1*10^-18/(650*399) = 3,855*10^-24 mol
+### **De genetische code**
 
-- Kopieën = 4,52*10^-24*6,022*10^23 = 2,32 kopieën PCR product
+**Kern.** Een codon is een triplet van drie nucleotiden in het mRNA. Er zijn 64 codons: 61 coderen voor de 20 aminozuren en 3 zijn stopcodons. AUG is het startcodon en codeert voor methionine.
 
-*Bron: Les 04 - DNA technieken - PCR.pptx, slide 28.*
+**Eigenschappen.**
 
-#### Hoeveel dsDNA heb je na PCR reactie hw vr 10
+- **Redundant (gedegenereerd)**: de meeste aminozuren hebben meerdere codons, die vaak alleen in de derde base verschillen.
+- **Eenduidig**: elk codon codeert voor maar één aminozuur.
+- **Universeel**: vrijwel alle organismen gebruiken dezelfde code; daardoor werkt een kwallengen (GFP) in een bacterie.
+- **Leesraam**: vanaf AUG wordt per drie gelezen, zonder overlap en zonder komma's.
 
-- Als onderzoeker word je door de projectleider er aan herinnerd dat een PCR zo gevoelig is dat het nadeel is dat je snel vals-positieve resultaten kunt krijgen. De projectleider geeft je de volgende theoretische rekenopdracht om inzicht te krijgen in dit probleem:
+Het AUG ligt niet aan het begin van het mRNA: ervoor zit de 5′-UTR, die niet wordt vertaald. Na het stopcodon volgt de 3′-UTR.
 
-- Je hebt een PCR experiment uitgevoerd waarbij je een PCR product maakt van 400 bp.
+**Aminozuren.** Elk aminozuur heeft een aminogroep, een carboxylgroep en een eigen zijketen. Aminozuren worden gekoppeld door peptidebindingen. Een deel kan het lichaam niet zelf maken en moet uit voedsel komen: de essentiële aminozuren histidine, isoleucine, leucine, lysine, methionine, fenylalanine, threonine, tryptofaan en valine. Arginine wordt in de slides ook genoemd; het is voor volwassenen semi-essentieel (vooral in de groei nodig uit voeding).
 
-- De PCR reactie telde 30 cycli, en je eindvolume is 50 µl.
+**Controlevragen.**
 
-- Tip: Je hebt je product 30x verdubbeld. Dit geeft een groot aantal moleculen. Deze zitten in 50 µl. Hieruit haal je 1 µl, dus 1:50 deel.
+- Waarom leidt redundantie ertoe dat veel mutaties op de derde codonpositie stil zijn? *(Codons voor hetzelfde aminozuur verschillen vaak alleen in de derde base.)*
+- Met welk aminozuur begint elk nieuw gemaakt eiwit? *(Methionine, al wordt het later soms afgeknipt.)*
 
-- Hoeveel dubbelstreng producten heb je theoretisch (bij benadering)?
+### **De drie fasen van de translatie**
 
-- Uit het epje neem je een volume van 1 μl en die stop je in een bak met water.
+**Kern.** Ook translatie kent initiatie, elongatie en terminatie. Het ribosoom leest het mRNA van 5′ naar 3′ en bouwt het eiwit van N- naar C-terminus.
 
-- hoeveel kopieën zijn dat?
+1. **Initiatie.** De kleine subeenheid bindt (bij eukaryoten via de cap) aan het mRNA en schuift naar het eerste AUG. Het initiator-tRNA met methionine paart met AUG; daarna voegt de grote subeenheid zich erbij. Het initiator-tRNA zit in de P-plaats.
+2. **Elongatie.** Een tRNA met het passende anticodon komt in de A-plaats (codonherkenning). Het ribosoom vormt een peptidebinding tussen de keten in de P-plaats en het nieuwe aminozuur. Daarna schuift het ribosoom één codon op (translocatie): het tRNA met de keten gaat naar de P-plaats en het lege tRNA via de E-plaats naar buiten. Elongatiefactoren helpen, en codonherkenning en translocatie kosten energie (GTP).
+3. **Terminatie.** Bij een stopcodon (UAA, UAG of UGA) past geen tRNA. Een release factor bindt in de A-plaats en laat een watermolecuul in plaats van een aminozuur toevoegen. Het polypeptide komt vrij en het ribosoom valt uiteen.
 
-- Bereken nu hoe groot die bak met water moet zijn zodat de concentratie 1 molecuul per µl vloeistof is en dus in theorie een positief PCR resultaat kan geven.
+Meerdere ribosomen kunnen tegelijk hetzelfde mRNA vertalen (een polyribosoom of polysoom), zodat er snel veel eiwit ontstaat.
 
-*Bron: Les 04 - DNA technieken - PCR.pptx, slide 29.*
+**Uitgewerkt voorbeeld.** Template-streng 5′-CCTACAACTGTGCCATAG-3′ (opdracht uit les 11).
+- Omdraaien: 3′-GATACCGTGTCAACATCC-5′.
+- mRNA: 5′-CUAUGGCACAGUUGUAGG-3′.
+- Eerste AUG zoeken en per drie lezen: AUG GCA CAG UUG UAG.
+- Eiwit: Met-Ala-Gln-Leu, daarna stop.
 
-### Polymerase
+**Veelgemaakte fouten.**
 
-#### Polymerase – twee Mg++ mechanismen
+- Vanaf de eerste base lezen in plaats van vanaf AUG.
+- Het stopcodon als aminozuur noteren.
+- De anticodonsequentie gebruiken om in de codontabel te kijken. De tabel gaat over mRNA-codons.
 
-- Polymerase amino zuren
+**Controlevragen.**
 
-- Mg2+ (A) heeft interactie met 3’OH
+- Vertaal 5′-GGAUGUUUGGCUAAGC-3′. *(AUG UUU GGC UAA: Met-Phe-Gly-stop.)*
+- In welke plaats van het ribosoom komt een nieuw tRNA binnen? *(De A-plaats.)*
 
-- Van de groeiende keten, waarbij nucleofiel 3’O ontstaat.
+### **Mutaties en hun gevolgen**
 
-- Mg2+ (B) heeft interactie met β, γ, OH van de P van het volgende nucleotide α P vormt een binding met 3’O
+**Kern.** Een puntmutatie verandert één basepaar. Een substitutie raakt hooguit één codon; een insertie of deletie van één of twee basen verschuift het leesraam en verandert alles erna.
 
-- Mg2+
+| Type | Wat verandert | Gevolg voor het eiwit |
+| :-- | :-- | :-- |
+| Stille substitutie | Codon voor hetzelfde aminozuur | Geen verandering |
+| Missense substitutie | Codon voor een ander aminozuur | Eén ander aminozuur; effect hangt af van plek en eigenschappen (bijvoorbeeld sikkelcelanemie) |
+| Nonsense substitutie | Codon wordt een stopcodon | Afgebroken, meestal niet-functioneel eiwit |
+| Frameshift (insertie of deletie van 1 of 2 nt) | Leesraam verschuift | Vanaf de mutatie andere aminozuren, vaak snel een stopcodon |
+| Insertie of deletie van 3 nt | Eén codon erbij of eraf | Eén aminozuur meer of minder, leesraam intact |
 
-- (B)
+**Voorbeeld.** Vergelijk een zin met alleen woorden van drie letters: "DIE MAN WAS HET NAT". Haal de M weg en lees opnieuw per drie: "DIE ANW ASH ETN AT". Vanaf de deletie heeft niets meer betekenis. Zo werkt een frameshift.
 
-- Mg2+
+**Veelgemaakte fouten.**
 
-- (A)
+- Elke substitutie schadelijk noemen. Een stille mutatie verandert het eiwit niet, en een missense-mutatie naar een vergelijkbaar aminozuur kan onschuldig zijn.
+- Een deletie van drie basen een frameshift noemen.
 
-- RNA or DNA synthesis?
+**Controlevragen.**
 
-*Bron: Les 04 - DNA technieken - PCR.pptx, slide 30.*
+- Het codon UGG (Trp) wordt UGA. Wat voor mutatie is dat en wat is het gevolg? *(Nonsense: er ontstaat een stopcodon en het eiwit wordt te vroeg afgebroken.)*
+- Waarom is een frameshift aan het eind van een gen minder ingrijpend dan aan het begin? *(Er volgen minder codons die verkeerd worden gelezen; het grootste deel van het eiwit is al goed.)*
 
-### PCR primers
+### **Bronnen bij Les 8**
 
-#### PCR Primers: Wat zijn het en wat doen ze?
+Slides "Les 08 – Translatie"; Campbell, hoofdstuk over genexpressie. Aanvulling: de slides noemen tien essentiële aminozuren inclusief arginine; voor volwassenen zijn er negen essentieel en is arginine semi-essentieel.
 
-- 5’ P-A-C-G-..….-G-G-T-OH 3’
+## **Les 10 – STR-analyse en capillaire gelelektroforese**
 
-- Korte synthetische ssDNA (single stranded) fragmenten
+### **Waar de les over gaat**
 
-- Sequentie complementair t.o.v. template DNA
+De les begint met de bespreking van de formatieve toets en gaat daarna over forensische identificatie met DNA. Je ziet hoe het vakgebied zich ontwikkeld heeft, waarom DNA zo geschikt is, wat short tandem repeats (STR's) zijn, hoe je ze met een multiplex-PCR en capillaire elektroforese zichtbaar maakt en hoe je een DNA-profiel leest. De statistiek achter een match komt in les 12. In het project (thema's forensisch onderzoek en oncologie) voer je zelf een STR-analyse uit; de elektroferogrammen komen van de SeqStudio op het DNA-lab.
 
-- Vormt met template DNA een dsDNA startpunt for DNA replication
+### **Van autopsie tot DNA-profiel**
 
-- met vrije 3’ hydroxyl groep
+**Kern.** Forensische identificatie is in vier eeuwen gegroeid van uitwendig onderzoek naar moleculaire analyse. PCR (1985) en STR-analyse (jaren negentig) maakten DNA-onderzoek gevoelig en snel genoeg voor de opsporing.
 
-- Op een ssDNA template molecule
+| Jaar | Mijlpaal |
+| :-- | :-- |
+| 1575 | Beschrijving van verwondingen bij lijkschouwing: begin van de forensische geneeskunde |
+| 1813 | Methoden om gif aan te tonen: begin van de toxicologie |
+| 1881 | Insecten gebruikt om het tijdstip van overlijden te schatten (entomologie) |
+| 1888 | Vingerafdrukken als identificatiemiddel |
+| 1900 | Ontdekking van de bloedgroepen A, B, AB en O |
+| 1921 | Leugendetector (polygraaf) |
+| Jaren dertig | Serologie van speeksel en sperma |
+| 1984 | DNA-fingerprinting met repetitief DNA |
+| 1985 | PCR |
+| Jaren negentig | STR-analyse |
+| 1996 | Mitochondriaal DNA bij afgebroken of oude sporen |
+| Jaren 2010 | Next-generation sequencing |
 
-- forward (FW) en reverse (RV) primer
+**Bloedgroeptypering** was een van de eerste biologische methoden. Ze is eenvoudig en goedkoop, maar onderscheidt weinig: grote delen van de bevolking delen een bloedgroep, je hebt relatief veel materiaal nodig en sporen zijn vaak van matige kwaliteit.
 
-- PCR Primers:Wat zijn het en wat doen ze?
+**Waarom DNA?** Het zit in vrijwel elke cel en is in elke cel van een persoon gelijk, dus bloed, speeksel, huidschilfers en haarwortels geven hetzelfde profiel. Het verschilt tussen personen (behalve bij eeneiige tweelingen) en is redelijk stabiel. Met PCR haal je uit een minieme hoeveelheid genoeg DNA voor analyse.
 
-*Bron: Les 04 - DNA technieken - PCR.pptx, slide 32.*
+**Controlevragen.**
 
-#### Oefening: primer ontwerp
+- Noem twee nadelen van bloedgroeptypering in de opsporing. *(Weinig onderscheidend en veel materiaal nodig.)*
+- Waarom levert een haarwortel hetzelfde profiel als bloed van dezelfde persoon? *(Alle lichaamscellen hebben hetzelfde kern-DNA.)*
 
-- 5’ – AGCTCTGGACCTCGGCAGTTAGCTAATCTGGACCATCT - 3’
+### **Repetitief DNA: VNTR's en STR's**
 
-- Forward: 5’
+**Kern.** Het grootste deel van ons DNA is niet-coderend, en een flink deel daarvan bestaat uit herhalingen. Hoeveel herhalingen iemand op een bepaalde plek heeft, verschilt sterk tussen mensen. Dat lengteverschil meet je.
 
-- Reverse: 5’
+| | VNTR (minisatelliet) | STR (microsatelliet) |
+| :-- | :-- | :-- |
+| Lengte van één herhaling | Ongeveer 10 tot 70 bp | 2 tot 6 bp |
+| Totale lengte van de locus | Lang (vaak kb's) | Kort (100 tot 500 bp) |
+| Geschikt voor afgebroken DNA | Slecht | Goed |
+| Gebruik | Vroege DNA-fingerprinting | Huidige standaard in de opsporing |
 
-- 38-mer
+Ongeveer 0,3% van het DNA verschilt tussen mensen. Omdat STR's in niet-coderend DNA liggen, hebben de verschillen geen effect op het fenotype. Je erft per locus één allel van je vader en één van je moeder: heterozygoot (twee lengtes) of homozygoot (één lengte).
 
-- Sense strand
+**Controlevragen.**
 
-- 10-mer
+- Waarom zijn STR's beter geschikt voor oude sporen dan VNTR's? *(Het te vermenigvuldigen stuk is kort, dus ook gefragmenteerd DNA bevat nog intacte kopieën.)*
+- Een persoon heeft op een STR-locus allelen 12 en 15. Wat weet je over de ouders? *(De ene ouder heeft allel 12 doorgegeven, de andere allel 15.)*
 
-- 10-mer
+### **STR's zichtbaar maken: PCR en capillaire elektroforese**
 
-*Bron: Les 04 - DNA technieken - PCR.pptx, slide 33.*
+**Kern.** Primers liggen aan weerszijden van de herhaling, zodat de lengte van het PCR-product het aantal herhalingen weergeeft. Omdat allelen maar 4 bp kunnen verschillen, scheid je de producten met capillaire elektroforese in plaats van agarose.
 
-### Kernvraag
+**Rekenvoorbeeld.** Een tetranucleotide-STR (herhaling AATG) heeft flankerende stukken van samen 150 bp tussen en in de primers. Een allel met 7 herhalingen geeft 150 + 7 × 4 = 178 bp; met 8 herhalingen 182 bp. Vier baseparen verschil zie je niet op een agarosegel.
 
-#### Beschrijf de drie temperatuurstappen van een PCR-cyclus en wat er in elke stap gebeurt.
+**Capillaire elektroforese.**
 
-- Denaturatie bij ongeveer 95 °C: de waterstofbruggen tussen de strengen breken, het dubbelstrengs DNA valt uiteen in enkele strengen.
+1. DNA isoleren.
+2. Multiplex-PCR met een STR-kit: per marker is één primer (meestal de forward) aan het 5′-uiteinde fluorescent gelabeld.
+3. Een interne lengtestandaard (in een andere kleur) toevoegen aan elk monster.
+4. Een dun capillair vullen met een polymeer als scheidingsmatrix (bijvoorbeeld POP-4).
+5. Het monster wordt elektrisch het capillair in gezogen en scheidt op lengte: kort komt eerst bij de detector.
+6. Een laser beschijnt de fluoroforen, een detector vangt het licht per kleur op.
+7. Software rekent de aankomsttijd om naar lengte en geeft een piekenpatroon (elektroferogram).
 
-- Annealing bij ongeveer 50 tot 65 °C: de primers hechten aan hun complementaire sequentie; de temperatuur hangt af van de smelttemperatuur van de primers.
+Capillaire elektroforese onderscheidt verschillen van 1 bp. Door markers verschillende kleuren te geven én ze zo te ontwerpen dat hun lengtebereiken niet overlappen, analyseer je in één PCR twintig of meer markers tegelijk: multiplex-PCR.
 
-- Extensie bij ongeveer 72 °C: het thermostabiele polymerase verlengt de primer in de 5′→3′-richting en maakt de nieuwe streng.
+**Voordelen van multiplex-STR-analyse.** Snel, gevoelig (minder dan 1 ng DNA is genoeg), werkt ook met deels afgebroken DNA, veel markers tegelijk, en de primers zijn specifiek voor humaan DNA.
 
-> **Aanvulling.** Die temperatuurwisselingen maakt een thermocycler met een peltier-element; het polymerase komt oorspronkelijk uit een thermofiele bacterie, en juist daardoor overleeft het de 95 °C.
+**Veelgemaakte fouten.**
 
-*Bron: Les 04 - DNA technieken - PCR.pptx.*
+- Denken dat de piekhoogte het aantal herhalingen aangeeft. De positie (lengte) bepaalt het allel; de hoogte zegt iets over de hoeveelheid DNA.
+- Vergeten dat beide primers nodig zijn, maar dat er maar één gelabeld hoeft te zijn.
 
-#### Welke componenten zitten in een PCR-mengsel en wat is de functie van elk?
+**Controlevragen.**
 
-- Template-DNA: het doelwit dat gekopieerd moet worden, en twee primers die de te amplificeren regio aan weerszijden begrenzen.
+- Een allel van een tetranucleotide-STR is 196 bp, het flankerende deel 152 bp. Hoeveel herhalingen? *((196 − 152) / 4 = 11.)*
+- Waarom voeg je aan elk monster een interne lengtestandaard toe? *(Elke run en elk capillair loopt net iets anders; met de standaard in hetzelfde monster reken je de lengte nauwkeurig uit.)*
 
-- dNTP’s: de bouwstenen voor de nieuwe strengen, en DNA-polymerase dat ze inbouwt.
+### **Een DNA-profiel lezen**
 
-- Buffer met MgCl2: Mg²⁺ is onmisbaar als cofactor voor het polymerase (het twee-magnesiummechanisme) en de buffer houdt de pH stabiel.
+**Kern.** Per marker zie je één of twee pieken: twee bij een heterozygoot, één bij een homozygoot. Het profiel is de lijst van allelen over alle markers.
 
-> **Aanvulling.** Te veel of te weinig Mg²⁺ is een klassieke oorzaak van een mislukte PCR: te weinig geeft geen product, te veel geeft aspecifieke producten.
+**Allelnamen.** Een allel wordt genoemd naar het aantal herhalingen. Er bestaan ook microvarianten waarin een herhaling onvolledig is: allel 9.3 bij TH01 heeft negen volledige herhalingen en een herhaling van drie in plaats van vier basen. Markers kunnen simpel zijn (één doorlopende herhaling), samengesteld (meerdere soorten herhalingen achter elkaar) of complex (met tussenstukken die niet aan de herhaling voldoen).
 
-*Bron: Les 04 - DNA technieken - PCR.pptx.*
+**Markernamen.** Ligt een STR in een gen, dan krijgt hij de gennaam en het intronnummer: TH01 ligt in intron 1 van het gen voor tyrosinehydroxylase (HUMTH01). Andere markers hebben een systematische naam: D18S51 betekent DNA, chromosoom 18, single-copy-sequentie, locus 51.
 
-**Wat is het verschil tussen template-amplificatie en amplicon-amplificatie, en waarom verloopt een PCR exponentieel?**
+**Standaardsets.** De Amerikaanse databank CODIS gebruikte 13 kernloci; sinds 1 januari 2017 zijn dat er 20. Europese laboratoria gebruiken een vergelijkbare set. Vaak zit er ook amelogenine bij: dat gen heeft op het X- en het Y-chromosoom een iets verschillende lengte (in veel kits 106 en 112 bp). Eén piek wijst op XX, twee pieken op XY.
 
-- In de eerste cycli dient het oorspronkelijke template als matrijs; die bijdrage blijft per cyclus gelijk en is dus lineair.
+**Commerciële kits.**
 
-- Vanaf de derde cyclus dienen de eerder gemaakte amplicons zelf ook als template: elk product kan weer gekopieerd worden.
+| Voordelen | Nadelen |
+| :-- | :-- |
+| De fabrikant bewaakt de kwaliteit | Niet alle bestanddelen (zoals primersequenties) zijn bekend |
+| Resultaten zijn tussen laboratoria vergelijkbaar | Hogere kosten |
+| Vaste loci en condities, handig voor databanken | |
+| Gebruiksgemak | |
 
-- Daardoor verdubbelt het aantal amplicons per cyclus: na n cycli is er theoretisch 2ⁿ keer zo veel product, dus exponentiële groei, tot reagentia opraken (plateau).
+**Controlevragen.**
 
-> **Aanvulling.** Theoretisch levert 30 cycli uit één molecuul dus 2³⁰, ruim een miljard kopieën; in de praktijk haalt geen enkele PCR die efficiëntie van 100%.
+- Een profiel toont bij amelogenine één piek op 106 bp. Wat concludeer je? *(Waarschijnlijk vrouwelijk (alleen X); let op dat zeldzame deleties op Y bestaan.)*
+- Wat betekent allel 9.3? *(Negen volledige herhalingen plus een onvolledige herhaling van drie basen.)*
 
-*Bron: Les 04 - DNA technieken - PCR.pptx.*
+### **Valkuilen en contaminatie**
 
-#### Waar let je op bij het ontwerpen van een primerpaar?
+**Kern.** PCR is zo gevoelig dat vreemd DNA, remmende stoffen of heel weinig template het profiel kunnen verstoren. Je voorkomt dat met strenge werkafspraken en controles.
 
-- Lengte ongeveer 18 tot 25 nucleotiden en een GC-gehalte van ongeveer 40 tot 60%, met een smelttemperatuur die voor beide primers binnen een paar graden gelijk is.
+| Valkuil | Gevolg | Wat je doet |
+| :-- | :-- | :-- |
+| Remmers in het extract (heem, humuszuren, kleurstoffen) | Zwak of geen signaal | Extra opzuiveren of verdunnen |
+| Mutatie in een primerbindingsplaats | Een allel wordt niet vermeerderd (null-allel): heterozygoot lijkt homozygoot | Andere kit of primers ter controle |
+| Contaminatie met ander humaan DNA | Extra pieken, gemengd profiel | Hygiëne en negatieve controles |
+| Heel weinig template | Uitval van een allel, stotterpieken | In meervoud analyseren, vaste drempelwaarden |
 
-- De primers zijn specifiek voor de doelsequentie en liggen met hun 3′-uiteinde naar het amplicon toe, zodat verlenging het gebied tussen de primers oplevert.
+**Contaminatie voorkomen.** Sporen zorgvuldig verzamelen, handschoenen, labjas en mondkapje, gescheiden werkplekken voor vóór en na de PCR (na de PCR is de DNA-concentratie enorm), eigen reagentia en pipetten met filtertips, negatieve controles in elke run, en schoonmaken met bleek, alcohol en uv-licht.
 
-- Vermijd dat de primers aan zichzelf of aan elkaar binden (hairpins en primer-dimers) en vermijd een reeks herhalende basen; een G of C op het 3′-uiteinde geeft een stabielere start.
+**Controlevragen.**
 
-> **Aanvulling.** Vergelijk je ontwerp altijd met een database (bijvoorbeeld met BLAST) om te zien of de primers nog ergens anders in het genoom passen.
+- Waarom mag een buisje met PCR-product nooit terug naar de pre-PCR-ruimte? *(Het bevat miljarden kopieën die volgende reacties besmetten.)*
+- De negatieve controle laat pieken zien. Wat doe je met de resultaten van die run? *(Ze zijn onbetrouwbaar; opsporen waar de besmetting zat en de analyse herhalen.)*
 
-*Bron: Les 04 - DNA technieken - PCR.pptx.*
+### **Bronnen bij Les 10**
 
-## Les 5 – Vectoren en restrictie-enzymen
+Slides "Les 10 – STR-analyse en capillaire gelelektroforese"; aankondiging over de STR-resultaten van de SeqStudio voor de projecten forensisch onderzoek en oncologie (periode 4).
 
-24 onderdelen · Theorietoets.
+## **Les 11 – Genetica 1**
 
-### Vectoren en restrictie-enzymen
+### **Waar de les over gaat**
 
-#### Toelichting SLIDES deze slide kun je verwijderen nadat presentatie is omgezet
+De les start met een oefening in transcriptie en translatie en gaat daarna over klassieke genetica: het model van Mendel, de testkruising, de wet van onafhankelijke segregatie, rekenen met kansen en de uitbreidingen op Mendel (onvolledige dominantie, codominantie, meerdere allelen, pleiotropie, epistasie en polygene overerving).
 
-- 4: Titel – zo behouden
+### **Begrippen voor kruisingen**
 
-- 5: Wie is de docent – keuze aan docent
+| Begrip | Betekenis |
+| :-- | :-- |
+| P-generatie | De ouders, vaak raszuiver (homozygoot) |
+| F1, F2 | De eerste en tweede nakomelingengeneratie |
+| Genotype | De allelen die een individu heeft, bijvoorbeeld Aa |
+| Fenotype | De waarneembare eigenschap, bijvoorbeeld paarse bloem |
+| Dominant / recessief | Dominant bepaalt het fenotype in een heterozygoot, recessief komt dan niet tot uiting |
+| Monohybride / dihybride | Heterozygoot voor één / twee kenmerken |
 
-- 6: Agenda: titel kiezen: Agenda, Programma of Inhoudsopgave
+### **Het model van Mendel**
 
-- 8 / 9 / 10: Slides voor alle informatie
+**Kern.** Mendel verklaarde de verhouding 3 : 1 in de F2 met vier ideeën. Hij kende geen chromosomen, maar zijn model past precies op wat er in de meiose gebeurt.
 
-- 11: Samenvatting van les materiaal – keuze aan docent
+1. Er bestaan alternatieve versies van een gen: allelen.
+2. Een organisme erft voor elk kenmerk twee allelen, één van elke ouder. Die kunnen gelijk zijn (homozygoot) of verschillen (heterozygoot).
+3. Verschillen de twee allelen, dan bepaalt het dominante allel het uiterlijk; het recessieve allel blijft verborgen.
+4. **Segregatiewet**: de twee allelen gaan bij de vorming van gameten uit elkaar, zodat elke gameet er één krijgt.
 
-- 12: afronding van de les – keuze aan docent
+**Uitgewerkt voorbeeld.** Aa × Aa geeft gameten A en a van beide ouders. Het kruisingsschema levert 1 AA : 2 Aa : 1 aa, dus fenotypisch 3 dominant : 1 recessief.
 
-- 13: huiswerk/voorbereiden volgende les
+**Controlevragen.**
 
-- 14: Vragen – zo behouden
+- Welke fase van de meiose is de cellulaire basis van de segregatiewet? *(Anafase I, waarin homologe chromosomen uit elkaar gaan.)*
 
-- Extra informatie staat onder de slides
+### **De testkruising**
 
-- Toelichting SLIDESdeze slide kun je verwijderen nadat presentatie is omgezet
+**Kern.** Een individu met het dominante fenotype kan AA of Aa zijn. Kruis het met een homozygoot recessief individu (aa) en kijk naar de nakomelingen.
 
-*Bron: Les 05_Vectoren en Restrictie Enzymen.pptx, slide 2.*
+| Onbekende ouder | Nakomelingen met aa |
+| :-- | :-- |
+| AA | Allemaal dominant fenotype |
+| Aa | Ongeveer de helft dominant, de helft recessief |
 
-#### Algemene tips bij het maken van een powerpoint
+Eén recessieve nakomeling bewijst dat de ouder heterozygoot is. Andersom bewijst een kleine groep met alleen dominante nakomelingen niets zeker: bij vijf nakomelingen van een heterozygoot is de kans op vijf keer dominant (1/2)⁵ ≈ 3%.
 
-- Houd de tekst eenvoudig.
+**Controlevragen.**
 
-- Gebruik de 1-6-6 regel.
+- Waarom kruis je met aa en niet met AA? *(aa geeft alleen recessieve allelen door, zodat het allel van de onbekende ouder zichtbaar wordt.)*
 
-- 1 idee per slide
+### **Onafhankelijke segregatie en rekenen met kansen**
 
-- 6 regels tekst of opsommingstekens (maximaal)
+**Kern.** Volgens de wet van onafhankelijke segregatie gaan de allelparen van verschillende genen los van elkaar naar de gameten. Een dihybride kruising AaBb × AaBb geeft dan 9 : 3 : 3 : 1. Dat geldt alleen voor genen op verschillende chromosomen of ver uit elkaar op hetzelfde chromosoom.
 
-- 6 woorden per regel (maximaal)
+**Rekenregels.**
 
-- Gebruik steekwoorden en concentreer je op de kernboodschap.
+- **Productregel**: de kans dat twee onafhankelijke gebeurtenissen allebei optreden, is het product van de kansen.
+- **Somregel**: de kans dat één van twee elkaar uitsluitende gebeurtenissen optreedt, is de som van de kansen.
 
-- Wissel af tussen tekst en beeld.
+**Uitgewerkt voorbeeld.** PpYyRr × Ppyyrr. Wat is de kans op een nakomeling met minstens twee recessieve kenmerken?
 
-- Afbeeldingen met een lage resolutie leiden af.
+| Genotype | Kans per gen | Kans |
+| :-- | :-- | :-: |
+| ppyyRr | 1/4 × 1/2 × 1/2 | 1/16 |
+| ppYyrr | 1/4 × 1/2 × 1/2 | 1/16 |
+| Ppyyrr | 1/2 × 1/2 × 1/2 | 2/16 |
+| PPyyrr | 1/4 × 1/2 × 1/2 | 1/16 |
+| ppyyrr | 1/4 × 1/2 × 1/2 | 1/16 |
+| **Samen** | | **6/16 = 3/8** |
 
-- Eindig met het versterken van je hoofdboodschap.
+**Veelgemaakte fouten.**
 
-*Bron: Les 05_Vectoren en Restrictie Enzymen.pptx, slide 3.*
+- Bij Pp × Pp de kans op Pp als 1/4 nemen. Het is 1/2 (Pp en pP).
+- De wet van onafhankelijke segregatie toepassen op genen die dicht bij elkaar liggen (zie les 12).
 
-#### Moleculaire genetica
+**Controlevragen.**
 
-- Moleculairegenetica
+- Wat is de kans op aabb uit AaBb × AaBb? *(1/4 × 1/4 = 1/16.)*
+- Hoeveel verschillende gameten maakt een AaBbCc-individu? *(2³ = 8.)*
 
-- Les 5: Plasmiden & Restrictie enzymen
+### **Uitbreidingen voor één gen**
 
-- (Jaar 1 – Moleculaire Genetica – periode 3)
+**Kern.** Veel kenmerken volgen niet het simpele dominant-recessieve patroon. Allelen kunnen onvolledig dominant of codominant zijn, er kunnen meer dan twee allelen bestaan, en één gen kan meerdere kenmerken beïnvloeden.
 
-*Bron: Les 05_Vectoren en Restrictie Enzymen.pptx, slide 4.*
+| Begrip | Wat er gebeurt | Voorbeeld |
+| :-- | :-- | :-- |
+| Onvolledige dominantie | De heterozygoot heeft een tussenvorm | Rode × witte leeuwenbekjes geeft roze |
+| Codominantie | Beide allelen komen volledig tot uiting | Bloedgroep AB |
+| Meerdere allelen | Meer dan twee allelen in de populatie | ABO: Iᴬ, Iᴮ en i, vier fenotypen |
+| Pleiotropie | Eén gen beïnvloedt meerdere kenmerken | Cystische fibrose, sikkelcelziekte |
 
-#### Weten jullie nog…?
+**Dominantie hangt af van het niveau waarop je kijkt.** Een dominant allel "onderdrukt" het recessieve allel niet; allelen zijn gewoon varianten van een sequentie. Bij de ziekte van Tay-Sachs werkt het enzym hexosaminidase A niet, waardoor vetten zich in de hersenen ophopen. Op het niveau van het organisme is de ziekte recessief (alleen aa is ziek). Op het niveau van de enzymactiviteit is het onvolledig dominant (een drager heeft ongeveer de helft). Op moleculair niveau is het codominant (beide eiwitvarianten worden gemaakt).
 
-- Jullie hebben in Module 1.1 bij Biotechnologie kennisgemaakt met zaken als restrictie (enzymen) en vectoren of plasmiden
+**Dominant is niet hetzelfde als vaak.** Polydactylie (extra vingers of tenen) is dominant, maar zeldzaam: ongeveer één op de vierhonderd baby's in de VS.
 
-- Vandaag duiken we hier in wat meer detail in
+**Cystische fibrose als voorbeeld van pleiotropie.** Het defecte allel geeft een kapot of afwezig chloridekanaal in het celmembraan. Daardoor wordt slijm in longen, darmen en alvleesklier taai en ontstaan klachten in meerdere organen. In de VS is het de meest voorkomende dodelijke erfelijke ziekte bij mensen van Europese afkomst, met ongeveer één op 2500 geboorten.
 
-*Bron: Les 05_Vectoren en Restrictie Enzymen.pptx, slide 8.*
+**Controlevragen.**
 
-### Prokaryoot en eukaryoot DNA
+- Ouders met bloedgroep A (Iᴬi) en B (Iᴮi) krijgen kinderen. Welke bloedgroepen zijn mogelijk? *(A, B, AB en O, elk met kans 1/4.)*
+- Is Tay-Sachs dominant of recessief? *(Hangt af van het niveau: recessief voor het ziektebeeld, onvolledig dominant voor de enzymactiviteit, codominant moleculair.)*
 
-#### Naast Chromosomaal DNA ook “ander” DNA
+### **Uitbreidingen voor meerdere genen**
 
-- Naast het lange Chromosomaal DNA bestaat er ook DNA in circulaire vorm.
+**Kern.** Bij epistasie beïnvloedt één gen of het fenotype van een ander gen zichtbaar wordt. Bij polygene overerving dragen meerdere genen elk een beetje bij aan één kenmerk.
 
-- Circulair DNA wordt ook vector of plasmide genoemd
+**Epistasie: de vachtkleur van labradors.** Gen B bepaalt de pigmentkleur (B zwart, b bruin). Gen E bepaalt of het pigment in het haar wordt afgezet (E wel, e niet). Een hond met ee is geel, ongeacht zijn B-allelen. Een kruising BbEe × BbEe geeft 9 zwart : 3 bruin : 4 geel.
 
-- Waar chromosomaal 1 of 2 kopieën heeft per cel kan een plasmide wel 100 – 1000 x aanwezig zijn
+**Polygene overerving.** Kenmerken als huidskleur en lichaamslengte variëren continu. Elk betrokken gen voegt een klein beetje toe (additief effect), zodat in de populatie een klokvormige verdeling ontstaat in plaats van nette klassen. Omgevingsfactoren maken die verdeling nog vloeiender.
 
-- Ook de mens bevat circulair DNA namelijk in de mitochondriën
+**Controlevragen.**
 
-*Bron: Les 05_Vectoren en Restrictie Enzymen.pptx, slide 10.*
+- Waarom krijg je bij epistasie geen 9 : 3 : 3 : 1? *(Een deel van de klassen ziet er hetzelfde uit, omdat het ene gen het andere maskeert; bij labradors 9 : 3 : 4.)*
+- Wat is het verschil tussen pleiotropie en polygene overerving? *(Pleiotropie: één gen, veel kenmerken. Polygeen: veel genen, één kenmerk.)*
 
-#### Kenmerken van Plasmiden
+### **Bronnen bij Les 11**
 
-- Zelfreplicerend
+Slides "Les 11 – Genetica 1"; Campbell, hoofdstuk over Mendel en het genconcept.
 
-- Plasmiden bevatten een oorsprong van replicatie (ori), waardoor ze onafhankelijk van het bacteriële chromosoom kunnen repliceren.
+## **Les 12 – Genetica 2**
 
-- Draagbare genen
+### **Waar de les over gaat**
 
-- Ze kunnen genen bevatten die nuttig zijn voor de bacterie, zoals genen voor antibioticaresistentie, metabolische functies of virulentiefactoren.
+De les gaat verder met overerving die niet aan de regels van Mendel voldoet: geslachtsgebonden genen, X-inactivatie en gekoppelde genen met recombinatie. Daarna stap je over naar de populatie: allelfrequenties, het hardy-weinbergevenwicht en de statistiek waarmee een forensisch lab de bewijskracht van een DNA-match berekent. Die statistiek sluit aan op les 10.
 
-- Overdracht tussen bacteriën
+### **Geslachtsgebonden overerving**
 
-- Plasmiden kunnen worden overgedragen tussen bacteriën via een proces genaamd conjugatie, wat bijdraagt aan de genetische diversiteit en verspreiding van resistentiegenen
+**Kern.** Een recessief allel op het X-chromosoom komt bij mannen veel vaker tot uiting, omdat zij maar één X hebben (hemizygoot). Een vrouw moet het allel twee keer hebben.
 
-*Bron: Les 05_Vectoren en Restrictie Enzymen.pptx, slide 11.*
+**Uitleg.** Morgan ontdekte bij fruitvliegen een kenmerk (witte ogen) dat met het geslacht samenhing; dat was het eerste bewijs dat genen op chromosomen liggen. Bij de mens bepalen de geslachtschromosomen het geslacht. Voorbeelden van X-gebonden recessieve aandoeningen zijn rood-groenkleurenblindheid, duchenne-spierdystrofie en hemofilie. In de les test je jezelf met platen voor kleurenzien.
 
-#### Toepassingen van plasmiden in Biotechnologie
+**Kruisingen (N = normaal, n = aandoening).**
 
-- Plasmiden kunnen organismen dus eigenschappen geven
+| Ouders | Dochters | Zonen |
+| :-- | :-- | :-- |
+| XᴺXᴺ × XⁿY | Allemaal draagster | Allemaal gezond |
+| XᴺXⁿ × XᴺY | Helft gezond, helft draagster | Helft gezond, helft aangedaan |
+| XᴺXⁿ × XⁿY | Helft draagster, helft aangedaan | Helft gezond, helft aangedaan |
 
-- Het gen voor GFP (Groen Fluorescerend eiwit) zorgt bijvoorbeeld voor een groene kleur wanneer het tot expressie komt
+Een vader geeft zijn X alleen aan dochters en zijn Y aan zonen. Een X-gebonden kenmerk gaat dus nooit van vader op zoon.
 
-- Te gebruiken in onderzoek naar expressie van genen in weefsels
+**Veelgemaakte fouten.**
 
-*Bron: Les 05_Vectoren en Restrictie Enzymen.pptx, slide 13.*
+- Bij een zoon kijken naar het allel van de vader. Een zoon krijgt zijn X altijd van de moeder.
+- Een man "drager" noemen. Een man met één recessief X-allel is aangedaan.
 
-#### Overigens niet alleen voor bacteriën
+**Controlevragen.**
 
-- GFP komt oorspronkelijk uit een kwal
+- Een kleurenblinde man krijgt kinderen met een vrouw die geen draagster is. Hoe groot is de kans dat hun zoon kleurenblind is? *(Nul; alle dochters worden draagster.)*
+- Waarom komen X-gebonden recessieve aandoeningen bij vrouwen zelden voor? *(Ze moeten het allel van beide ouders krijgen, dus ook van een aangedane vader.)*
 
-- Omdat de DNA code hetzelfde is kunnen we eenvoudig ook andere organismen als insecten en gewervelde dieren eigenschappen van andere organismen geven
+### **X-inactivatie**
 
-*Bron: Les 05_Vectoren en Restrictie Enzymen.pptx, slide 14.*
+**Kern.** In elke cel van een vrouwelijk zoogdier wordt vroeg in de ontwikkeling één X-chromosoom willekeurig uitgeschakeld en gecondenseerd tot een barrlichaampje. Het lichaam is daardoor een mozaïek.
 
-#### Klein uitstapje… Ethiek
+**Uitleg.** De keuze is per cel toevallig, maar alle dochtercellen houden dezelfde X inactief. Bij een draagster werkt in een deel van de cellen het gemuteerde allel. Dat verklaart waarom draagsters soms milde klachten hebben, en waarom een lapjeskat (met een vachtkleurgen op X) vlekken in twee kleuren heeft.
 
-Tot hoe ver vind je dat manipulatie mag gaan? En waarom?
+**Controlevragen.**
 
-*Bron: Les 05_Vectoren en Restrictie Enzymen.pptx, slide 15.*
+- Waarom zijn lapjeskatten bijna altijd vrouwtjes? *(Je hebt twee verschillende X-chromosomen nodig voor twee kleuren; katers hebben er maar één.)*
 
-### Is dit oke? De veerloze kip
+### **Gekoppelde genen en recombinatie**
 
-#### En dit? De doorkijk kikker
+**Kern.** Genen dicht bij elkaar op hetzelfde chromosoom worden meestal samen doorgegeven (gekoppeld). Crossing-over in de meiose kan ze scheiden; hoe verder uit elkaar, hoe vaker dat gebeurt.
 
-Het zou dierproeven makkelijker maken omdat de kikker niet open gesneden hoeft te worden om het effect van een proef te onderzoeken
+**Het experiment van Morgan.** Hij kruiste een wildtype fruitvlieg (grijs lijf, normale vleugels, b⁺b⁺ vg⁺vg⁺) met een dubbele mutant (zwart lijf, verschrompelde vleugels, bb vgvg). Het F1-vrouwtje (b⁺b vg⁺vg) kruiste hij terug met een dubbel recessief mannetje. Zou er onafhankelijke segregatie zijn, dan verwacht je vier klassen van 25%. Het resultaat:
 
-*Bron: Les 05_Vectoren en Restrictie Enzymen.pptx, slide 17.*
+| Fenotype | Aantal | Soort |
+| :-- | :-: | :-- |
+| Grijs, normale vleugels | 965 | Ouderlijk |
+| Zwart, verschrompelde vleugels | 944 | Ouderlijk |
+| Grijs, verschrompelde vleugels | 206 | Recombinant |
+| Zwart, normale vleugels | 185 | Recombinant |
+| **Totaal** | **2300** | |
 
-#### En dit? (de laatste)
+De ouderlijke klassen zijn veel groter dan verwacht: de genen zijn gekoppeld. De recombinanten ontstaan door crossing-over tussen de twee loci in het F1-vrouwtje.
 
-Bij een ongeluk waarbij je je oor verliest zou je deze van de muis kunnen gebruiken
+**Recombinatiefrequentie en kaarteenheden.**
 
-*Bron: Les 05_Vectoren en Restrictie Enzymen.pptx, slide 18.*
+- Recombinatiefrequentie = aantal recombinanten / totaal × 100%.
+- Hier: (206 + 185) / 2300 × 100% = 17%.
+- 1% recombinatie = 1 kaarteenheid = 1 centimorgan (cM). De genen liggen dus ongeveer 17 cM uit elkaar.
 
-#### DNA manipuleren
+Sturtevant, een student van Morgan, gebruikte zulke frequenties om een genetische kaart (linkage map) te maken: hoe verder twee genen uit elkaar liggen, hoe groter de kans op een crossing-over ertussen. Een kaart in cM geeft volgorde en relatieve afstand, niet de exacte afstand in baseparen. De recombinatiefrequentie komt nooit boven 50%; genen die zo ver uit elkaar liggen, gedragen zich als ongekoppeld.
 
-- In alle bovenstaande voorbeelden is DNA gemanipuleerd
+**Controlevragen.**
 
-- Bij manipulatie verander je genetische eigenschappen van een organisme met behulp van experimentele methodes
+- Bij een testkruising tel je 1000 nakomelingen, waarvan 80 recombinant. Hoe ver liggen de genen uit elkaar? *(8 cM.)*
+- Gen A–B is 12 cM, B–C 5 cM en A–C 7 cM. Wat is de volgorde? *(A–C–B: C ligt tussen A en B.)*
 
-- Dit kan door bijvoorbeeld:
+### **Allelfrequenties en het hardy-weinbergevenwicht**
 
-- (nieuw) DNA in te brengen
+**Kern.** In een populatie die aan een aantal voorwaarden voldoet, blijven allel- en genotypefrequenties van generatie op generatie gelijk. Met twee allelen geldt p + q = 1 en p² + 2pq + q² = 1.
 
-- DNA te verwijderen
+**Allelfrequentie berekenen.** Een bloemenpopulatie van 500 planten heeft 320 rode (CᴿCᴿ), 160 roze (CᴿCᵂ) en 20 witte (CᵂCᵂ) bloemen. Dat zijn 1000 allelen.
 
-- Stoffen toe te voegen die expressie verhogen of juist blokkeren
+- Cᴿ: 2 × 320 + 160 = 800, dus p = 0,8.
+- Cᵂ: 2 × 20 + 160 = 200, dus q = 0,2.
 
-*Bron: Les 05_Vectoren en Restrictie Enzymen.pptx, slide 19.*
+**Verwachte genotypefrequenties in de volgende generatie.**
 
-#### Korte opdracht over Ethiek en DNA (10 min)
+| Genotype | Berekening | Frequentie | Fenotype |
+| :-- | :-- | :-: | :-- |
+| CᴿCᴿ | p² = 0,8 × 0,8 | 0,64 | Rood |
+| CᴿCᵂ | 2pq = 2 × 0,8 × 0,2 | 0,32 | Roze |
+| CᵂCᵂ | q² = 0,2 × 0,2 | 0,04 | Wit |
 
-- Discussieer per 3-4 studenten de volgende stellingen. Geef aan of je het persoonlijk eens of niet eens bent en beargumenteer waarom.
+Terug van genotypen naar allelen: p = f(CᴿCᴿ) + ½ f(CᴿCᵂ) = 0,64 + 0,16 = 0,8.
 
-- Stelling 1: Bij geboorte moet elke baby DNA afstaan zodat er een DNA profiel gemaakt kunnen worden en we over 20 jaar precies weten wie welke inbraak of moord gepleegd heeft.
+**Voorwaarden voor hardy-weinberg.**
 
-- Stelling 2: Met de CRISPR-CAS techniek kunnen we het DNA van embroys aanpassen om ziekmakende mutaties te corrigeren. We kunnen hiermee ook baby blauwe kleur ogen geven of heel slim maken. Dit moet gewoon kunnen.
+1. Geen mutaties.
+2. Willekeurige partnerkeuze.
+3. Geen natuurlijke selectie.
+4. Een zeer grote populatie (geen genetische drift).
+5. Geen migratie (geen genenstroom).
 
-*Bron: Les 05_Vectoren en Restrictie Enzymen.pptx, slide 20.*
+Wijken de waargenomen frequenties duidelijk af van de berekende, dan is aan minstens één voorwaarde niet voldaan.
 
-#### Restrictie enzymen zijn onmisbaar bij genetische manipulatie
+**Meer dan twee allelen.** Bij n allelen zijn er n(n + 1)/2 genotypen. Een STR-marker met 15 bekende allelen heeft dus 15 × 16 / 2 = 120 mogelijke genotypen. Lang niet alle genotypen worden in een steekproef gezien: in een onderzoek naar een marker met 20 gerapporteerde allelen (210 mogelijke genotypen) zag men bij 733 personen maar 8 allelen en 21 genotypen. Voor een STR met 5 tot 15 allelen zijn 100 tot 150 DNA-monsters van niet-verwante personen genoeg om de allelfrequenties te schatten.
 
-- Restrictie enzymen worden ook wel restrictie endonucleases genoemd
+**Veelgemaakte fouten.**
 
-- Deze enzymen herkennen specifieke DNA sequenties en kunnen hier chemische verbindingen verbreken
+- Bij de heterozygoot 2pq vergeten en alleen pq nemen.
+- q bepalen uit het aantal witte planten alleen: dat geeft q², niet q.
 
-- In de moleculaire genetica worden deze enzymen veel gebruikt om bijv:
+**Controlevragen.**
 
-- De aanwezigheid van een specifiek stuk DNA aan te tonen
+- In een populatie heeft 1 op de 2500 mensen een recessieve aandoening. Hoe vaak komen dragers voor? *(q² = 1/2500, q = 0,02, p = 0,98; 2pq ≈ 0,039, ongeveer 1 op 25.)*
+- Hoeveel genotypen zijn er bij 6 allelen? *(6 × 7 / 2 = 21.)*
 
-- Uiteindes aan het DNA te creëren zodat deze gebruikt kunnen worden om bijvoorbeeld te kunnen kloneren
+### **De bewijskracht van een DNA-match**
 
-*Bron: Les 05_Vectoren en Restrictie Enzymen.pptx, slide 23.*
+**Kern.** Met de allelfrequenties bereken je hoe vaak een profiel in de populatie voorkomt. Door de kansen per marker te vermenigvuldigen (productregel) krijg je de random match probability (RMP); het omgekeerde is de likelihood ratio (LR).
 
-#### Ontdekking van restrictie enzymen
+**Uitgewerkt voorbeeld.**
 
-- Eerste ontdekking in de vroege 1950s
+| Marker | Genotype | Allelfrequenties | Genotypefrequentie |
+| :-- | :-- | :-- | :-- |
+| D2S1338 | 24, 25 | p = 0,10; q = 0,12 | 2pq = 2 × 0,10 × 0,12 = 0,024 |
+| D13S317 | 11, 14 | | 0,034 |
+| **Beide** | | | 0,024 × 0,034 = 0,000816 |
 
-- Experimenten lieten zien dat bacterien viraal DNA konden afbreken terwijl hun eigen chromosomaal DNA niet geknipt werd.
+- RMP = 0,000816: ongeveer 0,08% van de onverwante mensen heeft dit profiel op deze twee markers.
+- LR = kans op dit profiel als de verdachte de donor is (1) gedeeld door de RMP = 1 / 0,000816 ≈ 1225.
+- Bij een homozygoot gebruik je p² in plaats van 2pq.
 
-- We noemen dit: “Host controlled restriction”
+| LR | Steun voor de hypothese dat de verdachte de donor is |
+| :-- | :-- |
+| 1–10 | Beperkt |
+| 10–100 | Matig |
+| 100–1000 | Sterk |
+| Meer dan 1000 | Zeer sterk |
 
-*Bron: Les 05_Vectoren en Restrictie Enzymen.pptx, slide 24.*
+Met 13 CODIS-markers kom je al snel op een LR van rond 10¹⁴ tot 10¹⁵. Toch blijft het een theoretische waarde: de productregel veronderstelt dat de markers onafhankelijk zijn en dat de populatie in hardy-weinbergevenwicht is. Familieleden lijken meer op elkaar dan willekeurige mensen, dus de kans op een toevallige match met een broer is veel groter.
 
-#### Herkenningssequenties
+**Veelgemaakte fouten.**
 
-- Restrictie enzymen herkennen DNA op specifieke sequenties
+- De RMP verwarren met de kans dat de verdachte onschuldig is. De RMP zegt hoe zeldzaam het profiel is, niet hoe waarschijnlijk schuld is.
+- De productregel toepassen op twee markers die dicht bij elkaar op hetzelfde chromosoom liggen.
 
-- Deze sequenties zijn 4,6,8,10 of 12 nucleotides lang
+**Controlevragen.**
 
-- Meestal zijn de sequenties palindromisch wat betekent dat de herkenningssites op dubbelstrengs DNA van 5-3 hetzelfde is
+- Een persoon is homozygoot 8 op een marker met allelfrequentie 0,2. Wat is de genotypefrequentie? *(p² = 0,04.)*
+- Een profiel heeft RMP = 1 op 50 000. Wat is de LR en hoe beoordeel je die? *(50 000: zeer sterke steun.)*
 
-- De Phosphodiester binding wordt verbroken op de plek van de twee pijltjes
+### **Bronnen bij Les 12**
 
-*Bron: Les 05_Vectoren en Restrictie Enzymen.pptx, slide 26.*
+Slides "Les 12 – Genetica 2"; Campbell, hoofdstuk over de chromosomale basis van overerving. Correctie: in een slide over hardy-weinberg staat dat 4% van de planten rode bloemen krijgt; dat is wit (CᵂCᵂ).
 
-### Herkenningssequentie EcoRI
+## **Les 13 – Themales Biotechnologie**
 
-#### Hoe knipt ie dan?
+### **Waar de les over gaat**
 
-- New England Biolabs: Dé website voor Restrictie enzymen
+De themales hoort bij het project (LU3) en laat zien hoe de technieken uit LU1 samenkomen in echt onderzoek. Het verhaal: hoe Nederlandse onderzoekers bakkersgist leerden om xylose, een suiker uit plantenafval, om te zetten in ethanol. Onderweg komen biobrandstoffen, de koolstofkringloop, het verschil tussen klassieke en moderne biotechnologie, cDNA, PCR met restrictieplaatsen in de primers, een shuttlevector en gerichte evolutie aan bod.
 
-- Hier zie je de herkenningssequentie én wijze van knippen
+### **Biobrandstof en de koolstofkringloop**
 
-*Bron: Les 05_Vectoren en Restrictie Enzymen.pptx, slide 29.*
+**Kern.** Bio-ethanol bevat koolstof die een plant kort geleden uit de lucht heeft gehaald. Bij verbranding komt die koolstof terug in de korte kringloop, terwijl fossiele brandstof koolstof toevoegt die miljoenen jaren buiten de kringloop zat.
 
-### Resultaat na knip
+**Uitleg.** Veel auto's rijden nog op benzine of diesel. Om de uitstoot te beperken verplichten Europese richtlijnen (onder andere de Renewable Energy Directive en de Fuel Quality Directive) een aandeel hernieuwbare brandstof. Sinds 1 oktober 2019 is E10 in Nederland de standaard: Euro 95 met maximaal 10% ethanol.
 
-#### Naamgeving
+**Rekenvoorbeeld: CO₂ per kilogram brandstof.**
 
-- Wanneer er na een knip stukken single strand overblijven dan noemen we dit
+| | Octaan (model voor benzine) | Ethanol |
+| :-- | :-- | :-- |
+| Verbranding | C₈H₁₈ + 12,5 O₂ → 8 CO₂ + 9 H₂O | C₂H₅OH + 3 O₂ → 2 CO₂ + 3 H₂O |
+| Molmassa | 114,23 g/mol | 46,07 g/mol |
+| Mol per kg | 1000 / 114,23 = 8,75 mol | 1000 / 46,07 = 21,7 mol |
+| CO₂ per kg | 8 × 8,75 = 70 mol | 2 × 21,7 = 43,4 mol |
 
-- Sticky Ends
+Per kilogram geeft ethanol dus minder CO₂, maar het levert ook minder energie: ongeveer twee derde van benzine per liter. Per gereden kilometer is het verschil in directe uitstoot daardoor klein. De echte winst zit in de herkomst van de koolstof, en die bereken je met een levenscyclusanalyse waarin teelt, transport en productie meetellen.
 
-- Aan de 5’-kant steekt de single strand uit. Dit noemen we een
+**Controlevragen.**
 
-- 5’-overhang
+- Waarom is "minder CO₂ per kilogram" geen goede maat om ethanol met benzine te vergelijken? *(Ethanol levert minder energie per kilogram, dus je hebt er meer van nodig voor dezelfde afstand.)*
 
-*Bron: Les 05_Vectoren en Restrictie Enzymen.pptx, slide 32.*
+### **Klassieke en moderne biotechnologie**
 
-#### Blunt Knippers
+**Kern.** Klassieke biotechnologie gebruikt organismen zoals ze zijn om producten te maken. Moderne biotechnologie grijpt in het DNA in om eigenschappen toe te voegen of weg te halen.
 
-Restrictie enzymen die “blunt” knippen resulteren in GEEN sticky ends op het DNA
+| | Klassiek | Modern |
+| :-- | :-- | :-- |
+| Hoe | Organismen of hun enzymen gebruiken in een proces | Gericht het DNA veranderen |
+| Sinds | Duizenden jaren | Ongeveer een halve eeuw, na de ontdekking van de dubbele helix |
+| Voorbeelden | Brood, kaas, wijn, yoghurt, ethanol uit suiker met gewone gist | Gist met een vreemd gen, insuline uit bacteriën |
 
-*Bron: Les 05_Vectoren en Restrictie Enzymen.pptx, slide 33.*
+### **Eerste en tweede generatie biomassa**
 
-### Blunt Knippers
+**Kern.** Eerstegeneratie-biobrandstof wordt gemaakt van makkelijke suikers uit voedselgewassen en concurreert met voedsel. Tweede generatie gebruikt reststromen zoals stro en hout, maar daar zitten de suikers vast in de celwand.
 
-#### Knippers die een 3’-overhang geven
+**Uitleg.** De celwand bestaat uit cellulose (lange ketens glucose), hemicellulose en lignine. Hemicellulose is opgebouwd uit verschillende suikers: glucose, galactose, mannose, rhamnose, arabinose en vooral xylose, de meest voorkomende suiker in grassen en loofhout. Bakkersgist vergist glucose uitstekend, maar mist de genen om xylose af te breken. Sommige schimmels en bacteriën kunnen dat wel, maar die maken geen ethanol. Zonder xylosevergisting blijft dus een groot deel van de suiker in reststromen onbenut.
 
-- PstI
+**Controlevragen.**
 
-- Opdracht: wat is het resultaat van deze knip? Teken het voor jezelf uit.
+- Wat bedoelt men met het food-versus-fueldebat? *(Eerstegeneratiebrandstof gebruikt landbouwgrond en gewassen die ook voedsel hadden kunnen zijn.)*
+- Waarom is xylose het knelpunt bij tweede generatie? *(Het is een groot deel van de suiker in hemicellulose, en gewone gist kan het niet vergisten.)*
 
-*Bron: Les 05_Vectoren en Restrictie Enzymen.pptx, slide 35.*
+### **Het onderzoek: een gen uit olifantenmest**
 
-#### Even oefenen - vul de tabel aan
+**Kern.** Onderzoekers van de TU Delft vonden in een anaerobe schimmel uit olifantenmest (*Piromyces* sp. E2) een xylose-isomerase. Ze kloneerden het gen (XylA) in bakkersgist, zodat die xylose kon gaan omzetten.
 
-- Naam enzym | Herkennings Sequentie 5’3’ | Welke knip maakt ie? | Sticky of blunt? | Welke overhang?
+**Waarom olifantenmest?** Olifanten eten gras en hout, maar verteren het niet zelf; dat doen micro-organismen in hun darm. Daar zitten dus organismen die plantensuikers efficiënt afbreken. De meeste eukaryoten zetten xylose om via twee stappen (xylosereductase en xylitoldehydrogenase), waarbij gist in een cofactor-onbalans komt. *Piromyces* bleek in één stap te werken met xylose-isomerase, een route die je vooral van bacteriën kent.
 
-- EcoRI | G↓AATTC
+**Stappen van het kloneren.**
 
-- BamHI | G↓GATTC
+1. **mRNA isoleren** uit de schimmel en daarvan **cDNA** maken met reverse transcriptase. cDNA heeft geen intronen, omdat het van rijp mRNA komt; het poly-A-staartje dient als aanhechtingsplaats voor een oligo-dT-primer.
+2. **cDNA-bank** maken en ongeveer 150 klonen sequencen.
+3. **Vergelijken met een database** (alignment): één kloon leek op xylose-isomerase van bacteriën en planten. Het insert was 1669 bp, met een open leesraam voor een eiwit van 437 aminozuren (49,4 kDa), en het eiwit had ook echt enzymactiviteit.
+4. **PCR** van het gen met primers waarin een restrictieplaats is ingebouwd.
+5. **Knippen en ligeren** van insert en vector, **transformeren** naar *E. coli*, plasmide isoleren en controleren, en daarna **transformeren** naar gist.
 
-- HindIII | A↓AGCTT
+**Primers met restrictieplaatsen.** Aan het 5′-uiteinde van een primer kun je extra basen zetten die niet aan het template binden. Na de PCR zitten die in elk product. In dit onderzoek bevatte de forward primer een NaeI-plaats (GCCGGC) vlak voor het startcodon ATG, en de reverse primer een XbaI-plaats (TCTAGA) met een deel van het stopcodon. Zo kun je het product knippen en gericht in de vector plakken.
 
-- HaeIII | GG↓CC
+**Rekencontrole.** 437 aminozuren × ongeveer 110 Da ≈ 48 kDa, in de buurt van de opgegeven 49,4 kDa. Het open leesraam is 437 × 3 + 3 (stop) = 1314 bp, dus het insert van 1669 bp bevat ook niet-vertaalde stukken.
 
-- PstI | CTGCA↓G
+**Controlevragen.**
 
-*Bron: Les 05_Vectoren en Restrictie Enzymen.pptx, slide 36.*
+- Waarom gebruik je cDNA en geen genomisch DNA als je een eukaryoot gen wilt kloneren voor expressie? *(cDNA heeft geen intronen; een gastheer als* E. coli *kan niet spliceren.)*
+- Waarom zet je extra basen vóór de restrictieplaats aan het 5′-uiteinde van een primer? *(Restrictie-enzymen knippen slecht vlak aan het uiteinde van een DNA-molecuul; een paar extra basen geeft ze houvast.)*
 
-### Kernvraag
+### **De shuttlevector**
 
-#### Noem de kenmerken van een plasmide en de onderdelen die een vector voor kloneren nodig heeft.
+**Kern.** Een shuttlevector kan in twee organismen repliceren en geselecteerd worden. Zo vermeerder en controleer je het construct in *E. coli* en breng je het daarna over naar gist.
 
-- Een plasmide is een klein, circulair, dubbelstrengs DNA-molecuul dat los van het chromosoom in de bacterie zit en zelfstandig repliceert.
+| Onderdeel | Werkt in | Functie |
+| :-- | :-- | :-- |
+| pUC-origin | *E. coli* | Replicatie in hoog kopieaantal |
+| Ampicillineresistentiegen | *E. coli* | Selectie op ampicilline |
+| 2µ-origin | Gist | Replicatie in hoog kopieaantal |
+| URA3 | Gist | Selectie: de giststam mist zelf een werkend URA3 en groeit zonder uracil alleen als hij het plasmide heeft |
+| Promoter en terminator | Gist | Expressie van het insert |
+| Multiple cloning site | | Plaats voor het insert |
 
-- Een kloneervector heeft daarvoor een origin of replication, een selectiemarker (vaak een antibioticumresistentiegen) en een multiple cloning site met herkenningsplaatsen voor restrictie-enzymen.
+Antibiotica werken slecht als selectie bij gist; daarom gebruik je een auxotrofe marker zoals URA3.
 
-- Vaak zit er ook een reportergen of promoter bij, bijvoorbeeld lacZ voor blauw-witselectie of een induceerbare promoter voor eiwitproductie.
+**Controlevragen.**
 
-> **Aanvulling.** Plasmiden zijn niet alleen voor bacteriën: voor gist, plant- en diercellen bestaan vergelijkbare vectoren, en voor sommige toepassingen virale vectoren.
+- Op welk medium selecteer je getransformeerde gist met een URA3-plasmide? *(Een medium zonder uracil.)*
+- Waarom transformeer je eerst *E. coli* en pas daarna gist? *(In* E. coli *kun je snel veel plasmide maken en de juiste kloon controleren voordat je gist transformeert.)*
 
-*Bron: Les 05_Vectoren en Restrictie Enzymen.pptx.*
+### **Van zwak resultaat naar werkende stam: gerichte evolutie**
 
-#### Hoe werken restrictie-enzymen, en wat betekent de naam EcoRI?
+**Kern.** De eerste giststammen hadden maar weinig enzymactiviteit. Met een betere promoter en daarna gerichte evolutie ontstond een stam die xylose anaeroob tot ethanol vergist.
 
-- Een restrictie-enzym herkent een korte, specifieke sequentie in dubbelstrengs DNA, meestal palindromisch, en knipt de fosfodiesterbinding op een vaste plek in die sequentie.
+**Verloop.**
 
-- In de naam staat de eerste letter voor het geslacht en de volgende twee voor de soort van de bacterie waaruit het komt (Escherichia coli), daarna de stam (R) en met een Romeins cijfer het hoeveelste enzym uit die stam (I).
+1. De eerste transformanten hadden lage activiteit (4 tot 39 nmol xylulose per minuut per mg eiwit).
+2. Een nieuw plasmide met een sterkere promoter en een goed stopcodon gaf stammen met 300 tot 1100 nmol per minuut per mg, die aeroob op xylose groeiden. Aerobe groei levert echter geen ethanol op.
+3. **Gerichte evolutie**: de stam werd lang gekweekt onder selectiedruk, zodat spontane mutaties die de groei op xylose verbeterden de overhand kregen. Na ongeveer 80 dagen groeide hij 24 keer zo snel op xylose, nog steeds aeroob.
+4. Herhaling onder micro-aerobe en daarna anaerobe omstandigheden leverde een stam die xylose anaeroob vergist tot ethanol, ongeveer even goed als de wildtype stam op glucose.
 
-- Van nature beschermen die enzymen de bacterie tegen vreemd DNA, zoals dat van bacteriofagen; het eigen DNA is door methylering beschermd.
+**Wat er nog moest gebeuren.** Uitzoeken welke mutaties het effect gaven, het gen in het genoom zetten in plaats van op een plasmide, het overzetten naar een robuuste industriële stam die tegen remmende stoffen uit plantenafval kan, de opbrengst verder verhogen, en combineren met routes voor andere hemicellulosesuikers zoals arabinose. Het einddoel: een robuuste giststam die efficiënt ethanol maakt uit tweedegeneratie-biomassa.
 
-> **Aanvulling.** Zonder restrictie-enzymen is gericht kloneren niet mogelijk: zij maken de knippunten waarmee je een insert en een vector op elkaar kunt laten passen.
+**Controlevragen.**
 
-*Bron: Les 05_Vectoren en Restrictie Enzymen.pptx.*
+- Wat is het verschil tussen gerichte evolutie en genetische modificatie? *(Bij gerichte evolutie verander je het DNA niet zelf, maar selecteer je spontane mutanten onder een gekozen stress; bij modificatie breng je de verandering zelf aan.)*
+- Waarom levert aerobe groei op xylose nog geen bio-ethanol op? *(Met zuurstof verbrandt gist de suiker tot CO₂ en water; ethanol ontstaat bij vergisting zonder zuurstof.)*
 
-**Wat is het verschil tussen een blunt cutter en een enzym dat overhangs geeft, en wat betekent dat voor kloneren?**
+### **Bronnen bij Les 13**
 
-- Een blunt cutter knipt beide strengen op dezelfde positie: je krijgt rechte uiteinden zonder enkelstrengs stuk.
+Slides "Themales Biotechnologie"; publicaties van de TU Delft-groep over xylose-isomerase in *Saccharomyces cerevisiae* (2003 en 2004), zoals in de les aangehaald.
 
-- Een enzym dat versprongen knipt, laat een enkelstrengs uiteinde over: een 5′-overhang of een 3′-overhang, de zogenoemde sticky ends.
+## **Les 14 – Themales Oncologie**
 
-- Sticky ends zijn complementair aan elke andere sticky end van hetzelfde enzym, dus insert en vector plakken gericht en efficiënt aan elkaar; blunt ends ligeren wel, maar ongericht en met lagere efficiëntie, omdat elk blunt uiteinde op elk ander past.
+### **Waar de les over gaat**
 
-> **Aanvulling.** Om te voorkomen dat de vector zich weer op zichzelf sluit, kun je met twee verschillende enzymen knippen of de uiteinden defosforyleren.
+Deze themales uit het project laat zien dat kanker een genetische ziekte is. De les behandelt wat kanker is, hoe mutaties zich ophopen, het verschil tussen tumorsuppressorgenen en oncogenen, de two-hit-hypothese aan de hand van retinoblastoom, verlies van heterozygotie, DNA-herstel en de manieren waarop een proto-oncogen een oncogen wordt. De slides zijn in het Engels.
 
-*Bron: Les 05_Vectoren en Restrictie Enzymen.pptx.*
+### **Wat is kanker?**
 
-## Les 6 – Transcriptie
+**Kern.** Kanker is een ziekte waarbij abnormale cellen ongeremd delen en omliggend weefsel kunnen binnendringen en uitzaaien. Een goedaardige tumor blijft binnen zijn basale lamina; een kwaadaardige breekt erdoorheen.
 
-28 onderdelen · Theorietoets.
+**Uitleg.** Een tumor (neoplasie, letterlijk "nieuwe groei") is niet altijd kanker. Pas als de cellen door de basale lamina breken, een laag extracellulaire matrix onder het epitheel, spreek je van een maligne tumor. Kankercellen verwerven een reeks eigenschappen, de *hallmarks of cancer*: zelf groeisignalen geven, remsignalen negeren, apoptose ontwijken, onbeperkt delen, bloedvaten aantrekken, en weefsel binnendringen en uitzaaien. Daarvoor zijn meerdere mutaties nodig.
 
-### Transcriptie
+### **Kanker als genetische ziekte**
 
-#### Herhaling: DNA Replicatie (5-10 min)
+**Kern.** Een cel wordt pas een kankercel na een opeenstapeling van mutaties. Als ook de reparatie- en controlemechanismen geraakt zijn, wordt het genoom instabiel en gaat de opeenstapeling steeds sneller.
 
-- Wat zijn de tien namen van de enzymen/eiwitten/onderdelen van de nummers in het figuur hiernaast?
+**Uitleg.** Een mutatie is een verandering in het DNA. Mutaties ontstaan door fouten bij de replicatie, of door schade die niet goed wordt hersteld. Bronnen van schade zijn onder andere uv-licht, röntgenstraling, stoffen in tabaksrook en sommige virussen. In gevorderde tumoren zitten veel mutaties, en door de genetische instabiliteit kunnen verschillende delen van één tumor verschillende mutaties hebben. Het aantal mutaties verschilt sterk per tumortype: van ongeveer 0,3 per miljoen basen bij acute myeloïde leukemie tot ongeveer 8 per miljoen bij plaveiselcelcarcinoom van de long. Tumorcellen hebben vaak ook grote chromosoomafwijkingen, die in een karyogram (bijvoorbeeld met spectral karyotyping) direct zichtbaar zijn.
 
-- Beschrijf voor jezelf ook de functie
+**Erfelijk of niet?**
 
-> **Aanvulling.** In prokaryotes, DNA polymerase is functionally linked to helicase via accessory proteins (like τ subunit).In eukaryotes, DNA polymerase and helicase work closely but are not directly attached.
+| | Sporadisch | Erfelijk (familiair) |
+| :-- | :-- | :-- |
+| Aandeel | 90–95% | 5–10% |
+| Oorzaak | Somatische mutaties, ontstaan tijdens het leven | Een kiembaanmutatie, geërfd van een ouder, in alle lichaamscellen |
+| Voorbeelden | De meeste vormen van long-, darm- en huidkanker | BRCA1/BRCA2 (borst- en eierstokkanker), lynchsyndroom (HNPCC, darmkanker), FAP |
 
-*Bron: Les 06_Transcriptie.pptx, slide 4.*
+Mutaties in lichaamscellen worden niet doorgegeven aan kinderen; alleen kiembaanmutaties wel.
 
-#### De Genetische code: DNA én RNA
+**Controlevragen.**
 
-- Genen op het DNA bevatten de instructies om specifieke eiwitten te synthetiseren
+- Waarom stijgt de kans op kanker sterk met de leeftijd? *(Er is tijd nodig om meerdere mutaties in één cellijn te verzamelen.)*
+- Wat is het verschil tussen een somatische en een kiembaanmutatie? *(Een somatische mutatie zit alleen in de cel waarin hij ontstond en haar nakomelingen; een kiembaanmutatie zit in alle cellen en kan doorgegeven worden.)*
 
-- Eiwitten kunnen echter niet direct uit DNA gesynthetiseerd worden
+### **Oncogenen en tumorsuppressorgenen**
 
-- De brug tussen DNA en eiwit synthese is RNA
+**Kern.** Proto-oncogenen geven normaal het gaspedaal van de celdeling; door een mutatie die ze te actief maakt worden ze oncogenen. Tumorsuppressorgenen zijn de rem; kanker ontstaat als die uitvalt.
 
-*Bron: Les 06_Transcriptie.pptx, slide 5.*
+| | Oncogen | Tumorsuppressorgen (TSG) |
+| :-- | :-- | :-- |
+| Normale functie | Groei stimuleren (groeifactoren, receptoren, signaaleiwitten) | Celcyclus remmen, DNA-herstel, apoptose, differentiatie |
+| Soort mutatie | Winst van functie (activering, overexpressie) | Verlies van functie |
+| Op celniveau | Dominant: één gemuteerde kopie is genoeg | Recessief: beide kopieën moeten uitvallen |
+| Vergelijking | Gaspedaal klemt | Rem kapot |
+| Voorbeelden | MYC, RAS, BCR-ABL, HER2 | RB, TP53, BRCA1, BRCA2 |
 
-#### DNA
+Een gen uitschakelen is veel makkelijker dan een gen overactief maken: bijna elke mutatie kan een eiwit kapotmaken, maar maar weinig mutaties maken het juist actiever. Daarom zijn TSG-mutaties in tumoren zo gewoon. Vroeger heetten TSG's ook wel anti-oncogenen.
 
-- RNA
+**Controlevragen.**
 
-- Eiwit
+- Waarom gedraagt een TSG-mutatie zich op celniveau recessief? *(Eén werkende kopie maakt genoeg remeiwit om de cel onder controle te houden.)*
+- Waarom kan een erfelijke TSG-mutatie toch dominant overerven in een stamboom? *(De aanleg erft dominant over: wie de mutatie erft, heeft in elke cel al één kapotte kopie, en de kans dat ergens de tweede uitvalt is groot.)*
 
-- RNA is de brug tussen genen en de eiwitten waarvoor ze coderen
+### **De two-hit-hypothese en retinoblastoom**
 
-- Transcriptie
+**Kern.** Voor het uitvallen van een tumorsuppressorgen zijn twee "hits" nodig, één in elke kopie. Wie de eerste hit erft, heeft maar één extra mutatie nodig en krijgt de tumor eerder en vaker.
 
-- (“overschrijven”)
+**Retinoblastoom** is een oogtumor bij jonge kinderen, met een incidentie van ongeveer 1 op 20 000.
 
-- Translatie
+| | Erfelijke vorm (ongeveer 40%) | Sporadische vorm (ongeveer 60%) |
+| :-- | :-- | :-- |
+| Eerste hit | Geërfd, in alle cellen | Somatisch, in één cel |
+| Tweede hit | Somatisch, in één van de ongeveer 10⁸ netvliescellen | Somatisch, in dezelfde cel |
+| Kans op een tumor | Zeer groot | Klein |
+| Typisch beeld | Jong, vaak in beide ogen en meerdere tumoren | Ouder, één tumor in één oog |
 
-- (“vertalen”)
+Kinderen die genezen zijn van retinoblastoom in beide ogen hebben later een veel hoger risico op andere tumoren, omdat al hun cellen de eerste hit dragen.
 
-- Definitie: de synthese (productie) van RNA op basis van de DNA code
+**Controlevragen.**
 
-- Definitie: de synthese (productie) van een polypeptide op basis van de RNA code
+- Waarom komt de erfelijke vorm vaak in beide ogen voor? *(Alle netvliescellen dragen al één hit; met zo veel cellen gebeurt de tweede hit vaak in meerdere cellen.)*
 
-*Bron: Les 06_Transcriptie.pptx, slide 6.*
+### **Hoe de tweede, gezonde kopie verloren gaat**
 
-### Uracil vs Thymine
+**Kern.** De tweede hit hoeft geen nieuwe puntmutatie te zijn. Vaak gaat het gezonde allel verloren door recombinatie, genconversie of het verlies van een chromosoom: verlies van heterozygotie (LOH).
 
-#### De bouw van RNA moleculen
+| Mechanisme | Wat er gebeurt |
+| :-- | :-- |
+| Tweede mutatie | Een nieuwe puntmutatie of kleine deletie in het wildtype allel |
+| Mitotische recombinatie | Crossing-over tussen homologen in een delende cel, waarna een dochtercel twee kopieën van het mutante stuk krijgt |
+| Genconversie | Bij herstel wordt de wildtype sequentie overschreven met die van het mutante allel |
+| Non-disjunctie | Het chromosoom met het wildtype allel gaat verloren; soms wordt het mutante chromosoom verdubbeld |
+| Promotermethylering | Het wildtype allel wordt epigenetisch stilgelegd |
 
-- Single stranded  zelf geen complementaire streng
+**LOH aantonen met RFLP.** Neem een marker vlak bij het gen waarop de patiënt in gezond weefsel heterozygoot is: na knippen met een restrictie-enzym zie je twee banden. In het tumor-DNA is één van die twee banden verdwenen. Dat laat zien dat de tumor dat stuk van één ouder kwijt is.
 
-- RNA moleculen kunnen wel met zichzelf bindingen aangaan en zo complexe structuren vormen => secundaire structuren
+**Controlevragen.**
 
-*Bron: Les 06_Transcriptie.pptx, slide 11.*
+- In bloed zie je bij een marker banden van 3,2 en 2,1 kb, in de tumor alleen 3,2 kb. Wat concludeer je? *(Verlies van heterozygotie: de tumor is het chromosoomstuk met het 2,1-kb-allel kwijt.)*
+- Waarom heb je voor een LOH-analyse een marker nodig waarop de patiënt heterozygoot is? *(Bij een homozygoot zie je geen verschil als één kopie verdwijnt.)*
 
-#### Veel verschillende soorten RNA moleculen
+### **DNA-herstel**
 
-- 10-30 pg totaal RNA per cel aanwezig
+**Kern.** Verschillende soorten schade vragen om verschillende herstelsystemen. Valt een systeem uit, dan hopen mutaties zich sneller op.
 
-- Ribosomal RNA (rRNA)  80-85% van het totaal
+**Uitleg.** Base-excisieherstel herstelt losse beschadigde basen, nucleotide-excisieherstel verwijdert grotere vervormingen zoals uv-schade, mismatch-reparatie corrigeert replicatiefouten, en breuken in beide strengen worden hersteld door homologe recombinatie of door het direct aan elkaar zetten van de uiteinden. Bij xeroderma pigmentosum werkt het nucleotide-excisieherstel niet (homozygoot defect). Patiënten krijgen al jong uitgebreide huidafwijkingen op plekken die aan zon blootstaan, en vaak melanomen en basaalcelcarcinomen. Bij lynchsyndroom werkt de mismatch-reparatie niet goed, en BRCA1 en BRCA2 zijn betrokken bij het herstel van dubbelstrengsbreuken.
 
-- 18S
+**Controlevragen.**
 
-- 5.8S
+- Waarom krijgen patiënten met xeroderma pigmentosum huidkanker juist op plekken die aan de zon blootstaan? *(Uv-schade wordt niet hersteld, dus juist daar hopen mutaties zich op.)*
 
-- 28S
+### **Van proto-oncogen naar oncogen**
 
-- low molecular weight RNA  15% van het totaal
+**Kern.** Een proto-oncogen wordt een oncogen doordat het eiwit te veel wordt gemaakt of te actief wordt. Dat kan door genamplificatie, een translocatie, een fusiegen of een puntmutatie; virussen spelen daarbij soms een rol.
 
-- transfer RNA (tRNA)
+| Mechanisme | Gevolg | Voorbeeld |
+| :-- | :-- | :-- |
+| Genamplificatie | Veel kopieën, veel eiwit | N-MYC bij neuroblastoom: meer kopieën, slechtere overleving |
+| Translocatie naar een sterke promoter | Normaal eiwit, maar veel te veel | Burkittlymfoom: t(8;14) zet MYC onder de altijd actieve regulatie van het immunoglobuline-zwareketengen |
+| Fusiegen | Nieuw eiwit met ontspoorde activiteit | Philadelphiachromosoom, t(9;22): BCR-ABL, een tyrosinekinase dat altijd aan staat |
+| Puntmutatie | Hyperactief eiwit | Een RAS-eiwit dat niet meer uitschakelt; een afgeknotte receptor die blijft vuren |
+| Virus | Integratie in het genoom of virale eiwitten die de rem uitschakelen | HPV bij baarmoederhalskanker; EBV, in combinatie met malaria, bij burkittlymfoom |
 
-- small nuclear RNA (snRNA)
+Bij oncogenen zie je vaak een dosiseffect: meer kopieën betekent een agressievere tumor. Dat is bij tumorsuppressorgenen niet zo.
 
-- microRNA
+**Receptoren als oncogenen.** Groeifactorreceptoren geven na binding van hun ligand een signaal voor groei of migratie. Een receptor wordt oncogeen als hij zonder ligand blijft vuren, als er veel te veel van zijn (overexpressie, zoals HER2 bij een deel van de borstkankers), of als de tumorcel zijn eigen groeifactor maakt en zichzelf stimuleert (autocriene signalering).
 
-- messenger RNA (mRNA)  1-5% van het totaal
+**Veelgemaakte fouten.**
 
-- Bouwstenen van de Ribosoom; het complex waar eiwit synthese plaatsvindt.
+- Denken dat bij een translocatie altijd het eiwit verandert. Bij burkittlymfoom is het MYC-eiwit normaal; alleen de hoeveelheid is veel te groot.
+- Het Philadelphiachromosoom alleen aan ALL koppelen. Het is het kenmerk van chronische myeloïde leukemie (CML) en komt ook voor bij een deel van de acute lymfatische leukemieën (ALL); de slides noemen ALL.
 
-- Aminozuur transport, RNA processing en genregulatie
+**Controlevragen.**
 
-- Codeert voor alle eiwitten
+- Wat is het verschil tussen de oncogene werking bij burkittlymfoom en bij het Philadelphiachromosoom? *(Burkitt: een normaal gen op de verkeerde plek, dus te veel eiwit. Philadelphia: een fusiegen dat een nieuw, ontspoord eiwit maakt.)*
+- Waarom is een oncogen op celniveau dominant? *(Eén overactieve kopie geeft al een permanent groeisignaal.)*
 
-*Bron: Les 06_Transcriptie.pptx, slide 12.*
+### **Bronnen bij Les 14**
 
-#### Messenger RNA: het boodschapper molecuul
-
-- Bij de ribosomen wordt de code van mRNA vertaald naar een specifieke volgorde van aminozuren om een eiwit te vormen (translatie). Alle details hierover komt in een volgende les aan de orde.
-
-- In verschillende type cellen komen verschillende mRNA moleculen tot expressie
-
-- De hoeveelheid mRNA kan tussen mRNAs heel erg verschillen
-
-- Expressie van 24 verschillende mRNAs in zebravisjes
-
-*Bron: Les 06_Transcriptie.pptx, slide 13.*
-
-#### Wetenschappelijke toepassingen
-
-- Gen expressie studies kunnen veel informatie verschaffen over hen functie
-
-- Onderzoek naar RNA expressie van specifieke genen kan indicatief zijn voor aanwezigheid van kanker
-
-- RNA-therapieën worden onderzocht voor de behandeling van een diversiteit van genetische aandoeningen. Door RNA rechtstreeks in cellen af te leveren (bijvoorbeeld door nanotechnologie), kunnen onderzoekers ziekten effectiever behandelen
-
-- mRNA-vaccins, zoals die tegen COVID-19, gebruiken mRNA om het immuunsysteem te trainen.
-
-- In forensisch context kan mRNA onderzoek gebruikt worden om te achterhalen welk specifiek lichaamsvloeistof of weefsel op een plaats delict is achtergelaten
-
-*Bron: Les 06_Transcriptie.pptx, slide 14.*
-
-#### Specifieke mRNA profielen bij weefsels
-
-- Hersenen
-
-- Long
-
-- Lever
-
-- Spier
-
-- Hart
-
-- Nier
-
-- Huid
-
-- Neg controle
-
-- Elke piek laat expressie van een specifiek gen zien. Elk weefsel heeft z’n eigen expressie patroon
-
-*Bron: Les 06_Transcriptie.pptx, slide 15.*
-
-#### Transcriptie – prokaryoot vs eukaryoot
-
-- In prokaryotes, translation of mRNA can begin before transcription has finished
-
-- In a eukaryotic cell, the nuclear envelope separates transcription from translation
-
-- Eukaryotic RNA transcripts are modified through RNA processing to yield the finished mRNA
-
-> **Aanvulling.** In prokaryotes, translation of mRNA can begin before transcription has finished In a eukaryotic cell, the nuclear envelope separates transcription from translation Eukaryotic RNA transcripts are modified through RNA processing to yield the finished mRNA
-
-*Bron: Les 06_Transcriptie.pptx, slide 17.*
-
-#### Transcriptie proces
-
-- Samengevat bestaat de transcriptie uit drie stappen:
-
-- Initiatie
-
-- Het enzym dat RNA synthetiseert (RNA Polymerase) bindt aan een specifieke site die we promotor noemen
-
-- Elongatie
-
-- RNA Polymerase voegt bouwstenen (nucleotide) toe in de richting van 5’ 3’
-
-- Terminatie
-
-- De transcriptie stopt wanneer het RNA-polymerase een terminatiesequentie in het DNA bereikt. Het nieuw gevormde RNA-molecuul wordt losgemaakt van het DNA en het DNA sluit zich weer
-
-*Bron: Les 06_Transcriptie.pptx, slide 23.*
-
-### 1: Initiatie - RNA Polymerase bindt aan promotor
-
-#### Initiatie in detail
-
-- De eukaryotische DNA sequentie waar het enzym RNA Polymerase kan binden om vervolgens RNA te synthetiseren
-
-- Echter: RNA Polymerase II kan alleen binden wanneer er eerst zogenaamde transcriptie factoren aan de promotor gebonden zijn. Sommige genen hebben een TATA box waaraan de transcriptiefactoren binden. TFs kunnen ook aan andere elementen binden.
-
-> **Aanvulling.** Figure 17.8 The initiation Promoters signal the transcriptional start point and usually extend several dozen nucleotide pairs upstream of the start point Transcription factors mediate the binding of RNA polymerase and the initiation of transcription The completed assembly of transcription factors and RNA polymerase II bound to a promoter is called a transcription initiation complex
-
-*Bron: Les 06_Transcriptie.pptx, slide 25.*
-
-### 2: Elongatie
-
-#### Elongatie
-
-Synthese vindt ook hier plaats in de richting van 3’.
-
-> **Aanvulling.** Figure 17.7-2 The stages of transcription: initiation, elongation, and termination (step 2)
-
-*Bron: Les 06_Transcriptie.pptx, slide 29.*
-
-#### 3: Terminatie
-
-De nieuwe keten wordt gesynthetiseerd tot de zogenaamde terminatie sequence. Deze is in prokaryoten anders als in eukaryoten
-
-> **Aanvulling.** Figure 17.7-3 The stages of transcription: initiation, elongation, and termination (step 3) The mechanisms of termination are different in bacteria and eukaryotes In bacteria, the polymerase stops transcription at the end of the terminator and the mRNA can be translated without further modification In eukaryotes, RNA polymerase II transcribes the polyadenylation signal sequence; the RNA transcript is released 10–35 nucleotides past this polyadenylation sequence
-
-*Bron: Les 06_Transcriptie.pptx, slide 31.*
-
-#### Terminatie in prokaryoten
-
-In het gevormde RNA ontstaat een stem-loop door een opeenvolging van heel veel G-C nucleotiden. De loop bind aan een eitwit dat ervoor zorgt dat het RNA polymerase het mRNA loslaar. Dit is 1 vorm van terminatie in bacterien.
-
-> **Aanvulling.** Figure 17.7-3 The stages of transcription: initiation, elongation, and termination (step 3) Dit is
-
-*Bron: Les 06_Transcriptie.pptx, slide 32.*
-
-#### Terminatie in eukaryoten
-
-- A A U A A A
-
-- AAUAAA is de herkenningssite voor stop transcriptie
-
-- Eiwitten binden aan het Poly A signaal en zorgen ervoor dat het mRNA losgeknipt wordt. Andere eiwitten voegen dan een poly A staart toe.
-
-- A A U A A A
-
-- A A A A A A A A A (n)
-
-- De Poly-A tail
-
-- Prokaryoten hebben meestal géén Poly-A tail
-
-> **Aanvulling.** Figure 17.7-3 The stages of transcription: initiation, elongation, and termination (step 3) The mechanisms of termination are different in bacteria and eukaryotes In bacteria, the polymerase stops transcription at the end of the terminator and the mRNA can be translated without further modification In eukaryotes, RNA polymerase II transcribes the polyadenylation signal sequence; the RNA transcript is released 10–35 nucleotides past this polyadenylation sequence
-
-*Bron: Les 06_Transcriptie.pptx, slide 33.*
-
-### Samenvattend
-
-#### Transcriptie levert bij eukaryoten een pre-mRNA molecuul op
-
-- Het pre-mRNA molecuul krijgt bij eukaryoten nog flink wat aanpassingen
-
-- Zo wordt aan de 5’kant een CAP toegevoegd
-
-- En worden aanwezige intronen nog uit het pre-mRNA verwijderd door een principe dat splicing heet.
-
-*Bron: Les 06_Transcriptie.pptx, slide 35.*
-
-### Eukaryoten: 5’CAP
-
-#### Intronen en Exonen
-
-- Pre-mRNA bevat intronen en exonen sequenties
-
-- Exonen zijn aanwezig in mature mRNA en coderen meestal voor een eiwit (maar niet altijd).
-
-- Intronen zijn sequenties die niet aanwezig zijn in mature mRNA en zijn niet-coderend.
-
-- Intronen moeten verwijderd worden uit het pre-mRNA om een molecuul over te houden wat getransleerd kan worden
-
-> **Aanvulling.** Exons zijn aanwezig in mature mRNA en introns worden eruit gesneden. Exons aan het begin en einde van een gen bevatten ook niet coderende stukken bevatten (5’untranslated regions (utr) en 3’utr). Sommige exons in een gen worden soms ook niet overgeschreven naar eiwit. Exons kunnen ook voor RNAs coderen (bijv. rRNA en tRNA)
-
-*Bron: Les 06_Transcriptie.pptx, slide 37.*
-
-#### RNA Splicing
-
-- RNA splicing is een proces waarbij intronen verwijderd worden en exonen aan elkaar gezet worden.
-
-- Dit levert het uiteindelijke mRNA molecuul op wat getransleerd kan worden
-
-*Bron: Les 06_Transcriptie.pptx, slide 38.*
-
-### Even Oefenen
-
-#### Even oefenen
-
-- Je krijgt een DNA-sequentie die getranscribeerd moet worden naar mRNA.
-
-- Noteer de mRNA-sequentie van 5’ naar 3’ met alleen de nucleotidesequentie (dus bijv. GAUC)
-
-- Let goed op de streng die je krijgt!
-
-*Bron: Les 06_Transcriptie.pptx, slide 41.*
-
-#### Zorg dat je altijd weet wat de template strand is en wat de coding stand is
-
-- RNA sequentie is dus altijd de CODING DNA sequentie met U’s ipv T’s.
-
-- De sequentie van een gen wordt altijd genoteerd als de sequentie die correspondeert met de mRNA sequentie. -> dus niet de template sequentie!
-
-> **Aanvulling.** During transcription, one of the two DNA strands, called the template strand, provides a template for ordering the sequence of complementary nucleotides in an RNA transcript The template strand is always the same strand for a given gene mRNA is complementary to the template strand. It is synthesized in an anti-parallel direction (like DNA replication) RNA triplets are called codons (usually written 5’ 3’). The term codon is also used for the DNA nucleotide triplet of the nontemplate strand
-
-*Bron: Les 06_Transcriptie.pptx, slide 42.*
-
-#### Na Transcriptie komt Translatie (les 9)
-
-- Aan de hand van de RNA sequentie worden in de ribosoom Eiwitten gesynthetiseerd door specifieke aminozuren aan elkaar te koppelen.
-
-- Met de codes aanwezig in het RNA kunnen 20 verschillende aminozuren richting de groeiende eiwitketen gebracht worden
-
-*Bron: Les 06_Transcriptie.pptx, slide 46.*
-
-#### Opdracht 1 - uitwerking
-
-- De template streng van een gen bevat de sequentie 5’GATCATCGAG-3’.
-
-- Wat is de mRNA-sequentie van dit deel van het gen.
-
-- Eerst template van 3’ naar 5’: GAGCTACTAG
-
-- Dan complementair: CUCGAUGAUC
-
-> **Aanvulling.** Eerst template van 3’ naar 5’: GAGCTACTAG Dan complementair: CUCGAUGAUC Ik werk het antwoord uit op de dia via tekentablet. Je kunt het ook in de dia zetten en laten verschijnen.
-
-*Bron: Les 06_Transcriptie.pptx, slide 52.*
-
-#### Opdracht 2 - uitwerking
-
-- De template streng van een gen bevat de sequentie 3’-GATTCGATGA-5’.
-
-- Wat is de mRNA-sequentie van dit deel van het gen.
-
-> **Aanvulling.** De template staat al van 3’ naar 5’: Kan dus gelijk complementair worden gemaakt: CUAAGCUACU Ik werk het antwoord uit op de dia via tekentablet. Je kunt het ook in de dia zetten en laten verschijnen.
-
-*Bron: Les 06_Transcriptie.pptx, slide 53.*
-
-#### Opdracht 3 - uitwerking
-
-- De template streng van een gen bevat de sequentie 5’-CATGTGTACA-3’.
-
-- Wat is de mRNA-sequentie van dit deel van het gen.
-
-> **Aanvulling.** De coderende streng is gegeven, die is hetzelfde als het mRNA. Alleen T’s vervangen door U’s CAUGUGUACA Ik werk het antwoord uit op de dia via tekentablet. Je kunt het ook in de dia zetten en laten verschijnen.
-
-*Bron: Les 06_Transcriptie.pptx, slide 54.*
-
-### Kernvraag
-
-#### Noem drie verschillen tussen DNA en RNA.
-
-- De suiker: RNA heeft ribose met een OH-groep op de 2′-positie, DNA heeft deoxyribose; daardoor is RNA chemisch minder stabiel.
-
-- De basen: RNA gebruikt uracil in plaats van thymine; adenine, guanine en cytosine zijn hetzelfde.
-
-- De structuur: DNA is doorgaans dubbelstrengs en lang, RNA is meestal enkelstrengs, korter en vouwt zich tot lokale secundaire structuren.
-
-> **Aanvulling.** Er zijn veel soorten RNA met eigen functies: mRNA als boodschapper, tRNA voor het aanvoeren van aminozuren, rRNA als onderdeel van het ribosoom, en regulerende RNA’s.
-
-*Bron: Les 06_Transcriptie.pptx.*
-
-#### Beschrijf de drie fasen van de transcriptie.
-
-- Initiatie: RNA-polymerase bindt aan de promoter (bij prokaryoten met een sigmafactor, bij eukaryoten met transcriptiefactoren) en opent de helix.
-
-- Elongatie: het polymerase leest de template-streng in de 3′→5′-richting af en bouwt het RNA in de 5′→3′-richting op, waarbij het de helix achter zich weer sluit.
-
-- Terminatie: bij prokaryoten stopt het polymerase door een haarspeldstructuur in het RNA of met behulp van het rho-eiwit; bij eukaryoten wordt het pre-mRNA na een polyadenylatiesignaal geknipt.
-
-> **Aanvulling.** Bij prokaryoten gebeurt transcriptie en translatie in dezelfde ruimte en tegelijk; bij eukaryoten zijn ze gescheiden door het kernmembraan.
-
-*Bron: Les 06_Transcriptie.pptx.*
-
-#### Welke drie bewerkingen ondergaat een eukaryoot pre-mRNA voordat het de kern verlaat?
-
-- Aan het 5′-uiteinde wordt een cap geplaatst: die beschermt tegen afbraak, helpt bij het transport uit de kern en is nodig voor de binding aan het ribosoom.
-
-- Aan het 3′-uiteinde komt een poly-A-staart, die ook beschermt en de levensduur van het mRNA bepaalt.
-
-- Splicing: de intronen worden door het spliceosoom verwijderd en de exonen aan elkaar gezet, zodat een doorlopend leesraam ontstaat.
-
-> **Aanvulling.** Door alternatieve splicing kunnen uit één gen meerdere eiwitten ontstaan, afhankelijk van welke exonen worden behouden.
-
-*Bron: Les 06_Transcriptie.pptx.*
-
-**Wat is het verschil tussen de template-streng en de coding-streng, en hoe schrijf je het mRNA van 5′-ATGGCT-3′ (coding) op?**
-
-- De template-streng is de streng die het polymerase afleest; het mRNA is daarvan het complement en loopt antiparallel.
-
-- De coding-streng (sense) is de andere streng: die heeft dezelfde sequentie als het mRNA, met T in plaats van U.
-
-- Van de coding-streng 5′-ATGGCT-3′ is het mRNA dus 5′-AUGGCU-3′: identiek, met T vervangen door U.
-
-> **Aanvulling.** Zorg dus dat je altijd weet welke streng je hebt gekregen: dezelfde opgave geeft met de template-streng een heel ander antwoord, namelijk het complement.
-
-*Bron: Les 06_Transcriptie.pptx.*
-
-## Les 7 – Genregulatie
-
-29 onderdelen · Theorietoets.
-
-### Genregulatie
-
-#### Stellingen: Waarom wel of niet waar?
-
-- “Alle genen moeten altijd actief zijn”
-
-- “Alle cellen in een organisme hebben dezelfde genen, dus ze moeten allemaal dezelfde functies hebben”
-
-- “Mutaties in genen hebben altijd negatieve gevolgen voor het organisme”
-
-- “Alle genen in een organisme worden op hetzelfde moment en in dezelfde mate tot expressie gebracht”
-
-> **Aanvulling.** Je kan hier een WOOCLAP van maken? Of met rode en groene kaarten werken
-
-*Bron: Les 07_ Gen regulatie - extra uitleg.pptx, slide 2.*
-
-#### Transcriptie regulatie
-
-- Escherichia coli K12 (Prokaryoot)
-
-- Genoom grootte 4.641.652 bp
-
-- Aantal genen: 4.639
-
-- Saccharomyces cerevisiae S288C (Eukaryoot)
-
-- Genoom grootte 12.071.326 bp
-
-- Aantal genen: 6.477
-
-- 1) Hoe weet het RNA polymerase waar de genen zitten in het genoom?
-
-- 2) Is het nuttig als alle genen altijd actief worden getranscribeerd?
-
-*Bron: Les 07_ Gen regulatie - extra uitleg.pptx, slide 3.*
-
-#### 1081 CAAACCGCCT CTCCCCGCGC GTTGGCCGAT TCATTAATGC AGCTGGCACG ACAGGTTTCC
-
-- 1141 CGACTGGAAA GCGGGCAGTG AGCGCAACGC AATTAATGTG AGTTAGCTCA CTCATTAGGC
-
-- 1201 ACCCCAGGCT TTACACTTTA TGCTTCCGGC TCGTATGTTG TGTGGAATTG TGAGCGGATA
-
-- 1261 ACAATTTCAC ACAGGAAACA GCTATGACCA TGATTACGGA TTCACTGGCC GTCGTTTTAC
-
-- 1321 AACGTCGTGA CTGGGAAAAC CCTGGCGTTA CCCAACTTAA TCGCCTTGCA GCACATCCCC
-
-- 1381 CTTTCGCCAG CTGGCGTAAT AGCGAAGAGG CCCGCACCGA TCGCCCTTCC CAACAGTTGC
-
-- 1441 GCAGCCTGAA TGGCGAATGG CGCTTTGCCT GGTTTCCGGC ACCAGAAGCG GTGCCGGAAA
-
-- 1501 GCTGGCTGGA GTGCGATCTT CCTGAGGCCG ATACTGTCGT CGTCCCCTCA AACTGGCAGA
-
-- 1561 TGCACGGTTA CGATGCGCCC ATCTACACCA ACGTAACCTA TCCCATTACG GTCAATCCGC
-
-- 1621 CGTTTGTTCC CACGGAGAAT CCGACGGGTT GTTACTCGCT CACATTTAAT GTTGATGAAA
-
-- 1681 GCTGGCTACA GGAAGGCCAG ACGCGAATTA TTTTTGATGG CGTTAACTCG GCGTTTCATC
-
-- 1741 TGTGGTGCAA CGGGCGCTGG GTCGGTTACG GCCAGGACAG TCGTTTGCCG TCTGAATTTG
-
-- 1801 ACCTGAGCGC ATTTTTACGC GCCGGAGAAA ACCGCCTCGC GGTGATGGTG CTGCGTTGGA
-
-- 1861 GTGACGGCAG TTATCTGGAA GATCAGGATA TGTGGCGGAT GAGCGGCATT TTCCGTGACG
-
-- 1921 TCTCGTTGCT GCATAAACCG ACTACACAAA TCAGCGATTT CCATGTTGCC ACTCGCTTTA
-
-- 1981 ATGATGATTT CAGCCGCGCT GTACTGGAGG CTGAAGTTCA GATGTGCGGC GAGTTGCGTG
-
-- 2041 ACTACCTACG GGTAACAGTT TCTTTATGGC AGGGTGAAAC GCAGGTCGCC AGCGGCACCG
-
-- 2101 CGCCTTTCGG CGGTGAAATT ATCGATGAGC GTGGTGGTTA TGCCGATCGC GTCACACTAC
-
-- 2161 GTCTGAACGT CGAAAACCCG AAACTGTGGA GCGCCGAAAT CCCGAATCTC TATCGTGCGG
-
-- 2221 TGGTTGAACT GCACACCGCC GACGGCACGC TGATTGAAGC AGAAGCCTGC GATGTCGGTT
-
-- Hier zit ergens een gen, maar waar?
-
-*Bron: Les 07_ Gen regulatie - extra uitleg.pptx, slide 4.*
-
-#### Hier zit ergens een gen, maar waar?
-
-- Dit is een deel van het Escherichia coli-genoom dat het lac-operon en codeert voor de enzymen die E. coli nodig heeft om te groeien op de disacharide lactose.
-
-- Om deze enzymen te produceren, moet het gen worden getranscribeerd in mRNA. Vervolgens moet het mRNA worden vertaald in de eiwitten β-galactosidase, lactose permease en galactose trans-acetylase.
-
-- Hoe weet het RNA-polymerase waar en wanneer het moet beginnen met het transcriberen van dit gen?
-
-- Wanneer: Deze lactose-metaboliserende enzymen mogen alleen worden geproduceerd als er lactose in het groeimedium aanwezig is
-
-*Bron: Les 07_ Gen regulatie - extra uitleg.pptx, slide 5.*
-
-#### Genen bevatten regulatoire sequenties
-
-- Regulatory
-
-- elements
-
-- RNA polymerase binding
-
-- RNA
-
-- Terminator
-
-- Transcription start site
-
-- Transcription stop
-
-- Promoter
-
-- This is the first nucleotide of the mRNA
-
-- This is the last nucleotide of the mRNA
-
-*Bron: Les 07_ Gen regulatie - extra uitleg.pptx, slide 7.*
-
-### Overeenkomstige DNA sequenties
-
-#### RNA polymerase binding
-
-- σ70 recognises “houskeeping” promoters in E. coli
-
-- TATAAT = Pribnow box
-
-- het RNA-polymerasecomplex uit twee alfa-, twee bèta-subeenheden en één sigma-subunit. De sigma 70 (σ70)-subunit bindt rechtstreeks aan de -35 en -10 consensussequenties
-
-*Bron: Les 07_ Gen regulatie - extra uitleg.pptx, slide 10.*
-
-#### Voorbeeld: Enzymatische Lactose afbraak in E. coli
-
-Om lactose af te kunnen breken moeten er een aantal genen worden afgelezen. Deze genen zitten in het zogenaamde Lac Operon
-
-> **Aanvulling.** Bron: Vallejo-García, Jorge & Cutillo-Foraster, Alessandra & Arnaiz, Ana & Vallejos, Saúl & Garcia, Jose Miguel & Muñoz, María Asunción & Trigo-López, Miriam. (2024). Hydrolysis of Lactose: Conventional Techniques and Enzyme Immobilization Strategies on Polymeric Supports. 10.5772/intechopen.1005087.
-
-*Bron: Les 07_ Gen regulatie - extra uitleg.pptx, slide 11.*
-
-#### Lac-operon
-
-- Wat is een operon:
-
-- Cluster van genen die samen onder de controle van een enkele promotor staan en gezamenlijk worden getranscribeerd.
-
-- Dit betekent dat de genen in een operon tegelijkertijd worden afgelezen en vertaald in eiwitten.
-
-- Operons komen voornamelijk voor in prokaryoten, zoals bacteriën.
-
-*Bron: Les 07_ Gen regulatie - extra uitleg.pptx, slide 12.*
-
-#### Lac-operon: genen betrokken bij afbraak lactose suiker
-
-- lacI-repressoreiwit
-
-- Transporteert lactose door het celmembraan
-
-- Splitst lactose in glucose en galactose
-
-- Detoxificeert door te acetyleren
-
-*Bron: Les 07_ Gen regulatie - extra uitleg.pptx, slide 13.*
-
-#### Voorbeeld: Regulatie van het E. coli Lac-operon
-
-- De binding van de lacI-repressor aan de operatorsequentie blokkeert de transcriptie van het lac-operon. Door toevoeging van lactose aan het medium wordt een deel ervan omgezet in allolactose, dat zich bindt aan het lacI-repressoreiwit, waardoor van vorm veranderd en loskomt van de operatorsequentie.
-
-- Zodra de lacI-repressor van de operator is verwijderd, kan RNA-polymerase het lac-operon transcriberen in een lacZYA-mRNA. Op dit (polycistronische) mRNA liggen dus drie open reading frames (lacZ, lacY en lacA) Translatie van het open reading frame van lacZ resulteert in β-galactosidase-activiteit. Ongeveer 20 minuten na de toevoeging van lactose kan β-galactosidase-activiteit worden gedetecteerd.
-
-*Bron: Les 07_ Gen regulatie - extra uitleg.pptx, slide 14.*
-
-### Het operon: Gecoördineerde transcriptie
-
-#### Voor de doordenkers:
-
-- Wie doorziet hier de paradox?
-
-- Als de repressor actief is en het lac operon NIET aanstaat (en er dus geen permease actief is) HOE kan er dan allolactose ontstaan vanuit lactose?
-
-- Dit komt door “Leaky expression” ofwel lekkende expressie genoemd. Zelfs in afwezigheid van lactose (en in de aanwezigheid van glucose) laat de repressor heel af en toe los, of bindt hij niet perfect. Hierdoor worden er op een zeer laag niveau toch enzymen geproduceerd: er zijn altijd een paar moleculen
-
-- -galactosidase en permease aanwezig in de cel.
-
-*Bron: Les 07_ Gen regulatie - extra uitleg.pptx, slide 20.*
-
-#### Ander voorbeeld: Enzym repressie: Arginine operon
-
-- Het arg-operon codeert voor de enzymen voor de biosynthese van het aminozuur arginine.
-
-- Deze genen hoeven alleen actief te zijn als er een tekort aan arginine is.
-
-- In dit geval bindt de repressor, gecodeerd door het argR-gen, alleen aan zijn operator als er voldoende arginine aanwezig is.
-
-- Arginine fungeert hier als een co-repressor. Het repressoreiwit bindt alleen aan zijn operator in aanwezigheid van zijn effector.
-
-- Wanneer het groeimedium voldoende arginine bevat, wordt verspillende extra biosynthese van arginine voorkomen. De argR-repressor fungeert als sensor voor de intracellulaire arginineconcentratie: wanneer de arginine concentratie te laag wordt, bindt de co-repressor niet aan de argR-repressor, waardoor binding aan de operator wordt voorkomen en transcriptie van het operon mogelijk wordt.
-
-*Bron: Les 07_ Gen regulatie - extra uitleg.pptx, slide 22.*
-
-### Enzym repressie: Arginine operon
-
-#### Negatieve controle
-
-- Zowel het lac- als het arg-operon zijn voorbeelden van of negatieve regulatie: Het verhinderen van transcriptie wanneer gen expressie niet nodig is.
-
-- Negatieve regulatie: Een repressor eiwit, gebonden aan de operator, verhindert de transcriptie van genen.
-
-- Enzym repression: Er wordt alleen mRNA gemaakt wanneer het product afwezig is of moet worden aangemaakt  controle van de biosynthese van bv. arginine of trypofaan
-
-- De onderdrukkende verbinding = corepressor
-
-- Enzym inductie: Alleen transcriptie wanneer het substraat aanwezig is   controle over de afbraak/opname van een energie bron (catabool). Bij voorbeeld het lac operon
-
-- De verbinding die stimuleert = inducer
-
-*Bron: Les 07_ Gen regulatie - extra uitleg.pptx, slide 24.*
-
-#### Mutaties in negatieve controle systemen
-
-- De lac- en arg-repressor worden gecodeerd door respectievelijk het lacI en het argR gen.
-
-- 1) Wat zou er gebeuren met de expressie van het lac-operon (bv. de β-galactosidase enzyme activiteit) of de biosynthese van Arginine wanneer je het lacI or argR gen door een mutatie zou inactiveren (Knock-out)?
-
-- 2) Wat zou er gebeuren met de lac transcriptie als je de lac- or arg-operator DNA sequentie zou muteren?
-
-> **Aanvulling.** Loss-of-function mutations in negative regulatory transcription factor-encoding genes or their operator sequences result in constitutive expression (always ON) of all genes under their control. Functieverlies-Mutaties in genen die coderen voor negatief regulerende transcriptiefactoren of hun operatorsequenties resulteren in constitutieve expressie (altijd aan) van alle genen onder hun controle.
-
-*Bron: Les 07_ Gen regulatie - extra uitleg.pptx, slide 25.*
-
-#### Binding RNA Polymerase niet altijd sterk: Hulp nodig
-
-- Maltose operon: afbraak van maltose suikers
-
-- De promotor van het maltose-gebruik-operon (mal) bindt het RNA-polymerase te zwak voor efficiënte transcriptie.
-
-- Het RNA-polymerase heeft een activatoreiwit nodig, gecodeerd door het malT-gen, om aan de promotor te binden.
-
-- Het malT-activatoreiwit bindt alleen aan zijn activatorplaats en stimuleert de binding van RNA-polymerase aan de promotor, in aanwezigheid van maltose.
-
-- Het activatoreiwit helpt het RNA-polymerase te binden aan de mal-promoter, waardoor de productie van maltose-afbrekende enzymen alleen plaatsvindt als maltose aanwezig is.
-
-> **Aanvulling.** De promotor van het maltose-gebruik-operon (mal) bindt het RNA-polymerase te zwak voor efficiënte transcriptie. Het RNA-polymerase heeft een activatoreiwit nodig, gecodeerd door het malT-gen, om aan de promotor te binden. Het malT-activatoreiwit bindt alleen aan zijn activatorplaats en stimuleert de binding van RNA-polymerase aan de promotor, in aanwezigheid van maltose. Het activatoreiwit helpt het RNA-polymerase te binden aan de mal-promoter, waardoor de productie van maltose-afbrekende enzymen alleen plaatsvindt als maltose aanwezig is.
-
-*Bron: Les 07_ Gen regulatie - extra uitleg.pptx, slide 27.*
-
-#### Positieve controle
-
-- Activatie van transcriptie bij aanwezigheid van een subtraat
-
-- Bij voorbeeld het Maltose operon
-
-- Positive regulatoire eiwitten (= activator eiwit) activateert/helpt de binding van het RNA-polymerase aan DNA op de activator bindings site
-
-- Alleen wanneer de inducer (maltose) aanwezig is
-
-> **Aanvulling.** De promotor van het maltose-gebruik-operon (mal) bindt het RNA-polymerase te zwak voor efficiënte transcriptie. Het RNA-polymerase heeft een activatoreiwit nodig, gecodeerd door het malT-gen, om aan de promotor te binden. Het malT-activatoreiwit bindt alleen aan zijn activatorplaats en stimuleert de binding van RNA-polymerase aan de promotor, in aanwezigheid van maltose. Het activatoreiwit helpt het RNA-polymerase te binden aan de mal-promoter, waardoor de productie van maltose-afbrekende enzymen alleen plaatsvindt als maltose aanwezig is.
-
-*Bron: Les 07_ Gen regulatie - extra uitleg.pptx, slide 28.*
-
-#### Mutaties in positieve controle systemen
-
-- De maltose activator, wordt gecodeerd door het malT gen, is een voorbeeld van positieve regulatie: Activatie van transcriptie wanneer maltose afbraak noodzakelijk is
-
-- 1) Wat zou er gebeuren met het maltose metabolisme wanneer je het malT gen zou uitschakelen door een knock-out mutatie?
-
-- 2) Wat zou er gebeuren met de maltose operon transcriptie wanneer je de DNA sequentie van de malT-activator binding site volledig zou muteren?
-
-> **Aanvulling.** Loss-of-function mutations in positive regulatory transcription factors or their DNA binding sites results in the complete loss of expression of all genes under their control Functie-verlies mutaties in positieve regulerende transcriptiefactoren of hun DNA-bindingsplaatsen resulteren in het volledige verlies van expressie van alle genen onder hun controle
-
-*Bron: Les 07_ Gen regulatie - extra uitleg.pptx, slide 29.*
-
-#### Transcription Factoren
-
-- Zowel positief- als negatief-regulerende eiwitten worden ook transcriptiefactoren genoemd.
-
-- Transcriptiefactoren zijn allosterische eiwitten die de transcriptie controleren door specifieke DNA-sequenties in de promotor te binden en de binding van RNA polymerase beïnvloeden.
-
-- Activator eiwit  Positieve controle  Stimuleert binding RNA polymerase  zet transciptie/expressie AAN
-
-- Repressor eiwit  negatieve controle bindt operator  Verhindert RNA polymerase binding  zet transcriptie/expressie UIT
-
-- Gereguleerd door effector moleculen: cel metabolieten (die het allosteric protein veranderen)
-
-- Inducer (aan)
-
-- Corepressor (uit)
-
-> **Aanvulling.** De binding van een effectormolecuul (bijvoorbeeld allolactose, maltose of arginine) veroorzaakt een verandering in de 3D-vorm van de transcriptiefactor
-
-*Bron: Les 07_ Gen regulatie - extra uitleg.pptx, slide 30.*
-
-#### Global control
-
-- Regulon: meer dan één operon onder de controle van een regulatoir eiwit
-
-- Global control: reguleert transcriptie van veel verschillende genen in meer dan één regulon. Regulatie mechanismen die reageren op omgevingsinvloeden door transcriptie regulatie
-
-- Glucose is de voorkeurs energie- en koolstofbron: Carbon cataboliet repressie
-
-- Optimale energie- en koolstofbron eerst.
-
-- Diauxic growth
-
-- Lac operon: Onderworpen aan carbon cataboliet repressie
-
-- Allosteric activator proteine (vorm van positieve controle)
-
-- = cyclic AMP receptor protein = CRP (of CAP)
-
-- bindt alleen aan DNA wanneer cAMP is gebonden
-
-- Glucose in cel  lage cAMP levels
-
-*Bron: Les 07_ Gen regulatie - extra uitleg.pptx, slide 31.*
-
-#### Lac system
-
-- Voor lac-operon transcriptie:
-
-- Moet De cAMP concentratie hoog genoeg zijn (= Glucose concentratie laag) om het CRP-eiwit te laten binden aan de CRP-activator site (positieve controle)
-
-- Moet Lactose of andere inducer aanwezig zijn om binding van de lactose repressor (LacI) te voorkomen (negatieve controle)
-
-> **Aanvulling.** Op deze manier kan de transcriptie van een gen tegelijkertijd beïnvloed worden door meerdere omgevingsomstandigheden. In dit geval “lage energietoestand” (cAMP hoog) en aanwezigheid van een alternatieve koolstofbron voor energie en bouwstenen (lactose)
-
-*Bron: Les 07_ Gen regulatie - extra uitleg.pptx, slide 32.*
-
-### cAMP positive effect on Lac operon
-
-#### Eukaryote promotoren
-
-- Omdat eukaryoten vaak meercellig zijn, uit gedifferentieerde cellen bestaan ​​en ingewikkelde ontwikkelingsprocessen ondergaan, zijn hun genen onderworpen aan complexe regulatie.
-
-- Daarom zijn eukaryote promoteren vaak ingewikkelder dan hun prokaryote tegenhangers
-
-*Bron: Les 07_ Gen regulatie - extra uitleg.pptx, slide 35.*
-
-#### Eukaryotic promoters
-
-- Ook eukaryote promotoren bevaten “core” elementen waar het RNA polymerase II complex geassembleerd
-
-- Core promoter DNA sequenties binden transcription factoren (bv. TFII-A to H) gidsen het RNA polymerase II naar de transcriptie start site (+1)
-
-- Core promoter elementen bevinden zich tussen -35 to +32 t.o.v. de transcription start (+1)
-
-*Bron: Les 07_ Gen regulatie - extra uitleg.pptx, slide 36.*
-
-#### De Enhancer/Silencer & Proximale promoter elementen binden regulatoire transcriptie factoren
-
-- De Proximale (= dicht bij) promoter elementen binden positief and/or negatief regulerende transcriptie factoren die direct contact maken met het RNA polymerase II dat gebonden is aan de “core” promoter.
-
-- The Enhancer or Silencer binden ook regulatoire transcription factoren maar zijn verder verwijderd (= Distal) van de core promoter.
-
-- mRNA
-
-- CORE
-
-- TST
-
-- Proximal
-
-- Promoter
-
-- Enhancer/Silencer
-
-*Bron: Les 07_ Gen regulatie - extra uitleg.pptx, slide 37.*
-
-#### Enhancers & Silencers need DNA-bending to contact RNA polymerase II
-
-- The transcription factoren die aan Enhancers of Silencers gebonden zijn, kunnen alleen contact maken met het RNA polymerase complex door het DNA te fysiek buigen.
-
-- Dit buigen van DNA bending gebeurt door unieke eiwitten (Cohesins)
-
-- Voor het fysieke contact van de distale transcription factoren met het RNA polymerase zijn speciale Mediator eiwitten noodzakelijk
-
-> **Aanvulling.** Source: https://rotel.pressbooks.pub/genetics/chapter/transcriptional-gene-expression-activators-and-repressors/
-
-*Bron: Les 07_ Gen regulatie - extra uitleg.pptx, slide 38.*
-
-#### Eukaryoot DNA moet worden uitgepakt
-
-- Eukaryoot DNA is strak ingepakt door histonen die de toegang van RNA polymerase tot de promotoren verhinderen
-
-- Deze histonen moeten deels worden verwijderd en dat voegt een extra regulatie niveau toe aan de transcriptie van eukaryote genen.
-
-*Bron: Les 07_ Gen regulatie - extra uitleg.pptx, slide 39.*
-
-### Kernvraag
-
-#### Welke regulatoire sequenties zitten rond een prokaryoot gen en wat doen ze?
-
-- De promoter is de bindingsplaats voor RNA-polymerase, stroomopwaarts van het gen, met geconserveerde elementen rond positie −10 en −35.
-
-- De operator is de bindingsplaats voor een repressor; binding daar blokkeert de doorgang van het polymerase.
-
-- Er kunnen ook bindingsplaatsen voor activatoren zijn, die de binding van het polymerase juist versterken als die zwak is.
-
-> **Aanvulling.** Bij prokaryoten liggen genen voor één route vaak achter één promoter in een operon, zodat ze samen worden aan- en uitgezet.
-
-*Bron: Les 07_ Gen regulatie - extra uitleg.pptx.*
-
-#### Leg uit hoe het lac-operon van E. coli wordt gereguleerd als er lactose aanwezig is en als die ontbreekt.
-
-- Zonder lactose bindt de lac-repressor aan de operator en blokkeert hij de transcriptie: de enzymen voor lactoseafbraak worden niet gemaakt.
-
-- Is er lactose, dan bindt allolactose (een omzettingsproduct) als inductor aan de repressor; die verandert van vorm, laat de operator los en de transcriptie start.
-
-- Dat is negatieve controle met inductie: het regulatoreiwit remt, en het substraat heft die remming op. Zo maakt de cel de enzymen alleen als er werk voor is.
-
-> **Aanvulling.** Er zit ook positieve controle op: alleen bij een laag glucoseniveau is er veel cAMP, dat met CAP de zwakke promoter versterkt (katabole repressie).
-
-*Bron: Les 07_ Gen regulatie - extra uitleg.pptx.*
-
-**Wat is het verschil tussen negatieve en positieve controle van transcriptie, en wat is het effect van een mutatie in het regulatoreiwit van elk?**
-
-- Bij negatieve controle remt het regulatoreiwit (een repressor) de transcriptie; een mutatie die de repressor onbruikbaar maakt, geeft constitutieve expressie: het gen staat altijd aan.
-
-- Bij positieve controle stimuleert het regulatoreiwit (een activator) de transcriptie; een mutatie die de activator onbruikbaar maakt, zet het gen juist permanent uit.
-
-- Een mutatie in de operator of in de bindingsplaats van de activator geeft hetzelfde type effect, maar werkt alleen op dát operon en niet op andere genen die hetzelfde regulatoreiwit gebruiken.
-
-> **Aanvulling.** Bij het arginine-operon werkt het nog andersom dan bij lac: daar maakt het eindproduct de repressor juist actief (enzymrepressie).
-
-*Bron: Les 07_ Gen regulatie - extra uitleg.pptx.*
-
-#### Waarom is genregulatie bij eukaryoten complexer dan bij prokaryoten?
-
-- Eukaryoot DNA zit opgerold om histonen in chromatine; dat moet eerst worden uitgepakt (door acetylering en andere modificaties) voordat de promoter toegankelijk is.
-
-- De promoter heeft meer elementen en RNA-polymerase kan er niet alleen aan binden: er is een set transcriptiefactoren nodig om het initiatiecomplex te vormen.
-
-- Daarbuiten liggen enhancers en silencers, soms duizenden basenparen verderop; het DNA moet buigen zodat de daaraan gebonden eiwitten het initiatiecomplex kunnen raken.
-
-> **Aanvulling.** Daar komt nog regulatie ná de transcriptie bij: alternatieve splicing, stabiliteit van het mRNA en modificatie van het eiwit.
-
-*Bron: Les 07_ Gen regulatie - extra uitleg.pptx.*
-
-## Les 8 – Translatie
-
-22 onderdelen · Theorietoets.
-
-### Translatie
-
-#### Toelichting SLIDES deze slide kun je verwijderen nadat presentatie is omgezet
-
-- 4: Titel – zo behouden
-
-- 5: Wie is de docent – keuze aan docent
-
-- 6: Agenda: titel kiezen: Agenda, Programma of Inhoudsopgave
-
-- 8 / 9 / 10: Slides voor alle informatie
-
-- 11: Samenvatting van les materiaal – keuze aan docent
-
-- 12: afronding van de les – keuze aan docent
-
-- 13: huiswerk/voorbereiden volgende les
-
-- 14: Vragen – zo behouden
-
-- Extra informatie staat onder de slides
-
-- Toelichting SLIDESdeze slide kun je verwijderen nadat presentatie is omgezet
-
-*Bron: Les 08_Translatie.pptx, slide 2.*
-
-#### Algemene tips bij het maken van een powerpoint
-
-- Houd de tekst eenvoudig.
-
-- Gebruik de 1-6-6 regel.
-
-- 1 idee per slide
-
-- 6 regels tekst of opsommingstekens (maximaal)
-
-- 6 woorden per regel (maximaal)
-
-- Gebruik steekwoorden en concentreer je op de kernboodschap.
-
-- Wissel af tussen tekst en beeld.
-
-- Afbeeldingen met een lage resolutie leiden af.
-
-- Eindig met het versterken van je hoofdboodschap.
-
-*Bron: Les 08_Translatie.pptx, slide 3.*
-
-#### Moleculaire genetica
-
-- Moleculairegenetica
-
-- Les 87: Translatie
-
-- (Jaar 1 – Moleculaire Genetica – periode 3)
-
-*Bron: Les 08_Translatie.pptx, slide 4.*
-
-### Recap Transcriptie
-
-#### Transcriptie
-
-Een volwassen mRNA molecuul heeft een 5’-CAP en een 3’-poly A staart
-
-*Bron: Les 08_Translatie.pptx, slide 9.*
-
-#### Functies van de 5’-CAP
-
-- Exonuclease bescherming
-
-- Facilitering van export van mRNA via het kernmembraan richting het cytoplasma
-
-- Zorgt voor goede binding van het mRNA aan het ribosoom complex
-
-*Bron: Les 08_Translatie.pptx, slide 10.*
-
-#### Route van mRNA in eukaryoten
-
-- Via de kernporiën vindt mRNA zijn weg naar het cytoplasma
-
-- Eiwit synthese vindt plaats in ribosomen aanwezig op het Endoplasmatisch reticulum of in vrije ribsomen in het het cytoplasma
-
-- Membraangebonden ribosomen, die aan de cytosolische zijde van het ER-membraan zijn bevestigd, zijn veelal betrokken bij de synthese van eiwitten die gelijktijdig in het ER worden getransloceerd en worden gesecreteerd.
-
-- Vrije ribosomen, die niet aan een membraan zijn bevestigd, synthetiseren alle andere eiwitten die door het nucleaire genoom worden gecodeerd. Deze eiwitten hebben veelal een functie in de cel zelf.
-
-*Bron: Les 08_Translatie.pptx, slide 11.*
-
-### Translatie
-
-#### Wat is dan translatie?
-
-- Translatie is het proces waarbij, met RNA als uitgangspunt, polypeptiden (eiwitten) gesynthetiseerd worden in de ribosoom
-
-- De ribosoom is een complex dat bestaat uit ribosomaal RNA (rRNA) en diverse andere eiwitten
-
-- De ribosoom bestaat uit een kleine en een grote(re) sub-unit
-
-- De pro- en eukaryotische ribosomen zijn verschillend in grootte en bestaan uit verschillende ribosomale RNAs
-
-*Bron: Les 08_Translatie.pptx, slide 12.*
-
-#### Transport van aminozuren richting de ribosoom
-
-- Een cel vertaalt een mRNA-code naar een eiwit met behulp van transfer-RNA (tRNA)
-
-- tRNA’s brengen losse aminozuren over aan het groeiende polypeptide in een ribosoom
-
-- Moleculen van tRNA zijn niet identiek
-
-- Elk draagt ​​een specifiek aminozuur aan één uiteinde
-
-- Elk heeft een anticodon aan het andere uiteinde; de ​​anticodon-basenparen met een complementair codon op mRNA
-
-*Bron: Les 08_Translatie.pptx, slide 13.*
-
-### De koppeling tussen t-RNA en aminozuur (3)
-
-#### Polypeptiden bestaan uit Aminozuren
-
-- In totaal kunnen we 20 aminozuren synthetiseren aan de hand van de RNA code
-
-- Een aminozuur bevat een amino groep, een carboxyl en een groep die specifiek is voor elk aminozuur
-
-- 10 aminozuren (Lys, His, Met, Leu, Ile, Thr, Try, Phe, Val en Arg) kunnen iet door het lichaam gemaakt worden en moet via voedsel tot ons genomen worden.
-
-*Bron: Les 08_Translatie.pptx, slide 19.*
-
-#### Eigenschappen van Aminozuren
-
-Meer over eiwitten en de analyse daarvan krijgen jullie in de volgende periode, of hebben jullie in de vorige periode gehad
-
-*Bron: Les 08_Translatie.pptx, slide 21.*
-
-#### De synthese van een polypeptide (eiwit)
-
-- Ook de translatie kent drie stappen die samen te vatten zijn als:
-
-- Initiatie
-
-- Elongatie
-
-- Terminatie
-
-*Bron: Les 08_Translatie.pptx, slide 23.*
-
-#### De eerste stap: de Initiatie
-
-- Elke eiwitsynthese start bij het start codon AUG
-
-- De AUG ligt dus niet direct aan de start van het mRNA molecuul
-
-- UTR staat voor untranslated region: dit stuk mRNA codeert niet voor aminozuren
-
-*Bron: Les 08_Translatie.pptx, slide 24.*
-
-### Oefenen
-
-#### Even oefenen
-
-- Wat is de aminozuur sequentie van onderstaande mRNA sequentie?
-
-- Met
-
-> **Aanvulling.** During elongation, amino acids are added one by one to the C-terminus of the growing chain Each addition involves proteins called elongation factors and occurs in three steps: codon recognition, peptide bond formation, and translocation Energy expenditure occurs in the first and third steps Translation proceeds along the mRNA in a 5′ → 3′ direction
-
-*Bron: Les 08_Translatie.pptx, slide 26.*
-
-### De derde stap: de Terminatie (3)
-
-#### STOP codon
-
-- Een STOP codon is NIET geassocieerd met een aminozuur!
-
-- Er zijn 3 verschillende STOP codon sequenties
-
-- Met
-
-*Bron: Les 08_Translatie.pptx, slide 34.*
-
-### Diverse ribosomen kunnen binden aan 1 mRNA
-
-#### Eiwitten modificatie
-
-- Eiwitten worden na translatie nog gemodificeerd om richting specifieke locaties in of buiten te reizen
-
-- Eiwitten die gesecreteerd worden bevatten aan het begin een signal peptide
-
-*Bron: Les 08_Translatie.pptx, slide 37.*
-
-#### Mutaties die het DNA beïnvloeden
-
-- Mutaties zijn veranderingen in (een van de) nucleotide op het genetisch material.
-
-- Punt mutaties: chemische veranderingen in 1 enkel base paar van een gen
-
-- Nucleotide-pair substituties (bijv verandering van een A  G)
-
-- Insertie en deleties (toevoeging cq verwijdering van een nucleotide)
-
-*Bron: Les 08_Translatie.pptx, slide 40.*
-
-#### Substitutie: T --> A
-
-Een verandering in de DNA sequentie van een T naar een A zorgt voor een verandering in mRNA sequentie en dit resulteert weer in een andere aminozuur sequentie in het eiwit
-
-*Bron: Les 08_Translatie.pptx, slide 41.*
-
-#### Soorten substituties
-
-- Silent mutations: Hierbij verandert er wel een nucleotide in een andere maar deze heeft geen effect op het aminozuur die gesynthetiseerd wordt
-
-- Missense mutations: Hierbij verandert er een nucleotide wat de vorming van een verkeerd aminozuur tot gevolg heeft
-
-- Nonsense mutations: Hierbij verandert er een nucleotide wat een stop codon als gevolg heeft en resulteert in een premature stop van de synthese van je eiwit
-
-*Bron: Les 08_Translatie.pptx, slide 42.*
-
-#### Inserties en deleties
-
-- Inserties and deleties zijn toevoegingen of weggevallen nucleotideparen in een gen
-
-- Deze mutaties zorgen vaak voor een verandering van het reading frame die een desastreus effect op het eiwit kan hebben
-
-*Bron: Les 08_Translatie.pptx, slide 46.*
-
-### Kernvraag
-
-#### Beschrijf de drie fasen van de translatie.
-
-- Initiatie: de kleine ribosoomsubeenheid bindt via de 5′-cap aan het mRNA en schuift naar het startcodon AUG; het initiator-tRNA met methionine bindt en de grote subeenheid koppelt aan.
-
-- Elongatie: in de A-plaats bindt het tRNA met het codon-complementaire anticodon, er wordt een peptidebinding gevormd met de keten in de P-plaats, en het ribosoom schuift één codon door, waarna het lege tRNA via de E-plaats vertrekt.
-
-- Terminatie: bij een stopcodon (UAA, UAG of UGA) past geen tRNA maar bindt een release factor; de polypeptideketen komt vrij en het ribosoom valt uiteen.
-
-> **Aanvulling.** Een tRNA koppelt een aminozuur aan een specifiek anticodon en vormt zo de vertaalsleutel tussen de nucleotidetaal en de aminozuurtaal.
-
-*Bron: Les 08_Translatie.pptx.*
-
-#### Noem drie soorten substitutiemutaties en hun gevolg voor het eiwit.
-
-- Stille (silent) substitutie: door de redundantie van de code codeert het nieuwe codon voor hetzelfde aminozuur; het eiwit verandert niet.
-
-- Missense substitutie: er komt een ander aminozuur; het effect hangt af van de plek en van hoe sterk de eigenschappen van het aminozuur verschillen.
-
-- Nonsense substitutie: er ontstaat een stopcodon, de translatie stopt te vroeg en het eiwit is afgeknot en meestal niet functioneel.
-
-> **Aanvulling.** Een substitutie in de derde positie van een codon is vaak stil, omdat juist daar de code het meest redundant is.
-
-*Bron: Les 08_Translatie.pptx.*
-
-#### Waarom is een insertie van één base vaak schadelijker dan een substitutie van één base?
-
-- Een substitutie raakt één codon, dus maximaal één aminozuur (of geeft één stopcodon).
-
-- Een insertie of deletie van één of twee basen verschuift het leesraam: vanaf dat punt worden alle codons anders gelezen (frameshift).
-
-- Daardoor verandert het hele eiwit vanaf de mutatie, en loopt de keten vaak snel op een voortijdig stopcodon vast.
-
-> **Aanvulling.** Een insertie of deletie van een veelvoud van drie basen houdt het leesraam intact; dan mist of heeft het eiwit alleen een paar aminozuren.
-
-*Bron: Les 08_Translatie.pptx.*
-
-## Les 10 – STR-analyse en capillaire gelelektroforese
-
-33 onderdelen · Theorietoets.
-
-### STR-analyse en capillaire gelelektroforese
-
-#### Toelichting SLIDES deze slide kun je verwijderen nadat presentatie is omgezet
-
-- 4: Titel – zo behouden
-
-- 5: Wie is de docent – keuze aan docent
-
-- 6: Agenda: titel kiezen: Agenda, Programma of Inhoudsopgave
-
-- 8 / 9 / 10: Slides voor alle informatie
-
-- 11: Samenvatting van les materiaal – keuze aan docent
-
-- 12: afronding van de les – keuze aan docent
-
-- 13: huiswerk/voorbereiden volgende les
-
-- 14: Vragen – zo behouden
-
-- Extra informatie staat onder de slides
-
-- Toelichting SLIDESdeze slide kun je verwijderen nadat presentatie is omgezet
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx, slide 2.*
-
-#### Algemene tips bij het maken van een powerpoint
-
-- Houd de tekst eenvoudig.
-
-- Gebruik de 1-6-6 regel.
-
-- 1 idee per slide
-
-- 6 regels tekst of opsommingstekens (maximaal)
-
-- 6 woorden per regel (maximaal)
-
-- Gebruik steekwoorden en concentreer je op de kernboodschap.
-
-- Wissel af tussen tekst en beeld.
-
-- Afbeeldingen met een lage resolutie leiden af.
-
-- Eindig met het versterken van je hoofdboodschap.
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx, slide 3.*
-
-#### Moleculaire genetica
-
-- Moleculairegenetica
-
-- Les 10: STR Analyse en Capillaire Gelelektroforese
-
-- (Jaar 1 – Moleculaire Genetica – periode 3)
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx, slide 4.*
-
-#### Mijlpalen in Forensisch identificatie (1)
-
-- Autopsie (1575): De Franse hofarts Ambroise Paré publiceerde het boek Les Oeuvres, waarin hij verwondingen aan lijken beschreef. Dit wordt gezien als het begin van de forensische geneeskunde.
-
-- Toxicologie (1813): De Franse dokter Mathieu Orfila wordt beschouwd als de grondlegger van de toxicologie. Hij verfijnde methoden om gifstoffen op te sporen, wat een doorbraak betekende voor het opsporen van vergiftigingen.
-
-- Dactyloscopie (1888): Het gebruik van vingerafdrukken voor identificatie werd populair dankzij de inspanningen van mensen zoals Henry Faulds en William James Herschel, die het unieke en duurzame karakter van vingerafdrukken beschreven.
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx, slide 8.*
-
-#### Mijlpalen in Forensisch identificatie (2)
-
-- Entomologie (1881): Insecten werden gebruikt om het tijdstip van overlijden te bepalen. Dit vakgebied, bekend als forensische entomologie, helpt bij het schatten van de postmortale interval.
-
-- Bloedgroepanalyse (1900): Karl Landsteiner ontdekte de bloedgroepen A, B, AB en O, wat leidde tot de mogelijkheid om bloedsporen te analyseren en te gebruiken voor identificatie
-
-- Leugendetector (1921): John Larson ontwikkelde de moderne polygraafmachine, die fysiologische reacties meet om te bepalen of iemand liegt.
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx, slide 9.*
-
-#### Mijlpalen in Forensisch identificatie (3)
-
-- Forensische serologie (1930s): De ontwikkeling van technieken om andere lichaamsvloeistoffen zoals speeksel en sperma te analyseren, speelde een cruciale rol in strafrechtelijke onderzoeken.
-
-- DNA-vingerafdrukken (1984): Sir Alec Jeffreys ontwikkelde de techniek van DNA-vingerafdrukken, wat een revolutie teweegbracht in de forensische wetenschap. DNA-profielen worden sindsdien gebruikt om individuen met hoge nauwkeurigheid te identificeren.
-
-- Polymerase Chain Reaction (PCR) (1985): Kary Mullis ontwikkelde de PCR-techniek, die het mogelijk maakt om kleine hoeveelheden DNA te vermenigvuldigen en te analyseren. Dit heeft forensisch DNA-onderzoek aanzienlijk versneld en verbeterd.
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx, slide 10.*
-
-#### Mijlpalen in Forensisch identificatie (4)
-
-- Short Tandem Repeats (STRs) (1990s): De introductie van STR-analyse maakte het mogelijk om DNA-profielen sneller en nauwkeuriger te verkrijgen, wat leidde tot bredere toepassing in forensisch onderzoek1.
-
-- Mitochondriaal DNA (mtDNA) (1996): mtDNA-analyse werd geïntroduceerd voor gevallen waarin nucleair DNA niet beschikbaar of beschadigd was, zoals bij oude of sterk afgebroken monsters1.
-
-- Next-Generation Sequencing (NGS) (2010s): NGS-technologieën hebben de capaciteit en snelheid van DNA-sequencing verder verbeterd, waardoor meer gedetailleerde en uitgebreide genetische analyses mogelijk zijn1.
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx, slide 11.*
-
-#### Bloedgroep typering (1)
-
-- Een van de eerste biologische identificatie methoden is de typering van bloedgroepen
-
-- Bloedgroepbepaling van een persoon op basis van de antigenen die aanwezig zijn op de rode bloedcellen.
-
-- De belangrijkste bloedgroepen zijn A, B, AB en O. Daarnaast wordt de rhesusfactor (positief of negatief) bepaald, wat resulteert in acht mogelijke bloedgroepen (bijvoorbeeld A+, A-, B+, B-, etc.)
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx, slide 12.*
-
-### Bloedgroepen verhouding met Rhesus in NL
-
-#### Bloedgroep typering (2)
-
-- Voordelen:
-
-- Eenvoudig uit te voeren
-
-- Lage kosten
-
-- Nadelen van deze typering:
-
-- Weinig variaties in de populatie
-
-- Forensische kwaliteit vaak niet heel goed
-
-- Relatief veel materiaal nodig
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx, slide 15.*
-
-#### De PCR Revolutie
-
-- De PCR zorgde ook in het Forensische landschap voor een revolutie
-
-- Minimale hoeveelheden DNA konden nu analyseerbaar gemaakt worden
-
-- Alec Jeffries was de eerste die DNA gebruikte om op forensisch gebied uitspraken te doen over de donor van een spoor
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx, slide 16.*
-
-#### Waarom is DNA zo forensisch geschikt?
-
-- DNA is uniek voor ieder persoon
-
-- DNA is hetzelfde in (vrijwel) elke cel
-
-- dus: DNA uit biologische monsters kan gebruikt worden om de identiteit vast te stellen van een slachtoffer, dader, familielid, ..
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx, slide 17.*
-
-### Opbrengst DNA extractie
-
-#### Forensisch kijken we naar herhalend DNA
-
-- Veruit meeste DNA dat wij bezitten is herhalend DNA
-
-- Dit is niet-coderend DNA, dus geen fenotypische effecten
-
-- Individuen verschillen onderling in de hoeveelheid
-
-- van deze herhalingen
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx, slide 20.*
-
-#### Vormen van repeterend DNA
-
-- Forensiosch maken we onderscheid tussen VNTRs en STRs
-
-- VNTRs  Variable Number Tandem Repeats
-
-- Relatief lange herhalende sequenties (10 – 70 bp)
-
-- STRs  Short Tandem Repeats
-
-- Korte herhalende sequenties (2-6 bp)
-
-- Daardoor geschikter voor meer afgebroken DNA
-
-- Duizenden gekarakteriseerd
-
-- Homozygoot & heterozygoot mogelijk
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx, slide 21.*
-
-### DNA profiel
-
-#### DNA profiel?
-
-- Een DNA profiel is een verzameling van geanalyseerde 0.3% van het DNA verschilt tussen individuen
-
-- Sequentie of lengte van allel kan variabel zijn
-
-- Hoe meer fragmenten onderzocht worden, hoe nauwkeuriger de identificatie
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx, slide 22.*
-
-### STRs – voorbeeld herhaling van 4 bp (tetranucleotide)
-
-#### Verschillen tussen individuen
-
-- DNA van moeder
-
-- DNA van vader
-
-- De grootte van de gebieden met herhalingen erin wordt geanalyseerd en zichtbaar gemaakt
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx, slide 24.*
-
-### STRs
-
-#### Grootte STRs wordt zichtbaar gemaakt met PCR
-
-- Primers worden ontworpen op gebieden waar de STRs niet zitten
-
-- De variaties bevinden zich ertussen
-
-- De grootte van het PCR product zegt dus iets over de hoeveelheid aan herhalingen
-
-- 7 repeats
-
-- 8 repeats
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx, slide 25.*
-
-### STR analyse – 2 individuen
-
-#### STR analyse
-
-- De verschillen tussen de variaties kunnen soms heel klein zijn
-
-- Bij een tetra nucleotide repeat is het verschil tussen twee open volgende allen 4 bp
-
-- Bijvoorbeeld:
-
-- 7 repeats
-
-- 8 repeats
-
-- 150 bp
-
-- Hoe groot is het PCR product van deze amplificatie?
-
-- Probleem: Producten van 4 bp verschil zijn NIET op agarose gel te onderscheiden
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx, slide 27.*
-
-#### Oplossing: Capillaire Gelelektroforese
-
-- DNA scheidingstechniek
-
-- Kan PCR producten die 1 bp van elkaar verschillen onderscheiden van elkaar
-
-- Werkingsprincipe berust op fluorescente detectie. PCR producten moeten dus fluorescent gelabeld zijn.
-
-- Om PCR producten fluorescent gelabeld te krijgen wordt de PCR uitgevoerd met een Forward primer die aan de voorkant gelabeld is
-
-- Scheiding vindt niet alleen plaats op grootte maar ook op kleur
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx, slide 29.*
-
-### Gelabelde primers
-
-- AATG
-
-- 7 repeats
-
-- 8 repeats
-
-- Groen Fluorescent label
-
-- Bovenstaand voorbeeld betreft 1 marker
-
-- Maar als je andere markers andere kleuren geeft en ook nog eens werkt met verschillende amplificatie groottes dan kan je wel 24 markers tegelijkertijd amplificeren én analyseren!!
-
-- We noemen dit: Multiplex PCR Analyse
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx, slide 32.*
-
-### STRs
-
-#### Multiplex PCR voor STRs
-
-- Snel
-
-- Gevoelig, weinig DNA nodig (< 1 ng)
-
-- Mogelijk met deels gedegradeerd DNA
-
-- Tot 20 fragmenten tegelijk te analyseren
-
-- Verschillende fragmentgrootten
-
-- Verschillende kleuren fluorescente labels
-
-- Alleen humaan DNA wordt vermenigvuldigd
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx, slide 34.*
-
-#### Analyse Methode in het kort
-
-- DNA isolatie
-
-- Multiplex PCR voor STRs mbv Promega Fusion System
-
-- Toevoegen interne standaard
-
-- Capillair vullen met scheidingsmatrix (POP-4 polymeer (‘gel’))
-
-- Opzuigen PCR product en electroforese
-
-- Laser straalt fluoroforen aan primers aan
-
-- Detector vangt fluorescentie op
-
-- Piekenpatroon
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx, slide 35.*
-
-### DNA profiel (in dit geval 16 markers)
-
-#### DNA Profilering: voorbeeld van 2 onderzochte markers
-
-- Geanalyseerd gebied op het DNA
-
-- Grijze balken (allelen): variaties aan herhalingen aanwezig in de populatie
-
-- Gevonden hoeveelheid herhalingen
-
-- Per te onderzoeken gebied verwacht je maximaal 2 pieken. 1 piek is ook mogelijk wanneer je van vader en moeder dezelfde herhaling gekregen hebt
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx, slide 37.*
-
-### STRs
-
-#### Variatie STRs in markers (1)
-
-- STRs kunnen simpel zijn maar ook erg complex
-
-- Simpel: continue herhaling van een tetranucleotide repeat
-
-- Complexer: aanwezigheid van een non-consensus sequentie
-
-- Allel score: 5
-
-- Allel score: 5.3
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx, slide 39.*
-
-#### Variatie STRs in markers (2)
-
-- STRs kunnen simpele zijn maar ook erg complex
-
-- Complex: combinatie van meerdere STRs in 1 marker
-
-- Nog Complexer: meerdere STRs en aanwezigheid van een non-consensus sequentie
-
-- Microvariant: repeat unit mist nucleotide(n)
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx, slide 40.*
-
-#### DNA Profilering: Naamgeving markers
-
-- Naamgeving:
-
-- (HUM +) gennaam + intronnummer, bv (HUM)TH01
-
-- DNA locus + chromosoomnummer + single copy sequence + hoeveelste locus op chromosoom, bv D18S51
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx, slide 41.*
-
-### CODIS
-
-#### CODIS: Combined DNA Index System
-
-- Set van genetische markers die worden gebruikt in het Combined DNA Index System (CODIS), een programma van de FBI dat DNA-databases ondersteunt voor strafrechtelijke doeleinden
-
-- Oorspronkelijk bestond de set uit 13 loci, maar sinds 1 januari 2017 zijn er zeven extra loci toegevoegd, waardoor het totaal op 20 komt
-
-- CODIS wordt gebruikt om DNA-profielen te vergelijken die zijn verkregen uit forensisch bewijsmateriaal met profielen in de database, wat kan helpen bij het identificeren van verdachten of het koppelen van verschillende misdaden aan elkaar
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx, slide 42.*
-
-### Amelogenine – Bepaling man/vrouw (bij geboorte)
-
-#### Commerciële STR kits
-
-- Voordelen
-
-- Producent zorgt voor kwaliteitscontrole
-
-- Consistente resultaten in verschillende labs
-
-- Gangbare loci and PCR condities gebruikt – voordeel bij opstellen van DNA profiel databases
-
-- Gebruiksgemak
-
-- Nadelen
-
-- Bestanddelen (bv primer sequenties) zijn niet altijd bekend
-
-- Hogere kosten
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx, slide 47.*
-
-### ‘Pitfalls of PCR’
-
-- PCR inhibitors in het DNA extract kunnen amplificatie van de target sequentie remmen
-
-- Veranderingen in de sequentie van de primer bindings regio van het genomisch DNA kunnen amplificatie van een fragment verhinderen
-
-- Contaminatie van bewijsmateriaal met ander humaan DNA kan optreden
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx, slide 50.*
-
-#### Voorkom contaminatie
-
-- Verzamelen van monsters
-
-- Laboratorium hygiëne (handschoenen, labjassen, …)
-
-- Pre- en post-PCR (concentratie DNA hoog!) – werkplekken scheiden
-
-- Aparte reagentia en pipetten met filtertips
-
-- Negatieve controles meenemen
-
-- Schoonmaken met chemicaliën (isopropanol, bleek) en UV lampen
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx, slide 52.*
-
-### Kernvraag
-
-#### Waarom is DNA zo geschikt voor forensische identificatie?
-
-- Het is in bijna elk celtype aanwezig en in elke cel van een persoon hetzelfde, dus bloed, speeksel, haarwortel en huidschilfers leveren hetzelfde profiel.
-
-- Het is relatief stabiel: ook in oude of gedroogde sporen is vaak nog analyseerbaar DNA aanwezig.
-
-- Het verschilt sterk tussen individuen (behalve bij identieke tweelingen), en met PCR is uit een minieme hoeveelheid genoeg materiaal te maken voor analyse.
-
-> **Aanvulling.** Vóór de PCR-revolutie was men aangewezen op bloedgroeptypering, die veel minder onderscheidend is omdat hele bevolkingsgroepen dezelfde groep hebben.
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx.*
-
-#### Wat zijn STR’s en waarom kijkt de forensische analyse juist daarnaar?
-
-- STR’s (short tandem repeats) zijn korte sequenties van enkele basen die achter elkaar herhaald voorkomen in niet-coderend DNA.
-
-- Het aantal herhalingen op een bepaalde plaats (marker) varieert sterk tussen individuen, terwijl het binnen een persoon vast is en overerft volgens de wetten van Mendel.
-
-- Omdat het om lengteverschillen gaat in korte fragmenten, zijn ze goed met PCR te amplificeren en op lengte te scheiden, ook uit gedegradeerd materiaal.
-
-> **Aanvulling.** Per marker heb je twee allelen, één van elke ouder; één marker onderscheidt dus weinig, maar een set van tien tot twintig markers samen is vrijwel uniek.
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx.*
-
-#### Hoe maakt capillaire gelelektroforese met gelabelde primers een STR-profiel zichtbaar?
-
-- Bij de PCR gebruik je primers met een fluorescent label, zodat elk amplicon een kleur meekrijgt die bij zijn marker hoort.
-
-- De producten lopen door een dun capillair gevuld met gel: kleinere fragmenten komen eerder langs de detector, dus de aankomsttijd is een maat voor de lengte.
-
-- De detector meet fluorescentie per golflengte, zodat meerdere markers in dezelfde run te onderscheiden zijn (multiplex-PCR); met een interne lengtestandaard reken je de pieken om naar het aantal repeats.
-
-> **Aanvulling.** Zo kun je in één run tien of meer markers analyseren, wat tijd en materiaal scheelt en bij sporenonderzoek vaak noodzakelijk is.
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx.*
-
-#### Noem drie valkuilen van PCR bij forensisch onderzoek en wat je ertegen doet.
-
-- Contaminatie: PCR is zo gevoelig dat een paar vreemde cellen al een profiel geven. Werk daarom in gescheiden ruimtes voor pre- en post-PCR, met handschoenen, mondmasker en gefilterde pipetpunten, en neem altijd een negatieve controle mee.
-
-- Inhibitie: stoffen uit het spoor, zoals heem of humuszuren, remmen het polymerase en geven een zwak of afwezig signaal; verdun of zuiver het DNA extra op.
-
-- Stochastische effecten bij heel weinig template: drop-out van een allel of stotterpieken, waardoor een heterozygoot als homozygoot kan ogen. Analyseer daarom in meervoud en gebruik vastgestelde drempelwaarden.
-
-> **Aanvulling.** Profielen worden opgeslagen en vergeleken in databanken zoals CODIS; juist daarom moet de kwaliteit van elk profiel navolgbaar zijn.
-
-*Bron: Les 10 - STR analyse en Capillaire Gelelektroforese.pptx.*
-
-## Les 11 – Genetica 1
-
-23 onderdelen · Theorietoets.
-
-### Genetica 1
-
-#### Opdracht: Voer transcriptie én translatie uit
-
-- DNA template strand:
-
-- 5’-CCTACAACTGTGCCATAG-3’
-
-- Wat is de aminozuurvolgorde van het eiwit?
-
-- Werk dit stap voor stap uit op papier.
-
-*Bron: Les 11 - Genetica 1.pptx, slide 4.*
-
-#### Mendel’s Model
-
-- Mendel developed a hypothesis to explain the 3:1 inheritance pattern he observed in F2 offspring
-
-- Four related concepts make up this model
-
-- These concepts can be related to what we now know about genes and chromosomes
-
-*Bron: Les 11 - Genetica 1.pptx, slide 8.*
-
-#### Second for each character, an organism inherits two alleles, one from each parent
-
-- Mendel made this deduction without knowing about chromosomes
-
-- The two alleles at a particular locus may be identical, as in the true-breeding plants of Mendel’s P generation
-
-- Alternatively, the two alleles at a locus may differ, as in the F1 hybrids
-
-*Bron: Les 11 - Genetica 1.pptx, slide 10.*
-
-**Thirdif the two alleles at a locus differ, then one (the dominant allele) determines the organism’s appearance, and the other (the recessive**
-
-- Fourth (the law of segregation)
-
-- the two alleles for a heritable character separate (segregate) during gamete formation and end up in different gametes
-
-*Bron: Les 11 - Genetica 1.pptx, slide 11.*
-
-#### Opdracht - Onbekend genotype
-
-- An individual with the dominant phenotype could be either homozygous dominant or heterozygous.
-
-- How can we tell the genotype of an individual with the dominant phenotype?
-
-*Bron: Les 11 - Genetica 1.pptx, slide 12.*
-
-#### Opdracht 1 - Onbekend genotype
-
-- An individual with the dominant phenotype could be either homozygous dominant or heterozygous.
-
-- How can we tell the genotype of an individual with the dominant phenotype?
-
-- To determine the genotype we can carry out a testcross:
-
-- breeding the mystery individual with a homozygous recessive individual
-
-*Bron: Les 11 - Genetica 1.pptx, slide 13.*
-
-### The Testcross
-
-#### The Law of (In)dependent Assortment
-
-- Mendel derived the law of segregation by following a single character
-
-- The F1 offspring produced in this cross were monohybrids, heterozygous for one character
-
-- A cross between such heterozygotes is calleda monohybrid cross
-
-*Bron: Les 11 - Genetica 1.pptx, slide 17.*
-
-#### Mendel identified his second law of inheritance by following two characters at the same time
-
-- Crossing two true-breeding parents differing in two characters produces dihybrids in the F1 generation, heterozygous for both characters
-
-- A dihybrid cross, a cross between F1 dihybrids, can determine whether two characters are transmitted to offspring as a package or independently
-
-*Bron: Les 11 - Genetica 1.pptx, slide 18.*
-
-#### Using a dihybrid cross, Mendel developed the law of independent assortment
-
-- It states that each pair of alleles segregates independently of each other pair of alleles during gamete formation
-
-- This law applies only to genes on different, nonhomologous chromosomes or those far apart on the same chromosome
-
-- Genes located near each other on the same chromosome tend to be inherited together
-
-*Bron: Les 11 - Genetica 1.pptx, slide 21.*
-
-#### Possible genotypes:
-
-- ppyyRr
-
-- ppYyrr
-
-- Ppyyrr
-
-- PPyyrr
-
-- ppyyrr
-
-- Cross: PpYyRr x Ppyyrr​
-
-- What is the chance of at least two recessive traits?​
-
-> **Aanvulling.** Figure 14.UN02 In-text figure, trihybrid probabilities, p. 276
-
-*Bron: Les 11 - Genetica 1.pptx, slide 25.*
-
-#### Extending Mendelian Genetics for a Single Gene
-
-- Inheritance of characters by a single gene may deviate from simple Mendelian patterns in the following situations:
-
-- When alleles are not completely dominant or recessive
-
-- When a gene has more than two alleles
-
-- When a gene produces multiple phenotypes
-
-*Bron: Les 11 - Genetica 1.pptx, slide 28.*
-
-#### The Relation Between Dominance and Phenotype
-
-- A dominant allele does not subdue a recessive allele; alleles don’t interact that way
-
-- Alleles are simply variations in a gene’s nucleotide sequence
-
-- For any character, dominance/recessiveness relationships of alleles depend on the level at which we examine the phenotype
-
-*Bron: Les 11 - Genetica 1.pptx, slide 33.*
-
-#### Opdracht: Tay-Sachs disease
-
-- Ziekte van Tay-Sachs is een erfelijke stofwisselingsziekte waarbij de lysosomen niet goed werken.
-
-- Wat is de functie van lysosomen?
-
-- Bij ZvTS is het enzym hexosaminidase A defect. Dit leidt tot opstapeling van vetten in de hersenen. Patiënten met ZvTS hebben mutaties in beide hexosaminidase A genen, dus twee ZvTS-allelen.
-
-- De overerving van ZvTS verloopt:
-
-- Dominant
-
-- Co-dominant
-
-- Incompleet dominant
-
-- Recessief
-
-*Bron: Les 11 - Genetica 1.pptx, slide 34.*
-
-#### Frequency of Dominant Alleles
-
-- Dominant alleles are not necessarily more common in populations than recessive alleles
-
-- For example, one baby out of 400 in the United States is born with extra fingers
-
-- or toes
-
-*Bron: Les 11 - Genetica 1.pptx, slide 37.*
-
-#### Multiple Alleles
-
-- Most genes exist in populations in more than two allelic forms
-
-- For example, the four phenotypes of the ABO blood group in humans are determined by three alleles for the enzyme (I) that attaches A or B carbohydrates to red blood cells: IA, IB, and i.
-
-*Bron: Les 11 - Genetica 1.pptx, slide 39.*
-
-#### Pleiotropy
-
-- Most genes have multiple phenotypic effects, a property called pleiotropy
-
-- For example, pleiotropic alleles are responsible for the multiple symptoms of certain hereditary diseases, such as cystic fibrosis and sickle-cell disease
-
-*Bron: Les 11 - Genetica 1.pptx, slide 42.*
-
-#### Cystische fibrose (taaislijmziekte)
-
-- Meest voorkomende dodelijke genetische ziekte in de USA (1:2500)
-
-- CF allel zorgt voor een kapot of afwezig chloride transport kanaal in plasma membranen  te veel Cl ionen buiten de cel
-
-- Symptomen: slijm ophoping in interne organen zoals longen en darmen
-
-*Bron: Les 11 - Genetica 1.pptx, slide 43.*
-
-#### Extending Mendelian Genetics for Two or More Genes
-
-Some traits may be determined by two or more genes
-
-*Bron: Les 11 - Genetica 1.pptx, slide 44.*
-
-### Genetica 1
-
-#### Epistasis
-
-- In epistasis, a gene at one locus alters the phenotypic expression of a gene at a second locus
-
-- For example, in Labrador retrievers and many other mammals, coat color depends on two genes
-
-- One gene determines the pigment color (with alleles B for black and b for brown)
-
-- The other gene (with alleles E for color and e for no color) determines whether the pigment will be deposited in the hair
-
-*Bron: Les 11 - Genetica 1.pptx, slide 45.*
-
-#### Polygenic Inheritance
-
-- Quantitative characters are those that vary in the population along a continuum
-
-- Quantitative variation usually indicates polygenic inheritance, an additive effect of two or more genes on a single phenotype
-
-- Skin color in humans is an example of polygenic inheritance
-
-*Bron: Les 11 - Genetica 1.pptx, slide 47.*
-
-### Kernvraag
-
-#### Noem de vier onderdelen van het model van Mendel over overerving.
-
-- Voor elk kenmerk bestaan alternatieve versies van een gen: allelen.
-
-- Een organisme erft voor elk kenmerk twee allelen, één van elke ouder.
-
-- Verschillen die twee allelen, dan bepaalt het dominante allel het fenotype en komt het recessieve allel niet tot uiting.
-
-- Bij de vorming van gameten scheiden de twee allelen van elkaar, zodat elke gameet er één krijgt (segregatiewet).
-
-> **Aanvulling.** Dominant betekent niet vaker voorkomend: een dominant allel kan in een populatie juist heel zeldzaam zijn.
-
-*Bron: Les 11 - Genetica 1.pptx.*
-
-**Je kruist een organisme met onbekend genotype en dominant fenotype. Hoe bepaal je of het homozygoot of heterozygoot is?**
-
-- Doe een testkruising met een homozygoot recessief individu (aa): dat geeft alleen recessieve allelen door, dus het nageslacht laat het onbekende allel zien.
-
-- Is de ouder homozygoot dominant (AA), dan is al het nageslacht dominant van fenotype.
-
-- Is de ouder heterozygoot (Aa), dan verwacht je ongeveer de helft met het recessieve fenotype. Hoe meer nakomelingen je bekijkt, hoe betrouwbaarder die conclusie.
-
-> **Aanvulling.** Zie je bij vijf nakomelingen geen recessief fenotype, dan is dat nog geen bewijs van homozygotie: de kans daarop is bij een heterozygoot nog (1/2)⁵ ofwel ruim 3%.
-
-*Bron: Les 11 - Genetica 1.pptx.*
-
-#### Wat is het verschil tussen pleiotropie, epistasie en polygene overerving?
-
-- Pleiotropie: één gen beïnvloedt meerdere kenmerken, zoals bij cystische fibrose, waar één defect gen longen, pancreas en zweetklieren raakt.
-
-- Epistasie: één gen onderdrukt of maskeert het effect van een ander gen, zodat het fenotype van het tweede gen alleen zichtbaar is bij een bepaald genotype van het eerste.
-
-- Polygene overerving: meerdere genen dragen elk een beetje bij aan één kenmerk, waardoor een continu verdeeld fenotype ontstaat, zoals lichaamslengte of huidskleur.
-
-> **Aanvulling.** Polygene kenmerken geven in een populatie een klokvormige verdeling, en niet de nette verhoudingen van een enkelgenkruising.
-
-*Bron: Les 11 - Genetica 1.pptx.*
-
-## Les 12 – Genetica 2
-
-28 onderdelen · Theorietoets.
-
-### Niet verklappen!
-
-#### Kleurenblindheid bij mensen: X-Linked
-
-- De cijfers die je zou moeten zien als je in een van de volgende vier categorien valt(in enkele gevallen geen cijfer):
-
-- X-Linked eigenschappen:
-
-- Normaal Kleurenzicht: A: 29, B: 45, C: --, D: 26
-
-- Rood-Groen Kleurenblind: A: 70, B: --, C: 5, D: --
-
-- Rood Kleurenblind: A: 70, B: --, C: 5, D: 6
-
-- Groen Kleurenblind: A: 70, B: --, C: 5, D: 2
-
-*Bron: Les 12 - Genetica 2.pptx, slide 6.*
-
-#### Sex-linked genen geven een uniek patroon van overerving
-
-- Morgan’s ontdekking van een eigenschap die samenhangt met het geslacht van vliegen was de sleutel van de theorie van chromosomaleovererving
-
-- Bij mensen en andere dieren, vormen chromosomen de basis van de geslachtsbepaling
-
-*Bron: Les 12 - Genetica 2.pptx, slide 10.*
-
-#### X-linked genen volgen een specifiek patroon van overerving
-
-- Om een recessieve X-linked eigenschap tot expressie te krijgen, moet
-
-- een vrouw twee kopieën van dit allel hebben (homozygoot)
-
-- een man slechts één kopie van dit allel hebben (hemizygoot)
-
-- X-linked recessieve afwijkingen komen daardoor veel vaker voor bij mannen dan bij vrouwen
-
-*Bron: Les 12 - Genetica 2.pptx, slide 13.*
-
-#### Oefening
-
-- 100% dochters zijn drager
-
-- 100% zonen zijn gezond
-
-- 50% dochters zijn gezond
-
-- 50% dochters zijn drager
-
-- 50% zonen zijn gezond
-
-- 50% zonen zijn ziek
-
-- 50% dochters zijn drager
-
-- 50% dochters zijn ziek
-
-- 50% zonen zijn gezond
-
-- 50% zonen zijn ziek
-
-- Wat is de verhouding gezond-drager-ziek in de zonen en dochters van deze ouders?
-
-*Bron: Les 12 - Genetica 2.pptx, slide 14.*
-
-#### (a)
-
-- (b)
-
-- (c)
-
-- Sperm
-
-- Sperm
-
-- Sperm
-
-- Eggs
-
-- Eggs
-
-- Eggs
-
-- XNXN
-
-- XnY
-
-- XNXn
-
-- XNXn
-
-- XNY
-
-- XNY
-
-- XNY
-
-- XnY
-
-- XNY
-
-- XnY
-
-- XNY
-
-- XnY
-
-- XNXN
-
-- XNXn
-
-- XNXn
-
-- XNXn
-
-- XNXn
-
-- XnXn
-
-- Voorbeelden van X-linked ziektebeelden bij mensen:
-
-- Kleurenblindheid (vooral X-linked)
-
-- Duchenne spierdystrofie
-
-- Hemofilie
-
-> **Aanvulling.** Figure 15.7 The transmission of X-linked recessive traits
-
-*Bron: Les 12 - Genetica 2.pptx, slide 15.*
-
-#### X Inactivatie bij vrouwelijke zoogdieren
-
-- Bij vrouwen, wordt 1 van de 2 X chromosome in iedere cel random geinactiveerd gedurende de embryo ontwikkeling
-
-- Het geinactiveerde X chromosoom condernseert naar een Barr body
-
-*Bron: Les 12 - Genetica 2.pptx, slide 16.*
-
-#### Genen worden vaker gezamenlijk overgeërfd als ze dicht bij elkaar liggen op hetzelfde chromosoom
-
-- Genen op hetzelfde chromosoom die vaak gezamenlijk doorgegeven worden, worden gelinkte genen genoemd
-
-- Morgan deed nadere experimenten met fruitvliegen om te zien hoe deze linkage het overerven van twee eigenschappen beinvloedt.
-
-*Bron: Les 12 - Genetica 2.pptx, slide 17.*
-
-#### Experiment
-
-- P Generation(homozygous)
-
-- Wild type (graybody, normal wings)
-
-- Double mutant(black body, vestigial wings)
-
-- F1 dihybrid testcross
-
-- Wild-type F1 dihybrid(gray body, normal wings)
-
-- Homozygousrecessive (blackbody, vestigial wings)
-
-- b+ b+ vg+ vg+
-
-- b+ b vg+ vg
-
-- b b vg vg
-
-- b b vg vg
-
-> **Aanvulling.** Figure 15.9a Inquiry: How does linkage between two genes affect inheritance of characters? (part 1: experiment)
-
-*Bron: Les 12 - Genetica 2.pptx, slide 18.*
-
-#### Most offspring
-
-- F1 dihybrid femaleand homozygous
-
-- recessive malein testcross
-
-- b+ vg+
-
-- b+ vg+
-
-- b vg
-
-- b vg
-
-- b vg
-
-- b vg
-
-- b vg
-
-- b vg
-
-- Maar: ook niet-ouderlijke fenotypes werden geproduceerd!
-
-> **Aanvulling.** Figure 15.UN01 In-text figure, testcross, p. 300
-
-*Bron: Les 12 - Genetica 2.pptx, slide 21.*
-
-#### P generation (homozygous)
-
-- Wild type (gray body, normal wings)
-
-- b+ vg+
-
-- Double mutant (black body,vestigial wings)
-
-- Wild-type F1 dihybrid (gray body,normal wings)
-
-- b+ vg+
-
-- b+ vg+
-
-- b vg
-
-- b vg
-
-- b vg
-
-> **Aanvulling.** Figure 15.10a Chromosomal basis for recombination of linked genes (part 1: F1 dihybrid)
-
-*Bron: Les 12 - Genetica 2.pptx, slide 22.*
-
-#### Wild-type F1 dihybrid (gray body,normal wings)
-
-- F1 dihybrid testcross
-
-- Homozygous recessive(black body,vestigial wings)
-
-- Meiosis I
-
-- Meiosis I and II
-
-- Meiosis II
-
-- Recombinant chromosomes
-
-- Eggs
-
-- b+ vg+
-
-- b+ vg+
-
-- b+ vg+
-
-- b+ vg+
-
-- b+vg+
-
-- b vg
-
-- b vg
-
-- b vg
-
-- b vg
-
-- b vg
-
-- b vg
-
-- b vg
-
-- b vg
-
-- b vg
-
-- b vg
-
-- b+ vg
-
-- b+ vg
-
-- b vg+
-
-- b vg+
-
-- b vg
-
-- Sperm
-
-- b vg
-
-> **Aanvulling.** Figure 15.10b Chromosomal basis for recombination of linked genes (part 2: testcross)
-
-*Bron: Les 12 - Genetica 2.pptx, slide 23.*
-
-#### Mapping van de afstand tussen genen met Recombinatie Data: Scientific Inquiry
-
-- Alfred Sturtevant, een van Morgan’s studenten, maakte een genetic map, een geordende lijst van de genetische loci op een specifiek chromosoom
-
-- Sturtevant voorspelde dat “the farther apart two genes are, the higher the probability that a crossover will occur between them and therefore the higher the recombination frequency”
-
-*Bron: Les 12 - Genetica 2.pptx, slide 25.*
-
-### Genetica 2
-
-#### Een linkage map is een genetische kaart van een chromosoom gebaseerd op recombinatie frequenties
-
-- Aftsanden tussen genen kunnen worden uitgedrukt in map units; één map unit, of centimorgan, staat voor 1% recombinatie frequentie
-
-- Map units geven de relatieve afstand en volgorde aan,niet de exacte locatie van genen (daarvoor hebben we afstanden in baseparen bp)
-
-*Bron: Les 12 - Genetica 2.pptx, slide 26.*
-
-#### Even oefenen…
-
-- Onthoud het volgende:
-
-- Het # recombinante nakomelingen / totaal # nakomelingen x 100% = recombinatie frequentie. Recombinatie frequentie = map units = centiMorgan (cM)
-
-*Bron: Les 12 - Genetica 2.pptx, slide 28.*
-
-#### Allel frequenties
-
-- 1,0
-
-- STR-locus
-
-- Homozygoot
-
-- Heterozygoot
-
-- Het aantal kopieën van een specifiek allel gedeeld door het aantal allelen in de populatie
-
-*Bron: Les 12 - Genetica 2.pptx, slide 29.*
-
-#### Populatie genetica
-
-- 1 gen, 2 allelen
-
-- p = frequentie allel 1 (CR)q = frequentie allel 2 (CW)
-
-- Als: populatie (n=500) met 320 rode bloemen,160 roze bloemen,20 witte bloemen
-
-- p = 2x 320 + 1x 160 = 800q = 1000 – 800 = 200 (2x 20 + 1x 160)
-
-- p = 800/1000 = 0,8 q = 0,2
-
-- CR CR
-
-- CR CW
-
-- CW CW
-
-*Bron: Les 12 - Genetica 2.pptx, slide 31.*
-
-#### Hardy-Weinberg principe
-
-- Terug naar de bloemen:
-
-- Frequentie CRCR genotype= 0,8 x 0,8 = 0,64 64% van de planten in de volgende generatie zal rode bloemen krijgen
-
-- Frequentie CWCW genotype = 0,2 x 0,2 = 0,044% van de planten in de volgende generatie zal rode bloemen hebben
-
-*Bron: Les 12 - Genetica 2.pptx, slide 33.*
-
-#### Hardy-Weinberg Equilibrium (HWE)
-
-- Als de waargenomen genotype frequenties in een populatie zo goed als gelijk zijn aan de berekende genotype frequenties, dan is de populatie in HWE
-
-- HWE betekent dat de allel en genotype frequenties van een populatie gelijk blijven van generatie op generatie
-
-- HWE geeft aan dat de allel combinaties onafhankelijk zijn van elkaar
-
-- Berekende frequenties: p2 + 2pq + q2 =1 en p + q=1
-
-*Bron: Les 12 - Genetica 2.pptx, slide 35.*
-
-### Voorwaarden voor HWE
-
-#### HWE in samenvatting
-
-- Van genotype freq.
-
-- naar allel freq.
-
-- Genotypen: CRCR ; CRCW ; CWCW
-
-- Berekende frequenties: p2 + 2pq + q2 =1
-
-- p + q=1
-
-- p = (CRCR ) + ½ (CRCW) = 0,64 + 0,16 = 0,8
-
-- Q= (CwCw ) + ½ (CRCW) = 0,04 + 0,16 = 0,2
-
-*Bron: Les 12 - Genetica 2.pptx, slide 38.*
-
-#### Wat als er meer dan 2 allelvarianten zijn? multiple allelism (zoals bij STR)
-
-- Mogelijke genotypen = n(n+1)/2 (n=aantal allelen)
-
-- Dus: 15 allelen (bekende STR lengten) leveren 120 mogelijke verschillende genotypen op  15(15+1)/2=120
-
-- Sommige allelen/genotypen zijn erg zeldzaam, en worden niet altijd waargenomen in een populatie
-
-- bv: TH01
-
-- 100-150 DNA samples van ongerelateerde individuen is voldoende voor de allel freq voor een STR marker met 5-15 allelen
-
-- Aantal gerapporteerde allelen | Aantal mogelijke genotypen | Aantal samples | Waargenomen allelen | Waargenomen genotypen
-
-- 20 | 210 | 733 | 8 | 21
-
-> **Aanvulling.** 20(20+1)/2 = 210 echter slechts 8 allele gezien verwachting is 8(8+1)/2 = 36 maar slechts 21 genotypen gezien
-
-*Bron: Les 12 - Genetica 2.pptx, slide 39.*
-
-### Van genotype frequentie naar allel frequentie
-
-#### Terug naar de vraag
-
-- Een persoon heeft allel 24 en 25 op locus D2S1338
-
-- Wat is de kans dat een ander persoon in deze populatie hetzelfde genotype
-
-- heeft (24,25)?
-
-*Bron: Les 12 - Genetica 2.pptx, slide 45.*
-
-#### Van allel fequenties naar genotype frequenties
-
-- 1,0
-
-- Een persoon heeft allel 24 en 25 op locus D2S1338
-
-- Wat is de kans dat een ander persoon in deze populatie hetzelfde genotype heeft (24,25)?
-
-- Gebruik het Hardy-Weinberg Equilibrium !!
-
-- p (allel 24) = 0,1
-
-- q (allel 25) = 0,12
-
-- 2pq (heterozygoot) =
-
-- 2 x 0,1 x 0,12 = 0,024
-
-- 2,4% van de mensen in deze populatie heeft genotype 24, 25 voor de D2S1338 STR marker.
-
-*Bron: Les 12 - Genetica 2.pptx, slide 46.*
-
-#### The product rule and LR
-
-- More markers, smaller random match probability, higher LR!
-
-- HWE: allele combinations are assumed to be independant from one another.
-
-- Calculate overall match probability by the product of the locus-specific match probability.
-
-- D2S1338: P for 24, 25 = 0,024
-
-- D13S317: P for 11, 14 = 0,034
-
-- 3,4% of the 2,4% having allele 24 and 25 on D2S1338 also have allele 11 and 14 on D13S317
-
-- The chance for this combination = 0,024 x 0,034 = 0,000816 = 0,08%
-
-- This is also called the random match probability (RMP)
-
-- In forensics -> Likelihood Ratio (LR): probability for this genotype if suspect left the trace/RMP.
-
-- If the supsect has this specific genotype, the probability that his cell material has the same genotype is 1.
-
-- So in this case: LR = 1/RMP= 1/0,000816= 1225 (higer LR means stronger evidence value)
-
-*Bron: Les 12 - Genetica 2.pptx, slide 47.*
-
-### Probability of a Random Match Using 13 CODIS STR Markers
-
-#### Likelihood Ratio (LR)
-
-- 1 – 10 : limited support
-
-- 10 – 100 : moderate support
-
-- 100 – 1000 : strong support
-
-- > 1000 : very strong support
-
-- 13 STR loci: LR = 5,9 X 1014 = extremely strong support!!
-
-- But: LR remains a theoretical value, not al DNA profiles are known. Relatives have more similar profiles, there is still a small (!!) chance someone else has the same profile.
-
-*Bron: Les 12 - Genetica 2.pptx, slide 49.*
-
-### Kernvraag
-
-#### Waarom komt kleurenblindheid veel vaker voor bij mannen dan bij vrouwen?
-
-- Het betreffende gen ligt op het X-chromosoom en het defecte allel is recessief.
-
-- Een man heeft maar één X-chromosoom: één recessief allel is dus al genoeg om het fenotype te geven (hemizygoot).
-
-- Een vrouw heeft twee X-chromosomen en moet het allel dus van beide ouders krijgen; dat is veel minder waarschijnlijk. Een vrouw met één allel is drager.
-
-> **Aanvulling.** Vaders geven hun X alleen aan dochters door: een X-gebonden kenmerk gaat van een aangedane vader nooit naar zijn zoon, maar altijd naar zijn dochters als drager.
-
-*Bron: Les 12 - Genetica 2.pptx.*
-
-#### Wat is X-inactivatie, en wat is het gevolg voor een vrouwelijke drager?
-
-- In elke cel van een vrouwelijk zoogdier wordt vroeg in de ontwikkeling één van de twee X-chromosomen willekeurig geïnactiveerd en opgerold tot een barr-lichaampje.
-
-- De keuze is per cel toevallig maar erft door naar de dochtercellen, dus het lichaam is een mozaïek van cellen waarin de ene of de andere X actief is.
-
-- Bij een drager komt het gemuteerde allel daardoor in een deel van de cellen tot uiting; dat kan een lappenpatroon in weefsels geven en de mate van symptomen laten verschillen.
-
-> **Aanvulling.** De lapjeskleur van een schildpadkat is het bekendste zichtbare voorbeeld van dit mozaïek.
-
-*Bron: Les 12 - Genetica 2.pptx.*
-
-**Je vindt in een dihybride kruising 9% recombinanten tussen twee genen. Hoe groot is de afstand tussen die genen en wat zegt dat over koppeling?**
-
-- De recombinatiefrequentie is de fractie recombinanten in het nageslacht: hier 9%.
-
-- Eén procent recombinatie staat gelijk aan één centimorgan (map unit), dus de genen liggen ongeveer 9 cM van elkaar.
-
-- Omdat 9% ver onder de 50% ligt die bij vrije uitwisseling hoort, zijn de genen gekoppeld: ze liggen op hetzelfde chromosoom en worden meestal samen overgeërfd.
-
-> **Aanvulling.** Met meerdere van zulke afstanden bouw je een linkage map: een genetische kaart van de volgorde van genen op een chromosoom.
-
-*Bron: Les 12 - Genetica 2.pptx.*
-
-**In een populatie is de frequentie van allel A 0,7. Bereken onder hardy-weinbergevenwicht de genotypefrequenties, en noem twee aannames van het model.**
-
-- Met p = 0,7 is q = 0,3. Dan is AA = p² = 0,49, Aa = 2pq = 2 × 0,7 × 0,3 = 0,42 en aa = q² = 0,09; samen 1,00.
-
-- Aannames: een grote populatie zonder genetische drift, willekeurige partnerkeuze, en geen migratie, mutatie of selectie.
-
-- Wijken de waargenomen genotypefrequenties af van deze verwachting, dan is minstens één aanname niet vervuld; dat is zelf een onderzoeksaanwijzing.
-
-> **Aanvulling.** Bij meer dan twee allelen werkt hetzelfde principe met (p + q + r)² = 1, dus met extra heterozygotetermen.
-
-*Bron: Les 12 - Genetica 2.pptx.*
-
-## Les 13 – Themales Biotechnologie
-
-28 onderdelen · Themales.
-
-### Themales Biotechnologie
-
-#### Brandstoffen
-
-- Nog heel veel auto’s rijden (deels) op benzine of diesel
-
-- Niet erg duurzaam…
-
-> **Aanvulling.** Bron: https://www.statista.com/chart/26037/market-share-of-cars-registered-in-the-eu-by-fuel-type/
-
-*Bron: Themales Biotechnologie.pptx, slide 3.*
-
-#### Koolstofkringloop
-
-- Korte en lange kringloop
-
-- Veel fossiele brandstof inkorte tijd verbrand  uit balans
-
-*Bron: Themales Biotechnologie.pptx, slide 4.*
-
-#### Duurzame(re) brandstoffen
-
-- EU regelgeving:
-
-- Fuel Quality Directive
-
-- Renewable Energy Directive
-
-- “Sinds 1 oktober 2019 is het wettelijk verplicht om E10-benzine op onze tankstations in Nederland aan te bieden. Dit betekent dat Euro 95 brandstof tot 10% ethanol kan bevatten. De voornaamste reden voor deze wettelijke introductie van E10-benzine in Nederland is dat de CO2-uitstoot door gebruik van E10-benzine minder wordt.” (BP.com)
-
-> **Aanvulling.** Bron: https://en.wikipedia.org/wiki/Ethanol_fuel
-
-*Bron: Themales Biotechnologie.pptx, slide 5.*
-
-#### Minder CO2? Even rekenen…
-
-- 1 kg octaan verbrandenMw octaan = 114,23 g/molC8H18 + 12,5 O2  8 CO2 + 9 H2O1 kg = 8,75 mol  70 mol CO2
-
-- 1 kg ethanol verbrandenMw ethanol = 46,07 g/molC2H6O + 3 O2  2 CO2 + 3 H2O1 kg = 21,7 mol  43,4 mol CO2
-
-- Maar: “Calorische waarde van ethanol is ca. 2/3 die van benzine, uiteindelijke verschil in CO2 uitstoot is hooguit enkele procenten ” ( ANWB.nl)
-
-*Bron: Themales Biotechnologie.pptx, slide 6.*
-
-#### Ethanolproductie = Biotechnologie
-
-- Definitie “Klassieke” Biotechnologie
-
-- Biotechnologie is de technologische toepassing van biologische kennis. (Wikipedia)
-
-- Biotechnologie is het gebruik van organismen of onderdelen van organismen in technische processen. (WUR)
-
-- Biotechnologie is het bestuderen of gebruik maken van technieken om producten te maken met behulp van levende organismen. (encyclo.nl)
-
-- Biotechnologie is technologie die je gebruikt om met biologische processen producten te maken. (biotechnologie.nl)
-
-- Al duizenden jaren oud: brood, kaas, wijn, yoghurt maken, etc.
-
-*Bron: Themales Biotechnologie.pptx, slide 7.*
-
-### Food versus Fuel debate
-
-#### Generaties biomassa/biobrandstoffen
-
-- 1e generatie:Makkelijke suikers(zetmeel, sucrose, …)voedselconcurrentie
-
-- 2e generatie:o.a. ReststromenCelwand probleem!
-
-> **Aanvulling.** Bron: https://www.sciencedirect.com/science/article/pii/S1755008418303259#fig0030
-
-*Bron: Themales Biotechnologie.pptx, slide 11.*
-
-#### Hemicellulose bestaat uit:
-
-- Glucose
-
-- Galactose
-
-- Xylose
-
-- Mannose
-
-- Arabinose
-
-- Rhamnose
-
-- xylose = meest voorkomende suiker in grassen en harde houtsoorten
-
-- Plantaardige celwand
-
-> **Aanvulling.** Bron: hu, Lisong & Fang, Xuezhi & Du, Menghao & Luo, Fan & Guo, Shaohai. (2020). Hemicellulose-Based Polymers Processing and Application. American Journal of Plant Sciences. 11. 2066-2079. 10.4236/ajps.2020.1112146.
-
-*Bron: Themales Biotechnologie.pptx, slide 13.*
-
-#### Xylose fermentatie?
-
-- Gist mist gen(en) om xylose af te breken
-
-- Sommige schimmels en bacteriën hebben die wel
-
-- Maar die maken geen ethanol
-
-*Bron: Themales Biotechnologie.pptx, slide 16.*
-
-#### Moderne Biotechnologie
-
-- Definitie “Moderne” Biotechnologie
-
-- We grijpen in het DNA van een organisme in om specifieke eigenschappen toe te voegen of te verwijderen. (RIVM)
-
-- De moderne biotechnologie past de eigenschappen van bacteriën, planten en dieren voor menselijk gebruik aan, door in te grijpen in het DNA. (wikiwijs.nl)
-
-- Is ongeveer een halve eeuw oud, dus ná de ontdekking van de DNA dubbele helix door Watson & Crick.
-
-*Bron: Themales Biotechnologie.pptx, slide 17.*
-
-#### De Aziatische olifant
-
-- Olifanten eten planten(grassen, hout)
-
-- Ze verteren dit niet zelf
-
-- Dat doen micro-organismenin hun darmkanaal
-
--  Olifantenpoep!
-
-> **Aanvulling.** Bron: https://oud.micropia.nl/nl/ontdek/onzichtbare-wereld/waardevolle-mest/
-
-*Bron: Themales Biotechnologie.pptx, slide 18.*
-
-#### Wetenschappelijk onderzoek
-
-- Prof. Dr. Jack Pronk e.a.
-
-- TU Delft
-
-- Nedalco (Nederland Alcohol)
-
-- Prof. Dr. J.T. Pronk (bron NWO) hoogleraar industriële biotechnologie
-
-*Bron: Themales Biotechnologie.pptx, slide 19.*
-
-#### Artikelen
-
-“Much to our surprise, we found that in Piromyces sp. E2 the typical eukaryotic mode of xylose metabolism did not occur. This obligatory anaerobic cellulolytic fungus [4] appeared to lack the route via xylose reductase and xylitol dehydrogenase. This paper describes the cloning of the Piromyces xylose-isomerase gene and its functional expression in S. cerevisiae.”
-
-*Bron: Themales Biotechnologie.pptx, slide 20.*
-
-#### De klonering
-
-- “The anaerobic fungus Piromyces sp. E2 (ATCC 76762), isolated from faeces of an Indian elephant, was maintained anaerobically under N2/CO2 (80%/20%) at 39°C in medium M2.”
-
-- cDNA library maken
-
-- Sequencen
-
-- PCR
-
-- Restrictie insert en vector
-
-- Ligatie en transformatie E. coli
-
-- En dan nog naar gist
-
-*Bron: Themales Biotechnologie.pptx, slide 23.*
-
-#### cDNA
-
-- mRNA van Piromyces
-
-- Want: expressie, dus genengeen introns, poly-A tail
-
-- cDNA maken met reverse transcriptase
-
-- 150 clones werdengesequenced
-
-- Zoeken in DNA database
-
-> **Aanvulling.** Bron: By PhD Dre at the English Wikipedia, CC BY-SA 3.0, https://en.wikipedia.org/wiki/CDNA_library Bron: By Daylite - Own work based on: MRNA structure.png:, Public Domain, https://commons.wikimedia.org/w/index.php?curid=3540033
-
-*Bron: Themales Biotechnologie.pptx, slide 24.*
-
-#### Alignment
-
-- Een Piromyces gen/eiwitdat lijkt op xylose isomerasevan bacteriën en planten
-
-- 1669 bp insert, ORF voor 437 aa eiwit van49,4 kDa
-
-- En ook enzymactiviteit!
-
-> **Aanvulling.** Bron: Harhangi et al (2003) Arch Microbiol. 180:134
-
-*Bron: Themales Biotechnologie.pptx, slide 25.*
-
-#### Kloneren
-
-- Gen van interesse
-
-- Vector / plasmide
-
-- Knippen en plakken =restrictie en ligatie
-
-- Tenslotte transformatie
-
-> **Aanvulling.** Bron: https://www.neb.com/en/tools-and-resources/feature-articles/foundations-of-molecular-cloning-past-present-and-future
-
-*Bron: Themales Biotechnologie.pptx, slide 26.*
-
-#### PCR
-
-- Amplificatie van specifiek DNA: genoeg om te kloneren
-
-- Template (hier: cDNA)
-
-- Primers5′-GTGGCCCAGCCGGCCAAAATGGCTAAGGAATATTTC-3′ATG (vet) = startcodon van het XylA genGCCGGC (onderstreept) = restrictiesite NaeI5′-AATCTAGATATTGGTACATGGCAACAATAG-3′TA (vet) = deel van het stopcodon (eigenlijk TAA)TCTAGA (onderstreept) = restrictiesite XbaI
-
-- DNA polymerase
-
-- dNTP’s
-
-> **Aanvulling.** Bron: https://www.neb.com/en/tools-and-resources/feature-articles/foundations-of-molecular-cloning-past-present-and-future
-
-*Bron: Themales Biotechnologie.pptx, slide 27.*
-
-### Themales Biotechnologie
-
-#### Plasmide (shuttle vector)
-
-- The pYES2 vector is designed for native expression of your protein of interest in S. cerevisiae. It contains the URA3 gene for selection in yeast and 2μ origin for high-copy maintenance. (Invitrogen)
-
-- Multiple cloning site
-
-- Promoter en terminator
-
-- pUC1 origin en Ampicilline resistentiegen voor E. coli
-
-> **Aanvulling.** Bron: Invitrogen (ThermoFischer) URA3 marker gene: selectiemarker voo gist die zelf geen URA3 gen heeft. Deze is nodig voor synthese van RNA basen. Deze gist kan alleen groeien in medium waaraan uracil of uridine is toegevoegd. Amp is voor bacteriën.
-
-*Bron: Themales Biotechnologie.pptx, slide 28.*
-
-#### Transformaties
-
-- Eerst transformatie E. coli
-
-- Daarna plasmide isolerenen controleren
-
-- Dan transformatie gist
-
-- Resultaat: “Several transformants were obtained that showed low xylose isomerase activities varying from 4 to 39 nmol xylulose min–1 mg protein–1”
-
-> **Aanvulling.** Bron: Amplification of Sars-Cov2 Viral Markers in Côte d’Ivoire - Scientific Figure on ResearchGate. Available from: https://www.researchgate.net/figure/Plate-containing-transformants-E-coli-with-insert-E-gene-A-with-insert-N-gene-B-and_fig3_376464538 [accessed 13 Jan 2025] Bron: Automated Counting of Yeast Colonies using the Fast Radial Transform Algorithm. - Scientific Figure on ResearchGate. Available from: https://www.researchgate.net/figure/Examples-of-typical-images-of-yeast-colonies_fig2_221333980 [accessed 13 Jan 2025] Citaat Bron: Harhangi et al (2003) Arch Microbiol. 180:134
-
-*Bron: Themales Biotechnologie.pptx, slide 29.*
-
-#### Vervolg
-
-- “low xylose isomerase activities”, dat kan beter
-
-- Nieuw plasmide met andere promoter en goed stopcodon
-
-*Bron: Themales Biotechnologie.pptx, slide 30.*
-
-### Resultaat
-
-- Na 80 dagen groeit de stam 24x zo snel op xylose
-
-- Nog steeds aeroob
-
-- Herhaling directed evolution met microaerofiele en daarna anaerobe groei
-
-- Resultaat: een stam die wel anaeroob xylose fermenteert tot ethanol. En die doet dit vergelijkbaar met de wild type stam op glucose.
-
-*Bron: Themales Biotechnologie.pptx, slide 32.*
-
-#### Vervolgonderzoek
-
-- Nieuw wetenschappelijk artikel uit de groep van prof. Jack Pronk. (Kuyper et al (2004) FEMS Yeast Research 4:655)
-
-- Metabolic engineering, is ook biotechnologie
-
-- “a XylA-expressing strain was subjected to directed evolution”
-
-*Bron: Themales Biotechnologie.pptx, slide 33.*
-
-#### Directed evolution
-
-- Gebruik maken van (spontane) mutaties in het DNA
-
-- Stresscondities gebruiken
-
-- Selectie van de snelst groeiende cellen
-
-> **Aanvulling.** Bron: https://www.researchgate.net/publication/328079443
-
-*Bron: Themales Biotechnologie.pptx, slide 34.*
-
-#### Zijn we er nu?
-
-- Mutaties nog onbekend
-
-- Werkend krijgen in productiestam(minder gevoelig voor remmende stoffen)
-
-- Niet op plasmide maar in het genoom
-
-- Verdere verhoging van de productie
-
-- Combineren met mutanten die andere suikers uit hemicellulose kunnen omzetten (mannose, arabinose)
-
-> **Aanvulling.** Bron: https://courses.lumenlearning.com/wm-biology1/chapter/reading-what-is-a-mutation/ Bron: https://www.thoughtco.com/dna-mutations-1224595
-
-*Bron: Themales Biotechnologie.pptx, slide 36.*
-
-#### Doel
-
-Een robuuste giststam die efficiënt duurzame ethanol produceert uit 2e generatie biomassa voor biobrandstoffen
-
-*Bron: Themales Biotechnologie.pptx, slide 37.*
-
-### Kernvraag
-
-#### Waarom levert bio-ethanol in principe minder netto CO2 op dan benzine?
-
-- De koolstof in bio-ethanol komt uit CO2 dat de plant kort daarvoor uit de lucht heeft vastgelegd door fotosynthese.
-
-- Bij verbranding komt die koolstof weer vrij, zodat de kringloop in principe rond is: er komt geen koolstof uit de diepe ondergrond bij.
-
-- Fossiele brandstof voegt juist koolstof toe die miljoenen jaren buiten de kringloop zat. Netto is de winst wel kleiner dan de kringloop suggereert, doordat teelt, transport en bewerking zelf ook energie kosten.
-
-> **Aanvulling.** Daarom rekent men met een levenscyclusanalyse: alleen dan is zichtbaar hoeveel CO2 er echt bespaard wordt.
-
-*Bron: Themales Biotechnologie.pptx.*
-
-**Wat is het verschil tussen eerste- en tweedegeneratiebiomassa, en waarom is xylosefermentatie daarbij het knelpunt?**
-
-- Eerste generatie gebruikt eetbare delen, zoals maïs- of graanzetmeel en rietsuiker: makkelijk te fermenteren maar in concurrentie met de voedselvoorziening.
-
-- Tweede generatie gebruikt niet-eetbare reststromen, zoals stro en houtachtig materiaal, dus lignocellulose: dat concurreert niet met voedsel.
-
-- Lignocellulose bevat naast cellulose (glucose) ook hemicellulose, dat vooral uit vijfringsuikers als xylose bestaat. Gewone gist fermenteert glucose prima maar xylose niet of nauwelijks, dus een flink deel van de suiker blijft onbenut.
-
-> **Aanvulling.** Daarom wordt gist genetisch aangepast of gericht geëvolueerd om ook xylose te kunnen omzetten; dat is de kern van veel biotechnologisch onderzoek hieraan.
-
-*Bron: Themales Biotechnologie.pptx.*
-
-**Wat is cDNA, hoe maak je het en waarom gebruik je het om een eukaryoot gen in een bacterie tot expressie te brengen?**
-
-- cDNA is complementair DNA: een DNA-kopie van een mRNA, gemaakt met het enzym reverse transcriptase.
-
-- Omdat het van rijp mRNA is gemaakt, zijn de intronen er al uit gesplitst en bevat het alleen de exonen, dus een doorlopend leesraam.
-
-- Een bacterie kan niet spliceren; zou je het genomische gen met intronen inbrengen, dan zou er een onbruikbaar eiwit ontstaan. Met cDNA klopt het eiwit wel.
-
-> **Aanvulling.** Bijkomend voordeel: je kunt uit een bepaald weefsel alleen het mRNA nemen dat daar tot expressie komt, en zo gericht naar de relevante genen zoeken.
-
-*Bron: Themales Biotechnologie.pptx.*
-
-## Les 14 – Themales Oncologie
-
-33 onderdelen · Themales.
-
-### Themales Oncologie
-
-#### What is cancer
-
-- Disease in which abnormal cells divide out of control and are able to spread out and invade other tissues.
-
-- Results
-
-- Cells in tissue of origin may not function correctly
-
-- Function of invaded tissue is disrupted.
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx, slide 4.*
-
-#### Genetics of cancer
-
-- Cancer is a genetic disease
-
-- In advanced tumors, multiple genetic mutations are present
-
-- Tumors develop more mutations over time, caused by genetic instability
-
-- Genetic instability can lead to different mutations in different regions of the tumor
-
-- (it can go off-rail as much that every cell is different)
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx, slide 8.*
-
-#### Is cancer inheritable?
-
-- 90/95% of cancer arises due to environmental conditions influencing the DNA
-
-- (sporadic cancer, germline mutations)
-
-- 5/10% arise due to genetic predisposition (hereditary cancer) e.g. BRCA1/ BRCA2 gene, HNCCP/ lynch syndrome and the FAP syndrome
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx, slide 9.*
-
-#### What is a mutation?
-
-- Alteration in the DNA
-
-- Present in <1% of the population
-
-- Mutations can be inherited or de novo
-
-- Caused by:
-
-- errors in DNA introduced in cell cycle proces
-
-- failing DNA repair after DNA damage
-
-- -> Examples of what damages DNA?
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx, slide 10.*
-
-#### Accumulation of mutations in the development of a cancer cell
-
-Mutation rates vary from 0.28 to 8.15 mutations per megabase in acute myeloid leukemia to lung squamous carcinoma respectively
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx, slide 11.*
-
-#### Tumour cells are genetically very unstable due to accumulation of genetic alternations.
-
-A: chromosomes from one cancer cell B: chromosomes in a normal (male) cell
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx, slide 12.*
-
-#### Causes of cancer
-
-- Radiation and/or chemicals can lead to mutations that affect protein function
-
-- Examples
-
-- Mutation in tumor supressor genes
-
-- Brake is removed.
-
-- Mutation in oncogene
-
-- (over) activation of a protein
-
-- Mutations can generate proteins that normally do not exist!
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx, slide 14.*
-
-#### So: mutations can lead to (over)active oncogenes and defective tumour suppressor genes
-
-- Oncogene: genes are involved in stimulation of growth (growth factors and receptors of growth factors). Mutations often lead to activation or over expression of these genes.
-
-- Tumour suppressor genes: normal genes that inhibit the cell cycle.
-
-- Mutations often lead to inactivation of these genes.
-
-- After that, anything can happen, instability will increase
-
-- Mutation carte blanche, survival of the fittest
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx, slide 15.*
-
-#### Let’s do a virtual experiment…. Are cancer alleles dominant or not?
-
-- One proper functioning copy of a TSG can still save the day.
-
-- The cancer cell phenotype has a recessive nature.
-
-- This is what actually happens
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx, slide 18.*
-
-#### TSGs in tumor development
-
-- TSGs prevent the formation of tumours
-
-- TSGs ”police” the regulation of the cell cycle and ensure precise DNA replication
-
-- In the past, TSGs were called “anti-oncogenes”
-
-- TSGs are stop signs to uncontrolled growth and can inhibit the cell cycle, trigger apoptosis and promote differentiation
-
-- So, what has happened with these in tumours?
-
-- It is much more easy to inactivate a gene by mutations than to hyper-activate it’s functioning
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx, slide 19.*
-
-#### Mechanisms for inactivating TSG
-
-- Mutations in a wild type gene (the two hit hypothesis)
-
-- Elimination of the wild-type gene in case of heterozygous individual (eg LOH)
-
-- Familial inheritance (unlucky combination of two defective copies)
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx, slide 20.*
-
-#### Look into this tumour:
-
-- Retinoblastoma facts:
-
-- Worldwide incidence: 1:20,000
-
-- 40% of all retinoblastoma cases are familial, 60% are sporadic
-
-- In the familial form, a germline mutation in the Rb gene is passed to all the cells of a child
-
-- A second mutation in a particular retinoblast (there are 108 of them in the retina) gives rise to a tumour
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx, slide 21.*
-
-#### 1: Mutations The two-hit hypothesis
-
-- A mutation of the rb gene in one of 108 retinoblasts of the retina
-
-- A second mutation/hit of the rb gene in one of 108 retinoblasts of the retina
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx, slide 22.*
-
-#### 2: Elimination Elimination of the wild-type Rb gene copies by recombination
-
-- 2: EliminationElimination of the wild-type Rb gene copies by recombination
-
-- Crossing over
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx, slide 24.*
-
-#### 2: Elimination Elimination by gene conversion
-
-- 2: EliminationElimination by gene conversion
-
-- New daughter strand
-
-- Wt Rb allele
-
-- mutant Rb allele
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx, slide 25.*
-
-#### 2: Elimination Elimination by chromosomal non-disjunction and Loss of heterozygousity (LOH)
-
-2: EliminationElimination by chromosomal non-disjunction and Loss of heterozygousity (LOH)
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx, slide 26.*
-
-#### Technique: RFLP to study LOH (Restriction Fragment Length Polymorphism)
-
-Technique: RFLP to study LOH(Restriction Fragment Length Polymorphism)
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx, slide 27.*
-
-#### Inheritance and the loss of functional TSGs
-
-- A cancer can be sporadic or familial/ hereditary
-
-- 90/95% of cancer arises due to environmental conditions influencing the DNA (sporadic cancer)
-
-- Sporadic means a “new” cancer, no signs of inheritance
-
-- 5/10% arise due to genetic predisposition (hereditary cancer) e.g. BRCA1/ BRCA2 gene, HNCCP/ lynch syndrome
-
-- Familial/hereditary means that there is a relation of inherited risk
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx, slide 28.*
-
-#### DNA repair – an overview
-
-- Different mistakes ask for different solutions
-
-- Overview
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx, slide 29.*
-
-#### Example of DNA repair defect
-
-- Xeroderma pigmentosum; extensive lesions in sun-exposed skin. Lesions can develop in melanoma and basal cell carcinoma’s
-
-- Homozygous defect
-
-- Probably defect in the nucleotide excision repair….
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx, slide 30.*
-
-#### Oncogenes
-
-- What are oncogenes?
-
-- How do they get in cells? (who needs oncogenes??)
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx, slide 32.*
-
-### How a proto-oncogene can become an oncogene
-
-#### From proto-oncogene to oncogene
-
-- Most oncogenes result from proto-oncogens, 3 mechanisms how proto oncogens can be turned in oncogenes
-
-- Higher amounts of the protein by gene amplification
-
-- Translocation (gene is moved)
-
-- Other regulation -> overexpression
-
-- Fusion protein
-
-- Mutation
-
-- In many cases: viruses are involved
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx, slide 34.*
-
-#### From virus to cancer
-
-- Integrates genetic material in host cell’s DNA
-
-- Can result in translocation and copy of DNA sequences of the host when “jumping out” of the DNA and re-infecting
-
-- Can transform proto-oncogens into oncogenes, and in oncogenic fusion genes
-
-- Not with a purpose, but as a side effect – collateral damage
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx, slide 35.*
-
-### HPV and cancer
-
-#### more copies is less survival  typical for oncogenes!
-
-N-myc/ myc: growth promoting powers, uncontrolled proliferation
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx, slide 38.*
-
-#### Burkitt’s lymphoma is an example of an oncogene produced by translocation t(8;14)(q24;q32)
-
-IgH has a high, constitutive expression. After the translocation the myc oncogene is placed under transcriptional control of IgH.
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx, slide 41.*
-
-#### Fusion protein leading to Acute lymphoblastic leukemia
-
-- The Philadelphia chromosome
-
-- Deregulated firing of the tyrosin kinase growth-promoting signals
-
-- normal
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx, slide 43.*
-
-### From proto-oncogene to oncogene
-
-#### Receptors as oncogenes
-
-- Receptors act on signal proteins like growth factors
-
-- Activation leads to various processes in cells, such as:
-
-- Growth
-
-- Migration
-
-- Wrong expression/wrong activation can contribute to cancer
-
-- So: receptors that do wrong things, contributing to cancer development, have become oncogenes
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx, slide 46.*
-
-#### What goes wrong with oncogenic receptors?
-
-- Receptor misfunctioning
-
-- Continuous firing, ligand independent firing
-
-- Wrong activation
-
-- Overexpression of the receptor
-
-- Self activation of the cell  autocrine signalling
-
-- Bottom line: misplaced and or stronger signalling pro-growth/cell division etc.
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx, slide 47.*
-
-#### What did we learn today?
-
-- Cancer is a disease with a genetic background (mutations)
-
-- Tumor suppressor genes and oncogenes are involved
-
-- DNA repair fails, cells out of control
-
-- Every cell cycle more off rail
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx, slide 48.*
-
-### Kernvraag
-
-#### Waarom ontstaat kanker meestal pas na de opeenstapeling van meerdere mutaties?
-
-- Een cel heeft meerdere veranderingen nodig om een tumor te vormen: ongeremde deling, ontsnappen aan apoptose, onbeperkte deelbaarheid, eigen bloedvoorziening en uiteindelijk invasie.
-
-- Elk van die eigenschappen vraagt een mutatie in een ander gen, en de cel heeft ook nog reparatiesystemen die de meeste schade herstellen.
-
-- Zijn er eerst mutaties in reparatie- of controlemechanismen ontstaan, dan worden tumorcellen genetisch instabiel en versnelt de opeenstapeling zichzelf.
-
-> **Aanvulling.** Daarom stijgt de kans op kanker sterk met de leeftijd: er is tijd nodig om die mutaties in één cellijn bij elkaar te krijgen.
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx.*
-
-**Wat is het verschil tussen een oncogen en een tumorsuppressorgen, en waarom gedraagt het ene zich dominant en het andere recessief?**
-
-- Een proto-oncogen stimuleert normaal de celdeling; wordt het door mutatie, amplificatie of een fusie te actief, dan is het een oncogen. Eén overactieve copie is al genoeg, dus dat werkt dominant op celniveau.
-
-- Een tumorsuppressorgen remt de celdeling of stuurt een beschadigde cel de apoptose in. Zolang er nog één werkende copie is, blijft de rem functioneren, dus verlies werkt recessief.
-
-- Voor een tumorsuppressor moeten dus beide copieën uitvallen: dat is de two-hit-hypothese.
-
-> **Aanvulling.** Meer copieën van een oncogen betekent vaak een slechtere prognose; dat typische dosiseffect zie je bij tumorsuppressorgenen niet.
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx.*
-
-#### Noem drie mechanismen waarmee de tweede, wildtype copie van een tumorsuppressorgen verloren kan gaan.
-
-- Een tweede mutatie in dat gen zelf, bijvoorbeeld een puntmutatie of een kleine deletie die het eiwit onbruikbaar maakt.
-
-- Genconversie: bij recombinatie wordt de wildtype sequentie overschreven door die van het gemuteerde allel.
-
-- Chromosomale non-disjunctie of een groter deletieverlies, waarbij het hele chromosoom(deel) met de wildtype copie verdwijnt. Daarnaast kan het gen door hypermethylering van de promoter stilgelegd worden zonder dat de sequentie verandert.
-
-> **Aanvulling.** Zulk verlies is aan te tonen met LOH-analyse (loss of heterozygosity), klassiek met RFLP: in tumor-DNA verdwijnt dan een van de twee allelbanden die in gezond weefsel wel te zien zijn.
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx.*
-
-#### Hoe kan een chromosomale translocatie een oncogen activeren? Geef twee manieren met een voorbeeld.
-
-- Door het gen onder een andere, veel actievere promoter te brengen: bij burkittlymfoom komt MYC achter een sterk actief immunoglobulinegen, waardoor het massaal tot expressie komt.
-
-- Door twee genen samen te voegen tot een fusiegen dat een nieuw eiwit met afwijkende activiteit maakt, zoals het fusie-eiwit bij bepaalde vormen van acute leukemie, waarin een kinase permanent aan staat.
-
-- In beide gevallen is de sequentie van het eiwitcoderende deel vaak intact: wat verandert is hoeveel er wordt gemaakt of waaraan het gekoppeld zit.
-
-> **Aanvulling.** Ook receptoren kunnen oncogenen worden: raakt een groeifactorreceptor door mutatie permanent geactiveerd, dan geeft hij een delingssignaal zonder dat er groeifactor is.
-
-*Bron: Themales Oncologie_sept2024_WvG_NEW.pptx.*
-
+Slides "Themales Oncologie" (Engelstalig). Correcties op de slides: sporadische kanker ontstaat door somatische mutaties en niet door kiembaanmutaties; het lynchsyndroom heet ook HNPCC; het aantal netvliescellen is ongeveer 10⁸ (in de slide staat "108").

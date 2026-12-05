@@ -1,6 +1,11 @@
 // Klikt door de belangrijkste schermen zoals een student dat doet.
 import { test, expect } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
+import { readFileSync } from "node:fs";
+
+// De oefentoets put uit <module>.toetsbank.json. De tests krijgen een vaste kleine bank (alle vormen,
+// casussen, een tabel en een afbeelding), zodat ze niet afhangen van wat er in de echte banken staat.
+const TOETSBANK = readFileSync("tests/fixtures/toetsbank.json", "utf8");
 
 // De plasmidebouwer hoort bij één module; die moet dus gekozen zijn voordat het scherm bestaat.
 const PLASMIDE_MODULE = "dna-kraak-de-code";
@@ -15,6 +20,7 @@ async function ga(page, route) {
 const fouten = [];
 test.beforeEach(async ({ page }) => {
   fouten.length = 0;
+  await page.route("**/*.toetsbank.json", r => r.fulfill({ status: 200, contentType: "application/json", body: TOETSBANK }));
   page.on("pageerror", e => fouten.push(String(e)));
   page.on("console", m => { if (m.type() === "error" && !/Failed to load resource/.test(m.text())) fouten.push(m.text()); });
 });
@@ -116,6 +122,24 @@ test("lopende toets blijft bewaard na herladen", async ({ page }) => {
   await expect(page.locator("#qnr")).toHaveText(/Vraag 1(–\d+)? van/);
   await page.reload();
   await expect(page.locator("#qnr")).toHaveText(/Vraag 1(–\d+)? van/);
+});
+
+test("toets: tabellen en afbeeldingen passen op 320 px zonder zijwaarts scrollen", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 700 });
+  await page.goto("/#/toets");
+  await page.locator("#qn button", { hasText: /^30$/ }).click();
+  await page.getByRole("button", { name: "Start toets" }).click();
+  // Door de toets tot de casus met de tabel en de foto; elke pagina wordt gemeten.
+  let gezien = false;
+  for (let i = 0; i < 30 && !(await page.getByRole("heading", { level: 1, name: "Resultaat" }).count()); i++) {
+    await expect(page.locator("#qnr")).toBeVisible();
+    if (await page.locator("#vraag table").count()) gezien = true;
+    const breed = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+    expect(breed, `pagina ${i + 1}`).toBeLessThanOrEqual(1);
+    await beantwoordPagina(page);
+    await page.locator("#next").click();
+  }
+  expect(gezien, "geen tabel gezien").toBe(true);
 });
 
 test("begrippen: zoeken staat in de URL, lesinfo verborgen, deeplink werkt", async ({ page }) => {

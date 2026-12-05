@@ -4,10 +4,11 @@
 import { esc, rich, plain, cijfer, cijferTekst } from "../domain/text.js";
 import { isKnown, isLeech, localDay } from "../domain/srs.js";
 import { TYPEN, TYPENAAM } from "../domain/quiz.js";
+import { bankVoorraad, bankVragen } from "../domain/examentoets.js";
 import { leesExport } from "../domain/progress.js";
 import { labStand, projectStand, moduleStand } from "../domain/samenhang.js";
 import { app, prog, bewaar, vervangProg, wisProg, flush,
-  laadVleugelData, labVinkjes, opdrachtStatus } from "../core/store.js";
+  laadVleugelData, labVinkjes, opdrachtStatus, laadToetsbank } from "../core/store.js";
 import { $, acties, say, download } from "../core/dom.js";
 import { link } from "../core/router.js";
 import { laadExtra } from "../ui/kaart-extra.js";
@@ -29,6 +30,9 @@ const lesNr = t => /^Les\s+(\d+)\s*[–-]\s*(.+)$/.exec(t || "");
 export default {
   async mount({ main, signal }) {
     await laadExtra();
+    // De oefentoets put uit de toetsbank; de voorraad per vraagtype en de toetsresultaten per les komen daaruit.
+    toetsbank = await laadToetsbank(app.mod);
+    if (signal.aborted) return;
     const teken = () => {
       render(main);
       // Lab en project erbij (B5, 5.2). Los geladen, zodat de theoriekant niet wacht; render()
@@ -154,21 +158,28 @@ function cijferSvg(hist) {
   </svg>`;
 }
 
+let toetsbank = null;
 function render(main) {
   const p = prog(), kaarten = app.gen.toetsbareKaarten;
+  const bankVragenModule = bankVragen({ eigen: toetsbank }).map(x => x.v);
   const groepen = [...new Set(kaarten.map(groep))];
   const rows = groepen.map(t => {
     const items = kaarten.filter(b => groep(b) === t);
     const seen = items.filter(b => p.cards[b.id]).length, known = items.filter(b => isKnown(p.cards[b.id])).length;
     let ok = 0, no = 0, pp = 0, m = 0, gehad = 0;
     items.forEach(b => { const q = p.quiz[b.id]; if (q) { gehad++; ok += q.ok; no += q.no; pp += q.p || 0; m += q.m || 0; } });
+    // Toetsvragen uit de toetsbank tellen mee bij hun les (of, zonder lesnummer in de rij, bij hun onderwerp).
+    const l = lesNr(t);
+    for (const v of bankVragenModule.filter(v => l ? Number(v.les_nr) === +l[1] : v.onderwerp === t)) {
+      const q = p.quiz[v.id]; if (q) { gehad++; ok += q.ok; no += q.no; pp += q.p || 0; m += q.m || 0; }
+    }
     const goed = m ? Math.round(pp / m * 100) : (ok + no ? Math.round(ok / (ok + no) * 100) : null);
     return { t, n: items.length, seen, known, gehad, ok, goed, toets: items[0]?.toets || "" };
   });
-  const voorraad = app.gen.typeVoorraad();
+  const { voorraad } = bankVoorraad({ eigen: toetsbank }, {});
   const typeRows = TYPEN.filter(k => voorraad[k] || p.types[k]).map(k => {
     const t = p.types[k] || { n: 0, p: 0, m: 0 };
-    return { k, naam: k === "casus" ? "Casusdeelvraag" : TYPENAAM[k], voorraad: k === "rekenen" ? "∞" : voorraad[k], n: t.n, pct: t.m ? Math.round(t.p / t.m * 100) : null, p: t.p, m: t.m };
+    return { k, naam: k === "casus" ? "Casusdeelvraag" : TYPENAAM[k], voorraad: voorraad[k], n: t.n, pct: t.m ? Math.round(t.p / t.m * 100) : null, p: t.p, m: t.m };
   });
   const tot = rows.reduce((a, r) => ({ n: a.n + r.n, known: a.known + r.known, seen: a.seen + r.seen, gehad: a.gehad + r.gehad }), { n: 0, known: 0, seen: 0, gehad: 0 });
   const ids = new Set(kaarten.map(b => b.id));
