@@ -3056,3 +3056,28 @@ td.vg-pc{width:170px}
 .lb-paper .pk-vol{margin:0 40px 24px}
 .pr-box .pk-kort,#protocol-vak>.pk-kort{max-width:78ch}
 @media(max-width:600px){.lb-paper .pk-kort{padding:18px 16px 4px}.lb-paper .pk-vol{margin:0 16px 18px}}
+
+/* Tabellen in het korte protocol (primers, PCR-programma, mastermixen, verdunningsreeksen) */
+.pk-kort table{width:100%;max-width:100%;border-collapse:collapse;margin:6px 0 18px;font-size:.92rem;table-layout:auto}
+.pk-kort th,.pk-kort td{border:1px solid var(--line);padding:5px 9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.pk-kort thead th{background:var(--accent-soft);color:var(--ink);font-weight:600}
+.pk-kort tbody tr:nth-child(even) td{background:var(--kop)}
+.pk-kort td:first-child{font-weight:500}
+.pk-kort p strong:only-child{display:inline-block;margin-top:6px}
+@media(max-width:600px){.pk-kort table{font-size:.84rem}.pk-kort th,.pk-kort td{padding:4px 6px}}
+/* In het korte protocol blijft een tabel een tabel (kolomkoppen zijn nodig om een mastermix te lezen);
+   smalle schermen breken de cellen af in plaats van de rijen te stapelen. */
+@media(max-width:900px){
+  .pk-kort .tabelwrap table{display:table;width:100%}
+  .pk-kort .tabelwrap thead{display:table-header-group;position:static}
+  .pk-kort .tabelwrap tbody{display:table-row-group}
+  .pk-kort .tabelwrap tr{display:table-row;padding:0;border:0}
+  .pk-kort .tabelwrap th,.pk-kort .tabelwrap td{display:table-cell;border:1px solid var(--line)}
+}
+/* Heel smal (telefoon): kleinere letters en krappe cellen, zodat woorden minder midden in breken;
+   koppen mogen afbreken met een koppelteken. */
+@media(max-width:480px){
+  .pk-kort table{font-size:.76rem}
+  .pk-kort th,.pk-kort td{padding:3px 4px;hyphens:auto;-webkit-hyphens:auto}
+  .pk-kort td:first-child{font-weight:400}
+}
