@@ -15,6 +15,7 @@ import { projectenVan, kiesProject, keuzeGeldig, protocollenVan, labsVoorProject
 import { sessiesVan, stappen, protocolVan, kiesSessie } from "../domain/lab.js";
 import { haal, open as kluisOpen } from "../core/kluis.js";
 import { slotKaart, slotActies } from "../ui/slot.js";
+import { laadKort, protocolBlok } from "../ui/protocol-kort.js";
 import { keuzeActies } from "../ui/projectkeuze.js";
 import { kop, laden, fout, dossier, zijpaneel, werk, herkomst, blok, telling, icoonDoc, icoonInfo } from "../ui/projectdossier.js";
 import { app, laadVleugelData, laadDeadlines, projectKeuze, zetProjectKeuze, opdrachtStatus } from "../core/store.js";
@@ -156,11 +157,11 @@ export default {
         }
         return;
       }
-      laadProtocol(prot.bestand).then(doc => {
+      Promise.all([laadProtocol(prot.bestand), laadKort(prot.bestand)]).then(([doc, kort]) => {
         if (signal.aborted) return;
         const v = $("#protocol-vak", main);
         // De eigen kop van het document staat al als kop van de leeskolom.
-        if (v) v.innerHTML = `<div class="pr-doc">${doc.html.replace(/^\s*<h[12][^>]*>.*?<\/h[12]>/, "")}</div>`;
+        if (v) v.innerHTML = protocolBlok(kort, doc.html.replace(/^\s*<h[12][^>]*>.*?<\/h[12]>/, ""), "pr-doc");
       }).catch(() => {
         const v = $("#protocol-vak", main);
         if (v) v.innerHTML = `<p class="pr-nomsg" role="alert">${icoonInfo}<span>Het protocol kon niet geladen worden. Ben je
