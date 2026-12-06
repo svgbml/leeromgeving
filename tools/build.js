@@ -96,20 +96,31 @@ for (const p of bestanden(UIT, [".js", ".css", ".html", ".json", ".woff2", ".svg
 const versie = hash.digest("hex").slice(0, 10);
 schrijf("sw.js", `// GEGENEREERD door tools/build.js — niet met de hand aanpassen.
 // Shell vooraf in de cache; moduledata pas als je hem opent (#73).
-// Pagina's: eerst netwerk. Data: direct uit de cache en op de achtergrond verversen (#72).
+// Pagina's: de index.html van deze versie, zodat HTML, CSS en JS altijd bij elkaar horen; een nieuwe
+// versie komt binnen via "Nu bijwerken". Data: direct uit de cache en op de achtergrond verversen (#72).
 // Overige bestanden: uit de cache (de cachenaam verandert bij elke nieuwe versie).
-const C = "leeromgeving-${versie}", DATA = "leeromgeving-data";
+const C = "leeromgeving-${versie}", DATA = "leeromgeving-data-${versie}";
 const SHELL = ${JSON.stringify(shell)};
 // cache: "reload" haalt de shell vers op, niet uit de HTTP-cache van de browser (anders kan een nieuwe versie oude bestanden bewaren).
 self.addEventListener("install", e => { e.waitUntil(caches.open(C).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: "reload" }))))); });
 self.addEventListener("message", e => { if (e.data === "activeer") self.skipWaiting(); });
-self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== C && k !== DATA).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
+// Bij een nieuwe versie de eerder bewaarde data vers ophalen in de nieuwe datacache (offline blijft
+// werken, maar zonder oude moduledata naast een nieuwe index). Lukt ophalen niet, dan de oude kopie.
+const verhuisData = async () => {
+  const nieuw = await caches.open(DATA);
+  for (const k of (await caches.keys()).filter(k => k.startsWith("leeromgeving-data") && k !== DATA)) {
+    const oud = await caches.open(k);
+    await Promise.all((await oud.keys()).map(req => fetch(req, { cache: "reload" }).then(r => { if (!r.ok) throw 0; return nieuw.put(req, r); })
+      .catch(() => oud.match(req).then(r => r && nieuw.put(req, r)))));
+  }
+};
+self.addEventListener("activate", e => { e.waitUntil(verhuisData().catch(() => {}).then(() => caches.keys()).then(ks => Promise.all(ks.filter(k => k !== C && k !== DATA).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 const bewaar = (cache, req, r) => { if (r.ok) { const kopie = r.clone(); caches.open(cache).then(c => c.put(req, kopie)); } return r; };
 self.addEventListener("fetch", e => {
   const req = e.request, url = new URL(req.url);
   if (req.method !== "GET" || url.origin !== location.origin) return;
   if (req.mode === "navigate") {
-    e.respondWith(fetch(req).then(r => bewaar(C, "index.html", r)).catch(() => caches.match("index.html")));
+    e.respondWith(caches.open(C).then(c => c.match("index.html")).then(r => r || fetch(req).then(x => bewaar(C, "index.html", x))));
     return;
   }
   if (url.pathname.includes("/data/")) {

@@ -121,7 +121,7 @@ export default {
       let zin = pl && !pl.voorbij ? `Toets over ${meer(pl.dagen, "dag", "dagen")}` : "";
       if (s.laatsteToets) zin = zin ? `${zin}, laatste cijfer ${cijferTekst(s.laatsteToets.cijfer)}` : `Laatste cijfer ${cijferTekst(s.laatsteToets.cijfer)}`;
       $("#td-sub", main).textContent = `${datum[0].toUpperCase() + datum.slice(1)}.${pl?.voorbij ? " Toets geweest." : ""}${zin ? ` ${zin}.` : ""}`;
-      $("#td-kopknoppen", main).innerHTML = `<a class="td-btn td-btn-p" href="#/flashcards">${!begonnen ? "Beginnen" : werk ? `Herhalen (${werk})` : "Flashcards"}</a><a class="td-btn" href="#/toets">Oefentoets maken</a>`;
+      $("#td-kopknoppen", main).innerHTML = `<a class="td-btn td-btn-p" href="#/flashcards">${!begonnen ? "Beginnen" : s.due ? `Herhalen (${s.due})` : werk ? `Nieuwe kaarten leren (${s.nieuw})` : "Flashcards"}</a><a class="td-btn" href="#/toets">Oefentoets maken</a>`;
 
       // Wachtrij per les
       const kaartLijst = kaarten.filter(toetsbaar);

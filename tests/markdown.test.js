@@ -53,3 +53,9 @@ test("alleen ingesloten png en jpeg worden een afbeelding", () => {
   for (const src of ["https://elders.nl/pixel.png", "data:image/svg+xml;base64,PHN2Zz4=", 'data:image/png;base64,AA" onerror="x'])
     assert.ok(!markdown(`![x](${src})`).html.includes("<img"), src);
 });
+
+test("vet- en cursieftekens in een URL blijven in het adres staan", () => {
+  const { html } = markdown("Zie [NCBI](https://x.nl/a__b__c*d*e) en **vet**.");
+  assert.match(html, /href="https:\/\/x\.nl\/a__b__c\*d\*e"/);
+  assert.match(html, /<strong>vet<\/strong>/);
+});

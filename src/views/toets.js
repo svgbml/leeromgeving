@@ -872,10 +872,12 @@ function uitslag(main, signal) {
   signal = nieuwScherm();
   const q = app.quiz, inst = instellingen();
   const behaald = q.items.reduce((s, i) => s + (i.behaald || 0), 0), max = q.items.reduce((s, i) => s + i.punten, 0);
-  const gok = q.items.filter(i => i.kind === "mc").reduce((s, i) => s + 1 / i.opts.length, 0);
+  // Verwachte gokpunten: een MC-vraag van 2 punten levert bij gokken ook 2/opties op.
+  const gok = q.items.filter(i => i.kind === "mc").reduce((s, i) => s + i.punten / i.opts.length, 0);
   const pEff = inst.gokcorrectie ? gokScore(behaald, max, gok) : behaald;
   const c = cijferMetNorm(pEff, max, { soort: inst.norm, cesuur: inst.cesuur });
-  const vold = c >= 5.5, pct = Math.round(behaald / (max || 1) * 100);
+  // Oordeel op het getoonde (afgeronde) cijfer, anders staat er "5,5 Onvoldoende".
+  const vold = +c.toFixed(1) >= 5.5, pct = Math.round(behaald / (max || 1) * 100);
   const perOnderdeel = {}, perType = {};
   for (const it of q.items) {
     const g = groepVan(it); (perOnderdeel[g] ||= { p: 0, m: 0, n: 0 }); perOnderdeel[g].p += it.behaald || 0; perOnderdeel[g].m += it.punten; perOnderdeel[g].n++;

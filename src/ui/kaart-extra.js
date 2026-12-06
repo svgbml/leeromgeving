@@ -290,8 +290,10 @@ export function koppelSlideViewer() {
     const k = e.target.closest?.("[data-slides]"); if (!k) return;
     e.preventDefault();
     const slide = k.dataset.slide ? `<p class="src m0">Zoek naar slide ${esc(k.dataset.slide)}.</p>` : "";
-    const d = dialoog(`<h2 class="kop0">${k.dataset.titel}</h2>${slide}
-      <div class="slides-vak"><iframe class="slides-frame" title="Slides: ${k.dataset.titel}"
+    // dataset geeft de titel ontsleuteld terug: opnieuw escapen voordat hij in HTML gaat.
+    const titel = esc(k.dataset.titel || "");
+    const d = dialoog(`<h2 class="kop0">${titel}</h2>${slide}
+      <div class="slides-vak"><iframe class="slides-frame" title="Slides: ${titel}"
         src="https://drive.google.com/file/d/${encodeURIComponent(k.dataset.slides)}/preview"
         sandbox="allow-scripts allow-same-origin" referrerpolicy="no-referrer" allow="fullscreen" loading="lazy"></iframe></div>
       <p class="src">Laadt het niet? Dan staat het bestand misschien niet (meer) gedeeld.</p>`, { klasse: "dlg-slides" });

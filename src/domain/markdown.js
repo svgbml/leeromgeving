@@ -21,7 +21,8 @@ function inline(s) {
     (_, alt, src) => opzij(`<img src="${src}" alt="${esc(alt)}">`));
   t = t.replace(/`([^`]+)`/g, (_, c) => opzij(`<code>${esc(c)}</code>`));
   t = esc(ontsnap(t));
-  t = t.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, (_, tekst, url) => `<a href="${url}" target="_blank" rel="noopener">${tekst}</a>`);
+  // Het adres apart zetten, zodat ** of __ in een URL geen <strong> in de href wordt.
+  t = t.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, (_, tekst, url) => `<a href="${opzij(url)}" target="_blank" rel="noopener">${tekst}</a>`);
   t = t.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/__(.+?)__/g, "<strong>$1</strong>");
   t = t.replace(/(^|[^*\w])\*(?!\s)([^*]+?)\*(?!\w)/g, "$1<em>$2</em>");
   return t.replace(/\u0000(\d+)\u0000/g, (_, i) => apart[i]);

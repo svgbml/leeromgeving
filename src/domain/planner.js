@@ -20,10 +20,13 @@ export function plan({ ongezien, toetsdatum, nu = new Date() }) {
 // Verwachte herhalingen per dag voor de komende n dagen.
 export function prognose(cards, n = 7, nu = Date.now()) {
   const begin = new Date(nu); begin.setHours(0, 0, 0, 0);
-  const uit = Array.from({ length: n }, (_, i) => ({ dag: localDay(new Date(begin.getTime() + i * DAY)), n: 0 }));
+  // Per kalenderdag (setDate), niet per 24 uur: bij de wisseling van zomer- naar wintertijd duurt een dag 25 uur.
+  const dagen = Array.from({ length: n }, (_, i) => new Date(begin.getFullYear(), begin.getMonth(), begin.getDate() + i));
+  const uit = dagen.map(d => ({ dag: localDay(d), n: 0 }));
+  const index = new Map(uit.map((d, i) => [d.dag, i]));
   for (const c of cards) {
-    const i = Math.floor((Math.max(c.due, begin.getTime()) - begin.getTime()) / DAY);
-    if (i >= 0 && i < n) uit[i].n++;
+    const i = index.get(localDay(new Date(Math.max(c.due, begin.getTime()))));
+    if (i !== undefined) uit[i].n++;
   }
   return uit;
 }

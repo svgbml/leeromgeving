@@ -243,7 +243,7 @@ export default {
         const k = el.dataset.k, v = el.type === "checkbox" ? el.checked : (isNaN(+el.value) ? el.value : +el.value);
         zetInstelling(k, v); app.flash = null; say("Opgeslagen");
       },
-      kiesMap: async () => { try { const n = await kiesMap(); toast(`Gekoppeld aan ${n}`); teken(); } catch (e) { if (e.name !== "AbortError") msg("#syncmsg", `Koppelen mislukt: ${e.message}`); } },
+      kiesMap: async () => { try { const n = await kiesMap(); toast(`Gekoppeld aan ${esc(n)}`); teken(); } catch (e) { if (e.name !== "AbortError") msg("#syncmsg", `Koppelen mislukt: ${e.message}`); } },
       syncMap: async () => { const r = await syncMap({ vraag: true }).catch(e => ({ ok: false, reden: e.message })); msg("#syncmsg", r.ok ? `Gesynchroniseerd${r.gewijzigd.length ? `; bijgewerkt: ${r.gewijzigd.length} module(s)` : ""}.` : `Mislukt: ${r.reden}`); },
       ontkoppel: async () => { await ontkoppelMap(); teken(); },
       gist: async () => {

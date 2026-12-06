@@ -48,7 +48,18 @@ export async function toon(forceer = false) {
   const signal = ctrl.signal;
   const laad = schermen.get(route);
   // Vandaag en Instellingen hebben de kaarten van de gekozen module niet nodig; de rest wacht erop.
-  const [scherm] = await Promise.all([laad(), zonderData(route) ? null : app.laden]);
+  const laden = zonderData(route) ? null : app.laden;
+  let scherm;
+  try { [scherm] = await Promise.all([laad(), laden]); }
+  catch (e) {
+    if (signal.aborted) return;
+    // Laadt de app intussen een andere module (de terugval in app.js), dan daarop wachten.
+    if (laden && app.laden !== laden) return toon(true);
+    // Geen leeg scherm en geen onafgevangen fout: anders starten sync en service worker niet.
+    console.error(e);
+    document.getElementById("main").innerHTML = `<p role="alert">Deze pagina kon niet laden. Controleer je verbinding en herlaad de pagina.</p>`;
+    return;
+  }
   if (signal.aborted) return;
   const main = document.getElementById("main");
   huidig = { route, params, update: null };

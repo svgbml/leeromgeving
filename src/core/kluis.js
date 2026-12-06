@@ -18,9 +18,10 @@ const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 const naarB64 = bytes => btoa(String.fromCharCode(...new Uint8Array(bytes)));
 
 let manifestP = null;
+// Een netwerkfout wordt niet onthouden: anders zegt het slot de rest van de sessie "wachtwoord klopt niet".
 export const laadManifest = () => (manifestP ||= fetch(MANIFEST)
   .then(r => (r.ok ? r.json() : null))
-  .catch(() => null));
+  .catch(() => { manifestP = null; return null; }));
 
 let sleutel = null;      // CryptoKey zolang het tabblad open is
 
@@ -50,7 +51,8 @@ export async function open() {
   if (sleutel) return true;
   const oud = await uitSessie();
   const m = oud && await laadManifest();
-  if (oud && (!m || await past(oud, m))) sleutel = oud;
+  // Ook in localStorage zetten: een sleutel uit de oude sessionStorage gaat zo één keer over.
+  if (oud && (!m || await past(oud, m))) { sleutel = oud; bewaar(oud); }
   return Boolean(sleutel);
 }
 

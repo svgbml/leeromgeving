@@ -180,3 +180,23 @@ test("samenvoegen: per module wint de nieuwste, dagboek per dag het maximum", ()
   assert.deepEqual(resultaat.dagboek["2026-11-17"], { n: 5, m: 4 });
   assert.equal(samenvoegen(lokaal, { versie: 99 }).gewijzigd.length, 0);
 });
+
+test("samenvoegen: toetsdata komen in hun geheel van de kant die ze het laatst wijzigde", () => {
+  const leeg = { versie: SYNC_VERSIE, modules: {} };
+  // Laptop wiste X en wijzigde Y later dan de telefoon; de telefoon leerde wel recenter (hogere t).
+  const lokaal = { ...leeg, t: 100, toetsdataT: 500, toetsdata: { y: "2027-01-25" } };
+  const extern = { ...leeg, t: 900, toetsdataT: 300, toetsdata: { x: "2027-01-10", y: "2027-01-18" } };
+  const { resultaat } = samenvoegen(lokaal, extern);
+  assert.deepEqual(resultaat.toetsdata, { y: "2027-01-25" });
+  assert.equal(resultaat.toetsdataT, 500);
+  // Zonder tijdstempels (oude export) blijft het samenvoegen zoals het was.
+  assert.deepEqual(samenvoegen({ ...leeg, t: 1, toetsdata: { a: "1" } }, { ...leeg, t: 2, toetsdata: { b: "2" } }).resultaat.toetsdata, { a: "1", b: "2" });
+});
+
+test("prognose: rond de wisseling naar wintertijd krijgt elke dag één eigen kolom", () => {
+  if (new Date(2026, 9, 25, 12).getTimezoneOffset() === new Date(2026, 9, 24, 12).getTimezoneOffset()) return; // geen zomertijd in deze tijdzone
+  const nu = new Date(2026, 9, 23, 10).getTime();
+  const p = prognose([{ due: new Date(2026, 9, 26, 9).getTime() }], 7, nu);
+  assert.deepEqual(p.map(d => d.dag), ["2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29"]);
+  assert.equal(p.find(d => d.dag === "2026-10-26").n, 1);
+});

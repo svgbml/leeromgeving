@@ -358,7 +358,8 @@ function exporteer(kaarten, soort) {
     const cel = s => `"${String(s ?? "").replace(/"/g, '""')}"`;
     const rijen = [["Begrip", "Uitleg", "Aanvulling", "Onderwerp", "Les", "Bron", "Slides", "Notitie"].map(cel).join(";"),
       ...kaarten.map(b => [plain(b.begrip), plain(b.uitleg), plain(b.aanvulling || ""), b.onderwerp, b.les || "", b.bron_bestand || "", (b.bron_slides || []).join(" "), prog().notities[b.id] || ""].map(cel).join(";"))];
-    download(`${naam}.csv`, "" + rijen.join("\r\n"), "text/csv;charset=utf-8");
+    // Met BOM, anders leest Excel het bestand als Windows-1252 en worden é, ë en µ onleesbaar.
+    download(`${naam}.csv`, "﻿" + rijen.join("\r\n"), "text/csv;charset=utf-8");
   } else {
     const veld = s => String(s ?? "").replace(/[\t\r\n]+/g, " ");
     const kop = "#separator:tab\n#html:true\n#tags column:4\n";
