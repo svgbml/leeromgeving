@@ -73,7 +73,11 @@ export function samenvoegen(lokaal, extern) {
   }
   uit.dagboek = dagboek;
   uit.mijlpalen = { ...(extern.mijlpalen || {}), ...(lokaal.mijlpalen || {}) };
-  uit.toetsdata = num(extern.t) > num(lokaal.t) ? { ...(lokaal.toetsdata || {}), ...(extern.toetsdata || {}) } : { ...(extern.toetsdata || {}), ...(lokaal.toetsdata || {}) };
+  // Toetsdata: de kant die ze het laatst wijzigde wint in zijn geheel, zodat een gewiste of verzette
+  // datum niet terugkomt. Oude momentopnamen zonder toetsdataT voegen nog samen zoals vroeger.
+  const tl = num(lokaal.toetsdataT), te = num(extern.toetsdataT);
+  if (tl || te) { uit.toetsdata = { ...((te > tl ? extern : lokaal).toetsdata || {}) }; uit.toetsdataT = Math.max(tl, te); }
+  else uit.toetsdata = num(extern.t) > num(lokaal.t) ? { ...(lokaal.toetsdata || {}), ...(extern.toetsdata || {}) } : { ...(extern.toetsdata || {}), ...(lokaal.toetsdata || {}) };
   uit.t = Math.max(num(lokaal.t), num(extern.t));
   return { resultaat: uit, gewijzigd };
 }

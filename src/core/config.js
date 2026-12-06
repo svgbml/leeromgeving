@@ -16,6 +16,7 @@ export const SLEUTEL = {
   dagboek: "leeromgeving:dagboek",
   mijlpalen: "leeromgeving:mijlpalen",
   toetsdata: "leeromgeving:toetsdata",
+  toetsdataT: "leeromgeving:toetsdataT",
   sync: "leeromgeving:sync",
   // De sleutel van de kluis. Staat in localStorage: je typt het wachtwoord één keer per
   // apparaat en pas "Vergrendelen" in Instellingen haalt hem weg.

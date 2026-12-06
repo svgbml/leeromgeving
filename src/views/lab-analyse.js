@@ -67,21 +67,24 @@ export default {
 
     const sessies = sessiesVan(lab);
     const toets = praktijktoets(deadlines);
-    let sessie = null;
+    let sessie = null, beurt = 0;
 
+    // Snel wisselen: alleen de laatste aanroep tekent, anders wint de traagste protocoltekst.
     const teken = async () => {
+      const mijn = ++beurt;
       const i = kiesSessie(sessies, params.sessie);
-      sessie = sessies[i];
-      if (!sessie) {
+      sessie = null;
+      if (!sessies[i]) {
         main.innerHTML = `<div class="lb">${labKop("Analyse", m)}${geenSessiesLb("per sessie hoe je je resultaten uitwerkt")}</div>`;
         return;
       }
-      const exps = experimentenVan(sessie);
+      const exps = experimentenVan(sessies[i]);
       const prot = protocolVan(lab, i);
       // De protocoltekst maakt de herkenning een stuk scherper (een gelfoto staat zelden in de
       // titel van een experiment), maar is niet nodig om iets te kunnen laten zien.
-      const tekst = sessieTekst(sessie, prot ? await laadTekst(prot.bestand) : "");
-      if (signal.aborted) return;
+      const tekst = sessieTekst(sessies[i], prot ? await laadTekst(prot.bestand) : "");
+      if (signal.aborted || mijn !== beurt) return;
+      sessie = sessies[i];
       const technieken = herkenTechnieken(bib.recepten, tekst);
       const vinkjes = labVinkjes()[m?.id] || {};
       const gedaan = sessieGedaan(sessie, vinkjes[sessieSleutel(sessie)] || {});

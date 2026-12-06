@@ -7,7 +7,7 @@ import { grade as srsGrade, preview, ivText, isLeech, localDay } from "../domain
 import { mask, createQuizGenerator } from "../domain/quiz.js";
 import { sleutels, basisId, soortVan, clozeNr, clozes, slideVolgorde } from "../domain/kaarten.js";
 import { STD_LIMIET } from "../domain/stats.js";
-import { app, prog, bewaar, instellingen, noteerDag, fetchData, weightOf } from "../core/store.js";
+import { app, prog, bewaar, instellingen, noteerDag, fetchData, weightOf, gekozenModule } from "../core/store.js";
 import { $, $$, acties, say } from "../core/dom.js";
 import { zetParams, link } from "../core/router.js";
 import { confetti } from "../ui/motion.js";
@@ -78,7 +78,8 @@ export default {
     await laadExtra();
     // In "alle modules" wisselt app.mod per kaart; zet bij het verlaten de gekozen module terug.
     const origineel = { mod: app.mod, data: app.data, gen: app.gen };
-    signal.addEventListener("abort", () => { if (params.modus === "alle") Object.assign(app, origineel); document.body.classList.remove("focus"); });
+    // Koos je intussen een andere module, dan is die al geladen en mag de oude niet terugkomen.
+    signal.addEventListener("abort", () => { if (params.modus === "alle" && gekozenModule() === origineel.mod) Object.assign(app, origineel); document.body.classList.remove("focus"); });
     const f0 = { topic: lijst(params.t), les: lijst(params.les), ster: !!params.ster, modus: params.modus || "" };
     const gelijk = (a, b) => Array.isArray(a) || Array.isArray(b) ? lijst(a).join(SEP) === lijst(b).join(SEP) : a === b;
     const zelfde = app.flash && ["topic", "les", "ster", "modus"].every(k => gelijk(app.flash[k], f0[k])) && (f0.modus !== "alle" || app.flash.modus === "alle");
@@ -227,7 +228,7 @@ export default {
       kop();
       if (!f.queue.length) return klaar();
       const item = f.queue[0];
-      if (f.modus === "alle") { const c = await modCtx(item.mod); Object.assign(app, { mod: c.mod, data: c.data, gen: c.gen }); }
+      if (f.modus === "alle") { const c = await modCtx(item.mod); if (signal.aborted) return; Object.assign(app, { mod: c.mod, data: c.data, gen: c.gen }); }
       const b = app.gen.byId(basisId(item.key));
       if (!b) { f.queue.shift(); return teken(); }
       const soort = soortVan(item.key), p = prog(item.mod), c = p.cards[item.key];
@@ -321,7 +322,7 @@ export default {
       const item = f.queue.shift(), p = prog(item.mod), oud = p.cards[item.key];
       const dag = localDay();
       if (p.newDay.day !== dag) p.newDay = { day: dag, n: 0 };
-      f.undo.push({ item, oud: oud ? { ...oud } : undefined, newDay: { ...p.newDay }, was0: g === 0 });
+      f.undo.push({ item, oud: oud ? { ...oud } : undefined, newDay: { ...p.newDay }, was0: g === 0, cram: f.cram });
       if (f.undo.length > 20) f.undo.shift();
       if (!f.cram) {
         if (!oud) p.newDay.n++;
@@ -329,20 +330,21 @@ export default {
         bewaar(item.mod);
         noteerDag({ n: 1, nieuw: oud ? 0 : 1 });
       }
-      if (g === 0) f.queue.splice(Math.min(f.queue.length, 3), 0, item); else f.done++;
+      // Afgeronde kaarten onthouden: "nog een keer" oefent precies deze selectie opnieuw.
+      if (g === 0) f.queue.splice(Math.min(f.queue.length, 3), 0, item); else { f.done++; (f.gehad ||= []).push(item); }
       teken();
     }
 
     function undo() {
       const u = f.undo.pop(); if (!u) return;
       const p = prog(u.item.mod);
-      if (!f.cram) {
+      if (!u.cram) {
         if (u.oud) p.cards[u.item.key] = u.oud; else delete p.cards[u.item.key];
         p.newDay = u.newDay; bewaar(u.item.mod);
         noteerDag({ n: -1, nieuw: u.oud ? 0 : -1 });
       }
       if (u.was0) { const i = f.queue.findIndex(x => x.key === u.item.key && x.mod === u.item.mod); if (i >= 0) f.queue.splice(i, 1); }
-      else f.done--;
+      else { f.done--; f.gehad?.pop(); }
       f.queue.unshift(u.item);
       teken(); say("Laatste beoordeling ongedaan gemaakt");
     }
@@ -368,7 +370,8 @@ export default {
     const filters = () => {
       const modus = f.modus === "les" || f.modus === "moeilijk" ? f.modus : "";
       const nf = { topic: leesKeuze("ft", main), les: gekozenLes.slice(), ster: $("#fs", main)?.checked || false, modus };
-      app.flash = bouwSessie(nf); Object.assign(f, app.flash);
+      // Hetzelfde object houden: anders telt app.flash niet mee met done/cram en begint de teller opnieuw.
+      Object.assign(f, bouwSessie(nf), { gehad: [] }); app.flash = f;
       zetParams({ t: nf.topic.join(SEP), les: nf.les.join(SEP), ster: nf.ster ? 1 : "", modus });
       filterInfo();
       teken();
@@ -410,12 +413,22 @@ export default {
       ster: el => wisselSter(el.dataset.id, el),
       videos: el => toonVideos(app.gen.byId(el.dataset.id)),
       focus: el => focus(el),
-      nogmaals: () => { f.queue = shuffle(f.modus === "les" ? bouwSessie({ ...f }).queue : app.gen.toetsbareKaarten.filter(b => (!lijst(f.topic).length || lijst(f.topic).includes(b.onderwerp)) && (!lijst(f.les).length || lijst(f.les).includes(b.les))).map(b => ({ key: b.id, mod: app.mod.id }))); f.done = 0; f.cram = true; f.gevierd = false; teken(); }
+      // Wat je deze sessie afrondde; was dat niets, dan de hele selectie (met ster- en moeilijk-filter).
+      nogmaals: () => {
+        const p = prog(), t = lijst(f.topic), l = lijst(f.les);
+        f.queue = shuffle(f.gehad?.length ? f.gehad : app.gen.toetsbareKaarten.filter(b => (!t.length || t.includes(b.onderwerp)) && (!l.length || l.includes(b.les)) &&
+          (!f.ster || p.sterren[b.id]) && (f.modus !== "moeilijk" || isLeech(p.cards[b.id]))).map(b => ({ key: b.id, mod: app.mod.id })));
+        f.gehad = []; f.undo = []; f.done = 0; f.cram = true; f.gevierd = false; teken();
+      }
     }, signal);
     main.addEventListener("change", e => { const v = e.target.dataset?.keuze; if (v) { toonKeuze(v, main); filters(); } }, { signal });
     document.addEventListener("keydown", e => {
       if (e.target.closest?.("input,select,textarea") || e.ctrlKey || e.metaKey || e.altKey) return;
-      if (!f.shown && (e.key === " " || e.key === "Enter") && document.activeElement?.id !== "show") { e.preventDefault(); omdraaien(); }
+      // Spatie/Enter op een knop, link of samenvatting doet wat dat element doet, niet omdraaien.
+      if (!f.shown && (e.key === " " || e.key === "Enter")) {
+        if (e.target.closest?.("button,a,summary,label,[role=button]") || !f.queue.length) return;
+        e.preventDefault(); omdraaien();
+      }
       else if (f.shown && ["1", "2", "3", "4"].includes(e.key)) { e.preventDefault(); beoordeel(+e.key - 1); }
       else if (e.key === "z") undo();
       else if (e.key === "s" && f.queue[0]) wisselSter(basisId(f.queue[0].key), $(".fc-ctools .ster", vak));

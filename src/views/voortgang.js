@@ -7,7 +7,7 @@ import { TYPEN, TYPENAAM } from "../domain/quiz.js";
 import { bankVoorraad, bankVragen } from "../domain/examentoets.js";
 import { leesExport } from "../domain/progress.js";
 import { labStand, projectStand, moduleStand } from "../domain/samenhang.js";
-import { app, prog, bewaar, vervangProg, wisProg, flush,
+import { app, prog, bewaar, vervangProg, wisProg, flush, bewaarToets,
   laadVleugelData, labVinkjes, opdrachtStatus, laadToetsbank } from "../core/store.js";
 import { $, acties, say, download } from "../core/dom.js";
 import { link } from "../core/router.js";
@@ -49,13 +49,13 @@ export default {
       wisantw: el => bevestig(el, () => { prog().antwoorden = {}; bewaar(); say("Bewaarde antwoorden gewist"); teken(); }),
       wisfouten: el => bevestig(el, () => { prog().fouten = {}; bewaar(); say("Foutenboek leeg"); teken(); }),
       exp: () => { flush(); download(`voortgang-${app.mod.id}-${localDay()}.json`, JSON.stringify({ module: app.mod.id, prog: prog() }, null, 1)); },
-      reset: el => bevestig(el, () => { wisProg(app.mod.id); app.flash = null; app.quiz = null; say("Voortgang gewist"); teken(); }),
+      reset: el => bevestig(el, () => { wisProg(app.mod.id); bewaarToets(app.mod.id, null); app.flash = null; app.quiz = null; say("Voortgang gewist"); teken(); }),
       imp: async (el, e) => {
         const file = e.target.files?.[0]; if (!file) return;
         let res;
         try { res = leesExport(JSON.parse(await file.text()), app.mod.id); } catch { res = { ok: false, fout: "Dit bestand is geen geldige JSON." }; }
         if (!res.ok) { $("#impmsg", main).textContent = `Importeren mislukt: ${res.fout}`; e.target.value = ""; return; }
-        vervangProg(app.mod.id, res.prog); app.flash = null; app.quiz = null;
+        vervangProg(app.mod.id, res.prog); bewaarToets(app.mod.id, null); app.flash = null; app.quiz = null;
         teken(); $("#impmsg", main).textContent = "Voortgang geïmporteerd."; say("Voortgang geïmporteerd");
       }
     }, signal);

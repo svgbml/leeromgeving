@@ -26,6 +26,11 @@ export function registreerSW() {
     // Elk uur even kijken of er een update is (de app blijft vaak lang open staan).
     setInterval(() => reg.update().catch(() => {}), 36e5);
   }).catch(() => {});
-  let herladen = false;
-  navigator.serviceWorker.addEventListener("controllerchange", () => { if (!herladen) { herladen = true; location.reload(); } });
+  // Bij het eerste bezoek neemt de service worker de pagina over (clients.claim): dat is geen
+  // nieuwe versie en mag niet herladen. Pas een volgende wissel is een update.
+  let herladen = false, gecontroleerd = Boolean(navigator.serviceWorker.controller);
+  navigator.serviceWorker.addEventListener("controllerchange", () => {
+    if (!gecontroleerd) { gecontroleerd = true; return; }
+    if (!herladen) { herladen = true; location.reload(); }
+  });
 }

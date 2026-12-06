@@ -8,7 +8,8 @@ import { markdown } from "../domain/markdown.js";
 const cache = new Map();
 export function laadKort(pad) {
   const kort = pad.replace(/\.md$/, ".kort.md");
-  if (!cache.has(kort)) cache.set(kort, haal(kort).then(markdown).then(d => d.html).catch(() => null));
+  // Mislukt het (offline, of geen kort protocol), dan de volgende keer opnieuw proberen.
+  if (!cache.has(kort)) cache.set(kort, haal(kort).then(markdown).then(d => d.html).catch(() => { cache.delete(kort); return null; }));
   return cache.get(kort);
 }
 

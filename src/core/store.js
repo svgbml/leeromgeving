@@ -105,7 +105,7 @@ export const zetMijlpaal = id => { const m = mijlpalen(); m[id] = new Date().toI
 export const toetsdata = () => lees(SLEUTEL.toetsdata, {});
 export function zetToetsdatum(modId, datum) {
   const t = toetsdata(); if (datum) t[modId] = datum; else delete t[modId];
-  schrijf(SLEUTEL.toetsdata, t); meld({ soort: "toetsdata" });
+  schrijf(SLEUTEL.toetsdata, t); schrijf(SLEUTEL.toetsdataT, Date.now()); meld({ soort: "toetsdata" });
 }
 
 // ---------- lopende toets bewaren (#16) ----------
@@ -121,9 +121,15 @@ export async function laadModules() {
   try { const i = await fetch("data/index.json"); if (i.ok) app.index = await i.json(); } catch {}
   return app.modules;
 }
+// Een fetch onthouden. Een ontbrekend bestand (404) is een antwoord en blijft staan; een netwerkfout
+// niet, anders denkt de app de rest van de sessie dat het bestand er niet is.
+function onthoud(cache, sleutel, url, leeg = null) {
+  if (!cache.has(sleutel)) cache.set(sleutel, fetch(url).then(r => (r.ok ? r.json() : leeg)).catch(() => { cache.delete(sleutel); return leeg; }));
+  return cache.get(sleutel);
+}
+const losCache = new Map();
 // Procedures voor volgordevragen (data/volgordes.json); de build zet ze al in de moduledata.
-let volgordes = null;
-const laadVolgordes = () => volgordes ||= fetch("data/volgordes.json").then(r => r.ok ? r.json() : { volgordes: [] }).then(j => j.volgordes || []).catch(() => []);
+const laadVolgordes = () => onthoud(losCache, "volgordes", "data/volgordes.json", { volgordes: [] }).then(j => j.volgordes || []);
 export function fetchData(mod) {
   if (!dataCache.has(mod.id)) {
     const p = fetch(mod.bestand).then(r => { if (!r.ok) throw new Error(`${r.status}`); return r.json(); })
@@ -162,6 +168,8 @@ async function laadModuleData(mod) {
   return mod;
 }
 export const laatsteModule = () => lees(SLEUTEL.module, null);
+// De module die de gebruiker het laatst koos (kan nog aan het laden zijn).
+export const gekozenModule = () => gevraagd;
 
 // ---------- vleugeldata (B2): de lab- en projectbestanden ----------
 // De uitwerkrecepten: hoe je een techniek verwerkt en met welke formules. Eén bestand voor alle
@@ -173,11 +181,7 @@ export const laadAnalyseRecepten = () => (receptenP ||= fetch("data/analyse-rece
 
 // Hoe je een soort opdracht maakt. Eén bestand voor alle modules: een verslag schrijf je in elke
 // module hetzelfde.
-let opdrachtP = null;
-export const laadOpdrachtRecepten = () => (opdrachtP ||= fetch("data/opdracht-recepten.json")
-  .then(r => { if (!r.ok) throw new Error(`${r.status}`); return r.json(); })
-  .then(j => j.recepten || [])
-  .catch(() => []));
+export const laadOpdrachtRecepten = () => onthoud(losCache, "opdracht", "data/opdracht-recepten.json", {}).then(j => j?.recepten || []);
 
 // Doel- en hypothesesuggesties per module. Een module zonder bestand is geen fout: dan staan er
 // voor die module nog geen suggesties en zegt het scherm dat.
@@ -185,9 +189,7 @@ const doelenCache = new Map();
 export function laadDoelen(mod) {
   const id = mod?.id;
   if (!id) return Promise.resolve(null);
-  if (!doelenCache.has(id)) doelenCache.set(id, fetch(`data/doelen/${id}.json`)
-    .then(r => (r.ok ? r.json() : null)).catch(() => null));
-  return doelenCache.get(id);
+  return onthoud(doelenCache, id, `data/doelen/${id}.json`);
 }
 
 // Het databestand van een vleugel volgt uit het theoriepad: <id>.lab.json, <id>.project.json.
@@ -195,8 +197,7 @@ export function laadDoelen(mod) {
 const vleugelCache = new Map();
 export function laadVleugelData(mod, vleugel) {
   const pad = vleugelBestand(mod.bestand, vleugel);
-  if (!vleugelCache.has(pad)) vleugelCache.set(pad, fetch(pad).then(r => (r.ok ? r.json() : null)).catch(() => null));
-  return vleugelCache.get(pad);
+  return onthoud(vleugelCache, pad, pad);
 }
 
 // ---------- labanalyse: afgevinkte experimenten (B2) ----------
@@ -278,10 +279,7 @@ export function zetProjectDoel(modId, projectId, velden) {
 export function laadDeadlines(mod) {
   const pad = (mod?.bestand || "").replace(".json", ".deadlines.json");
   if (!pad) return Promise.resolve(null);
-  if (!vleugelCache.has(pad)) {
-    vleugelCache.set(pad, fetch(pad).then(r => (r.ok ? r.json() : null)).catch(() => null));
-  }
-  return vleugelCache.get(pad);
+  return onthoud(vleugelCache, pad, pad);
 }
 
 // De eigen oefenvragen van een module, uit <module>.toetsbank.json (zie src/domain/examentoets.js).
@@ -289,10 +287,7 @@ export function laadDeadlines(mod) {
 export function laadToetsbank(mod) {
   const pad = (mod?.bestand || "").replace(".json", ".toetsbank.json");
   if (!pad) return Promise.resolve(null);
-  if (!vleugelCache.has(pad)) {
-    vleugelCache.set(pad, fetch(pad).then(r => (r.ok ? r.json() : null)).catch(() => null));
-  }
-  return vleugelCache.get(pad);
+  return onthoud(vleugelCache, pad, pad);
 }
 
 // ---------- PPO: de eisen en het bewijs dat je eraan hangt (B4) ----------
@@ -332,7 +327,7 @@ export function momentopname() {
   const modules = {};
   for (const m of app.modules) { const p = prog(m.id); if (p.t || Object.keys(p.cards).length) modules[m.id] = p; }
   return { versie: SYNC_VERSIE, t: Math.max(0, ...Object.values(modules).map(p => p.t || 0)), modules,
-    dagboek: dagboek(), mijlpalen: mijlpalen(), toetsdata: toetsdata() };
+    dagboek: dagboek(), mijlpalen: mijlpalen(), toetsdata: toetsdata(), toetsdataT: lees(SLEUTEL.toetsdataT, 0) };
 }
 export function toepassen(s) {
   for (const [id, p] of Object.entries(s.modules || {})) { progs.set(id, normaliseProg(p)); schrijf(SLEUTEL.prog(id), progs.get(id)); }
@@ -342,4 +337,5 @@ export function toepassen(s) {
   schrijf(SLEUTEL.dagboek, boek);
   schrijf(SLEUTEL.mijlpalen, s.mijlpalen || {});
   schrijf(SLEUTEL.toetsdata, s.toetsdata || {});
+  if (Number.isFinite(s.toetsdataT)) schrijf(SLEUTEL.toetsdataT, s.toetsdataT);
 }
