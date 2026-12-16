@@ -59,3 +59,8 @@ test("vet- en cursieftekens in een URL blijven in het adres staan", () => {
   assert.match(html, /href="https:\/\/x\.nl\/a__b__c\*d\*e"/);
   assert.match(html, /<strong>vet<\/strong>/);
 });
+
+test("codeblok tussen ``` blijft letterlijk staan, met spaties en zonder opmaak", () => {
+  const { html } = markdown("Alignment:\n```\nAMELX  GAT---**TC** <b>\nAMELY  GATAAATC\n```\nNa het blok.");
+  assert.equal(html, "<p>Alignment:</p>\n<pre tabindex=\"0\"><code>AMELX  GAT---**TC** &lt;b&gt;\nAMELY  GATAAATC</code></pre>\n<p>Na het blok.</p>");
+});

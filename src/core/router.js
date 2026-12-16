@@ -4,7 +4,7 @@
 import { overgang } from "../ui/motion.js";
 import { app } from "./store.js";
 
-const ZONDER_DATA = new Set(["vandaag", "instellingen", "verslag"]);
+const ZONDER_DATA = new Set(["vandaag", "instellingen", "verslag", "bioinformatica"]);
 // De lab-, project- en PPO-schermen hebben de theoriekaarten van de module niet nodig (#/lab/protocollen).
 const zonderData = route => ZONDER_DATA.has(route) || route.includes("/");
 

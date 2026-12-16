@@ -1,8 +1,9 @@
 // Kleine, veilige Markdown-omzetter voor de verslagen (geen externe bibliotheek, werkt offline).
 // Alles wordt eerst ge-escaped; daarna komen alleen bekende opmaakelementen terug.
 // Ondersteunt: koppen #–####, alinea's, vet/cursief/code, links (alleen http/https), lijsten
-// (genummerd en opsomming, ook ingesprongen), tabellen, citaten, horizontale lijnen en ingesloten
-// afbeeldingen (alleen data-URI's van png en jpeg, nooit een adres van buiten).
+// (genummerd en opsomming, ook ingesprongen), tabellen, citaten, horizontale lijnen, codeblokken
+// tussen ``` (letterlijk, voor alignments en boomtekeningen) en ingesloten afbeeldingen (alleen
+// data-URI's van png en jpeg, nooit een adres van buiten).
 import { esc } from "./text.js";
 
 // Zelfde id voor dezelfde koptekst, ook vanuit andere schermen ("Les 3 – PCR en primer design").
@@ -32,6 +33,7 @@ const isTabelRij = l => /^\s*\|.*\|\s*$/.test(l);
 const isScheiding = l => /^\s*\|?\s*:?-+:?\s*(\|\s*:?-+:?\s*)*\|?\s*$/.test(l);
 const cellen = l => l.trim().replace(/^\||\|$/g, "").split(/(?<!\\)\|/).map(c => c.trim());
 const lijstItem = l => l.match(/^(\s*)([-*+]|\d+[.)])\s+(.*)$/);
+const isHek = l => /^\s*```/.test(l);
 
 export function markdown(bron) {
   const regels = String(bron ?? "").replace(/\r\n?/g, "\n").split("\n");
@@ -42,6 +44,16 @@ export function markdown(bron) {
   while (i < regels.length) {
     const l = regels[i];
     if (!l.trim()) { i++; continue; }
+
+    if (isHek(l)) {
+      // Codeblok: letterlijk overnemen, met spaties en al, zodat kolommen recht onder elkaar blijven.
+      const blok = [];
+      i++;
+      while (i < regels.length && !isHek(regels[i])) blok.push(regels[i++]);
+      i++;
+      uit.push(`<pre tabindex="0"><code>${esc(blok.join("\n"))}</code></pre>`);
+      continue;
+    }
 
     const kop = l.match(/^(#{1,4})\s+(.*)$/);
     if (kop) {
@@ -100,7 +112,7 @@ export function markdown(bron) {
     }
 
     const alinea = [regels[i++].trim()]; // altijd minstens één regel, anders blijft de lus hangen
-    while (i < regels.length && regels[i].trim() && !/^(#{1,4})\s/.test(regels[i]) && !lijstItem(regels[i]) && !isTabelRij(regels[i]) && !/^\s*>/.test(regels[i])) alinea.push(regels[i++].trim());
+    while (i < regels.length && regels[i].trim() && !/^(#{1,4})\s/.test(regels[i]) && !lijstItem(regels[i]) && !isTabelRij(regels[i]) && !/^\s*>/.test(regels[i]) && !isHek(regels[i])) alinea.push(regels[i++].trim());
     uit.push(`<p>${inline(alinea.join(" "))}</p>`);
   }
   return { html: uit.join("\n"), koppen };

@@ -2126,6 +2126,8 @@ body.focus .fc-work{grid-template-columns:minmax(0,1fr);max-width:860px;margin:0
 .vs-txt li{margin:0 0 .35em}
 .vs-txt li::marker{color:var(--muted)}
 .vs-txt code{font-family:var(--mono);font-size:.86em;background:var(--kop);padding:0 3px}
+.vs-txt pre{max-width:100%;margin:.2em 0 1.1em;padding:10px 14px;overflow-x:auto;background:var(--kop);border:1px solid var(--line-zacht);font-family:var(--mono);font-size:.8rem;line-height:1.45;white-space:pre}
+.vs-txt pre code{background:none;padding:0;font-size:inherit}
 .vs-txt blockquote{margin:.2em 0 1.1em;padding:10px 14px;background:var(--kop);border-left:3px solid var(--pg-rand)}
 .vs-txt blockquote>:last-child{margin-bottom:0}
 .vs-txt hr{border:0;border-top:1px solid var(--line-zacht);margin:2em 0}

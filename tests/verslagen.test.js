@@ -34,3 +34,18 @@ test("geen persoonsgegevens in de verslagen", () => {
     assert.ok(!/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/.test(t), `${m.id}: verslag bevat een e-mailadres`);
   }
 });
+
+// De theorietab Bioinformatica van "DNA kraak de code" leest <module>.bioinformatica.md met dezelfde lezer.
+test("bioinformatica: bestand bestaat, leskoppen 11 t/m 14 sluiten aan, geen e-mailadres", () => {
+  const m = modules.find(x => x.id === "dna-kraak-de-code");
+  const pad = m.verslag.replace(/\.md$/, ".bioinformatica.md");
+  assert.ok(existsSync(pad), `${pad} bestaat niet`);
+  const t = readFileSync(pad, "utf8");
+  const lessen = JSON.parse(readFileSync(m.bestand, "utf8")).lessen;
+  const ids = new Set(markdown(t).koppen.filter(k => k.niveau === 2).map(k => k.id));
+  for (const nr of [11, 12, 13, 14]) {
+    const l = lessen.find(x => x.nr === nr);
+    assert.ok(ids.has(slug(`Les ${l.nr} – ${l.titel}`)), `geen kop "Les ${l.nr} – ${l.titel}"`);
+  }
+  assert.ok(!/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/.test(t), "bevat een e-mailadres");
+});
