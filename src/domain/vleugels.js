@@ -16,6 +16,7 @@ export const VLEUGELS = {
       { id: "plasmide", t: "Plasmide", kort: "Bouwen", modules: ["dna-kraak-de-code"] },
       { id: "videos", t: "Video's", kort: "Video" },
       { id: "verslag", t: "Verslag" },
+      { id: "bioinformatica", t: "Bioinformatica", kort: "Bio-info", modules: ["dna-kraak-de-code"] },
       { id: "voortgang", t: "Voortgang", kort: "Stand" }
     ]
   },
