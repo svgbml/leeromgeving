@@ -107,10 +107,56 @@ export const SJABLONEN = [
       const sd = Math.sqrt(xs.reduce((s, x) => s + (x - gem) ** 2, 0) / (n - 1));
       return { vraag: `Metingen: <b>${xs.map(x => fmt(x, 1)).join("; ")}</b>. Wat is de variatiecoëfficiënt (VC = s / gemiddelde × 100%)?`,
         antwoord: sd / gem * 100, eenheid: "%", marge: 0.03, uitwerking: `gemiddelde = ${fmt(gem, 3)}; s (n−1) = ${fmt(sd, 3)}; VC = ${fmt(sd / gem * 100)}%` };
+    } },
+
+  // ---------- bio-informatica (lessen 11 t/m 14 van DNA kraak de code) ----------
+  // `bio: true` zet ze ook in het kopje Bio-informatica › Oefenen; `les` zegt bij welke les ze horen.
+  { id: "kans-reeks", titel: "Verwachte treffers van een reeks bij toeval", modules: ["dna-kraak-de-code"], bio: true, les: 12,
+    maak(rng) {
+      const n = kies(rng, [4, 6, 8, 10, 12, 16]);
+      const [L, wat] = kies(rng, [[4096, "een gen van 4096 bp"], [100000, "een stuk DNA van 100.000 bp"], [4.6e6, "het genoom van E. coli (4,6 miljoen bp)"], [3.1e9, "het menselijk genoom (3,1 miljard bp)"]]);
+      const e = L / Math.pow(4, n);
+      return { vraag: `Hoe vaak verwacht je een specifieke reeks van <b>${n} nucleotiden</b> puur door toeval in <b>${wat}</b>? Neem elke base even waarschijnlijk en verwaarloos dat de reeks niet op de laatste ${n - 1} posities kan beginnen.`,
+        antwoord: e, eenheid: "keer", marge: 0.02, uitwerking: `kans per positie = (1/4)^${n} = ${fmt(Math.pow(0.25, n), 3)}; verwachting = kans × lengte = ${fmt(Math.pow(0.25, n), 3)} × ${fmt(L, 3)} = ${fmt(e, 3)}` };
+    } },
+  { id: "kans-degeneraat", titel: "Kans op een degeneratieve primer", modules: ["dna-kraak-de-code"], bio: true, les: 12,
+    maak(rng) {
+      const n = r(rng, 18, 28), d = r(rng, 1, 4);
+      const p = Math.pow(0.25, n - d) * Math.pow(0.5, d);
+      return { vraag: `Een primer is <b>${n} nucleotiden</b> lang. Op <b>${d}</b> ${d === 1 ? "positie staat" : "posities staat"} een degeneratieve code voor twee basen (zoals Y = C of T). Hoe groot is de kans dat een willekeurig stuk van ${n} nucleotiden precies bij deze primer past?`,
+        antwoord: p, eenheid: "", marge: 0.03, uitwerking: `gewone positie: 1/4; degeneratieve positie: 2/4 = 1/2. Kans = (1/4)^${n - d} × (1/2)^${d} = ${fmt(p, 3)}` };
+    } },
+  { id: "e-waarde-database", titel: "E-value bij een grotere database", modules: ["dna-kraak-de-code"], bio: true, les: 12,
+    maak(rng) {
+      const e1 = kies(rng, [2e-12, 5e-9, 1e-6, 3e-4, 0.02]), f = kies(rng, [10, 50, 100, 1000]);
+      const e2 = e1 * f;
+      return { vraag: `Een BLAST-treffer heeft een E-value van <b>${fmt(e1)}</b>. Je zoekt met dezelfde query en dezelfde score opnieuw, nu in een database die <b>${f} keer zo groot</b> is. Welke E-value verwacht je dan?`,
+        antwoord: e2, eenheid: "", marge: 0.02, uitwerking: `De E-value is evenredig met de grootte van de database: E = ${fmt(e1)} × ${f} = ${fmt(e2)}. Grotere database, meer kans op een toevallige treffer, dus een hogere E-value.` };
+    } },
+  { id: "identiteit", titel: "Identiteitspercentage van een uitlijning", modules: ["dna-kraak-de-code"], bio: true, les: 11,
+    maak(rng) {
+      const L = r(rng, 60, 480, 4), m = r(rng, 2, Math.round(L / 6)), g = r(rng, 0, 6);
+      const id = (L - m - g) / L * 100;
+      return { vraag: `Een uitlijning is <b>${L} posities</b> lang. Er zitten <b>${m} mismatches</b> en <b>${g} gaps</b> in; alle andere posities zijn gelijk. Wat is het identiteitspercentage?`,
+        antwoord: id, eenheid: "%", marge: 0.01, uitwerking: `gelijke posities = ${L} − ${m} − ${g} = ${L - m - g}; identiteit = ${L - m - g} / ${L} × 100% = ${fmt(id)}%` };
+    } },
+  { id: "amplicon", titel: "Grootte van een PCR-product uit primerposities", modules: ["dna-kraak-de-code"], bio: true, les: 11,
+    maak(rng) {
+      const a = r(rng, 20, 900), lf = r(rng, 18, 25), lr = r(rng, 18, 25), lengte = r(rng, 80, 900);
+      const eind = a + lengte - 1, beginR = eind - lr + 1;
+      return { vraag: `In de opgehaalde sequentie begint de forward-primer (${lf} nt) op <b>positie ${a}</b>. De reverse-primer (${lr} nt) bindt aan de andere streng; zijn bindplaats loopt in deze sequentie van <b>positie ${beginR}</b> tot en met <b>positie ${eind}</b>. Hoe groot is het PCR-product?`,
+        antwoord: lengte, eenheid: "bp", marge: 0, uitwerking: `Het product loopt van het begin van de forward-primer tot en met het eind van de reverse-bindplaats: ${eind} − ${a} + 1 = ${lengte} bp. Let op de +1: beide randposities tellen mee.` };
+    } },
+  { id: "aminozuren-orf", titel: "Aantal aminozuren uit een ORF", modules: ["dna-kraak-de-code"], bio: true, les: 14,
+    maak(rng) {
+      const aa = r(rng, 80, 700), bp = aa * 3 + 3;
+      return { vraag: `Een ORF is van startcodon tot en met stopcodon <b>${bp} bp</b> lang. Uit hoeveel aminozuren bestaat het eiwit?`,
+        antwoord: aa, eenheid: "aminozuren", marge: 0, uitwerking: `Het stopcodon codeert geen aminozuur: (${bp} − 3) / 3 = ${aa} aminozuren.` };
     } }
 ];
 
 export const sjablonenVoor = moduleId => SJABLONEN.filter(s => s.modules.includes(moduleId));
+export const bioSjablonen = () => SJABLONEN.filter(s => s.bio);
 
 // "1,5", "1.5", "1,5e3", "1,5 × 10^3" en "1 500" worden allemaal begrepen.
 export function leesGetal(s) {
@@ -123,5 +169,8 @@ export function leesGetal(s) {
 export const goedGerekend = (invoer, antwoord, marge) => {
   const x = leesGetal(invoer);
   if (!Number.isFinite(x)) return false;
-  return Math.abs(x - antwoord) <= Math.max(Math.abs(antwoord) * marge, 1e-9);
+  // Relatieve marge; een vaste ondergrens zou bij heel kleine antwoorden (kansen van 10^-12)
+  // elk klein getal goed rekenen. Bij marge 0 alleen afrondingsruis toestaan.
+  const tol = Math.abs(antwoord) * marge || Math.abs(antwoord) * 1e-9 || 1e-9;
+  return Math.abs(x - antwoord) <= tol;
 };

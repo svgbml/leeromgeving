@@ -1,0 +1,652 @@
+{
+ "id": "dna-kraak-de-code",
+ "vleugel": "bio",
+ "_wat": "Indeling van het kopje Bio-informatica: welke lessen erbij horen, hoe het verslag in lesstof, opdrachten en bronnen wordt geknipt, en de zelf gemaakte aanvullingen en oefenopdrachten.",
+ "_bron": "De lesstof komt uit data/verslagen/dna-kraak-de-code.md (lessen 11 t/m 14). De eindopdracht volgt de deadlinetabel uit Brightspace (dna-kraak-de-code.deadlines.json) en de bestandsnaam op SharePoint.",
+ "_betrouwbaarheid": "Alles met tag 'zelf' is zelf geschreven bij deze leeromgeving en niet van de opleiding. De opdracht en de beoordeling in Brightspace gaan altijd voor.",
+ "lessen": [
+  {
+   "nr": 11,
+   "titel": "Biologische databases",
+   "kort": "NCBI, Ensembl, GenBank tegenover RefSeq, MANE, BLAST en homologie",
+   "slides": "Les_11_databases.pptx"
+  },
+  {
+   "nr": 12,
+   "titel": "BLAST: de details",
+   "kort": "E-value, scores, BLASTP met PAM en BLOSUM, de BLAST-output en alignment",
+   "slides": "Les_12_BLAST.pptx"
+  },
+  {
+   "nr": 13,
+   "titel": "Fylogenetische bomen",
+   "kort": "Bomen lezen, clades, outgroup, bootstrapping en genevolutie",
+   "slides": "Les12_phylogeny.pptx"
+  },
+  {
+   "nr": 14,
+   "titel": "HGVS, SNPs en varianten",
+   "kort": "SNP's, minor allele frequency, HGVS-notatie en van variant naar eiwitfunctie",
+   "slides": "SNPs_lecture.pptx"
+  }
+ ],
+ "opdracht_koppen": [
+  "De vragen waarmee de les opent",
+  "Toets jezelf",
+  "De HGVS-opgaven uitgewerkt",
+  "Voorbereidingsvragen"
+ ],
+ "zelf_koppen": [
+  "Veelgemaakte fouten",
+  "Fouten en aandachtspunten in de slides",
+  "Toets jezelf"
+ ],
+ "bron_koppen": [
+  "Bronnen bij"
+ ],
+ "noten": {
+  "De HGVS-opgaven uitgewerkt": "De opgaven komen uit de les; de uitwerking eronder is zelf geschreven.",
+  "Fouten en aandachtspunten in de slides": "Eigen controle van de slides, geen tekst van de opleiding.",
+  "Toets jezelf": "Zelf opgestelde vragen om de les te herhalen."
+ },
+ "aanvullingen": [
+  {
+   "les": 11,
+   "na": "Leerdoelen van deze les",
+   "kop": "Extra: AMYLX en AMYLY zijn AMELX en AMELY",
+   "md": "De slides van les 11 noemen als leerdoel *the genes AMYLX and AMYLY*. **AMYLX en AMYLY bestaan niet als officiële gensymbolen**; bedoeld zijn **AMELX en AMELY**, de amelogeninegenen. Het practicum van les 11 op Brightspace (opdracht 11.1 tot en met 11.5) gebruikt die twee genen ook.\n\nWaarom dat een logisch voorbeeld is bij een les over databases en primers:\n\n- **AMELX** ligt op het X-chromosoom (Xp22.2), **AMELY** op het Y-chromosoom (Yp11.2). Beide coderen voor amelogenine, een eiwit in tandglazuur.\n- De twee genen lijken sterk op elkaar, dus één primerpaar bindt aan allebei.\n- AMELX mist een stukje van 6 bp dat AMELY wel heeft. In NM_001142.2 ligt het na exon 3, dus in intron 3; oudere forensische artikelen noemen hetzelfde gebied intron 1, omdat ze de exonen anders nummeren.\n- Het klassieke forensische primerpaar rond die deletie geeft **106 bp van X** en **112 bp van Y**. De primers uit het practicum (opdracht 11.5) liggen verder uit elkaar en geven **321 bp (X)** en **327 bp (Y)**. Haal die twee paren niet door elkaar.\n- Bij een vrouw (XX) zie je één product, bij een man (XY) twee. Daarom zit de amelogeninemarker in forensische DNA-kits als geslachtstest.\n\nDe uitgewerkte stappen staan bij Opdrachten, les 11."
+  },
+  {
+   "les": 11,
+   "na": "Extra: AMYLX",
+   "kop": "Extra: een primer terugvinden en de productlengte berekenen",
+   "md": "Een stappenplan voor het leerdoel *how to locate a primer (set) in a gene sequence*:\n\n1. Haal de sequentie op in FASTA- of GenBank-weergave. Gebruik bij NCBI bij voorkeur het RefSeq-record (NM_ of NG_), zodat je weet welke referentie je gebruikt.\n2. **Forward-primer:** zoek de primersequentie letterlijk op in de sequentie (Ctrl+F werkt, of *Find* in SnapGene of Benchling). Noteer de positie van de eerste base.\n3. **Reverse-primer:** die staat 5'→3' op de andere streng. In de sequentie die je bekijkt, vind je dus zijn **reverse complement**. Maak dat eerst (lees de primer achterstevoren en vervang A↔T en C↔G) en zoek dan pas. Noteer de positie van de laatste base.\n4. **Productlengte** = laatste positie van de reverse-bindplaats − eerste positie van de forward-primer + 1.\n5. Vind je niets, controleer dan: zoek je in de goede streng, zit er een intron tussen (genomische sequentie tegenover mRNA), of bevat de primer een degeneratieve code (Y, R, K …)?\n\n**Voorbeeld.** Forward-primer begint op positie 211; het reverse complement van de reverse-primer staat op positie 297 tot en met 318. Het product is 318 − 211 + 1 = **108 bp**. Oefen dit met de rekenopgave *Grootte van een PCR-product* onder Oefenen."
+  },
+  {
+   "les": 12,
+   "na": "De E-value",
+   "kop": "Extra: de E-value lezen in een echte uitslag",
+   "md": "De les leidt de E-value af vanuit kansrekening. Voor het lezen van een echte BLAST-uitslag helpen deze vuistregels:\n\n- **Kleiner is beter.** Onder ongeveer 1 × 10⁻⁵ noem je een treffer in de praktijk betekenisvol; boven 1 is het vrijwel zeker toeval.\n- **0,0** in de hit list betekent niet dat de kans nul is, maar dat hij kleiner is dan wat BLAST nog weergeeft (ongeveer 1 × 10⁻¹⁸⁰).\n- **Vergelijk E-values niet tussen zoekopdrachten** in verschillende databases: de E-value hangt af van de databasegrootte. Een tien keer grotere database geeft bij dezelfde score een tien keer hogere E-value.\n- **Kijk altijd ook naar query cover en identiteit.** Een lage E-value over 40 van de 800 basen zegt iets over dat stukje, niet over het hele gen.\n- Een korte query (bijvoorbeeld een primer) geeft altijd een hogere E-value. Gebruik daarvoor *Primer-BLAST* of de optie voor korte sequenties."
+  },
+  {
+   "les": 13,
+   "na": "Tree thinking",
+   "kop": "Extra: een boom lezen in vijf stappen",
+   "md": "Een vaste volgorde voorkomt de bekende denkfouten bij het lezen van een boom:\n\n1. **Zoek de root.** Waar is de outgroup aangehaakt? Zonder root weet je niet welke kant de tijd op loopt.\n2. **Lees per knoop.** Elke knoop is een splitsing; alles wat eronder hangt is één clade. Schrijf de clades eventueel op als groepjes: (A,B), (A,B,C).\n3. **Negeer de volgorde van de namen.** Takken mogen om hun knoop draaien. Twee tekeningen met dezelfde clades zijn dezelfde boom.\n4. **Lees geen ladder.** De taxa rechts zijn allemaal nu levend; geen ervan is de voorouder van een ander, en \"onderaan\" is niet \"primitiever\".\n5. **Taklengte alleen als de boom die toont.** In een fylogram is de taklengte het aantal substituties per site; in een cladogram betekent de lengte niets.\n\nOefen dit met *Bomen lezen* onder Oefenen."
+  },
+  {
+   "les": 14,
+   "na": "HGVS-nomenclatuur",
+   "kop": "Extra: HGVS-spiekbrief",
+   "md": "Een korte samenvatting van de notaties uit les 14. Bij twijfel geldt de site van HGVS (hgvs-nomenclature.org).\n\n| Variant | Notatie | Let op |\n| --- | --- | --- |\n| Substitutie | c.76A>C | referentiebase eerst, dan de nieuwe |\n| Deletie, één base | c.5del | basen niet noemen; 3'-regel in een reeks gelijke basen |\n| Deletie, stuk | c.10_12del | eerste en laatste positie met een liggend streepje |\n| Duplicatie | c.6dup | een kopie van wat er direct voor staat is een dup, geen ins |\n| Insertie | c.51_52insTAT | de twee posities ernaast, en de ingevoegde basen wél noemen |\n| Intron, voor een exon | c.1977-1G>A | min: terugtellen vanaf de eerste base van het volgende exon |\n| Intron, na een exon | c.76+1G>T | plus: verder tellen na de laatste base van het exon |\n| Eiwit, voorspeld | p.(Val26Tyr) | haakjes: afgeleid, niet gemeten |\n\nDe **3'-regel**: kan een variant op meer plekken beschreven worden, kies dan de meest 3' gelegen positie. Oefen dit met de *HGVS-trainer* onder Oefenen."
+  }
+ ],
+ "eindopdracht": {
+  "titel": "Eindopdracht LU1 – Biologische databases",
+  "deadline_toets": "Eindopdracht",
+  "md": "De eindopdracht van LU1 gaat over de bio-informatica uit **les 11 tot en met 14**: databases (NCBI, Ensembl), BLAST, alignment, fylogenie en variantnotatie (HGVS).\n\n- **Beoordeling:** voldaan / niet voldaan.\n- **Inleveren:** in Brightspace, onder *LU1 DNA technologie en analyse (Theorie) › LU1 inleverlinks › Eindopdracht*. Er is ook een inleverlink voor de herkansing.\n- **Opdrachttekst:** het bestand *Eindopdracht LU1 – Biologische databases 2627 periode 1 aangepast.docx* in de map *Final Assignment Data* op SharePoint (via Brightspace). De opdrachttekst zelf staat nog niet in deze leeromgeving.\n\nDe opdracht en de beoordeling in Brightspace gaan altijd voor wat hier staat."
+ },
+ "oefenopdrachten": [
+  {
+   "id": "blast-apoe",
+   "les": 12,
+   "titel": "Zelf een BLAST draaien en lezen (APOE)",
+   "md": "Zelf gemaakte oefening bij les 11 en 12.\n\n1. Open bij NCBI het RefSeq-record **NM_000041** (APOE, mens) en download de sequentie in FASTA.\n2. Draai **BLASTn** met deze sequentie tegen de database *Nucleotide collection (nr/nt)*, met de standaardinstellingen.\n3. Bekijk de *Graphic summary*: welke kleur hebben de bovenste treffers, en wat betekent die kleur?\n4. Noteer voor de eerste vijf treffers: soort, query cover, identiteit en E-value.\n5. Zoek een treffer uit een andere soort (bijvoorbeeld chimpansee of muis). Is dat waarschijnlijk een ortholoog of een paraloog? Onderbouw.\n6. Vertaal de coderende sequentie naar eiwit (of haal het eiwitrecord op) en draai **BLASTp**. Vind je nu verder verwante soorten terug dan met BLASTn? Leg uit waarom.\n7. Schrijf in twee zinnen op welke database en instellingen je gebruikt hebt, zoals je dat in de eindopdracht ook doet."
+  },
+  {
+   "id": "msa-boom",
+   "les": 13,
+   "titel": "Van alignment naar boom met Clustal Omega",
+   "md": "Zelf gemaakte oefening bij les 13.\n\n1. Kies een eiwit dat in veel soorten voorkomt (bijvoorbeeld cytochroom c of hemoglobine-bèta) en haal bij UniProt de sequentie op van vijf zoogdieren en één vogel.\n2. Plak de zes sequenties in FASTA-vorm in **Clustal Omega** van EMBL-EBI en maak een multiple sequence alignment.\n3. Bekijk de alignment: waar zitten de geconserveerde stukken, en waar de gaps?\n4. Open de boom (*Phylogenetic Tree* in de uitslag). Welke soort is de logische outgroup, en klopt de plek waar de boom hem tekent?\n5. Welke twee soorten zijn zustergroepen? Kloppen de verwantschappen met wat je over deze dieren weet?\n6. Draai twee takken om hun knoop in je eigen schets. Verandert de topologie daardoor?"
+  }
+ ],
+ "checklist": [
+  "Ik heb de opdrachttekst uit Brightspace gedownload en helemaal gelezen.",
+  "Ik weet het verschil tussen GenBank en RefSeq en noem in mijn uitwerking welk record ik gebruik, met accessienummer en versie (bijvoorbeeld NM_000041.4).",
+  "Ik kan een gen opzoeken in NCBI én in Ensembl en weet wat het MANE Select-transcript is.",
+  "Ik kan een primerpaar in een sequentie terugvinden en de productlengte berekenen.",
+  "Ik kies bewust tussen BLASTn en BLASTp en noteer de database en de instellingen die ik gebruik.",
+  "Bij elke BLAST-treffer noteer ik query cover, identiteit en E-value, en ik trek geen conclusie op één van de drie alleen.",
+  "Ik kan een fylogenetische boom lezen: root, clades, zustergroepen, en wat bootstrapwaarden wel en niet zeggen.",
+  "Ik schrijf varianten volgens HGVS, met de 3'-regel en dup in plaats van ins waar dat hoort.",
+  "Ik vermeld van elke database en tool de naam, de versie of de datum van raadplegen (net als chemicaliën in een labjournaal).",
+  "Ik lever in vóór de deadline en controleer daarna in Brightspace of de inzending is aangekomen."
+ ],
+ "gereedschap": [
+  {
+   "naam": "NCBI Gene",
+   "url": "https://www.ncbi.nlm.nih.gov/gene/",
+   "waarvoor": "Een gen opzoeken, met RefSeq en MANE Select",
+   "les": 11
+  },
+  {
+   "naam": "NCBI BLAST",
+   "url": "https://blast.ncbi.nlm.nih.gov/Blast.cgi",
+   "waarvoor": "BLASTn, BLASTp en twee sequenties vergelijken",
+   "les": 11
+  },
+  {
+   "naam": "Primer-BLAST",
+   "url": "https://www.ncbi.nlm.nih.gov/tools/primer-blast/",
+   "waarvoor": "Waar een primerpaar bindt en welk product het geeft",
+   "les": 11
+  },
+  {
+   "naam": "Ensembl",
+   "url": "https://www.ensembl.org/",
+   "waarvoor": "Genen, transcripten en varianten in het genoom",
+   "les": 11
+  },
+  {
+   "naam": "UniProt",
+   "url": "https://www.uniprot.org/",
+   "waarvoor": "Eiwitsequenties, domeinen en functie",
+   "les": 12
+  },
+  {
+   "naam": "Clustal Omega (EMBL-EBI)",
+   "url": "https://www.ebi.ac.uk/jdispatcher/msa/clustalo",
+   "waarvoor": "Multiple sequence alignment, met een eenvoudige boom",
+   "les": 13
+  },
+  {
+   "naam": "HGVS-nomenclatuur",
+   "url": "https://hgvs-nomenclature.org/",
+   "waarvoor": "De officiële regels voor variantnotatie",
+   "les": 14
+  },
+  {
+   "naam": "dbSNP",
+   "url": "https://www.ncbi.nlm.nih.gov/snp/",
+   "waarvoor": "SNP's met rs-nummer en allelfrequentie",
+   "les": 14
+  }
+ ],
+ "agenda": {
+  "_bron": "Avans-rooster 250BML2_DNA_208 (geïmporteerd in Google Agenda), opgehaald op 16-12-2026. De vier theorielessen 'DNA2 Theorie DNA tech&analyse' vanaf 16 december zijn hier gekoppeld aan les 11 tot en met 14, in volgorde. Het rooster noemt het lesnummer niet: controleer dat bij de eerste les.",
+  "lessen": [
+   {
+    "les": 11,
+    "start": "2026-12-16T12:00",
+    "eind": "2026-12-16T14:30",
+    "lokaal": "LD316",
+    "voor": [
+     {
+      "tekst": "Lees wat les 11 behandelt en welke leerdoelen erbij horen.",
+      "tag": "zelf",
+      "link": {
+       "route": "bio/lessen",
+       "params": {
+        "les": 11
+       },
+       "knop": "Naar de lesstof"
+      }
+     },
+     {
+      "tekst": "Weet al wat GenBank, RefSeq en Ensembl zijn, en dat AMYLX/AMYLY in de slides AMELX/AMELY betekent.",
+      "tag": "zelf",
+      "link": {
+       "route": "bio/lessen",
+       "params": {
+        "les": 11
+       },
+       "knop": "Naar de extra uitleg"
+      }
+     },
+     {
+      "tekst": "Les 11 staat volledig op Brightspace: lees daar 'Voor de les' en neem een opgeladen laptop mee.",
+      "tag": "verplicht",
+      "extern": "Brightspace › LU1 DNA technologie en analyse (Theorie)"
+     }
+    ],
+    "tijdens": [
+     {
+      "tekst": "Aanwezig zijn is verplicht bij les 11 tot en met 14.",
+      "tag": "verplicht"
+     },
+     {
+      "tekst": "De zeven openingsvragen over biologische databases beantwoorden (de les begint ermee).",
+      "tag": "verplicht",
+      "link": {
+       "route": "bio/opdrachten",
+       "params": {
+        "les": 11
+       },
+       "knop": "Naar de vragen"
+      }
+     },
+     {
+      "tekst": "Practicum AMELX en AMELY: opdracht 11.1 tot en met 11.5 (NCBI, Gene, CCDS, BLAST, PCR-product).",
+      "tag": "verplicht",
+      "link": {
+       "route": "bio/opdrachten",
+       "params": {
+        "les": 11,
+        "op": "11.1"
+       },
+       "knop": "Naar opdracht 11.1"
+      }
+     }
+    ],
+    "na": [
+     {
+      "tekst": "Maak de negen verwerkingsvragen (opdracht 11.6).",
+      "tag": "verplicht",
+      "link": {
+       "route": "bio/opdrachten",
+       "params": {
+        "les": 11,
+        "op": "11.6"
+       },
+       "knop": "Naar opdracht 11.6"
+      }
+     },
+     {
+      "tekst": "Lever alles in via 'LU1 Les 11 opdracht', vóór de volgende les. Loop eerst de inleverlijst na.",
+      "tag": "verplicht",
+      "link": {
+       "route": "bio/opdrachten",
+       "params": {
+        "les": 11
+       },
+       "knop": "Naar de inleverlijst"
+      }
+     },
+     {
+      "tekst": "Oefen het berekenen van een PCR-product uit primerposities en het identiteitspercentage.",
+      "tag": "zelf",
+      "link": {
+       "route": "bio/oefenen",
+       "params": {
+        "oef": "rekenen"
+       },
+       "knop": "Naar Rekenen"
+      }
+     },
+     {
+      "tekst": "Herhaal de les met de flashcards van les 11.",
+      "tag": "zelf",
+      "link": {
+       "route": "flashcards",
+       "params": {
+        "lesnr": 11,
+        "modus": "les"
+       },
+       "knop": "Flashcards"
+      }
+     },
+     {
+      "tekst": "Maak een oefentoets over les 11.",
+      "tag": "zelf",
+      "link": {
+       "route": "toets",
+       "params": {
+        "lesnr": 11
+       },
+       "knop": "Oefentoets"
+      }
+     }
+    ]
+   },
+   {
+    "les": 12,
+    "start": "2026-12-18T09:00",
+    "eind": "2026-12-18T11:30",
+    "lokaal": "LD240",
+    "voor": [
+     {
+      "tekst": "Lees wat les 12 behandelt en welke leerdoelen erbij horen.",
+      "tag": "zelf",
+      "link": {
+       "route": "bio/lessen",
+       "params": {
+        "les": 12
+       },
+       "knop": "Naar de lesstof"
+      }
+     },
+     {
+      "tekst": "Fris de E-value op: lees hoe je hem uit kansrekening afleidt.",
+      "tag": "zelf",
+      "link": {
+       "route": "bio/lessen",
+       "params": {
+        "les": 12
+       },
+       "knop": "Naar de lesstof"
+      }
+     },
+     {
+      "tekst": "Kijk in Brightspace of er bij les 12 iets onder 'Voor de les' staat. Op 16 december stond alleen de inlevermap online. Neem een opgeladen laptop mee.",
+      "tag": "verplicht",
+      "extern": "Brightspace › LU1 DNA technologie en analyse (Theorie)"
+     }
+    ],
+    "tijdens": [
+     {
+      "tekst": "Aanwezig zijn is verplicht bij les 11 tot en met 14.",
+      "tag": "verplicht"
+     },
+     {
+      "tekst": "Een BLAST-uitslag lezen: graphic summary, hit list, query cover, identiteit en E-value.",
+      "tag": "verplicht",
+      "link": {
+       "route": "bio/lessen",
+       "params": {
+        "les": 12
+       },
+       "knop": "Naar de lesstof"
+      }
+     }
+    ],
+    "na": [
+     {
+      "tekst": "Lever de opdracht van les 12 in via 'LU1 Les 12 opdracht', vóór de volgende les. De opdrachttekst stond op 16 december nog niet online.",
+      "tag": "verplicht",
+      "extern": "Brightspace › LU1 inleverlinks › LU1 Les 12 opdracht"
+     },
+     {
+      "tekst": "Oefen met opdracht 12.1 tot en met 12.8: elk met een stappenplan en een uitwerking om je antwoord te controleren.",
+      "tag": "zelf",
+      "link": {
+       "route": "bio/opdrachten",
+       "params": {
+        "les": 12
+       },
+       "knop": "Naar de opdrachten"
+      }
+     },
+     {
+      "tekst": "Reken de E-value-opgaven: kans op een reeks, degeneratieve primer, grotere database.",
+      "tag": "zelf",
+      "link": {
+       "route": "bio/oefenen",
+       "params": {
+        "oef": "rekenen"
+       },
+       "knop": "Naar Rekenen"
+      }
+     },
+     {
+      "tekst": "Herhaal de les met de flashcards van les 12.",
+      "tag": "zelf",
+      "link": {
+       "route": "flashcards",
+       "params": {
+        "lesnr": 12,
+        "modus": "les"
+       },
+       "knop": "Flashcards"
+      }
+     },
+     {
+      "tekst": "Maak een oefentoets over les 12.",
+      "tag": "zelf",
+      "link": {
+       "route": "toets",
+       "params": {
+        "lesnr": 12
+       },
+       "knop": "Oefentoets"
+      }
+     }
+    ]
+   },
+   {
+    "les": 13,
+    "start": "2027-01-06T12:00",
+    "eind": "2027-01-06T14:30",
+    "lokaal": "LD315",
+    "voor": [
+     {
+      "tekst": "Lees wat les 13 behandelt en welke leerdoelen erbij horen.",
+      "tag": "zelf",
+      "link": {
+       "route": "bio/lessen",
+       "params": {
+        "les": 13
+       },
+       "knop": "Naar de lesstof"
+      }
+     },
+     {
+      "tekst": "Lees de vijf stappen om een boom te lezen (extra uitleg bij les 13).",
+      "tag": "zelf",
+      "link": {
+       "route": "bio/lessen",
+       "params": {
+        "les": 13
+       },
+       "knop": "Naar de lesstof"
+      }
+     },
+     {
+      "tekst": "Kijk in Brightspace of er bij les 13 iets onder 'Voor de les' staat. Op 16 december stond alleen de inlevermap online. Neem een opgeladen laptop mee.",
+      "tag": "verplicht",
+      "extern": "Brightspace › LU1 DNA technologie en analyse (Theorie)"
+     }
+    ],
+    "tijdens": [
+     {
+      "tekst": "Aanwezig zijn is verplicht bij les 11 tot en met 14.",
+      "tag": "verplicht"
+     },
+     {
+      "tekst": "Bomen lezen en interpreteren: clades, outgroup, bootstrapwaarden en genduplicatie.",
+      "tag": "verplicht",
+      "link": {
+       "route": "bio/lessen",
+       "params": {
+        "les": 13
+       },
+       "knop": "Naar de lesstof"
+      }
+     }
+    ],
+    "na": [
+     {
+      "tekst": "Lever de opdracht van les 13 in via 'LU1 Les 13 opdracht', vóór de volgende les. De opdrachttekst stond op 16 december nog niet online.",
+      "tag": "verplicht",
+      "extern": "Brightspace › LU1 inleverlinks › LU1 Les 13 opdracht"
+     },
+     {
+      "tekst": "Oefen met opdracht 13.1 tot en met 13.7: elk met een stappenplan en een uitwerking om je antwoord te controleren.",
+      "tag": "zelf",
+      "link": {
+       "route": "bio/opdrachten",
+       "params": {
+        "les": 13
+       },
+       "knop": "Naar de opdrachten"
+      }
+     },
+     {
+      "tekst": "Oefen met Bomen lezen: zustergroepen, clades en topologie.",
+      "tag": "zelf",
+      "link": {
+       "route": "bio/oefenen",
+       "params": {
+        "oef": "bomen"
+       },
+       "knop": "Naar Bomen lezen"
+      }
+     },
+     {
+      "tekst": "Herhaal de les met de flashcards van les 13.",
+      "tag": "zelf",
+      "link": {
+       "route": "flashcards",
+       "params": {
+        "lesnr": 13,
+        "modus": "les"
+       },
+       "knop": "Flashcards"
+      }
+     },
+     {
+      "tekst": "Maak een oefentoets over les 13.",
+      "tag": "zelf",
+      "link": {
+       "route": "toets",
+       "params": {
+        "lesnr": 13
+       },
+       "knop": "Oefentoets"
+      }
+     }
+    ]
+   },
+   {
+    "les": 14,
+    "start": "2027-01-08T09:00",
+    "eind": "2027-01-08T11:30",
+    "lokaal": "LD240",
+    "voor": [
+     {
+      "tekst": "Lees wat les 14 behandelt en welke leerdoelen erbij horen.",
+      "tag": "zelf",
+      "link": {
+       "route": "bio/lessen",
+       "params": {
+        "les": 14
+       },
+       "knop": "Naar de lesstof"
+      }
+     },
+     {
+      "tekst": "Lees de HGVS-spiekbrief, zodat de notatie in de les bekend klinkt.",
+      "tag": "zelf",
+      "link": {
+       "route": "bio/lessen",
+       "params": {
+        "les": 14
+       },
+       "knop": "Naar de spiekbrief"
+      }
+     },
+     {
+      "tekst": "Kijk in Brightspace of er bij les 14 iets onder 'Voor de les' staat. Op 16 december stond alleen de inlevermap online. Neem een opgeladen laptop mee.",
+      "tag": "verplicht",
+      "extern": "Brightspace › LU1 DNA technologie en analyse (Theorie)"
+     }
+    ],
+    "tijdens": [
+     {
+      "tekst": "Aanwezig zijn is verplicht bij les 11 tot en met 14.",
+      "tag": "verplicht"
+     },
+     {
+      "tekst": "De HGVS-opgaven uit de les maken: insertie en frameshift, coördinaten, notaties lezen en zelf opstellen.",
+      "tag": "verplicht",
+      "link": {
+       "route": "bio/opdrachten",
+       "params": {
+        "les": 14
+       },
+       "knop": "Naar de opgaven"
+      }
+     }
+    ],
+    "na": [
+     {
+      "tekst": "Lever de opdracht van les 14 in via 'LU1 Les 14 opdracht', vóór de volgende les. De opdrachttekst stond op 16 december nog niet online.",
+      "tag": "verplicht",
+      "extern": "Brightspace › LU1 inleverlinks › LU1 Les 14 opdracht"
+     },
+     {
+      "tekst": "Oefen met opdracht 14.1 tot en met 14.9: elk met een stappenplan en een uitwerking om je antwoord te controleren.",
+      "tag": "zelf",
+      "link": {
+       "route": "bio/opdrachten",
+       "params": {
+        "les": 14
+       },
+       "knop": "Naar de opdrachten"
+      }
+     },
+     {
+      "tekst": "Oefen met de HGVS-trainer tot de 3'-regel en dup tegenover ins vanzelf gaan.",
+      "tag": "zelf",
+      "link": {
+       "route": "bio/oefenen",
+       "params": {
+        "oef": "hgvs"
+       },
+       "knop": "Naar de HGVS-trainer"
+      }
+     },
+     {
+      "tekst": "Herhaal de les met de flashcards van les 14.",
+      "tag": "zelf",
+      "link": {
+       "route": "flashcards",
+       "params": {
+        "lesnr": 14,
+        "modus": "les"
+       },
+       "knop": "Flashcards"
+      }
+     },
+     {
+      "tekst": "Maak een oefentoets over les 14.",
+      "tag": "zelf",
+      "link": {
+       "route": "toets",
+       "params": {
+        "lesnr": 14
+       },
+       "knop": "Oefentoets"
+      }
+     }
+    ]
+   }
+  ],
+  "momenten": [
+   {
+    "datum": "2027-01-11T08:30",
+    "titel": "Toets 2 DNA technologie en analyse (les 6 t/m 9)",
+    "tag": "verplicht",
+    "noot": "Tijd volgens het toetsrooster. Gaat niet over bio-informatica.",
+    "link": {
+     "route": "toets",
+     "params": {},
+     "knop": "Oefentoets"
+    }
+   },
+   {
+    "datum": "2027-01-18T23:59",
+    "titel": "Eindopdracht LU1 inleveren",
+    "tag": "verplicht",
+    "noot": "De tabel Activiteiten deadlines noemt maandag 18 januari; de eindopdrachtpagina, Belangrijke data LU1 en de inlevermap noemen dinsdag 19 januari, 23:59. Lever uiterlijk 18 januari in, dan zit je altijd goed. Beoordeling voldaan / niet voldaan.",
+    "link": {
+     "route": "bio/opdrachten",
+     "params": {},
+     "knop": "Naar de eindopdracht"
+    }
+   },
+   {
+    "datum": "2027-01-27T13:30",
+    "titel": "Hertoets deel 1 DNA technologie en analyse",
+    "tag": "verplicht",
+    "noot": "Alleen als je moet herkansen. Tijd volgens het toetsrooster."
+   },
+   {
+    "datum": "2027-01-29T08:30",
+    "titel": "Hertoets deel 2 DNA technologie en analyse",
+    "tag": "verplicht",
+    "noot": "Alleen als je moet herkansen. Tijd volgens het toetsrooster."
+   },
+   {
+    "datum": "2027-02-01T23:59",
+    "titel": "Herkansing eindopdracht LU1",
+    "tag": "verplicht",
+    "noot": "Tweede kans, alleen als de eerste niet voldaan is.",
+    "link": {
+     "route": "bio/opdrachten",
+     "params": {},
+     "knop": "Naar de eindopdracht"
+    }
+   }
+  ]
+ }
+}
