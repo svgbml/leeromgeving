@@ -1,5 +1,7 @@
 // Verslag: een uitgebreide samenvatting per module om na te lezen, in de site zelf (geen Google Drive).
 // Bron: data/verslagen/<module>.md (Markdown), pad staat als "verslag" in data/modules.json.
+// Dezelfde lezer toont ook het bioinformaticadeel (les 11 t/m 14 en de eindopdracht) van
+// "DNA kraak de code" uit data/verslagen/<module>.bioinformatica.md, als eigen theorietab.
 // Opbouw (ontwerp VS-01 "lezer"): links zoeken en een inklapbare inhoud per les, rechts het papier
 // met een leesbare kolom. Per les een balk met het aantal vragen en knoppen naar flashcards en oefentoets.
 import { esc } from "../domain/text.js";
@@ -18,19 +20,21 @@ const CHEV = `<svg class="vs-chev" width="12" height="12" viewBox="0 0 12 12" ar
 // "Les 3 – PCR en primer design" → nummer en titel apart, voor de inhoud.
 const lesDelen = t => { const m = /^Les\s+(\d+)\s*[–-]\s*(.+)$/.exec(t); return m ? { nr: m[1], titel: m[2] } : { nr: "", titel: t }; };
 
-export default {
+// route: het scherm (voor de links in de inhoud), kop: de paginatitel, pad: welk bestand bij de module hoort.
+const lezer = ({ route, kop, pad }) => ({
   async mount({ main, params, signal, zetUpdate }) {
     const m = app.mod;
+    const bron = pad(m);
     main.innerHTML = `<div class="vs-pagina">
       <div class="vs-head"><div>
-        <h1 style="view-transition-name:titel">Verslag</h1>
+        <h1 style="view-transition-name:titel">${esc(kop)}</h1>
         <p class="vs-mute vs-sub"><span style="view-transition-name:mod-${esc(m.id)}">${esc(m.titel)}</span> · ${esc(m.periode)}</p>
       </div></div>
       <div id="verslag-vak"><p class="vs-melding" role="status">Verslag laden…</p></div></div>`;
     const vak = $("#verslag-vak", main);
-    if (!m.verslag) { vak.innerHTML = `<div class="vs-box vs-melding"><p>Voor deze module is nog geen verslag.</p></div>`; return; }
+    if (!bron) { vak.innerHTML = `<div class="vs-box vs-melding"><p>Voor deze module is nog geen verslag.</p></div>`; return; }
     let doc;
-    try { doc = await laad(m.verslag); }
+    try { doc = await laad(bron); }
     catch { vak.innerHTML = `<div class="vs-box vs-melding"><p role="alert">Het verslag kon niet geladen worden. Ben je offline en heb je het nog niet eerder geopend?</p></div>`; return; }
     if (signal.aborted) return;
 
@@ -41,12 +45,12 @@ export default {
     const naam = l => { const d = lesDelen(l.tekst); return `${d.nr ? `<span class="vs-ln">${esc(d.nr)}</span>` : ""}${esc(d.titel)}`; };
     const inhoud = lessen.map(l => {
       const subs = onder.get(l.id) || [];
-      if (!subs.length) return `<li><a class="vs-flat" href="#/verslag?k=${esc(l.id)}" data-k="${esc(l.id)}"><span aria-hidden="true"></span><span>${naam(l)}</span></a></li>`;
+      if (!subs.length) return `<li><a class="vs-flat" href="#/${route}?k=${esc(l.id)}" data-k="${esc(l.id)}"><span aria-hidden="true"></span><span>${naam(l)}</span></a></li>`;
       return `<li><details class="vs-les" data-les="${esc(l.id)}">
         <summary>${CHEV}<span>${naam(l)}</span></summary>
         <ul class="vs-par">
-          <li><a href="#/verslag?k=${esc(l.id)}" data-k="${esc(l.id)}">Begin van de les</a></li>
-          ${subs.map(s => `<li><a href="#/verslag?k=${esc(s.id)}" data-k="${esc(s.id)}">${esc(s.tekst)}</a></li>`).join("")}
+          <li><a href="#/${route}?k=${esc(l.id)}" data-k="${esc(l.id)}">Begin van de les</a></li>
+          ${subs.map(s => `<li><a href="#/${route}?k=${esc(s.id)}" data-k="${esc(s.id)}">${esc(s.tekst)}</a></li>`).join("")}
         </ul></details></li>`;
     }).join("");
     const titel = doc.koppen.find(k => k.niveau === 1)?.tekst;
@@ -67,7 +71,7 @@ export default {
             <nav aria-label="Inhoud van het verslag"><ul class="vs-tl">${inhoud}</ul></nav>
           </details>
         </aside>
-        <article class="vs-paper" aria-label="Verslag">
+        <article class="vs-paper" aria-label="${esc(kop)}">
           ${titel || bijgewerkt ? `<div class="vs-runhead">${titel ? `<span><b>${esc(titel)}</b></span>` : ""}${bijgewerkt ? `<span>Laatst bijgewerkt: ${esc(bijgewerkt)}</span>` : ""}</div>` : ""}
           <div class="vs-txt" id="vtekst">${doc.html}</div>
         </article>
@@ -150,4 +154,7 @@ export default {
     zetUpdate(p => { if (p.k) ga(p.k); if ((p.q || "") !== q.value) { q.value = p.q || ""; zoek(q.value); } });
     toepassen(params);
   }
-};
+});
+
+export default lezer({ route: "verslag", kop: "Verslag", pad: m => m.verslag });
+export const bioinformatica = lezer({ route: "bioinformatica", kop: "Bioinformatica", pad: m => m.verslag?.replace(/\.md$/, ".bioinformatica.md") });
