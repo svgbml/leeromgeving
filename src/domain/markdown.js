@@ -2,8 +2,12 @@
 // Alles wordt eerst ge-escaped; daarna komen alleen bekende opmaakelementen terug.
 // Ondersteunt: koppen #–####, alinea's, vet/cursief/code, links (alleen http/https), lijsten
 // (genummerd en opsomming, ook ingesprongen), tabellen, citaten, horizontale lijnen, codeblokken
-// tussen ``` (letterlijk, voor alignments en boomtekeningen) en ingesloten afbeeldingen (alleen
-// data-URI's van png en jpeg, nooit een adres van buiten).
+// tussen ``` (letterlijk, voor alignments en boomtekeningen) en afbeeldingen: ingesloten data-URI's
+// van png en jpeg, of een eigen bestand onder img/ (png, jpeg, webp), nooit een adres van buiten.
+// Uitbreidingen voor uitleg: kaders in GitHub-stijl (> [!NUT], > [!TIP], > [!LET OP]) met een eigen
+// icoon, en kleur- en grootte-markeringen {groen:…} {rood:…} {blauw:…} {grijs:…} {paars:…} {oranje:…}
+// {groot:…}. Die worden een vaste set klassen; vrije HTML of inline styles bestaan niet. In een codeblok
+// werken de markeringen alleen als het blok met ```kleur begint, zodat gewone blokken letterlijk blijven.
 import { esc } from "./text.js";
 
 // Zelfde id voor dezelfde koptekst, ook vanuit andere schermen ("Les 3 – PCR en primer design").
@@ -14,18 +18,49 @@ export const slug = s => String(s).toLowerCase().normalize("NFD").replace(/[̀-�
 const ontsnap = s => s.replace(/\\([\\`*_{}\[\]()#+\-.!|>~])/g, "$1");
 const kopTekst = s => ontsnap(s.replace(/^\*\*(.*)\*\*$/, "$1").replace(/\*\*/g, "")).trim();
 
+// Eigen afbeeldingen: alleen img/…, kleine letters, cijfers, - _ en /, met een bekende extensie.
+// Geen "..", geen schema, geen query. Optioneel " =BxH" erachter, zodat de browser ruimte reserveert.
+const LOKAAL = /^img\/[a-z0-9_-]+(?:\/[a-z0-9_-]+)*\.(?:png|jpe?g|webp)$/;
+const afbeelding = (alt, src, b, h) => {
+  const maat = b && h ? ` width="${b}" height="${h}"` : "";
+  if (src.startsWith("data:")) return `<img src="${src}" alt="${esc(alt)}">`;
+  // Klikken opent de volle grootte: op een telefoon is een schermafbeelding anders te klein om te lezen.
+  return `<a class="vs-zoom" href="${src}" target="_blank" rel="noopener"><img src="${src}" alt="${esc(alt)}"${maat} loading="lazy" decoding="async"></a>`;
+};
+
+// Kleur en grootte: {kleur:tekst} → <span class="vs-k vs-k-kleur">. Werkt op al ge-escapete tekst
+// (en dus nooit op HTML uit de bron); van binnen naar buiten, zodat {groot:{groen:x}} ook kan.
+const KLEUREN = ["groen", "rood", "blauw", "grijs", "paars", "oranje", "groot"];
+const MARK = new RegExp(`\\{(${KLEUREN.join("|")}):([^{}]*)\\}`, "g");
+export function kleur(t) {
+  for (let n = 0; n < 5 && MARK.test(t); n++) { MARK.lastIndex = 0; t = t.replace(MARK, (_, k, x) => `<span class="vs-k vs-k-${k}">${x}</span>`); }
+  MARK.lastIndex = 0;
+  return t;
+}
+
+// Kaders: > [!SOORT] eventueel een eigen titel. Iconen zijn vaste SVG's (decoratief, aria-hidden).
+const ic = d => `<svg class="vs-call-ic" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${d}</g></svg>`;
+const KADERS = {
+  "NUT": { cls: "nut", titel: "Waar gebruik je het voor", icoon: ic('<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/><path d="M7.5 15h9"/>') },
+  "TIP": { cls: "tip", titel: "Tip", icoon: ic('<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/>') },
+  "LET OP": { cls: "letop", titel: "Let op", icoon: ic('<path d="M12 3 2 20h20L12 3z"/><path d="M12 10v4M12 17h.01"/>') }
+};
+
 function inline(s) {
   // Codefragmenten en afbeeldingen eerst apart zetten, zodat er binnenin geen opmaak gebeurt.
   const apart = [];
   const opzij = html => `\u0000${apart.push(html) - 1}\u0000`;
   let t = s.replace(/!\[([^\]]*)\]\((data:image\/(?:png|jpeg);base64,[A-Za-z0-9+/=]+)\)/g,
-    (_, alt, src) => opzij(`<img src="${src}" alt="${esc(alt)}">`));
+    (_, alt, src) => opzij(afbeelding(alt, src)));
+  t = t.replace(/!\[([^\]]*)\]\(([^\s)]+)(?:\s+=(\d{1,4})x(\d{1,4}))?\)/g,
+    (heel, alt, src, b, h) => LOKAAL.test(src) ? opzij(afbeelding(alt, src, b, h)) : heel);
   t = t.replace(/`([^`]+)`/g, (_, c) => opzij(`<code>${esc(c)}</code>`));
   t = esc(ontsnap(t));
   // Het adres apart zetten, zodat ** of __ in een URL geen <strong> in de href wordt.
   t = t.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, (_, tekst, url) => `<a href="${opzij(url)}" target="_blank" rel="noopener">${tekst}</a>`);
   t = t.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/__(.+?)__/g, "<strong>$1</strong>");
   t = t.replace(/(^|[^*\w])\*(?!\s)([^*]+?)\*(?!\w)/g, "$1<em>$2</em>");
+  t = kleur(t);
   return t.replace(/\u0000(\d+)\u0000/g, (_, i) => apart[i]);
 }
 
@@ -47,11 +82,14 @@ export function markdown(bron) {
 
     if (isHek(l)) {
       // Codeblok: letterlijk overnemen, met spaties en al, zodat kolommen recht onder elkaar blijven.
+      // Met ```kleur werken de kleurmarkeringen; de markering zelf telt niet mee voor de kolommen.
+      const gekleurd = /^\s*```\s*kleur\s*$/.test(l);
       const blok = [];
       i++;
       while (i < regels.length && !isHek(regels[i])) blok.push(regels[i++]);
       i++;
-      uit.push(`<pre tabindex="0"><code>${esc(blok.join("\n"))}</code></pre>`);
+      const code = esc(blok.join("\n"));
+      uit.push(`<pre tabindex="0"${gekleurd ? ' class="vs-kleur"' : ""}><code>${gekleurd ? kleur(code) : code}</code></pre>`);
       continue;
     }
 
@@ -79,7 +117,12 @@ export function markdown(bron) {
     if (/^\s*>/.test(l)) {
       const blok = [];
       while (i < regels.length && /^\s*>/.test(regels[i])) blok.push(regels[i++].replace(/^\s*>\s?/, ""));
-      uit.push(`<blockquote>${markdown(blok.join("\n")).html}</blockquote>`);
+      const soort = /^\[!([A-Z ]+)\]\s*(.*)$/.exec(blok[0] || "");
+      const kader = soort && KADERS[soort[1].trim()];
+      if (kader) {
+        const titel = soort[2].trim() ? inline(soort[2].trim()) : kader.titel;
+        uit.push(`<div class="vs-call vs-call-${kader.cls}" role="note"><p class="vs-call-t">${kader.icoon}<span>${titel}</span></p>${markdown(blok.slice(1).join("\n")).html}</div>`);
+      } else uit.push(`<blockquote>${markdown(blok.join("\n")).html}</blockquote>`);
       continue;
     }
 
@@ -92,6 +135,8 @@ export function markdown(bron) {
         if (!m) {
           // Vervolgregel van het vorige item (ingesprongen tekst) hoort er nog bij.
           if (regels[i].trim() && /^\s{2,}/.test(regels[i]) && stapel.length) { html = html.replace(/<\/li>$/, ` ${inline(regels[i].trim())}</li>`); i++; continue; }
+          // Lege regel na zo'n vervolgregel, gevolgd door een nieuw item: de lijst loopt door.
+          if (!regels[i].trim() && stapel.length && lijstItem(regels[i + 1] || "")) { i++; continue; }
           break;
         }
         const diepte = m[1].replace(/\t/g, "    ").length, soort = /\d/.test(m[2]) ? "ol" : "ul";
