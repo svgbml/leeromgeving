@@ -57,6 +57,12 @@ test("bioinformatica: eigen theorietab bij DNA kraak de code, met de lezer van h
   // Oefenbalk per les (koppen sluiten aan op de lessen) en de alignments als codeblok.
   await expect(page.locator(".verslag-les-knoppen")).toHaveCount(4);
   await expect(page.locator("#vtekst pre").first()).toContainText("AMELY");
+  // Kaders, gekleurde alignments en afbeeldingen uit img/ (de eerste laadt echt).
+  await expect(page.locator("#vtekst .vs-call-nut").first()).toContainText("Waar");
+  await expect(page.locator("#vtekst pre.vs-kleur .vs-k-grijs").first()).toHaveText("------");
+  const plaatje = page.locator("#vtekst img[src^='img/bioinformatica/']").first();
+  await plaatje.scrollIntoViewIfNeeded();
+  await expect.poll(() => plaatje.evaluate(i => i.complete && i.naturalWidth)).toBeGreaterThan(0);
   // De inhoud linkt naar dit scherm, niet naar het verslag.
   await expect(page.locator('.vs-tl a[data-k="les-12-blast-de-details"]').first()).toHaveAttribute("href", "#/bioinformatica?k=les-12-blast-de-details");
   const breed = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);

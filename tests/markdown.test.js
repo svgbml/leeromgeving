@@ -64,3 +64,51 @@ test("codeblok tussen ``` blijft letterlijk staan, met spaties en zonder opmaak"
   const { html } = markdown("Alignment:\n```\nAMELX  GAT---**TC** <b>\nAMELY  GATAAATC\n```\nNa het blok.");
   assert.equal(html, "<p>Alignment:</p>\n<pre tabindex=\"0\"><code>AMELX  GAT---**TC** &lt;b&gt;\nAMELY  GATAAATC</code></pre>\n<p>Na het blok.</p>");
 });
+
+test("eigen afbeelding onder img/: lazy, met maat en een link naar de volle grootte", () => {
+  assert.equal(markdown("![Stap 1: klik op Search](img/bioinformatica/11-1-stap-1.webp =1400x800)").html,
+    '<p><a class="vs-zoom" href="img/bioinformatica/11-1-stap-1.webp" target="_blank" rel="noopener"><img src="img/bioinformatica/11-1-stap-1.webp" alt="Stap 1: klik op Search" width="1400" height="800" loading="lazy" decoding="async"></a></p>');
+  assert.match(markdown("![a](img/x.jpg)").html, /<img src="img\/x.jpg" alt="a" loading="lazy"/);
+  assert.match(markdown("![a](img/x.png)").html, /<img src="img\/x.png"/);
+});
+
+test("afbeeldingen buiten het veilige patroon worden geen <img>", () => {
+  for (const src of ["img/../geheim.png", "img/x.svg", "img/X.png", "img/a b.png", "/img/x.png", "img//x.png", "img/x.png?a=1",
+    "https://elders.nl/img/x.png", "//elders.nl/img/x.png", "img/x.png\" onerror=\"x", "javascript:img/x.png", "img/x.webp.svg"])
+    assert.ok(!markdown(`![x](${src})`).html.includes("<img"), src);
+});
+
+test("kaders: NUT, TIP en LET OP met icoon en titel; gewoon citaat blijft citaat", () => {
+  const nut = markdown("> [!NUT]\n> Forensisch: **geslacht** bepalen.").html;
+  assert.match(nut, /^<div class="vs-call vs-call-nut" role="note"><p class="vs-call-t"><svg class="vs-call-ic"[^>]*aria-hidden="true"/);
+  assert.match(nut, /<span>Waar gebruik je het voor<\/span><\/p><p>Forensisch: <strong>geslacht<\/strong> bepalen.<\/p><\/div>$/);
+  assert.match(markdown("> [!TIP]\n> x").html, /vs-call-tip.*<span>Tip<\/span>/);
+  assert.match(markdown("> [!LET OP] Eigen <b>titel</b>\n> x").html, /vs-call-letop.*<span>Eigen &lt;b&gt;titel&lt;\/b&gt;<\/span>/);
+  assert.equal(markdown("> [!ONBEKEND]\n> x").html, "<blockquote><p>[!ONBEKEND]</p>\n<p>x</p></blockquote>".replace("</p>\n<p>", " "));
+  assert.equal(markdown("> gewoon citaat").html, "<blockquote><p>gewoon citaat</p></blockquote>");
+});
+
+test("kleur en grootte worden een vaste set klassen, geen vrije opmaak", () => {
+  assert.equal(markdown("Product {groot:{groen:321 bp}} en {rood:fout}.").html,
+    '<p>Product <span class="vs-k vs-k-groot"><span class="vs-k vs-k-groen">321 bp</span></span> en <span class="vs-k vs-k-rood">fout</span>.</p>');
+  // Onbekende kleur, HTML erin of code: blijft tekst.
+  assert.equal(markdown("{geel:x} {rood:<b>y</b>} `{rood:z}`").html,
+    '<p>{geel:x} <span class="vs-k vs-k-rood">&lt;b&gt;y&lt;/b&gt;</span> <code>{rood:z}</code></p>');
+  assert.ok(!markdown('{rood:" style="color:red}').html.includes('style="'));
+});
+
+test("codeblok ```kleur: markeringen werken, kolommen blijven gelijk; gewoon blok blijft letterlijk", () => {
+  const { html } = markdown("```kleur\nAMELX  {groen:GAT}{rood:T}{grijs:---}C\nAMELY  GATAAAAC\n```");
+  assert.equal(html, '<pre tabindex="0" class="vs-kleur"><code>AMELX  <span class="vs-k vs-k-groen">GAT</span><span class="vs-k vs-k-rood">T</span><span class="vs-k vs-k-grijs">---</span>C\nAMELY  GATAAAAC</code></pre>');
+  const zichtbaar = html.replace(/<[^>]+>/g, "").split("\n");
+  assert.equal(zichtbaar[0].length, zichtbaar[1].length);
+  assert.match(markdown("```\n{groen:GAT}\n```").html, /<code>\{groen:GAT\}<\/code>/);
+});
+
+test("stappenplan: afbeelding als vervolgregel, lege regel ertussen, de lijst loopt door", () => {
+  const { html } = markdown("1.  Klik op Search.\n    ![Zoekknop](img/b/x.webp =10x5)\n\n2.  Lees het resultaat.");
+  assert.equal((html.match(/<ol/g) || []).length, 1);
+  assert.match(html, /<li>Klik op Search\. <a class="vs-zoom"[^>]*><img src="img\/b\/x\.webp" alt="Zoekknop" width="10" height="5"[^>]*><\/a><\/li><li>Lees het resultaat\.<\/li><\/ol>/);
+  // Zonder volgend item eindigt de lijst gewoon bij de lege regel.
+  assert.match(markdown("1.  Stap.\n    vervolg\n\nAlinea.").html, /<\/ol>\n<p>Alinea\.<\/p>/);
+});
