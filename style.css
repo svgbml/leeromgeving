@@ -2133,6 +2133,40 @@ body.focus .fc-work{grid-template-columns:minmax(0,1fr);max-width:860px;margin:0
 .vs-txt hr{border:0;border-top:1px solid var(--line-zacht);margin:2em 0}
 .vs-txt img{display:block;max-width:100%;height:auto;border:1px solid var(--line);background:var(--card)}
 .vs-txt mark{background:var(--extra-soft);color:var(--ink);box-shadow:0 0 0 1px var(--extra)}
+/* Schermafbeeldingen: klikken opent de volle grootte (op een telefoon is de tekst anders te klein). */
+.vs-txt .vs-zoom{display:block;margin:.5em 0 .9em;cursor:zoom-in;text-decoration:none}
+.vs-txt .vs-zoom img{border-radius:var(--radius)}
+.vs-txt .vs-zoom:hover img{border-color:var(--accent)}
+.vs-txt li .vs-zoom{margin:.55em 0 .8em}
+.vs-txt li{padding-left:.15em}
+.vs-txt ol>li::marker{font-weight:700;color:var(--accent)}
+/* Kaders: > [!NUT] Waar gebruik je het voor, > [!TIP], > [!LET OP]. Icoon + kleur + titel, dus kleur is
+   nooit de enige drager. Contrast tekst/achtergrond (WCAG AA): licht ≥ 14:1, titels ≥ 5:1; donker ≥ 11:1, titels ≥ 5,4:1. */
+.vs-call{--c:var(--accent);--c-z:var(--accent-soft);margin:.5em 0 1.3em;padding:12px 16px 4px;background:var(--c-z);border:1px solid color-mix(in srgb,var(--c) 35%,transparent);border-left:4px solid var(--c);border-radius:var(--radius)}
+.vs-call-tip{--c:var(--good);--c-z:var(--good-soft)}
+.vs-call-letop{--c:var(--extra);--c-z:var(--extra-soft)}
+.vs-txt .vs-call-t{display:flex;align-items:center;gap:8px;margin:0 0 .45em;font-weight:700;color:var(--c);font-size:.95rem;letter-spacing:.01em}
+.vs-call-ic{flex:none}
+.vs-call>:last-child{margin-bottom:.6em}
+.vs-call ul,.vs-call ol{margin-bottom:.6em}
+/* Kleur- en grootte-markeringen {groen:…} enz. Elke kleur haalt AA tegen zijn eigen tint en tegen de
+   kaart- en codeachtergrond, in licht én donker thema (licht ≥ 5,4:1, donker ≥ 7,1:1). */
+.vs-txt{--k-groen:#14653a;--k-groen-z:#e2f2e8;--k-rood:#a8322a;--k-rood-z:#fbe9e7;--k-blauw:#1f5a94;--k-blauw-z:#e5effa;
+  --k-grijs:#55626f;--k-grijs-z:#eceff2;--k-paars:#6b3fa0;--k-paars-z:#f1eafa;--k-oranje:#8a4b00;--k-oranje-z:#fcefdc}
+:root[data-theme="dark"] .vs-txt{--k-groen:#8fe0ae;--k-groen-z:#173523;--k-rood:#ffaaa1;--k-rood-z:#3d1f1c;--k-blauw:#a3cbf0;--k-blauw-z:#1b3047;
+  --k-grijs:#b6c2cc;--k-grijs-z:#26333f;--k-paars:#d7bcff;--k-paars-z:#2e2442;--k-oranje:#f5c27a;--k-oranje-z:#362a10}
+.vs-k{font-weight:700;border-radius:2px;padding:0 .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.vs-k-groen{color:var(--k-groen);background:var(--k-groen-z)}
+.vs-k-rood{color:var(--k-rood);background:var(--k-rood-z)}
+.vs-k-blauw{color:var(--k-blauw);background:var(--k-blauw-z)}
+.vs-k-grijs{color:var(--k-grijs);background:var(--k-grijs-z)}
+.vs-k-paars{color:var(--k-paars);background:var(--k-paars-z)}
+.vs-k-oranje{color:var(--k-oranje);background:var(--k-oranje-z)}
+.vs-k-groot{font-size:1.3em;line-height:1.2;color:inherit;background:none;padding:0}
+.vs-k-groot>.vs-k{padding:0 .15em}
+/* In een codeblok geen opvulling: elke letter blijft precies één kolom breed. */
+.vs-txt pre.vs-kleur .vs-k{padding:0;border-radius:0}
+.vs-txt td .vs-k:not(.vs-k-groot){padding:0;border-radius:0}
 .vs-txt .tabelwrap{max-width:100%;margin:.4em 0 1.2em;overflow-x:visible}
 .vs-txt table{width:100%;border-collapse:collapse;font-size:.88rem;line-height:1.45;border:1px solid var(--line);border-radius:0}
 .vs-txt th,.vs-txt td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line-zacht);vertical-align:top}
