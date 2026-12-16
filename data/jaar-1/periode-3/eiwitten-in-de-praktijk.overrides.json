@@ -477,6 +477,10 @@
  "kaarten": {
   "eiw-292": {
    "uitleg": "<ul><li>Een mooi voorbeeld van studenten van de opleiding: IHC met anti-HER2/neu op borstkankerweefsel. Het meest linkse plaatje is de negatieve controle, waarbij het primaire antilichaam niet is toegevoegd.</li><li>Er staat geen legenda bij, maar let op hoe in drie losse (seriële) coupes steeds hetzelfde gebied met hetzelfde groepje tumorcellen is teruggevonden.</li></ul>"
+  },
+  "eiw-022": {
+   "uitleg": "<ul><li><b>Bio-informatica</b> is een interdisciplinair vakgebied dat methoden en software ontwikkelt om biologische data te begrijpen.</li><li>Bio-informatici gebruiken programmeren om grote <b>omics</b>-datasets te analyseren.</li><li>Gaat het om genen, dan heet dat <b>genomics</b>; gaat het om eiwitten, dan <b>proteomics</b>.</li></ul>",
+   "aanvulling": "Het centrale dogma (DNA → RNA → eiwit) laat zien welke data er per stap zijn. In jaar 2 komt bio-informatica uitgebreider terug in DNA kraak de code, lessen 11 tot en met 14."
   }
  }
 }
