@@ -3265,6 +3265,62 @@
    "toets": "Eindopdracht",
    "bron_bestand": "Samenvatting DNA2 – DNA technologie en analyse (verslag)",
    "bron_slides": []
+  },
+  {
+   "id": "dna-773",
+   "onderwerp": "AMELX en AMELY",
+   "begrip": "Welke genen bedoelen de slides met AMYLX en AMYLY, en waarom zijn die bruikbaar in een PCR?",
+   "uitleg": "<ul><li>Bedoeld zijn <b>AMELX</b> en <b>AMELY</b>, de amelogeninegenen op het X- en het Y-chromosoom; AMYLX en AMYLY bestaan niet als gensymbool. Het practicum van les 11 gebruikt ook AMELX en AMELY.</li><li>De twee genen lijken sterk op elkaar, dus <b>één primerpaar</b> vermeerdert beide.</li><li>AMELX mist <b>6 bp</b> die AMELY wel heeft (in NM_001142.2 na exon 3, dus intron 3; oudere artikelen zeggen intron 1). Daardoor is het X-product korter dan het Y-product.</li></ul>",
+   "aanvulling": "Zelf toegevoegd (optioneel): de slides noemen dit leerdoel wel, maar werken het niet uit.",
+   "les": "Les 11 – Biologische databases",
+   "les_nr": 11,
+   "toets": "Eindopdracht",
+   "bron_bestand": "Zelf toegevoegd bij de leerdoelen van Les_11_databases.pptx",
+   "bron_slides": [
+    5
+   ]
+  },
+  {
+   "id": "dna-774",
+   "onderwerp": "AMELX en AMELY",
+   "begrip": "Welke PCR-producten verwacht je bij een vrouw en bij een man, met de primers uit het practicum en met het klassieke forensische paar?",
+   "uitleg": "<ul><li><b>Practicumprimers (opdracht 11.5):</b> vrouw (XX) één product van <b>321 bp</b>; man (XY) <b>321 en 327 bp</b>.</li><li><b>Klassiek forensisch paar:</b> vrouw <b>106 bp</b>; man <b>106 en 112 bp</b>.</li><li>Het verschil is steeds 6 bp. Op een gewone agarosegel vallen de twee banden samen; gebruik capillaire elektroforese.</li></ul>",
+   "aanvulling": "Zelf toegevoegd (optioneel): de slides noemen dit leerdoel wel, maar werken het niet uit.",
+   "les": "Les 11 – Biologische databases",
+   "les_nr": 11,
+   "toets": "Eindopdracht",
+   "bron_bestand": "Zelf toegevoegd bij de leerdoelen van Les_11_databases.pptx",
+   "bron_slides": [
+    5
+   ]
+  },
+  {
+   "id": "dna-775",
+   "onderwerp": "Primers terugvinden",
+   "begrip": "Hoe vind je de reverse-primer terug in de sequentie van een gen?",
+   "uitleg": "<ul><li>De reverse-primer staat 5'→3' op de <b>andere streng</b>.</li><li>In de sequentie die je bekijkt zoek je daarom zijn <b>reverse complement</b>: de primer achterstevoren lezen en A↔T en C↔G omwisselen.</li><li>Vind je de forward-primer wel en de reverse niet, dan heb je meestal het complement vergeten of zit er een intron tussen.</li></ul>",
+   "aanvulling": "Zelf toegevoegd (optioneel): de slides noemen dit leerdoel wel, maar werken het niet uit.",
+   "les": "Les 11 – Biologische databases",
+   "les_nr": 11,
+   "toets": "Eindopdracht",
+   "bron_bestand": "Zelf toegevoegd bij de leerdoelen van Les_11_databases.pptx",
+   "bron_slides": [
+    5
+   ]
+  },
+  {
+   "id": "dna-776",
+   "onderwerp": "Primers terugvinden",
+   "begrip": "Hoe bereken je de grootte van een PCR-product uit de primerposities?",
+   "uitleg": "<ul><li>Neem de positie van de <b>eerste base van de forward-primer</b> en de positie van de <b>laatste base van de reverse-bindplaats</b>.</li><li>Productgrootte = <b>eind − begin + 1</b>; beide randposities tellen mee.</li><li>Voorbeeld: begin 211, eind 318, dus 318 − 211 + 1 = <b>108 bp</b>.</li></ul>",
+   "aanvulling": "Zelf toegevoegd (optioneel): de slides noemen dit leerdoel wel, maar werken het niet uit.",
+   "les": "Les 11 – Biologische databases",
+   "les_nr": 11,
+   "toets": "Eindopdracht",
+   "bron_bestand": "Zelf toegevoegd bij de leerdoelen van Les_11_databases.pptx",
+   "bron_slides": [
+    5
+   ]
   }
  ]
 }

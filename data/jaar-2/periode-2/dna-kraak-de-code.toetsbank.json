@@ -2038,7 +2038,7 @@
    "casus": "dna-c55",
    "vraag": "Controleer de E-value van hit 4 met de formule uit de les. Gebruik m = 620, n = 3,0 × 10<sup>10</sup> en de bit-score S' = 59. Geef je antwoord in wetenschappelijke notatie.",
    "reken": {
-    "antwoord": 0.0000323,
+    "antwoord": 3.23e-05,
     "eenheid": "",
     "marge": 0.05,
     "uitwerking": "E = m × n / 2^S' = 620 × 3,0 × 10^10 / 2^59 = 1,86 × 10^13 / 5,76 × 10^17 = 3,2 × 10^-5. Dat klopt met de 3e-05 in de hit list."
@@ -7495,6 +7495,54 @@
    "correct": 2,
    "waarom": "Met een insert-specifieke primer is er zonder insert geen bindingsplaats voor die primer, dus ontstaat er geen product. Deze opzet toont bovendien de orientatie aan, omdat de vectorprimer maar aan een kant ligt.",
    "valkuil": "Denken dat je altijd de vector zelf amplificeert; dat zou alleen bij twee backbone-primers gebeuren."
+  },
+  {
+   "id": "dna-q658",
+   "les_nr": 11,
+   "onderwerp": "Amplicongrootte berekenen",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "In een opgehaalde gensequentie begint de forward-primer op positie 1204. Het reverse complement van de reverse-primer staat op positie 1489 tot en met 1510. Hoe groot is het PCR-product?",
+   "opties": [
+    "285 bp",
+    "306 bp",
+    "307 bp",
+    "328 bp"
+   ],
+   "correct": 2,
+   "waarom": "Het product loopt van de eerste base van de forward-primer tot en met de laatste base van de reverse-bindplaats: 1510 − 1204 + 1 = 307 bp.",
+   "valkuil": "De +1 vergeten (306 bp), of eindigen bij het begin van de reverse-bindplaats (285 bp)."
+  },
+  {
+   "id": "dna-q659",
+   "les_nr": 11,
+   "onderwerp": "Primers terugvinden",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Een student vindt de forward-primer meteen terug in de mRNA-sequentie van een gen, maar de reverse-primer niet. Wat is de meest waarschijnlijke oorzaak?",
+   "opties": [
+    "De reverse-primer bindt niet aan dit gen",
+    "Ze zoekt de primer zoals hij geschreven is, in plaats van zijn reverse complement",
+    "De sequentie is een RefSeq-record in plaats van een GenBank-record",
+    "De reverse-primer bevat te veel GC"
+   ],
+   "correct": 1,
+   "waarom": "Primers worden 5'→3' geschreven. De reverse-primer bindt aan de andere streng, dus in de getoonde sequentie staat zijn reverse complement.",
+   "valkuil": "Meteen aannemen dat de primer verkeerd is, terwijl het om de leesrichting gaat."
+  },
+  {
+   "id": "dna-q660",
+   "les_nr": 11,
+   "onderwerp": "AMELX en AMELY",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Met het klassieke forensische amelogenine-primerpaar zie je bij een DNA-monster twee producten, van 106 en 112 bp. Wat concludeer je, en waar komt het verschil van 6 bp vandaan?",
+   "kern": [
+    "Het monster bevat een Y-chromosoom, dus het is (waarschijnlijk) van een man: 106 bp komt van AMELX en 112 bp van AMELY",
+    "Het verschil komt door een stukje van 6 bp dat AMELX mist en AMELY wel heeft (in NM_001142.2 in intron 3; oudere artikelen noemen het intron 1), waardoor het X-product korter is"
+   ],
+   "waarom": "Eén primerpaar vermeerdert beide homologe genen. Bij een vrouw (XX) zie je alleen het product van 106 bp.",
+   "valkuil": "Denken dat twee banden op een verontreiniging of een tweede persoon wijzen, of de practicumprimers (321 en 327 bp) verwarren met dit paar."
   }
  ]
 }

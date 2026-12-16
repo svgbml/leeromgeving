@@ -2,7 +2,7 @@
 // De theorietabs blijven de statische <nav> uit index.html: die staat er bij het eerste beeld al,
 // houdt zijn iconen en hoeft nooit opnieuw getekend te worden. De andere vleugels krijgen een
 // tweede <nav> die JS vult. Zo staat elke tabbalk precies één keer in de code.
-import { VLEUGELS, tabsVan, routeVan, STANDAARD_VLEUGEL } from "../domain/vleugels.js";
+import { VLEUGELS, tabsVan, routeVan, STANDAARD_VLEUGEL, vleugelBijModule } from "../domain/vleugels.js";
 import { esc } from "../domain/text.js";
 import { $ } from "../core/dom.js";
 
@@ -18,7 +18,10 @@ const ICOON = {
   opdrachten: '<path d="M5 6h14M5 12h14M5 18h14M3 6h.01M3 12h.01M3 18h.01"/>',
   eisen: '<path d="M6 3h8l5 5v13H6zM14 3v5h5M9 12l2 2 4-4"/>',
   bewijs: '<path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/>',
-  deadlines: '<rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 11h16"/>'
+  deadlines: '<rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 11h16"/>',
+  agenda: '<rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 11h16M8 15h3M8 18h6"/>',
+  lessen: '<path d="M4 5h7a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4zM20 5h-7a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h7z"/>',
+  oefenen: '<path d="M4 20l4-1 11-11-3-3L5 16zM14 6l3 3"/>'
 };
 
 // Iconen in de zijbalk, per vleugel (ontwerp 41).
@@ -26,13 +29,15 @@ const VLEUGEL_ICOON = {
   theorie: '<path d="M2 3h12M2 8h12M2 13h8" stroke="currentColor" stroke-width="1.6"/>',
   lab: '<path d="M6 1h4M7 1v5l-4 8h10l-4-8V1" fill="none" stroke="currentColor" stroke-width="1.6"/>',
   project: '<rect x="2" y="3" width="12" height="10" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2 7h12" stroke="currentColor" stroke-width="1.6"/>',
+  bio: '<path d="M4 1c0 4 8 4 8 7s-8 3-8 7M12 1c0 4-8 4-8 7s8 3 8 7M5 4h6M5 12h6" fill="none" stroke="currentColor" stroke-width="1.4"/>',
   ppo: '<path d="M3 2h10v12H3z M6 6h4M6 9h4" fill="none" stroke="currentColor" stroke-width="1.6"/>'
 };
 
-export function tekenVleugelkiezer(huidige) {
+// `moduleId`: kopjes die maar bij één module horen (bio-informatica) alleen bij die module tonen.
+export function tekenVleugelkiezer(huidige, moduleId) {
   const vak = $("#vleugelkiezer");
   if (!vak) return;
-  vak.innerHTML = Object.entries(VLEUGELS).map(([id, v]) =>
+  vak.innerHTML = Object.entries(VLEUGELS).filter(([id]) => vleugelBijModule(id, moduleId)).map(([id, v]) =>
     `<a class="vleugel" href="#/${esc(routeVan(id, tabsVan(id)[0].id))}" data-vleugel="${esc(id)}"${
       id === huidige ? ' aria-current="true"' : ""}>${VLEUGEL_ICOON[id] ? `<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">${VLEUGEL_ICOON[id]}</svg>` : ""}${esc(v.naam)}<span class="vleugel-lu">${esc(v.lu)}</span></a>`).join("");
 }

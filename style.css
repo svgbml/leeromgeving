@@ -3117,3 +3117,142 @@ td.vg-pc{width:170px}
   .pk-kort th,.pk-kort td{padding:3px 4px;hyphens:auto;-webkit-hyphens:auto}
   .pk-kort td:first-child{font-weight:400}
 }
+
+/* ---------- Bio-informatica (kopje met Agenda, Lessen, Opdrachten, Oefenen) ---------- */
+.bi{font-size:15px;line-height:1.45;color:var(--ink)}
+.bi-head h1{margin:0 0 2px}
+.bi-sub{margin:0;color:var(--muted);font-size:.9rem}
+.bi-intro{margin:.6rem 0 0;max-width:72ch}
+.bi-mute{color:var(--muted)}
+.bi-noot{color:var(--muted);font-size:.86rem;margin:.4rem 0}
+.bi-box{background:var(--card);border:1px solid var(--line);margin:0 0 16px;min-width:0}
+.bi-box-h{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;padding:8px 12px;border-bottom:1px solid var(--line);background:var(--kop)}
+.bi-box-h h2,.bi-box-h h3{margin:0;font-size:1.05rem}
+.bi-box-b{padding:12px}
+.bi-leeg{padding:12px;margin:0}
+.bi-groep{font-size:1.15rem;margin:22px 0 10px}
+.bi-acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.bi-tag{display:inline-block;padding:1px 8px;border-radius:10px;font-size:.76rem;font-weight:700;white-space:nowrap;border:1px solid transparent;vertical-align:middle}
+.bi-tag-verplicht{background:var(--accent-soft);color:var(--tag-ink);border-color:var(--accent)}
+.bi-tag-zelf{background:var(--extra-soft);color:var(--extra);border-color:var(--extra)}
+.bi-tag-mini{padding:0 5px;font-size:.68rem}
+/* Filter: verplicht of optioneel */
+.bi-filter{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 16px;padding:8px 10px;background:var(--card);border:1px solid var(--line)}
+.bi-filter-k{font-weight:600;font-size:.88rem}
+.bi-filter-uitleg{font-size:.84rem;color:var(--muted);margin-left:auto}
+.bi-chip{min-height:36px;padding:0 12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:.88rem;font-weight:600;cursor:pointer}
+.bi-chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.bi[data-toon="verplicht"] [data-tag="zelf"],.bi[data-toon="zelf"] [data-tag="verplicht"]{display:none}
+/* Lessen */
+.bi-lessen{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}
+.bi-lessen a{display:flex;gap:8px;align-items:center;min-height:44px;padding:4px 12px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font-weight:600}
+.bi-lessen a[aria-current]{border-color:var(--accent);box-shadow:inset 0 -3px 0 var(--accent)}
+.bi-ln{font-family:var(--mono);font-size:.8rem;color:var(--muted)}
+.bi-rd{display:grid;grid-template-columns:240px minmax(0,1fr);gap:16px;align-items:start}
+.bi-toc{position:sticky;top:12px;padding:10px 12px;max-height:calc(100vh - 24px);overflow:auto}
+.bi-toc-k{margin:0 0 6px;font-weight:700}
+.bi-toc ul{list-style:none;margin:0;padding:0}
+.bi-toc li{margin:0 0 6px;font-size:.88rem}
+.bi-toc a{color:var(--ink)}
+.bi-lesinfo{padding:12px 14px}
+.bi-lesinfo h2{margin:0 0 4px}
+.bi-lesinfo p{margin:.2rem 0}
+.bi-sec{background:var(--card);border:1px solid var(--line);margin:0 0 14px;scroll-margin-top:12px}
+.bi-sec[data-tag="zelf"]{border-left:4px solid var(--extra)}
+.bi-sec[data-tag="verplicht"]{border-left:4px solid var(--accent)}
+.bi-sec-h{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 14px 0}
+.bi-sec-t{margin:0;font-size:1.12rem}
+.bi-uitklap>summary{cursor:pointer;list-style:none;padding-bottom:10px}
+.bi-uitklap>summary::-webkit-details-marker{display:none}
+.bi-uitklap>summary .bi-sec-h::before{content:"▸";color:var(--muted)}
+.bi-uitklap[open]>summary .bi-sec-h::before{content:"▾"}
+.bi-noot{padding:0 14px}
+.bi-box-b .bi-noot,.bi>.bi-noot{padding:0}
+.vs-txt.bi-txt{padding:8px 14px 14px;font-size:16px}
+.bi-volgende{display:flex;justify-content:space-between;gap:8px;margin:10px 0 24px}
+/* Agenda */
+.bi-volgend{padding:10px 12px;background:var(--accent-soft);border:1px solid var(--accent);margin:0 0 16px}
+.bi-agenda{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+.bi-agenda>section>.bi-groep{margin-top:0}
+.bi-dag>summary{list-style:none;cursor:pointer}
+.bi-dag>summary::-webkit-details-marker{display:none}
+.bi-dag-h{display:flex;gap:12px;align-items:center;padding:10px 12px;background:var(--kop);border-bottom:1px solid var(--line)}
+.bi-datum{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:52px;padding:4px;border:1px solid var(--line);background:var(--card);font-size:.78rem;text-transform:uppercase;color:var(--muted)}
+.bi-datum b{font-size:1.3rem;color:var(--ink);line-height:1.1}
+.bi-dag-t{display:flex;flex-direction:column;flex:1;min-width:0}
+.bi-dag-titel{font-weight:700}
+.bi-status{font-size:.8rem;font-weight:700;padding:2px 8px;border-radius:10px;white-space:nowrap;background:var(--info-soft);color:var(--info)}
+.bi-status-vandaag{background:var(--good-soft);color:var(--good)}
+.bi-dag[data-status="geweest"] .bi-dag-h{opacity:.75}
+.bi-kols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.bi-kol{padding:10px 12px;border-right:1px solid var(--line-zacht)}
+.bi-kol:last-child{border-right:0}
+.bi-kol h4{margin:0 0 8px;font-size:.92rem}
+.bi-punten{list-style:none;margin:0;padding:0}
+.bi-punt{margin:0 0 12px;padding:0 0 10px;border-bottom:1px dashed var(--line-zacht)}
+.bi-punt:last-child{border-bottom:0;margin-bottom:0}
+.bi-punt p{margin:4px 0 6px}
+.bi-knop{min-height:36px}
+.bi-extern{display:inline-block;font-size:.8rem;color:var(--muted);border:1px dashed var(--line);padding:2px 6px}
+.bi-dag-voet{margin:0;padding:8px 12px;border-top:1px solid var(--line-zacht);font-size:.88rem}
+.bi-momenten ol{list-style:none;margin:0}
+.bi-momenten li{display:flex;flex-direction:column;gap:3px;padding:0 0 12px;margin:0 0 12px;border-bottom:1px solid var(--line-zacht)}
+.bi-momenten li:last-child{border-bottom:0;margin-bottom:0}
+.bi-momenten .bi-knop{align-self:flex-start;margin-top:4px}
+.bi-voorbij{opacity:.6}
+/* Opdrachten */
+.bi-eind{border-left:4px solid var(--accent)}
+.bi-deadline{margin:0 0 6px;padding:6px 10px;background:var(--kop);border:1px solid var(--line)}
+.bi-eind .vs-txt.bi-txt{padding:0}
+.bi-check{list-style:none;margin:0;padding:0}
+.bi-check li{margin:0 0 8px}
+.bi-check label{display:flex;gap:8px;align-items:flex-start;cursor:pointer}
+.bi-check input{width:20px;height:20px;margin-top:2px;flex:none}
+.bi-tools{margin:0;padding-left:1.2em}
+.bi-tools li{margin:0 0 6px}
+/* Oefenen */
+.bi-veld{display:inline-flex;gap:8px;align-items:center;font-weight:600;font-size:.9rem;margin:0 0 10px}
+.bi-veld select,.bi-invoer input{min-height:40px;font:inherit;padding:0 8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.bi-invoer{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bi-invoer label{display:flex;gap:8px;align-items:center;font-weight:600}
+.bi-invoer input{width:min(220px,100%);font-family:var(--mono)}
+.bi-vraag{margin:0 0 10px}
+.bi-uit p{margin:8px 0 0}
+.bi-goed{color:var(--good)}
+.bi-fout{color:var(--bad)}
+.bi-seq{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 12px;align-items:end;margin:0 0 12px;overflow-x:auto}
+.bi-seq-k{font-size:.82rem;font-weight:600;color:var(--muted)}
+.bi-seq-s{font-family:var(--mono);font-size:1rem;display:flex;flex-wrap:wrap;gap:6px}
+.bi-cod{display:inline-flex;flex-direction:column;align-items:flex-start;letter-spacing:.06em}
+.bi-cod small{font-size:.66rem;color:var(--muted);letter-spacing:0}
+.bi-bomen{display:flex;flex-wrap:wrap;gap:16px;margin:0 0 10px}
+.bi-bomen figure{margin:0;border:1px solid var(--line-zacht);padding:6px;color:var(--ink)}
+.bi-bomen figcaption{font-size:.84rem;color:var(--muted);text-align:center}
+.boom-svg{display:block;max-width:100%;height:auto}
+.bi-opties{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px}
+.bi-optie-goed{border-color:var(--good)!important;background:var(--good-soft)!important;color:var(--good)!important}
+.bi-optie-fout{border-color:var(--bad)!important;background:var(--bad-soft)!important;color:var(--bad)!important}
+.bi-lesknoppen{display:inline-flex;gap:6px;align-items:center;margin-right:14px}
+@media (max-width:1039px){
+  .bi-rd,.bi-agenda{grid-template-columns:minmax(0,1fr)}
+  .bi-toc{position:static;max-height:none}
+}
+@media (max-width:760px){
+  .bi-kols{grid-template-columns:minmax(0,1fr)}
+  .bi-kol{border-right:0;border-bottom:1px solid var(--line-zacht)}
+  .bi-filter-uitleg{margin-left:0}
+}
+/* Bio-informatica › Opdrachten: één kaart per opdracht, uitwerking achter een knop */
+.bi-lesgroep{margin:0 0 8px}
+.bi-lesgroep>.bi-noot{display:flex;flex-wrap:wrap;gap:6px;align-items:baseline;padding:0;margin:0 0 12px;max-width:80ch}
+.bi-opnr{font-family:var(--mono);font-weight:700;font-size:.9rem;padding:1px 7px;border:1px solid var(--line);background:var(--kop)}
+.bi-opdr>summary .bi-sec-t{font-size:1.05rem}
+.bi-opdr[open]>summary{border-bottom:1px solid var(--line-zacht)}
+.bi-deel{margin:1.2em 0 .4em;font-size:1rem}
+.bi-deel-fouten{color:var(--muted)}
+.bi-uitw{margin:1.2em 0 .6em;border:1px solid var(--good);background:var(--good-soft)}
+.bi-uitw>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;padding:0 12px;font-weight:700;color:var(--good)}
+.bi-uitw[open]>summary{border-bottom:1px solid var(--good)}
+.bi-uitw>:not(summary){margin-left:12px;margin-right:12px}
+.bi-uitw>:last-child{margin-bottom:12px}
+.bi-eind .vs-txt.bi-txt h4{margin-top:1.2em}

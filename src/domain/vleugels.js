@@ -39,6 +39,17 @@ export const VLEUGELS = {
       { id: "opdrachten", t: "Opdrachten" }
     ]
   },
+  // Het bio-informaticadeel van LU1 (lessen 11 t/m 14 en de eindopdracht). Hoort maar bij één
+  // module: `modules` verbergt het kopje bij de andere. De lessen staan voorlopig ook nog bij theorie.
+  bio: {
+    naam: "Bio-informatica", lu: "LU1", lijst: "lessen", modules: ["dna-kraak-de-code"],
+    tabs: [
+      { id: "agenda", t: "Agenda" },
+      { id: "lessen", t: "Lessen" },
+      { id: "opdrachten", t: "Opdrachten" },
+      { id: "oefenen", t: "Oefenen" }
+    ]
+  },
   ppo: {
     naam: "PPO", lu: "portfolio", modulevrij: true,
     tabs: [
@@ -58,6 +69,12 @@ export function vleugelVan(route = "") {
 }
 
 export const routeVan = (vleugel, tab) => (vleugel === STANDAARD_VLEUGEL ? tab : `${vleugel}/${tab}`);
+
+// Heeft deze module dit kopje? Een vleugel met `modules` hoort alleen bij die modules.
+export const vleugelBijModule = (vleugel, moduleId) => {
+  const v = VLEUGELS[vleugel];
+  return !!v && (!v.modules || v.modules.includes(moduleId));
+};
 
 export const tabsVan = vleugel => (VLEUGELS[vleugel] || VLEUGELS[STANDAARD_VLEUGEL]).tabs;
 

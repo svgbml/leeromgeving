@@ -2,7 +2,7 @@
    Opbouw: src/core (opslag, router, sync, pwa), src/domain (pure logica, getest), src/views (schermen,
    pas geladen als je ze opent), src/ui (gedeelde onderdelen). Zie README › Ontwikkelen. */
 import { app, laadModules, kiesModule, laatsteModule, kiesVleugel, instellingen, pasToe, bijWijziging, prog, dagboek, mijlpalen, zetMijlpaal } from "./src/core/store.js";
-import { VLEUGELS, vleugelVan, vleugelRoutes, tabsVan } from "./src/domain/vleugels.js";
+import { VLEUGELS, vleugelVan, vleugelRoutes, tabsVan, vleugelBijModule } from "./src/domain/vleugels.js";
 import { tekenVleugelkiezer, tekenTabs } from "./src/ui/vleugelbalk.js";
 import { registreer, start, toon, bijWissel, ga } from "./src/core/router.js";
 import { $, say, toast } from "./src/core/dom.js";
@@ -41,6 +41,10 @@ const INGERICHT = {
   "project/inleveren": () => import("./src/views/project-inleveren.js").then(m => m.default),
   "project/rubrics": () => import("./src/views/project-rubrics.js").then(m => m.default),
   "project/opdrachten": () => import("./src/views/project-opdrachten.js").then(m => m.default),
+  "bio/agenda": () => import("./src/views/bio-agenda.js").then(m => m.default),
+  "bio/lessen": () => import("./src/views/bio-lessen.js").then(m => m.default),
+  "bio/opdrachten": () => import("./src/views/bio-opdrachten.js").then(m => m.default),
+  "bio/oefenen": () => import("./src/views/bio-oefenen.js").then(m => m.default),
   "ppo/eisen": () => import("./src/views/ppo-eisen.js").then(m => m.default),
   "ppo/bewijs": () => import("./src/views/ppo-bewijs.js").then(m => m.default),
   "ppo/deadlines": () => import("./src/views/ppo-deadlines.js").then(m => m.default)
@@ -168,11 +172,13 @@ async function init() {
     app.route = route;
     toonRunMeta();
     const vleugel = vleugelVan(route);
+    // Een kopje dat bij een andere module hoort (bio-informatica): terug naar Vandaag.
+    if (app.mod && !vleugelBijModule(vleugel, app.mod.id)) { ga("vandaag"); return; }
     kiesVleugel(vleugel);
     tekenTabs(vleugel);
     // Instellingen hoort bij geen vleugel: geen tabbalk en geen vleugel gemarkeerd (ontwerp IN-A).
     const instel = route === "instellingen";
-    tekenVleugelkiezer(instel ? null : vleugel);
+    tekenVleugelkiezer(instel ? null : vleugel, app.mod?.id);
     if (instel) { $("#tabs-theorie").hidden = true; $("#tabs-vleugel").hidden = true; }
     tekenZijstand(vleugel);
     // Tabs van module-eigen schermen verbergen bij een andere module (en dan ook niet op dat scherm blijven).
