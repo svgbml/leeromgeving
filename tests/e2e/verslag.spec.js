@@ -51,7 +51,8 @@ test("verslag: toegankelijk en niet breder dan het scherm", async ({ page }) => 
 test("bioinformatica: eigen theorietab bij DNA kraak de code, met de lezer van het verslag", async ({ page }) => {
   await kies(page, "dna-kraak-de-code");
   await page.locator(".tabs [data-route=bioinformatica]").click();
-  await expect(page.getByRole("heading", { level: 1, name: "Bioinformatica" })).toBeVisible();
+  // exact: het document zelf begint ook met "Bioinformatica – les 11 t/m 14 …" als h1.
+  await expect(page.getByRole("heading", { level: 1, name: "Bioinformatica", exact: true })).toBeVisible();
   await expect(page.locator("#vtekst h2#les-11-biologische-databases")).toBeVisible();
   // Oefenbalk per les (koppen sluiten aan op de lessen) en de alignments als codeblok.
   await expect(page.locator(".verslag-les-knoppen")).toHaveCount(4);
