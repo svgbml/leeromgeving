@@ -100,6 +100,63 @@
    "md": "Zelf gemaakte oefening bij les 13.\n\n1. Kies een eiwit dat in veel soorten voorkomt (bijvoorbeeld cytochroom c of hemoglobine-bèta) en haal bij UniProt de sequentie op van vijf zoogdieren en één vogel.\n2. Plak de zes sequenties in FASTA-vorm in **Clustal Omega** van EMBL-EBI en maak een multiple sequence alignment.\n3. Bekijk de alignment: waar zitten de geconserveerde stukken, en waar de gaps?\n4. Open de boom (*Phylogenetic Tree* in de uitslag). Welke soort is de logische outgroup, en klopt de plek waar de boom hem tekent?\n5. Welke twee soorten zijn zustergroepen? Kloppen de verwantschappen met wat je over deze dieren weet?\n6. Draai twee takken om hun knoop in je eigen schets. Verandert de topologie daardoor?"
   }
  ],
+ "bestanden_noot": "Opgehaald uit NCBI RefSeq op 17 december 2026. Het zelf downloaden hoort bij de opdracht: gebruik deze bestanden als controle, of als het downloaden niet lukt.",
+ "bestanden": [
+  {
+   "bestand": "AMELX.fasta",
+   "titel": "AMELX, genbereik",
+   "uitleg": "NG_012040.2:5002-12350 · 7.349 bp",
+   "opdrachten": [
+    "11.2",
+    "11.4",
+    "11.5"
+   ]
+  },
+  {
+   "bestand": "AMELY.fasta",
+   "titel": "AMELY, genbereik",
+   "uitleg": "NG_008011.2:5000-50834 · 45.835 bp",
+   "opdrachten": [
+    "11.2",
+    "11.4",
+    "11.5"
+   ]
+  },
+  {
+   "bestand": "AMEL-primers.fasta",
+   "titel": "Primers AMELX/AMELY",
+   "uitleg": "forward (degeneratief) en reverse uit het practicum",
+   "opdrachten": [
+    "11.5"
+   ]
+  },
+  {
+   "bestand": "HBB-eiwit.fasta",
+   "titel": "Bèta-globine (HBB), eiwit",
+   "uitleg": "NP_000509.1 · 147 aminozuren",
+   "opdrachten": [
+    "12.6",
+    "14.8"
+   ]
+  },
+  {
+   "bestand": "globines-eiwit.fasta",
+   "titel": "Acht globines, eiwit",
+   "uitleg": "HBB, HBD, HBE1, HBG1, HBG2, HBA1, MB en muis Hbb-bt, met korte namen",
+   "opdrachten": [
+    "12.8",
+    "13.6"
+   ]
+  },
+  {
+   "bestand": "globines-cds.fasta",
+   "titel": "Acht globines, coderend DNA",
+   "uitleg": "dezelfde acht genen en volgorde, CDS met ATG en stopcodon",
+   "opdrachten": [
+    "13.6"
+   ]
+  }
+ ],
  "checklist": [
   "Ik heb de opdrachttekst uit Brightspace gedownload en helemaal gelezen.",
   "Ik weet het verschil tussen GenBank en RefSeq en noem in mijn uitwerking welk record ik gebruik, met accessienummer en versie (bijvoorbeeld NM_000041.4).",

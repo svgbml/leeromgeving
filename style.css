@@ -3256,3 +3256,9 @@ td.vg-pc{width:170px}
 .bi-uitw>:not(summary){margin-left:12px;margin-right:12px}
 .bi-uitw>:last-child{margin-bottom:12px}
 .bi-eind .vs-txt.bi-txt h4{margin-top:1.2em}
+.bi-files{margin:1em 0;padding:8px 12px;border-left:3px solid var(--accent);background:var(--kop)}
+.bi-files-t{margin:0 0 4px;font-weight:700}
+.bi-files ul{margin:0;padding:0;list-style:none}
+.bi-files li{padding:0 0 8px;overflow-wrap:anywhere}
+.bi-files a{display:flex;align-items:center;width:fit-content;min-height:44px;font-weight:600}
+.bi-files li>.bi-mute{display:block;font-size:.92em}

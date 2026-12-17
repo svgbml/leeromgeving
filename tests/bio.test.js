@@ -200,3 +200,27 @@ weg`);
   assert.deepEqual(o.delen.map(d => [d.soort, d.md]), [["stappen", "1. a"], ["uitwerking", "y"], ["fouten", "- z"]]);
   assert.equal(o.vraag, "**Vraag:** x");
 });
+
+test("FASTA-bestanden: elk bestand bestaat, is geldige FASTA en hoort bij een echte opdracht", () => {
+  const nrs = new Set(deelOpdrachten(lees("data/verslagen/dna-kraak-de-code.bioinformatica.md")).lessen.flatMap(l => l.opdrachten.map(o => o.nr)));
+  assert.ok(cfg.bestanden.length >= 6);
+  for (const b of cfg.bestanden) {
+    const tekst = lees(`data/fasta/dna-kraak-de-code/${b.bestand}`);
+    const recs = tekst.split(/^>/m).slice(1);
+    assert.ok(tekst.startsWith(">") && recs.length, `${b.bestand} is geen FASTA`);
+    for (const r of recs) assert.match(r.split("\n").slice(1).join(""), /^[A-Z*]+$/, `${b.bestand}: rare tekens in de sequentie`);
+    for (const nr of b.opdrachten) assert.ok(nrs.has(nr), `${b.bestand} verwijst naar onbekende opdracht ${nr}`);
+  }
+});
+
+test("FASTA-bestanden: de practicumprimers geven 321 en 327 bp, zoals in de uitwerking van 11.5", () => {
+  const seq = f => lees(`data/fasta/dna-kraak-de-code/${f}`).split("\n").filter(r => !r.startsWith(">")).join("");
+  const rc = s => [...s].reverse().map(c => ({ A: "T", C: "G", G: "C", T: "A" })[c]).join("");
+  const rev = rc("CCAACCATCAGAGCTTAAACTG");
+  // De forward primer is degeneratief en bindt in AMELX met één mismatch; daarom kijken we naar het
+  // vaste stuk aan het 3'-uiteinde (AACAATTGCAT) en rekenen terug naar het begin van de primer.
+  for (const [f, lengte] of [["AMELX.fasta", 321], ["AMELY.fasta", 327]]) {
+    const s = seq(f), begin = s.indexOf("AACAATTGCAT") - 15, eind = s.indexOf(rev) + rev.length;
+    assert.equal(eind - begin, lengte, f);
+  }
+});

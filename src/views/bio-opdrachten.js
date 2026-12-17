@@ -24,9 +24,16 @@ const LESNOOT = nr => nr === 11
   : `De officiële opdracht van les ${nr} stond op 16 december nog niet online (alleen de inlevermap). Dit zijn oefenopdrachten op basis van de slides. Kijk in Brightspace wat er echt ingeleverd moet worden.`;
 const opId = nr => `op-${String(nr).replace(/\W+/g, "-")}`;
 
+// FASTA-bestanden uit <module>.bio.json staan in data/fasta/<module-id>/ en zijn te downloaden.
+const bestandenHtml = (lijst, m, titel, metOpdrachten = false) => lijst.length ? `<div class="bi-files">
+    <p class="bi-files-t">${esc(titel)}</p>
+    <ul>${lijst.map(b => `<li><a href="${esc(`data/fasta/${m.id}/${b.bestand}`)}" download="${esc(b.bestand)}">${esc(b.bestand)}</a>
+      <span class="bi-mute">${esc(b.titel)} · ${esc(b.uitleg)}${metOpdrachten ? ` · opdracht ${esc(b.opdrachten.join(", "))}` : ""}</span></li>`).join("")}</ul>
+  </div>` : "";
+
 // Eén opdracht als uitklapkaart. Opeenvolgende uitwerkingsdelen komen samen achter één knop,
 // zodat je eerst zelf kunt proberen.
-function opdrachtHtml(o, { tag, id, bron }) {
+function opdrachtHtml(o, { tag, id, bron, bestanden = "" }) {
   const blokken = [];
   for (const d of o.delen) {
     if (d.soort === "uitwerking") {
@@ -44,7 +51,7 @@ function opdrachtHtml(o, { tag, id, bron }) {
   const titel = o.nr ? `Opdracht ${o.nr}: ${o.titel}` : o.titel;
   return `<details class="bi-sec bi-uitklap bi-opdr" data-tag="${tag}" id="${id}">
     <summary><div class="bi-sec-h">${o.nr ? `<span class="bi-opnr">${esc(o.nr)}</span>` : ""}<h3 class="bi-sec-t">${esc(o.titel)}</h3>${tagPil(tag, false)}</div></summary>
-    <div class="vs-txt bi-txt">${markdown(o.vraag).html}${body}
+    <div class="vs-txt bi-txt">${markdown(o.vraag).html}${bestanden}${body}
       ${bron ? `<p class="bi-noot"><a href="${esc(link(bron, { k: slug(titel) }))}">Deze opdracht in Theorie › Bioinformatica</a></p>` : ""}
     </div>
   </details>`;
@@ -68,6 +75,9 @@ export default {
     let filterLes = Number(params.les) || null;
     const bijLes = x => !filterLes || x.nr === filterLes;
     const nrs = op.lessen.map(l => l.nr);
+    const fasta = cfg.bestanden || [];
+    const fastaBij = nr => fasta.filter(b => b.opdrachten.includes(nr));
+    const fastaIn = nr => fasta.filter(b => b.opdrachten.some(o => o.startsWith(`${nr}.`)));
 
     const lesBlok = l => {
       const tag = LESTAG(l.nr);
@@ -76,7 +86,7 @@ export default {
       return `<section class="bi-lesgroep" aria-labelledby="bi-op-${l.nr}">
         <h2 class="bi-groep" id="bi-op-${l.nr}">Les ${l.nr} – ${esc(l.titel)} <span class="bi-mute">· ${l.opdrachten.length} opdrachten</span></h2>
         <p class="bi-noot" data-tag="${tag}">${tagPil(tag)} ${esc(LESNOOT(l.nr))}</p>
-        ${l.opdrachten.map(o => opdrachtHtml(o, { tag, id: opId(o.nr), bron: "bioinformatica" })).join("")}
+        ${l.opdrachten.map(o => opdrachtHtml(o, { tag, id: opId(o.nr), bron: "bioinformatica", bestanden: bestandenHtml(fastaBij(o.nr), m, "Bestanden bij deze opdracht") })).join("")}
         ${l.extra.map(x => `<section class="bi-box" data-tag="${tag}"><div class="bi-box-h"><h3>${esc(x.kop)}</h3>${tagPil(tag, false)}</div>
           <div class="bi-box-b vs-txt bi-txt">${markdown(x.md).html}</div></section>`).join("")}
         ${verslag.map(s => sectieHtml({ ...s, kop: `Uit het lesverslag · ${s.kop}` }, { open: false })).join("")}
@@ -104,6 +114,12 @@ export default {
           <a href="${esc(link("bio/opdrachten", { toon: params.toon }))}"${!filterLes ? ' aria-current="page"' : ""}><span>Alles</span></a>
           ${op.lessen.map(l => `<a href="${esc(link("bio/opdrachten", { les: l.nr, toon: params.toon }))}"${filterLes === l.nr ? ' aria-current="page"' : ""}><span class="bi-ln">Les ${l.nr}</span><span>${esc(l.titel)}</span></a>`).join("")}
         </nav>
+
+        ${(filterLes ? fastaIn(filterLes) : fasta).length ? `<section class="bi-box" data-tag="zelf" aria-labelledby="bi-fasta-t" id="bestanden">
+          <div class="bi-box-h"><h2 id="bi-fasta-t">FASTA-bestanden om te downloaden</h2>${tagPil("zelf")}</div>
+          <div class="bi-box-b"><p class="bi-mute">${esc(cfg.bestanden_noot || "")}</p>
+            ${bestandenHtml(filterLes ? fastaIn(filterLes) : fasta, m, filterLes ? `Gebruikt in les ${filterLes}` : "Alle bestanden", true)}</div>
+        </section>` : ""}
 
         ${!filterLes ? `<section class="bi-box bi-eind" data-tag="verplicht" aria-labelledby="bi-eind-t" id="eindopdracht">
           <div class="bi-box-h"><h2 id="bi-eind-t">${esc(eind.titel || "Eindopdracht")}</h2>${tagPil("verplicht")}</div>
