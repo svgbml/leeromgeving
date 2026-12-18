@@ -135,7 +135,7 @@
    "titel": "Bèta-globine (HBB), eiwit",
    "uitleg": "NP_000509.1 · 147 aminozuren",
    "opdrachten": [
-    "12.6",
+    "12.9",
     "14.8"
    ]
   },
@@ -144,7 +144,7 @@
    "titel": "Acht globines, eiwit",
    "uitleg": "HBB, HBD, HBE1, HBG1, HBG2, HBA1, MB en muis Hbb-bt, met korte namen",
    "opdrachten": [
-    "12.8",
+    "12.11",
     "13.6"
    ]
   },
@@ -157,6 +157,16 @@
    ]
   }
  ],
+ "officieel": [
+  "11",
+  "12.1",
+  "12.2",
+  "12.3"
+ ],
+ "lesnoot": {
+  "11": "De opdrachten van les 11 zijn de echte Brightspace-opdrachten. Lever ze in via LU1 Les 11 opdracht, vóór de volgende les. De uitwerkingen zijn zelf gemaakt: gebruik ze als controle en schrijf je inlevering in eigen woorden, met eigen screenshots.",
+  "12": "12.1 tot en met 12.3 zijn de drie oefenquizzen die sinds 18 december op Brightspace staan; de vragen zijn hier in eigen woorden samengevat. 12.4 tot en met 12.11 zijn zelf gemaakte oefenopdrachten op basis van de slides."
+ },
  "checklist": [
   "Ik heb de opdrachttekst uit Brightspace gedownload en helemaal gelezen.",
   "Ik weet het verschil tussen GenBank en RefSeq en noem in mijn uitwerking welk record ik gebruik, met accessienummer en versie (bijvoorbeeld NM_000041.4).",
@@ -374,7 +384,7 @@
       }
      },
      {
-      "tekst": "Kijk in Brightspace of er bij les 12 iets onder 'Voor de les' staat. Op 16 december stond alleen de inlevermap online. Neem een opgeladen laptop mee.",
+      "tekst": "Les 12 staat sinds 18 december op Brightspace (Week 6 – less 12 Blast and alignments). Neem een opgeladen laptop mee: de quizzen maak je in de les.",
       "tag": "verplicht",
       "extern": "Brightspace › LU1 DNA technologie en analyse (Theorie)"
      }
@@ -394,23 +404,47 @@
        },
        "knop": "Naar de lesstof"
       }
+     },
+     {
+      "tekst": "De drie oefenquizzen op Brightspace: E-value en score, het vervolg, en BLASTp van insuline (opdracht 12.1 tot en met 12.3).",
+      "tag": "verplicht",
+      "link": {
+       "route": "bio/opdrachten",
+       "params": {
+        "les": 12,
+        "op": "12.1"
+       },
+       "knop": "Naar opdracht 12.1"
+      }
      }
     ],
     "na": [
      {
-      "tekst": "Lever de opdracht van les 12 in via 'LU1 Les 12 opdracht', vóór de volgende les. De opdrachttekst stond op 16 december nog niet online.",
+      "tekst": "Maak de quizzen af en lever ze in met Submit Quiz. Kijk in de map Homework Lesson 12 of er vragen bij zijn gekomen; op 18 december was die nog leeg.",
       "tag": "verplicht",
-      "extern": "Brightspace › LU1 inleverlinks › LU1 Les 12 opdracht"
+      "extern": "Brightspace › Week 6 – less 12 Blast and alignments"
      },
      {
-      "tekst": "Oefen met opdracht 12.1 tot en met 12.8: elk met een stappenplan en een uitwerking om je antwoord te controleren.",
-      "tag": "zelf",
+      "tekst": "Let op: de inleverlinks staan één lesnummer verschoven ('LU1 Les 11 BLAST' hoort bij les 12). Kies op onderwerp.",
+      "tag": "verplicht",
       "link": {
        "route": "bio/opdrachten",
        "params": {
         "les": 12
        },
-       "knop": "Naar de opdrachten"
+       "knop": "Naar de inleverlijst"
+      }
+     },
+     {
+      "tekst": "Oefen met opdracht 12.4 tot en met 12.11: elk met een stappenplan en een uitwerking om je antwoord te controleren.",
+      "tag": "zelf",
+      "link": {
+       "route": "bio/opdrachten",
+       "params": {
+        "les": 12,
+        "op": "12.4"
+       },
+       "knop": "Naar de oefenopdrachten"
       }
      },
      {

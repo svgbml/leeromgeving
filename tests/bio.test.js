@@ -167,7 +167,7 @@ test("de vleugeltabel heeft bio, en geen andere vleugel is per module beperkt", 
 test("deelOpdrachten: elke opdracht van les 11 t/m 14 met stappenplan en uitwerking", () => {
   const op = deelOpdrachten(lees("data/verslagen/dna-kraak-de-code.bioinformatica.md"));
   assert.deepEqual(op.lessen.map(l => l.nr), [11, 12, 13, 14]);
-  assert.deepEqual(op.lessen.map(l => l.opdrachten.length), [6, 8, 7, 9]);
+  assert.deepEqual(op.lessen.map(l => l.opdrachten.length), [6, 11, 7, 9]);
   for (const l of op.lessen) for (const [i, o] of l.opdrachten.entries()) {
     assert.equal(o.nr, `${l.nr}.${i + 1}`, "opdrachten op volgorde");
     assert.ok(o.vraag.length > 20, `${o.nr} mist de vraag of inleiding`);

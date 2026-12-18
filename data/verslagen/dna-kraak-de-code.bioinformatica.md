@@ -2,11 +2,11 @@
 
 Module DNA toolbox, kraak de code · LU1 · Biologie en Medisch Laboratoriumonderzoek, Avans Breda
 
-*Laatst bijgewerkt: 16 december 2026 — elke opdracht apart uitgewerkt met stappenplan, schermafbeeldingen, het nut voor lab en forensisch onderzoek en veelgemaakte fouten; alle getallen opnieuw nagerekend op 16 december 2026.*
+*Laatst bijgewerkt: 18 december 2026 — les 12: de drie Brightspace-quizzen toegevoegd als 12.1 tot en met 12.3; elke opdracht apart uitgewerkt met stappenplan, schermafbeeldingen, het nut voor lab en forensisch onderzoek en veelgemaakte fouten; alle getallen opnieuw nagerekend op 16 december 2026.*
 
 De eindopdracht is een individueel data-analyseverslag over één gen: identificatie, paralogen en orthologen, twee alignments en twee fylogenetische bomen. De deadline is dinsdag 19 januari 2027 om 23:59. De rubric staat online; de opdrachttekst zelf (welk gen, welke soorten) nog niet.
 
-Bij les 11 zijn de opdrachten de echte Brightspace-opdrachten. Bij les 12, 13 en 14 zijn het oefenopdrachten op basis van de slides, omdat de officiële opdrachten nog niet online staan. Gebruik de uitwerkingen als controle en schrijf je inlevering in eigen woorden met eigen screenshots. De uitgebreide theorie, met de correcties op de slides en de vragen bij Toets jezelf, staat in het Verslag van deze module bij les 11 tot en met 14.
+Bij les 11 en bij 12.1 tot en met 12.3 zijn de opdrachten de echte Brightspace-opdrachten. De andere opdrachten van les 12 en die van les 13 en 14 zijn oefenopdrachten op basis van de slides, omdat de officiële opdrachten nog niet online staan. Gebruik de uitwerkingen als controle en schrijf je inlevering in eigen woorden met eigen screenshots. De uitgebreide theorie, met de correcties op de slides en de vragen bij Toets jezelf, staat in het Verslag van deze module bij les 11 tot en met 14.
 
 ### Zo lees je deze pagina
 
@@ -42,12 +42,12 @@ Elke opdracht heeft dezelfde opbouw:
 
 ## Overzicht
 
-Alleen les 11 staat volledig op Brightspace. Van les 12, 13 en 14 bestaat de inlevermap, maar de opdrachttekst is nog niet gepubliceerd; de theorie hieronder komt uit de slides.
+Les 11 staat volledig op Brightspace; les 12 sinds 18 december met drie oefenquizzen. Van les 13 en 14 bestaat de inlevermap, maar de opdrachttekst is nog niet gepubliceerd; de theorie hieronder komt uit de slides.
 
-| Les | Onderwerp                        | Opdracht                                     | Status op 16 december | Rubriccriterium |
+| Les | Onderwerp                        | Opdracht                                     | Status op 18 december | Rubriccriterium |
 |-----|----------------------------------|----------------------------------------------|-----------------------|-----------------|
 | 11  | Databases: NCBI, Ensembl, BLASTn | AMELX/AMELY-practicum en 9 verwerkingsvragen | Volledig online       | 1 en 2          |
-| 12  | BLAST en alignment               | Les 12 opdracht                              | Alleen inlevermap     | 2, 3 en 4       |
+| 12  | BLAST en alignment               | Drie quizzen: E-value, bit-score, BLASTp     | Quizzen online        | 2, 3 en 4       |
 | 13  | Fylogenie                        | Les 13 opdracht                              | Alleen inlevermap     | 5 en 6          |
 | 14  | SNPs en HGVS                     | Les 14 opdracht                              | Alleen inlevermap     | Geen            |
 
@@ -467,7 +467,7 @@ primer  1     {groen:GTCTCT}{oranje:YY}{groen:TAATGT}{oranje:K}{groen:AACAATTGCA
 #### Veelgemaakte fouten
 
 - Homoloog en "lijkt op" als hetzelfde behandelen. Homologie is ja of nee; percentage overeenkomst is een getal.
-- Bij vraag 9 alleen naar het percentage identiteit kijken. Een korte hit van 100% kan toeval zijn (zie opdracht 12.5).
+- Bij vraag 9 alleen naar het percentage identiteit kijken. Een korte hit van 100% kan toeval zijn (zie opdracht 12.8).
 
 ### Inleverlijst les 11
 
@@ -494,7 +494,7 @@ primer  1     {groen:GTCTCT}{oranje:YY}{groen:TAATGT}{oranje:K}{groen:AACAATTGCA
 
 Je leert een BLAST-resultaat beoordelen met E-value, bit-score en identiteit, en je leert wanneer je een lokale, globale of multiple alignment gebruikt.
 
-De officiële opdracht staat nog niet online. De inlevermap zegt alleen dat je vóór de volgende les inlevert. De opdrachten hieronder volgen de berekeningen en leerdoelen uit de slides.
+Op Brightspace staan sinds 18 december drie oefenquizzen: dat zijn opdracht 12.1 tot en met 12.3. Opdracht 12.4 tot en met 12.11 zijn zelf gemaakte oefenopdrachten die de berekeningen en leerdoelen uit de slides volgen.
 
 > [!NUT] Waarom deze les
 > Een BLAST-hit is pas bewijs als je kunt uitleggen waarom hij niet op toeval berust. Bij soortidentificatie van een spoor, bij het controleren van primers en bij het zoeken naar homologen moet je in je rapport de E-value, de dekking en de identiteit noemen én interpreteren. Les 12 leert je die getallen lezen.
@@ -526,7 +526,126 @@ De officiële opdracht staat nog niet online. De inlevermap zegt alleen dat je v
 
 De nummering loopt tegengesteld: een hoog BLOSUM-getal past bij nauwe verwanten, een hoog PAM-getal bij verre.
 
-### Opdracht 12.1: E-value met de hand berekenen
+### Opdracht 12.1: Kansen, machten en de E-value (quiz)
+
+**Vragen:** de Brightspace-quiz *Exercises for E value and score* (12 vragen). Hoe groot is de kans op een base of een basenpaar, hoe reken je met machten van 2, 4 en 10, en waar staat de E-value in een BLAST-uitslag?
+
+> [!NUT]
+> De E-value is een kansberekening: hoe vaak verwacht je deze treffer door puur toeval? Wie de kans op één base en op een korte reeks kan uitrekenen, snapt waarom een korte primer overal bindt en waarom een lange query een betrouwbaardere hit geeft.
+
+De quiz gebruikt een stukje BLAST-uitslag (BLASTp met een chymosine-achtig eiwit als query):
+
+| Nr | Hit                                              | Score (bits) | E-value |
+|----|--------------------------------------------------|--------------|---------|
+| 1  | prochymosin [*Bubalus bubalis*] (AAF27315.1)      | 41,6         | 0,008   |
+| 2  | chymosin [*Camelus dromedarius*] (CAC19554.1)     | 40,4         | 0,017   |
+| 3  | prochymosin [synthetic construct] (AAW72828.1)    | 40,4         | 0,017   |
+| 4  | PREDICTED: similar to prochymosin (XP_547233.1)   | 36,6         | 0,25    |
+| 5  | LOC496913 protein [*Xenopus tropicalis*]          | 36,2         | 0,33    |
+| 6  | Pepsin A precursor, kip (P00793)                  | 35,8         | 0,43    |
+
+#### Stappenplan
+
+1.  Open in Brightspace *Week 6 – less 12 Blast and alignments* en start de quiz *Exercises for E value and score*. Je mag hem zo vaak maken als je wilt.
+2.  Kansvragen: een DNA-positie heeft vier mogelijke basen, dus de kans op één bepaalde base is 1/4. Voor een reeks van *n* basen vermenigvuldig je: (1/4)^n.
+3.  Verwacht aantal in een sequentie: kans × aantal startposities (lengte − n + 1).
+4.  Machten: zoek x in 10^x, 4^x of 2^x door te tellen hoe vaak je het grondtal met zichzelf vermenigvuldigt.
+5.  BLAST-tabel: de laatste kolom is de E-value, de kolom ervoor de bit-score. Hoe kleiner de E-value, hoe beter.
+
+#### Uitwerking
+
+| Vraag | Antwoord | Waarom |
+|-------|----------|--------|
+| 1. Kans op A | {groen:25%} | 1 van de 4 basen |
+| 2. 10^x = 10.000 | {groen:4} | 10 × 10 × 10 × 10 |
+| 3. Formule E-value | {groen:E = A × B / 2^S} | A = databaselengte, B = querylengte, S = bit-score. Voor een exacte DNA-match zonder score: E ≈ A × (1/4)^B |
+| 4. 4^x = 256 | {groen:4} | 4 × 4 × 4 × 4 |
+| 5. 4^x = 16 | {groen:2} | 4 × 4 |
+| 6. 2^x = 256 | {groen:8} | 2^8 = 256 |
+| 7. Waar staat de E-value? | {groen:laatste kolom} | de kolom ervoor is de bit-score |
+| 8. Minst significante hit | {groen:nr 6} | hoogste E-value (0,43) |
+| 9. AT in 100 basen | {groen:ongeveer 6 keer} | (1/4)² × 99 = 99/16 ≈ 6,2 |
+| 10. 2^x = 8 | {groen:3} | 2 × 2 × 2 |
+| 11. A in 100 basen | {groen:25 keer} | 100 × 1/4 |
+| 12. "Hoe … de E-value, hoe significanter de hit" | {groen:lager} | E is het verwachte aantal toevalstreffers |
+
+#### Veelgemaakte fouten
+
+- Bij vraag 9 met (1/4) × 2 rekenen in plaats van (1/4)². Twee posities moeten allebei kloppen, dus vermenigvuldigen.
+- Bit-score en E-value door elkaar halen. Een hoge bit-score is goed, een hoge E-value is slecht.
+
+### Opdracht 12.2: Bit-score tegenover E-value (quiz)
+
+**Vragen:** de Brightspace-quiz *Exercises for E value and score – continued* (8 vragen) over dezelfde BLAST-tabel als in 12.1. Hoe hangen bit-score, E-value en alignmentlengte samen?
+
+> [!NUT]
+> In een rapport kies je de beste hit niet op naam maar op score. Bit-score en E-value vertellen hetzelfde verhaal van twee kanten: hoe hoger de score, hoe kleiner de kans dat de match toeval is.
+
+#### Stappenplan
+
+1.  Start de quiz *Exercises for E value and score – continued* in Brightspace.
+2.  Zoek in de tabel van 12.1 per hit de bit-score (voorlaatste kolom) en de E-value (laatste kolom).
+3.  Schat de alignmentlengte met de vuistregel uit de theorie: bit-score ≈ 2 × het aantal gealigneerde posities.
+4.  Onthoud de richting: hogere bit-score betekent lagere E-value en een significantere hit.
+
+#### Uitwerking
+
+| Vraag | Antwoord | Waarom |
+|-------|----------|--------|
+| 1. Hoe lang is de overeenkomst bij hit 1? | {groen:ongeveer 20 residuen} | 41,6 bits / 2 ≈ 20 |
+| 2. "Hoe … de bit-score, hoe significanter de hit" | {groen:hoger} | |
+| 3. Minst significante score | {groen:nr 6} | laagste bit-score (35,8) |
+| 4. Waar staat de bit-score? | {groen:voorlaatste kolom} | de laatste is de E-value |
+| 5. Langste overeenkomst | {groen:nr 1} | hoogste bit-score |
+| 6. Kortste overeenkomst | {groen:nr 6} | laagste bit-score |
+| 7. Meest significante score | {groen:nr 1} | hoogste bit-score, laagste E-value |
+| 8. "Hoe groter de bit-score, hoe … de E-value" | {groen:kleiner} | E = m × n / 2^S daalt als S stijgt |
+
+Let op: alle zes hits zijn zwak. Een E-value van 0,008 betekent dat je bij één op de 125 zoekopdrachten zo'n treffer door toeval krijgt. Voor een betrouwbare homoloog zoek je E < 0,001.
+
+#### Veelgemaakte fouten
+
+- Denken dat hit 2 en 3 verschillen omdat ze verschillende namen hebben. Ze hebben dezelfde score en E-value; even goed dus.
+- De vuistregel "2 × lengte" gebruiken voor de hele query in plaats van voor het gealigneerde stuk.
+
+### Opdracht 12.3: BLASTp van insuline, mens tegen hond (quiz)
+
+**Vragen:** de Brightspace-quiz *Exercise BLASTP* (7 open vragen). Aligneer insuline van mens en hond met BLASTp en verklaar Positives, de kleurlijn, de E-value, de methode, de identiteit en gaps, de verschillende aminozuren en de bit-score.
+
+> [!NUT]
+> Insuline van dier en mens lijken sterk op elkaar; daarom konden diabetespatiënten vroeger insuline van varken en rund gebruiken. Met een BLASTp zie je precies waar de verschillen liggen en of ze in het werkzame hormoon zitten of in stukken die eraf worden geknipt.
+
+#### Stappenplan
+
+1.  Open [Protein BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE=Proteins) en vink **Align two or more sequences** aan.
+2.  Vul bij Query **NP_000198.1** in (insuline van de mens) en bij Subject **NP_001123565.1** (insuline van de hond).
+3.  Klik op **BLAST**. Lees bovenaan de **Graphic Summary**, daarna het tabblad **Alignments**.
+4.  Noteer Score (bits), Expect, Method, Identities, Positives en Gaps.
+5.  Klik boven de alignment op **Graphics**: niet-identieke aminozuren worden rood. Noteer ze met positie.
+
+#### Uitwerking
+
+Eigen BLASTp via NCBI (blast2seq, BLOSUM62), 18 december 2026:
+
+| Score | Expect | Method | Identities | Positives | Gaps |
+|-------|--------|--------|------------|-----------|------|
+| 170 bits | 2e-61 | Compositional matrix adjust | 97/110 (88%) | 98/110 (89%) | 0/110 (0%) |
+
+1.  **Positives.** Het percentage posities met een positieve score in de BLOSUM62-matrix: identieke plus chemisch vergelijkbare aminozuren. De "98%" in de vraag is een voorbeeld; bij mens tegen hond is het {groen:89%}. Het verschil met Identities (88%) is één vergelijkbare vervanging: S85A, in de alignment gemarkeerd met een +.
+2.  **De roze/paarse lijn.** In de Graphic Summary geeft de kleur de alignmentscore: zwart < 40, blauw 40–50, groen 50–80, {paars:roze/paars 80–200}, rood ≥ 200 bits. Deze hit valt met 170 bits in de klasse 80 tot 200.
+3.  **E-value.** {groen:2e-61}: ver onder 0,001, dus deze overeenkomst is geen toeval. Uitstekend.
+4.  **Methode.** *Compositional matrix adjust*: BLASTp past de BLOSUM62-scores aan de aminozuursamenstelling van beide eiwitten aan, zodat eiwitten met een scheve samenstelling niet ten onrechte hoog scoren. BLASTn kent dit niet: DNA-BLAST werkt met vaste scores voor match en mismatch.
+5.  **Identiteit en gaps.** {groen:88%} identiek (97 van 110), {groen:0 gaps}. Beide preproinsulines zijn 110 aminozuren.
+6.  **Verschillen.** Dertien posities: G18A, D20A, A22T, A23R (signaalpeptide), {rood:T54A} (B-keten), A58V, G64R, Q65D, G69A, G71A, A74E, S76G, S85A (C-peptide). De A-keten (90 tot 110) is identiek. In het werkzame hormoon verschilt alleen B30, positie 54 van het voorloper-eiwit: threonine bij de mens, alanine bij de hond. Signaalpeptide en C-peptide worden eraf geknipt.
+7.  **Bit-score.** {groen:170 bits}: goed. Een volledig identieke match van 110 aminozuren geeft ongeveer 2 × 110 = 220 bits; 170 past bij een lange, sterk overeenkomende alignment.
+
+#### Veelgemaakte fouten
+
+- Positives en Identities verwisselen. Positives is altijd minstens zo hoog.
+- Alle dertien verschillen als verschil in het hormoon tellen. Twaalf liggen in stukken die bij het rijpen worden verwijderd.
+- De kleur van de lijn lezen als soort of streng. De kleur zegt alleen iets over de score.
+
+### Opdracht 12.4: E-value met de hand berekenen
 
 **Vraag:** hoe vaak verwacht je GTAC door toeval in een sequentie van 4.096 bp?
 
@@ -554,7 +673,7 @@ Een hit op GTAC zegt dus niets: je verwacht er al 16 door toeval. Gaat het om du
 - 1/4 × 4 rekenen in plaats van (1/4)^4.
 - Een kleine E-value als slecht zien. Hoe kleiner E, hoe minder waarschijnlijk toeval.
 
-### Opdracht 12.2: Wat doet een langere query?
+### Opdracht 12.5: Wat doet een langere query?
 
 **Vraag:** bereken hetzelfde voor een primer van 16 nucleotiden.
 
@@ -563,7 +682,7 @@ Een hit op GTAC zegt dus niets: je verwacht er al 16 door toeval. Gaat het om du
 
 #### Stappenplan
 
-1.  Gebruik dezelfde methode als in 12.1, met lengte 16.
+1.  Gebruik dezelfde methode als in 12.4, met lengte 16.
 2.  Vermenigvuldig de kans met 4.096 startposities.
 3.  Vergelijk de uitkomst met die van GTAC.
 4.  Reken ook uit wat er gebeurt in een menselijk genoom (ongeveer 3,1 × 10^9 bp per streng).
@@ -579,7 +698,7 @@ Een hit op GTAC zegt dus niets: je verwacht er al 16 door toeval. Gaat het om du
 
 - Denken dat 16 nt "dus 4 keer zo goed" is als 4 nt. Het effect is exponentieel: 4^12 ≈ 16,8 miljoen keer.
 
-### Opdracht 12.3: Primer met degeneratieve basen
+### Opdracht 12.6: Primer met degeneratieve basen
 
 **Vraag:** wat is de kans op {blauw:GTCTCTYYTAATGTKAACAATTGCAT}?
 
@@ -611,7 +730,7 @@ De primer is dus ook in het hele genoom naar verwachting uniek. Hij is eigenlijk
 - Y en K als 1/4 rekenen. Ze staan elk twee basen toe, dus 2/4.
 - De degeneratieve posities niet aftrekken: het zijn 23 gewone en 3 degeneratieve posities, samen 26.
 
-### Opdracht 12.4: E-value uit de bit-score
+### Opdracht 12.7: E-value uit de bit-score
 
 **Vraag:** je query is 100 nucleotiden, de database 10^12 nucleotiden. Wat is E bij bit-score 50 en bij 200?
 
@@ -637,7 +756,7 @@ De primer is dus ook in het hele genoom naar verwachting uniek. Hij is eigenlijk
 - 2^50 verwarren met 2 × 50.
 - De databasegrootte vergeten. Dezelfde hit krijgt in een grotere database een hogere (slechtere) E-value.
 
-### Opdracht 12.5: De beste hit kiezen
+### Opdracht 12.8: De beste hit kiezen
 
 **Vraag:** welke hit kies je? De tabel is een verzonnen oefenvoorbeeld met een query van 500 nucleotiden.
 
@@ -671,7 +790,7 @@ De primer is dus ook in het hele genoom naar verwachting uniek. Hij is eigenlijk
 - Sorteren op Per. Ident en de bovenste kiezen. Dan kies je D.
 - Total score gebruiken zonder naar Max te kijken. Hit C lijkt dan beter dan hij is.
 
-### Opdracht 12.6: BLASTp uitvoeren en lezen
+### Opdracht 12.9: BLASTp uitvoeren en lezen
 
 **Vraag:** zoek homologen van menselijk bèta-globine (HBB) en beoordeel de resultaten.
 
@@ -728,7 +847,7 @@ Eigen controle op 16 december 2026: blastp (BLOSUM62) voor de hits, EMBOSS Needl
 - Identities en Positives omdraaien (de slides doen dat ook).
 - Een hit met 100% identiteit over 20 aminozuren als homoloog zien. Kijk altijd naar de dekking.
 
-### Opdracht 12.7: Lokale of globale alignment
+### Opdracht 12.10: Lokale of globale alignment
 
 **Vraag:** welke methode past bij welke situatie?
 
@@ -758,7 +877,7 @@ Eigen controle op 16 december 2026: blastp (BLOSUM62) voor de hits, EMBOSS Needl
 - Een globale alignment gebruiken voor een primer: Needle plakt dan duizenden gaps rond de primer.
 - Denken dat BLAST globaal werkt omdat het "de hele database" doorzoekt.
 
-### Opdracht 12.8: Een multiple sequence alignment maken
+### Opdracht 12.11: Een multiple sequence alignment maken
 
 **Vraag:** aligneer de globinefamilie en wijs geconserveerde en variabele posities aan.
 
@@ -823,13 +942,22 @@ Hbb-bt_muis      AKV{groen:K}A{groen:HG}KK{groen:V}ITAFNDGLNHLDSLKGTFAS{groen:L}
 - DNA en eiwit door elkaar in één bestand.
 - Een gap aanzien voor een fout van het programma. Kijk eerst of de omgeving goed aligneert; dan is de gap meestal echt.
 
+### Inleverlijst les 12
+
+- **12.1 tot en met 12.3** zijn oefenquizzen in Brightspace (onbeperkt aantal pogingen). Lever ze in met **Submit Quiz**.
+- De map *Homework Lesson 12* vraagt om vragen te beantwoorden vóór de volgende les, maar was op 18 december nog leeg. Kijk daar vóór 6 januari opnieuw.
+- **Let op de inleverlinks.** Onder *LU1 inleverlinks* staan de lesnummers één verschoven: "LU1 Les 11 BLAST" hoort bij deze les 12, "LU1 Les 12 Fylogenie" bij les 13 enzovoort. Kies de link op onderwerp. Er is ook een aparte link *LU1 Les 12 opdracht*; vraag de docent welke van de twee je moet gebruiken.
+- **12.4 tot en met 12.11** zijn zelf gemaakte oefenopdrachten op basis van de slides. Die lever je niet in.
+
 ### Bronnen bij Les 12
 
 - Slides Les_12_BLAST, Avans, LU1 les 12
+- Brightspace, Week 6 – less 12 Blast and alignments: de quizzen *Exercises for E value and score*, *… – continued* en *Exercise BLASTP*, gelezen op 18 december 2026; de vragen zijn in eigen woorden samengevat
+- NCBI Protein NP_000198.1 (insuline, mens) en NP_001123565.1 (insuline, hond); eigen BLASTp via NCBI blast2seq, 18 december 2026
 - NCBI Gene [HBB](https://www.ncbi.nlm.nih.gov/gene/3043); NCBI Protein [NP_000509.1](https://www.ncbi.nlm.nih.gov/protein/NP_000509.1); NCBI Nucleotide, globines: NM_000518.5 (HBB), NM_000519.4 (HBD), NM_005330.4 (HBE1), NM_000559.3 (HBG1), NM_000184.3 (HBG2), NM_000558.5 (HBA1), NM_005368.3 (MB) en NM_008220.5 (muis Hbb-bt), geraadpleegd 16 december 2026
 - NCBI: [BLAST](https://blast.ncbi.nlm.nih.gov/) en de [BLAST-handleiding](https://blast.ncbi.nlm.nih.gov/doc/blast-help/); eigen controle met BLAST+ 2.12 (blastp, BLOSUM62)
 - EMBL-EBI: [Job Dispatcher](https://www.ebi.ac.uk/jdispatcher/docs/) (Clustal Omega, MAFFT, MUSCLE, EMBOSS Needle en Water); eigen controle met Clustal Omega 1.2.4 en EMBOSS needle 6.6 (gap open 10, extend 0,5)
-- E-values in 12.1 tot 12.4 en de globine-alignment zijn eigen berekeningen; de hittabel in 12.5 is een verzonnen oefenvoorbeeld
+- E-values in 12.4 tot 12.7 en de globine-alignment zijn eigen berekeningen; de hittabel in 12.8 is een verzonnen oefenvoorbeeld
 - RsaI-herkenningsplaats GTAC en het gebruik van universele cytochroom-b-primers: algemene vakkennis; zie voor soortidentificatie ook [Dalton en Kotze 2011](https://pubmed.ncbi.nlm.nih.gov/21277124/)
 
 ## Les 13 – Fylogenetische bomen
@@ -961,7 +1089,7 @@ Myoglobine (MB) is geschikt. Het is een homoloog zuurstofbindend eiwit dat zich 
 | MB tegen de groepsleden                        | {rood:21,1 tot 27,2%} |
 | Groepsleden onderling, laagste waarde          | {groen:33,8%}    |
 
-MB lijkt op elk groepslid minder dan de groepsleden op elkaar. Het aligneert nog wel: de heembindende histidines en de tryptofaan uit opdracht 12.8 staan in dezelfde kolommen.
+MB lijkt op elk groepslid minder dan de groepsleden op elkaar. Het aligneert nog wel: de heembindende histidines en de tryptofaan uit opdracht 12.11 staan in dezelfde kolommen.
 
 #### Veelgemaakte fouten
 
@@ -1434,7 +1562,7 @@ TGT G{rood:T}T ATA   Cys Val Ile   → {rood:missense}
 
 5.  Zoek op of je aminozuurpositie binnen een domein ligt.
 
-6.  Controleer met een MSA of de positie geconserveerd is (opdracht 12.8).
+6.  Controleer met een MSA of de positie geconserveerd is (opdracht 12.11).
 
 7.  Combineer: ligt de positie in een domein, is zij geconserveerd en verandert het aminozuurtype, dan is een effect waarschijnlijker.
 
@@ -1445,7 +1573,7 @@ TGT G{rood:T}T ATA   Cys Val Ile   → {rood:missense}
 | AMELX isovorm 1 (191 aa) | Amelogenin, smart00818 | 28 tot 191 |
 | HBB (147 aa)             | Hb-beta-like, cd08925  | 8 tot 146  |
 
-Bij HBB valt bijna het hele eiwit binnen het domein. De domeinnaam alleen zegt dan weinig; kijk ook naar conservering en naar de afstand tot het heem. InterPro markeert bij cd08925 de heembindende plaatsen en het contact met de andere ketens (tetramer interface). Voorbeeld: de proximale histidine (His93 in HGVS-telling, His92 zonder methionine) is in alle globines uit opdracht 12.8 gelijk en bindt het ijzer. Een missense-variant daar heeft vrijwel zeker effect.
+Bij HBB valt bijna het hele eiwit binnen het domein. De domeinnaam alleen zegt dan weinig; kijk ook naar conservering en naar de afstand tot het heem. InterPro markeert bij cd08925 de heembindende plaatsen en het contact met de andere ketens (tetramer interface). Voorbeeld: de proximale histidine (His93 in HGVS-telling, His92 zonder methionine) is in alle globines uit opdracht 12.11 gelijk en bindt het ijzer. Een missense-variant daar heeft vrijwel zeker effect.
 
 #### Veelgemaakte fouten
 
@@ -1546,7 +1674,7 @@ Het doorlopende voorbeeld is menselijk bèta-globine (HBB). Het laat zien hoe ee
 
 #### Stappenplan
 
-1.  Open [www.ensembl.org](https://www.ensembl.org/). Heb je alleen een sequentie gekregen? Zoek het gen dan eerst met BLAST (opdracht 12.6).
+1.  Open [www.ensembl.org](https://www.ensembl.org/). Heb je alleen een sequentie gekregen? Zoek het gen dan eerst met BLAST (opdracht 12.9).
 
 2.  Zoek op gennaam en kies de juiste soort (Human). Noteer bovenaan de genpagina: naam, Ensembl-ID, chromosoom, posities en streng (ring 1).
     ![Echte screenshot van de nieuwe Ensembl-genpagina van HBB: rode ring om de positie 11:5,225,464-5,229,395 in de genbalk](img/bioinformatica/e-1-stap-1.webp =1400x416)
@@ -1612,7 +1740,7 @@ NCBI geeft voor hetzelfde gen 5.225.464 tot 5.227.071. Ensembl telt langere tran
 5.  Klik op **Download paralogues** (ring 3) en kies FASTA. Download eiwit en coderend DNA.
     ![Schematische weergave van de tabel Paralogues in het Ensembl-archief release 116, met de echte waarden: ring 1 om Paralogues in het menu, ring 2 om de kolom Target %id, ring 3 om Download paralogues](img/bioinformatica/e-2-stap-2.webp =1400x1180)
 
-6.  Controleer elke keuze met BLASTp tegen menselijke eiwitten (opdracht 12.6). Noteer E-value, query cover en identiteit. Schrijf per gen één zin motivatie.
+6.  Controleer elke keuze met BLASTp tegen menselijke eiwitten (opdracht 12.9). Noteer E-value, query cover en identiteit. Schrijf per gen één zin motivatie.
 
 #### Stappenplan: orthologen in het archief
 
@@ -1662,7 +1790,7 @@ Target %id is het deel van het andere eiwit dat gelijk is aan HBB; Query %id het
 1.  Maak eiwit.fasta en cds.fasta met dezelfde genen in dezelfde volgorde.
 2.  Controleer de CDS: begint met ATG, lengte deelbaar door drie, eindigt op een stopcodon. Verwijder het stopcodon bij alle sequenties.
 3.  Controleer dat de vertaling van elke CDS gelijk is aan het eiwit.
-4.  Aligneer het eiwit met MUSCLE, MAFFT of Clustal Omega (opdracht 12.8).
+4.  Aligneer het eiwit met MUSCLE, MAFFT of Clustal Omega (opdracht 12.11).
 5.  Aligneer het DNA per codon, bijvoorbeeld met MUSCLE (Codons) in MEGA (opdracht 13.6).
 6.  Maak een screenshot van beide ruwe alignments.
 7.  Verwijder uiteinden waar niet alle sequenties aanwezig zijn.
@@ -1704,7 +1832,7 @@ Controle: 465 = 3 × 155 en 420 = 3 × 140. Dat het DNA precies drie keer zo lan
 
 #### Voorbeelduitwerking
 
-De kolomnummers verwijzen naar de eiwitalignment in opdracht 12.8.
+De kolomnummers verwijzen naar de eiwitalignment in opdracht 12.11.
 
 - **Goed, kolom 62 tot 70:** het motief KVKAHGKKV, met in kolom 66 de distale histidine. Die ligt bij het heem en stabiliseert gebonden zuurstof. Een verandering zou de functie direct schaden.
 - **Goed, kolom 91 tot 106:** het gebied LSELHCDKLHVDPENF in de bèta-achtige globines, met in kolom 95 de proximale histidine die het heemijzer bindt. Die histidine is in alle acht sequenties gelijk, ook in MB.

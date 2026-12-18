@@ -18,10 +18,9 @@ const SLEUTEL = "leeromgeving:bio-checklist";
 const leesVinkjes = () => { try { return JSON.parse(localStorage.getItem(SLEUTEL)) || {}; } catch { return {}; } };
 const schrijfVinkjes = v => { try { localStorage.setItem(SLEUTEL, JSON.stringify(v)); } catch {} };
 
-const LESTAG = nr => nr === 11 ? "verplicht" : "zelf";
-const LESNOOT = nr => nr === 11
-  ? "De opdrachten van les 11 zijn de echte Brightspace-opdrachten. Lever ze in via LU1 Les 11 opdracht, vóór de volgende les. De uitwerkingen zijn zelf gemaakt: gebruik ze als controle en schrijf je inlevering in eigen woorden, met eigen screenshots."
-  : `De officiële opdracht van les ${nr} stond op 16 december nog niet online (alleen de inlevermap). Dit zijn oefenopdrachten op basis van de slides. Kijk in Brightspace wat er echt ingeleverd moet worden.`;
+// Welke opdrachten officieel zijn staat in <module>.bio.json: "11" is de hele les, "12.1" één opdracht.
+const NOOT_ZELF = nr => `De officiële opdracht van les ${nr} stond op 18 december nog niet online (alleen de inlevermap). Dit zijn oefenopdrachten op basis van de slides. Kijk in Brightspace wat er echt ingeleverd moet worden.`;
+
 const opId = nr => `op-${String(nr).replace(/\W+/g, "-")}`;
 
 // FASTA-bestanden uit <module>.bio.json staan in data/fasta/<module-id>/ en zijn te downloaden.
@@ -75,19 +74,22 @@ export default {
     let filterLes = Number(params.les) || null;
     const bijLes = x => !filterLes || x.nr === filterLes;
     const nrs = op.lessen.map(l => l.nr);
+    const tagVan = nr => (cfg.officieel || []).some(x => nr === x || nr.startsWith(`${x}.`)) ? "verplicht" : "zelf";
     const fasta = cfg.bestanden || [];
     const fastaBij = nr => fasta.filter(b => b.opdrachten.includes(nr));
     const fastaIn = nr => fasta.filter(b => b.opdrachten.some(o => o.startsWith(`${nr}.`)));
 
     const lesBlok = l => {
-      const tag = LESTAG(l.nr);
+      const tags = new Set(l.opdrachten.map(o => tagVan(o.nr)));
+      const tag = tags.size === 1 ? [...tags][0] : null; // null: les met officiële én zelf gemaakte opdrachten
+      const noot = cfg.lesnoot?.[l.nr] || NOOT_ZELF(l.nr);
       const verslag = uitVerslag.filter(s => s.les === l.nr);
       const oefen = (cfg.oefenopdrachten || []).filter(o => o.les === l.nr);
       return `<section class="bi-lesgroep" aria-labelledby="bi-op-${l.nr}">
         <h2 class="bi-groep" id="bi-op-${l.nr}">Les ${l.nr} – ${esc(l.titel)} <span class="bi-mute">· ${l.opdrachten.length} opdrachten</span></h2>
-        <p class="bi-noot" data-tag="${tag}">${tagPil(tag)} ${esc(LESNOOT(l.nr))}</p>
-        ${l.opdrachten.map(o => opdrachtHtml(o, { tag, id: opId(o.nr), bron: "bioinformatica", bestanden: bestandenHtml(fastaBij(o.nr), m, "Bestanden bij deze opdracht") })).join("")}
-        ${l.extra.map(x => `<section class="bi-box" data-tag="${tag}"><div class="bi-box-h"><h3>${esc(x.kop)}</h3>${tagPil(tag, false)}</div>
+        <p class="bi-noot"${tag ? ` data-tag="${tag}"` : ""}>${tag ? tagPil(tag) : `${tagPil("verplicht")} ${tagPil("zelf")}`} ${esc(noot)}</p>
+        ${l.opdrachten.map(o => opdrachtHtml(o, { tag: tagVan(o.nr), id: opId(o.nr), bron: "bioinformatica", bestanden: bestandenHtml(fastaBij(o.nr), m, "Bestanden bij deze opdracht") })).join("")}
+        ${l.extra.map(x => `<section class="bi-box" data-tag="${tag || "verplicht"}"><div class="bi-box-h"><h3>${esc(x.kop)}</h3>${tagPil(tag || "verplicht", false)}</div>
           <div class="bi-box-b vs-txt bi-txt">${markdown(x.md).html}</div></section>`).join("")}
         ${verslag.map(s => sectieHtml({ ...s, kop: `Uit het lesverslag · ${s.kop}` }, { open: false })).join("")}
         ${oefen.map(o => sectieHtml({ kop: `Extra oefenopdracht · ${o.titel}`, md: o.md, tag: "zelf" }, { open: false })).join("")}
