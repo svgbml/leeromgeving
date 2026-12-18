@@ -2,11 +2,11 @@
 
 Module DNA toolbox, kraak de code · LU1 · Biologie en Medisch Laboratoriumonderzoek, Avans Breda
 
-*Laatst bijgewerkt: 18 december 2026 — les 12: de drie Brightspace-quizzen toegevoegd als 12.1 tot en met 12.3; elke opdracht apart uitgewerkt met stappenplan, schermafbeeldingen, het nut voor lab en forensisch onderzoek en veelgemaakte fouten; alle getallen opnieuw nagerekend op 16 december 2026.*
+*Laatst bijgewerkt: 18 december 2026 — les 12: de drie Brightspace-quizzen (12.1 tot en met 12.3) en het VWF-practicum (12.4 tot en met 12.7) toegevoegd; elke opdracht apart uitgewerkt met stappenplan, schermafbeeldingen, het nut voor lab en forensisch onderzoek en veelgemaakte fouten; alle getallen opnieuw nagerekend op 16 december 2026.*
 
 De eindopdracht is een individueel data-analyseverslag over één gen: identificatie, paralogen en orthologen, twee alignments en twee fylogenetische bomen. De deadline is dinsdag 19 januari 2027 om 23:59. De rubric staat online; de opdrachttekst zelf (welk gen, welke soorten) nog niet.
 
-Bij les 11 en bij 12.1 tot en met 12.3 zijn de opdrachten de echte Brightspace-opdrachten. De andere opdrachten van les 12 en die van les 13 en 14 zijn oefenopdrachten op basis van de slides, omdat de officiële opdrachten nog niet online staan. Gebruik de uitwerkingen als controle en schrijf je inlevering in eigen woorden met eigen screenshots. De uitgebreide theorie, met de correcties op de slides en de vragen bij Toets jezelf, staat in het Verslag van deze module bij les 11 tot en met 14.
+Bij les 11 en bij 12.1 tot en met 12.7 zijn de opdrachten de echte Brightspace-opdrachten. De andere opdrachten van les 12 en die van les 13 en 14 zijn oefenopdrachten op basis van de slides, omdat de officiële opdrachten nog niet online staan. Gebruik de uitwerkingen als controle en schrijf je inlevering in eigen woorden met eigen screenshots. De uitgebreide theorie, met de correcties op de slides en de vragen bij Toets jezelf, staat in het Verslag van deze module bij les 11 tot en met 14.
 
 ### Zo lees je deze pagina
 
@@ -42,12 +42,12 @@ Elke opdracht heeft dezelfde opbouw:
 
 ## Overzicht
 
-Les 11 staat volledig op Brightspace; les 12 sinds 18 december met drie oefenquizzen. Van les 13 en 14 bestaat de inlevermap, maar de opdrachttekst is nog niet gepubliceerd; de theorie hieronder komt uit de slides.
+Les 11 staat volledig op Brightspace; les 12 sinds 18 december met drie oefenquizzen en het VWF-practicum. Van les 13 en 14 bestaat de inlevermap, maar de opdrachttekst is nog niet gepubliceerd; de theorie hieronder komt uit de slides.
 
 | Les | Onderwerp                        | Opdracht                                     | Status op 18 december | Rubriccriterium |
 |-----|----------------------------------|----------------------------------------------|-----------------------|-----------------|
 | 11  | Databases: NCBI, Ensembl, BLASTn | AMELX/AMELY-practicum en 9 verwerkingsvragen | Volledig online       | 1 en 2          |
-| 12  | BLAST en alignment               | Drie quizzen: E-value, bit-score, BLASTp     | Quizzen online        | 2, 3 en 4       |
+| 12  | BLAST en alignment               | Drie quizzen en het VWF-practicum            | Online                | 2, 3 en 4       |
 | 13  | Fylogenie                        | Les 13 opdracht                              | Alleen inlevermap     | 5 en 6          |
 | 14  | SNPs en HGVS                     | Les 14 opdracht                              | Alleen inlevermap     | Geen            |
 
@@ -467,7 +467,7 @@ primer  1     {groen:GTCTCT}{oranje:YY}{groen:TAATGT}{oranje:K}{groen:AACAATTGCA
 #### Veelgemaakte fouten
 
 - Homoloog en "lijkt op" als hetzelfde behandelen. Homologie is ja of nee; percentage overeenkomst is een getal.
-- Bij vraag 9 alleen naar het percentage identiteit kijken. Een korte hit van 100% kan toeval zijn (zie opdracht 12.8).
+- Bij vraag 9 alleen naar het percentage identiteit kijken. Een korte hit van 100% kan toeval zijn (zie opdracht 12.12).
 
 ### Inleverlijst les 11
 
@@ -494,7 +494,7 @@ primer  1     {groen:GTCTCT}{oranje:YY}{groen:TAATGT}{oranje:K}{groen:AACAATTGCA
 
 Je leert een BLAST-resultaat beoordelen met E-value, bit-score en identiteit, en je leert wanneer je een lokale, globale of multiple alignment gebruikt.
 
-Op Brightspace staan sinds 18 december drie oefenquizzen: dat zijn opdracht 12.1 tot en met 12.3. Opdracht 12.4 tot en met 12.11 zijn zelf gemaakte oefenopdrachten die de berekeningen en leerdoelen uit de slides volgen.
+Op Brightspace staan sinds 18 december drie oefenquizzen (opdracht 12.1 tot en met 12.3) en een practicum over de von Willebrand-factor (VWF): BLASTn, twee keer BLASTp en een multiple sequence alignment (opdracht 12.4 tot en met 12.7). Opdracht 12.8 tot en met 12.15 zijn zelf gemaakte oefenopdrachten die de berekeningen en leerdoelen uit de slides volgen.
 
 > [!NUT] Waarom deze les
 > Een BLAST-hit is pas bewijs als je kunt uitleggen waarom hij niet op toeval berust. Bij soortidentificatie van een spoor, bij het controleren van primers en bij het zoeken naar homologen moet je in je rapport de E-value, de dekking en de identiteit noemen én interpreteren. Les 12 leert je die getallen lezen.
@@ -631,7 +631,7 @@ Eigen BLASTp via NCBI (blast2seq, BLOSUM62), 18 december 2026:
 |-------|--------|--------|------------|-----------|------|
 | 170 bits | 2e-61 | Compositional matrix adjust | 97/110 (88%) | 98/110 (89%) | 0/110 (0%) |
 
-1.  **Positives.** Het percentage posities met een positieve score in de BLOSUM62-matrix: identieke plus chemisch vergelijkbare aminozuren. De "98%" in de vraag is een voorbeeld; bij mens tegen hond is het {groen:89%}. Het verschil met Identities (88%) is één vergelijkbare vervanging: S85A, in de alignment gemarkeerd met een +.
+1.  **Positives.** Het percentage posities met een positieve score in de BLOSUM62-matrix: identieke plus chemisch vergelijkbare aminozuren. De "98%" in de vraag komt uit de VWF-vergelijking van opdracht 12.5 (mens tegen stompneusaap); bij insuline van mens tegen hond is het {groen:89%}. Het verschil met Identities (88%) is één vergelijkbare vervanging: S85A, in de alignment gemarkeerd met een +.
 2.  **De roze/paarse lijn.** In de Graphic Summary geeft de kleur de alignmentscore: zwart < 40, blauw 40–50, groen 50–80, {paars:roze/paars 80–200}, rood ≥ 200 bits. Deze hit valt met 170 bits in de klasse 80 tot 200.
 3.  **E-value.** {groen:2e-61}: ver onder 0,001, dus deze overeenkomst is geen toeval. Uitstekend.
 4.  **Methode.** *Compositional matrix adjust*: BLASTp past de BLOSUM62-scores aan de aminozuursamenstelling van beide eiwitten aan, zodat eiwitten met een scheve samenstelling niet ten onrechte hoog scoren. BLASTn kent dit niet: DNA-BLAST werkt met vaste scores voor match en mismatch.
@@ -645,7 +645,163 @@ Eigen BLASTp via NCBI (blast2seq, BLOSUM62), 18 december 2026:
 - Alle dertien verschillen als verschil in het hormoon tellen. Twaalf liggen in stukken die bij het rijpen worden verwijderd.
 - De kleur van de lijn lezen als soort of streng. De kleur zegt alleen iets over de score.
 
-### Opdracht 12.4: E-value met de hand berekenen
+### Opdracht 12.4: BLASTn van VWF tegen alle DNA
+
+**Vragen:** komt de von Willebrand-factor (VWF) ook bij andere organismen voor, en hoe lees je de uitslag van een BLASTn tegen de hele nucleotidedatabase?
+
+> [!NUT]
+> VWF laat bloedplaatjes aan een beschadigde vaatwand hechten; een fout in het gen geeft de ziekte van von Willebrand, de meest voorkomende erfelijke bloedingsstoornis. Met één BLASTn tegen alle DNA zie je in welke soorten het gen voorkomt. Dezelfde zoekactie gebruik je bij een onbekend spoor: welk organisme en welk gen is dit?
+
+#### Stappenplan
+
+1.  Download het mRNA van VWF (NM_000552.5) hieronder, of kopieer het van de Brightspace-pagina *Search in a DNA database by BLAST*.
+2.  Open BLAST en klik op **Nucleotide BLAST**. Plak de sequentie of upload het bestand.
+3.  Kies bij **Database** de standaardnucleotidedatabase. Brightspace noemt *Nucleotide collection (nr/nt)*; op de huidige site staat standaard *Core nucleotide database (core_nt)*. Beide zijn goed.
+4.  Kies bij **Program Selection** de optie **Somewhat similar sequences (blastn)** en klik op **BLAST**.
+5.  Bekijk de drie delen van de uitslag: Graphic Summary, Descriptions en Alignments. Klap ze in en uit door op de titel te klikken.
+6.  Lees in Descriptions per hit: Description, Max score, Total score, Query cover, E value, Per. Ident en Accession.
+
+#### Uitwerking
+
+Eigen BLASTn via NCBI (core_nt, *Somewhat similar sequences*), 18 december 2026. De bovenste hits:
+
+| Hit | Soort | Max score (bits) | E-value | Ident. |
+|-----|-------|------------------|---------|--------|
+| NM_000552.5 | mens (de query zelf) | 15925 | 0,0 | 100% |
+| XM_003820327.5 | bonobo (*Pan paniscus*) | 15586 | 0,0 | 99% |
+| XM_001160508.8 | chimpansee (*Pan troglodytes*) | 15568 | 0,0 | 99% |
+| XM_031016658.2 | gorilla | 15469 | 0,0 | 99% |
+| NM_001246277.1 | Sumatraanse orang-oetan (*Pongo abelii*) | 15129 | 0,0 | 98% |
+| XM_017883319.1 | zwarte stompneusaap (*Rhinopithecus bieti*) | 14382 | 0,0 | 96% |
+| XM_032254537.1 | bruine kapucijnaap (*Sapajus apella*) | 13587 | 0,0 | 94% |
+| XM_079142379.1 | rode eekhoorn (*Sciurus vulgaris*) | 11119 | 0,0 | 88% |
+| XM_070269189.1 | paard (*Equus caballus*) | 10770 | 0,0 | 87% |
+
+- **Komt VWF ook bij andere organismen voor?** {groen:Ja.} Alle 100 getoonde hits zijn VWF, allemaal met E-value 0,0. Eerst mensapen (98 tot 99%), dan apen van de Oude Wereld (96%), apen van de Nieuwe Wereld (93 tot 94%) en daarna andere zoogdieren zoals eekhoorn, paard, katachtigen en vleermuizen (87 tot 88%).
+- **Meer menselijke hits.** Naast de query staan nog andere menselijke records bovenaan: een tweede transcript (NM_001445507.1), een oud mRNA-record (X04385.1) en kloonconstructen. Die zijn 100% identiek maar korter, dus met een lagere score.
+- **PREDICTED.** Records die met XM_ beginnen zijn door software voorspeld uit een genoom, niet in het lab gecontroleerd. NM_ is gecontroleerd (RefSeq).
+- **Volgorde.** De lijst is gesorteerd op score. Omdat alle E-values 0,0 zijn, onderscheid je de hits op Max score en identiteit.
+
+#### Veelgemaakte fouten
+
+- Alleen naar de bovenste hit kijken. Die is vaak het eigen record; de vraag gaat juist over de andere soorten.
+- Max score en Total score als hetzelfde zien. Ze verschillen zodra één hit meerdere losse alignments heeft.
+
+### Opdracht 12.5: BLASTp van VWF, mens tegen stompneusaap
+
+**Vragen:** is VWF van de mens gelijk aan VWF van de zwarte stompneusaap (*Rhinopithecus bieti*)? Waarom gebruik je hier BLASTp, en welke matrix staat standaard aan?
+
+> [!NUT]
+> Bij een verwante soort zoek je de verschillen tussen twee eiwitten, niet alleen of ze lijken. Dat is dezelfde vraag als bij een variant in een patiënt: welke aminozuren zijn anders, en waar?
+
+#### Stappenplan
+
+1.  Download de FASTA-bestanden van VWF van mens en stompneusaap hieronder (Ensembl ENSP00000261405 en ENSRBIP00000027817).
+2.  Open **Protein BLAST** en vink **Align two or more sequences** aan.
+3.  Zet VWF van de mens bij Query en VWF van de stompneusaap bij Subject.
+4.  Klik op **Algorithm parameters** en controleer dat **Matrix** op **BLOSUM62** staat. Laat de rest standaard.
+5.  Klik op **BLAST** en noteer Score, Expect, Identities, Positives en Gaps.
+
+#### Uitwerking
+
+Eigen BLASTp via NCBI (blast2seq, BLOSUM62), 18 december 2026:
+
+| Score | Expect | Identities | Positives | Gaps |
+|-------|--------|------------|-----------|------|
+| 5596 bits | 0,0 | 2704/2813 (96%) | 2750/2813 (98%) | 0/2813 (0%) |
+
+- **Waarom BLASTp.** Je vergelijkt eiwitten, dus aminozuren. Eiwit is beter geconserveerd dan DNA: door de gedegenereerde code geeft lang niet elke DNA-mutatie een ander aminozuur. En met 20 letters zegt één overeenkomende positie meer dan met 4.
+- **Conclusie.** Bijna gelijk maar niet identiek: {groen:109 van de 2813 aminozuren verschillen}. Van die 109 zijn er 46 chemisch vergelijkbaar (Positives 98% tegenover Identities 96%). Geen gaps: beide eiwitten zijn even lang.
+- **Waar de verschillen liggen.** 2 in het signaalpeptide (1 tot 22), 28 in het propeptide (23 tot 763) en 79 in het rijpe VWF (764 tot 2813). De eerste zijn L13V, I16V, T32M en V43I.
+- **E-value 0,0.** Kleiner dan de computer kan weergeven: deze overeenkomst is zeker geen toeval.
+- **Bit-score.** 5596 is bijna precies 2 × 2813 = 5626: de vuistregel "bit-score ≈ 2 × alignmentlengte" klopt hier mooi.
+
+Dit is ook de "positive 98%" uit de BLASTP-quiz (opdracht 12.3).
+
+#### Veelgemaakte fouten
+
+- BLASTn gebruiken op eiwitsequenties, of BLASTp op DNA. Kijk eerst of je letters ACGT zijn of twintig aminozuren.
+- Identities 96% lezen als "4% van het gen is anders". Het gaat om aminozuren in de alignment, niet om het DNA.
+
+### Opdracht 12.6: BLASTp van VWF tegen alle eiwitten
+
+**Vragen:** in welke soorten komt een eiwit voor dat op VWF van de mens lijkt? Welke soorten staan het dichtst bij en welke het verst weg?
+
+> [!NUT]
+> Zo vind je orthologen voor een stamboom, zoals in de eindopdracht. Het principe is hetzelfde als bij soortidentificatie: de hits met de hoogste score en identiteit wijzen de nauwste verwanten aan.
+
+#### Stappenplan
+
+1.  Open **Protein BLAST** en plak VWF van de mens (of upload het bestand). Vink *Align two or more sequences* uit.
+2.  Kies bij Database **Non-redundant protein sequences (nr)** en klik op **BLAST**. Dit duurt even: je eiwit wordt met miljoenen andere vergeleken.
+3.  Controleer dat de eerste hit je eigen sequentie is (100% identiek).
+4.  Scrol door de Descriptions: de identiteit daalt naar beneden toe. Klik op een accessienummer als de soortnaam niet duidelijk is (wat is *Pan paniscus*? Een bonobo).
+5.  Kies de primaten uit de lijst op Brightspace en klik bovenaan op **Distance tree of results** om te zien welke soorten het verst van de mens staan.
+
+#### Uitwerking
+
+Brightspace laat je deze primaten uit de lijst kiezen. Hieronder per soort de identiteit met VWF van de mens: eigen berekening op de NCBI-eiwitten (globale alignment, BLOSUM62), 18 december 2026. Een BLASTp tegen *nr* geeft vrijwel dezelfde percentages.
+
+| Soort | Nederlandse naam | Eiwit | Identiek | Verschillen |
+|-------|------------------|-------|----------|-------------|
+| *Pan paniscus* | bonobo | XP_003820375.3 | 99,1% | 26 |
+| *Pan troglodytes* | chimpansee | XP_001160508.4 | 99,0% | 29 |
+| *Gorilla gorilla gorilla* | westelijke laaglandgorilla | XP_030872518.2 | 98,7% | 37 |
+| *Pongo pygmaeus* | Borneose orang-oetan | XP_054298701.1 | 98,0% | 56 |
+| *Pongo abelii* | Sumatraanse orang-oetan | NP_001233206.1 | 98,0% | 57 |
+| *Symphalangus syndactylus* | siamang | XP_055136942.2 | 97,7% | 64 |
+| *Hylobates moloch* | zilvergibbon | XP_032015257.1 | 97,7% | 65 |
+| *Nomascus leucogenys* | witwanggibbon | XP_030660340.2 | 97,7% | 65 |
+| *Theropithecus gelada* | gelada | XP_025257537.2 | 96,4% | 101 |
+| *Mandrillus leucophaeus* | dril | XP_011838322.1 | 96,3% | 104 |
+| *Rhinopithecus bieti* | zwarte stompneusaap | XP_017738808.1 | 96,1% | 109 |
+| *Macaca fascicularis* | Java-aap (isoform X1) | XP_005569944.3 | 96,0% | 114, waarvan 11 gap |
+| *Papio anubis* | anubisbaviaan | XP_021777625.2 | 95,9% | 114 |
+
+- **Volgorde.** Eerst de mensapen (98 tot 99%), dan de gibbons (bijna 98%), dan de apen van de Oude Wereld (rond 96%). Dat volgt de stamboom van de primaten: hoe langer geleden de splitsing, hoe meer verschillen.
+- **Verst weg.** De anubisbaviaan heeft de meeste verschillen (114). Brightspace noemt baviaan en gelada als verste takken in de *Distance tree*. De gelada heeft hier 101 verschillen, iets minder dan de stompneusaap (109). Een distance tree rekent anders dan één percentage, dus kleine verschuivingen binnen de apen van de Oude Wereld zijn normaal.
+- **Isoform X1 en X2.** Bij de Java-aap en de baviaan bestaan twee varianten. X1 is 11 aminozuren langer (2824), wat in de alignment een gap van 11 geeft. Brightspace vraagt bij de Java-aap alleen isoform X1.
+- **Pan paniscus** is de bonobo, *Pan troglodytes* de chimpansee.
+- **Homoloog?** {groen:Ja.} Alle soorten hebben een VWF van precies of bijna dezelfde lengte, met meer dan 95% identiteit en E-value 0,0. Dat zijn orthologen: hetzelfde gen in verschillende soorten.
+
+#### Veelgemaakte fouten
+
+- Een isoform of een "PREDICTED"-record als ander gen lezen. Kijk naar de soortnaam en de beschrijving.
+- Een hoge identiteit gelijkstellen aan "dezelfde soort". 99% kan een andere mensaap zijn.
+
+### Opdracht 12.7: Een multiple sequence alignment van VWF
+
+**Vragen:** hoe vergelijk je VWF van meerdere soorten tegelijk, in NCBI en met Clustal Omega?
+
+> [!NUT]
+> Twee sequenties vergelijk je met een pairwise alignment; drie of meer met een multiple sequence alignment (MSA). Een MSA laat geconserveerde en variabele posities in één beeld zien en is het startpunt voor een stamboom.
+
+#### Stappenplan: NCBI
+
+1.  Klik in je BLASTp-uitslag van 12.6 bovenaan op **Multiple alignment** (MSA viewer).
+2.  Bekijk eerst het bovenste deel: zie je gaps?
+3.  Scrol naar beneden en zet de conservation-instelling op **Identity**. Afwijkende aminozuren vallen dan op.
+4.  Zoek welke soorten de meeste verschillen met de mens hebben.
+
+#### Stappenplan: Clustal Omega
+
+1.  Zoek *Clustal Omega EBI* op (de link verandert soms) en open het in de EMBL-EBI Job Dispatcher.
+2.  Kies **PROTEIN** en plak VWF van mens en stompneusaap, of upload het bestand met beide.
+3.  Klik op **Submit**, wacht en klik op **View results** en daarna op **Alignments**.
+4.  Zoek de posities zonder \* onder de kolom: daar verschillen de twee eiwitten.
+
+#### Uitwerking
+
+- **NCBI.** De primaten aligneren over de hele lengte zonder gap (behalve isoform X1, zie 12.6). Met *Identity* vallen de apen van de Oude Wereld op: de anubisbaviaan heeft de meeste afwijkende aminozuren (114), de gelada 101. Mensapen wijken maar op 26 tot 57 posities af.
+- **Clustal Omega, mens tegen stompneusaap.** Dezelfde {groen:109 verschillen} als in 12.5, en geen gaps. Onder elke afwijkende kolom staat een : of . (vergelijkbaar) of niets (ongelijk) in plaats van een \*.
+- **Pairwise of MSA.** Met twee sequenties is Clustal Omega een pairwise alignment. Pas vanaf drie sequenties spreek je van een MSA.
+
+#### Veelgemaakte fouten
+
+- Bij Clustal Omega DNA kiezen terwijl je eiwit plakt.
+- Een MSA van ongelijke stukken maken (bijvoorbeeld één isoform met een extra exon). Dan ontstaan lange gaps die niets met evolutie te maken hebben.
+
+### Opdracht 12.8: E-value met de hand berekenen
 
 **Vraag:** hoe vaak verwacht je GTAC door toeval in een sequentie van 4.096 bp?
 
@@ -673,7 +829,7 @@ Een hit op GTAC zegt dus niets: je verwacht er al 16 door toeval. Gaat het om du
 - 1/4 × 4 rekenen in plaats van (1/4)^4.
 - Een kleine E-value als slecht zien. Hoe kleiner E, hoe minder waarschijnlijk toeval.
 
-### Opdracht 12.5: Wat doet een langere query?
+### Opdracht 12.9: Wat doet een langere query?
 
 **Vraag:** bereken hetzelfde voor een primer van 16 nucleotiden.
 
@@ -682,7 +838,7 @@ Een hit op GTAC zegt dus niets: je verwacht er al 16 door toeval. Gaat het om du
 
 #### Stappenplan
 
-1.  Gebruik dezelfde methode als in 12.4, met lengte 16.
+1.  Gebruik dezelfde methode als in 12.8, met lengte 16.
 2.  Vermenigvuldig de kans met 4.096 startposities.
 3.  Vergelijk de uitkomst met die van GTAC.
 4.  Reken ook uit wat er gebeurt in een menselijk genoom (ongeveer 3,1 × 10^9 bp per streng).
@@ -698,7 +854,7 @@ Een hit op GTAC zegt dus niets: je verwacht er al 16 door toeval. Gaat het om du
 
 - Denken dat 16 nt "dus 4 keer zo goed" is als 4 nt. Het effect is exponentieel: 4^12 ≈ 16,8 miljoen keer.
 
-### Opdracht 12.6: Primer met degeneratieve basen
+### Opdracht 12.10: Primer met degeneratieve basen
 
 **Vraag:** wat is de kans op {blauw:GTCTCTYYTAATGTKAACAATTGCAT}?
 
@@ -730,7 +886,7 @@ De primer is dus ook in het hele genoom naar verwachting uniek. Hij is eigenlijk
 - Y en K als 1/4 rekenen. Ze staan elk twee basen toe, dus 2/4.
 - De degeneratieve posities niet aftrekken: het zijn 23 gewone en 3 degeneratieve posities, samen 26.
 
-### Opdracht 12.7: E-value uit de bit-score
+### Opdracht 12.11: E-value uit de bit-score
 
 **Vraag:** je query is 100 nucleotiden, de database 10^12 nucleotiden. Wat is E bij bit-score 50 en bij 200?
 
@@ -756,7 +912,7 @@ De primer is dus ook in het hele genoom naar verwachting uniek. Hij is eigenlijk
 - 2^50 verwarren met 2 × 50.
 - De databasegrootte vergeten. Dezelfde hit krijgt in een grotere database een hogere (slechtere) E-value.
 
-### Opdracht 12.8: De beste hit kiezen
+### Opdracht 12.12: De beste hit kiezen
 
 **Vraag:** welke hit kies je? De tabel is een verzonnen oefenvoorbeeld met een query van 500 nucleotiden.
 
@@ -790,7 +946,7 @@ De primer is dus ook in het hele genoom naar verwachting uniek. Hij is eigenlijk
 - Sorteren op Per. Ident en de bovenste kiezen. Dan kies je D.
 - Total score gebruiken zonder naar Max te kijken. Hit C lijkt dan beter dan hij is.
 
-### Opdracht 12.9: BLASTp uitvoeren en lezen
+### Opdracht 12.13: BLASTp uitvoeren en lezen
 
 **Vraag:** zoek homologen van menselijk bèta-globine (HBB) en beoordeel de resultaten.
 
@@ -847,7 +1003,7 @@ Eigen controle op 16 december 2026: blastp (BLOSUM62) voor de hits, EMBOSS Needl
 - Identities en Positives omdraaien (de slides doen dat ook).
 - Een hit met 100% identiteit over 20 aminozuren als homoloog zien. Kijk altijd naar de dekking.
 
-### Opdracht 12.10: Lokale of globale alignment
+### Opdracht 12.14: Lokale of globale alignment
 
 **Vraag:** welke methode past bij welke situatie?
 
@@ -877,7 +1033,7 @@ Eigen controle op 16 december 2026: blastp (BLOSUM62) voor de hits, EMBOSS Needl
 - Een globale alignment gebruiken voor een primer: Needle plakt dan duizenden gaps rond de primer.
 - Denken dat BLAST globaal werkt omdat het "de hele database" doorzoekt.
 
-### Opdracht 12.11: Een multiple sequence alignment maken
+### Opdracht 12.15: Een multiple sequence alignment maken
 
 **Vraag:** aligneer de globinefamilie en wijs geconserveerde en variabele posities aan.
 
@@ -944,20 +1100,22 @@ Hbb-bt_muis      AKV{groen:K}A{groen:HG}KK{groen:V}ITAFNDGLNHLDSLKGTFAS{groen:L}
 
 ### Inleverlijst les 12
 
-- **12.1 tot en met 12.3** zijn oefenquizzen in Brightspace (onbeperkt aantal pogingen). Lever ze in met **Submit Quiz**.
+- **12.1 tot en met 12.3** zijn oefenquizzen in Brightspace (onbeperkt aantal pogingen). Lever ze in met **Submit Quiz**. De quiz *Exercise 2.1* in het VWF-deel is dezelfde E-value-oefening.
+- **12.4 tot en met 12.7** zijn het VWF-practicum. Bewaar je screenshots en antwoorden; Brightspace zegt niet apart hoe je ze inlevert.
 - De map *Homework Lesson 12* vraagt om vragen te beantwoorden vóór de volgende les, maar was op 18 december nog leeg. Kijk daar vóór 6 januari opnieuw.
 - **Let op de inleverlinks.** Onder *LU1 inleverlinks* staan de lesnummers één verschoven: "LU1 Les 11 BLAST" hoort bij deze les 12, "LU1 Les 12 Fylogenie" bij les 13 enzovoort. Kies de link op onderwerp. Er is ook een aparte link *LU1 Les 12 opdracht*; vraag de docent welke van de twee je moet gebruiken.
-- **12.4 tot en met 12.11** zijn zelf gemaakte oefenopdrachten op basis van de slides. Die lever je niet in.
+- **12.8 tot en met 12.15** zijn zelf gemaakte oefenopdrachten op basis van de slides. Die lever je niet in.
 
 ### Bronnen bij Les 12
 
 - Slides Les_12_BLAST, Avans, LU1 les 12
-- Brightspace, Week 6 – less 12 Blast and alignments: de quizzen *Exercises for E value and score*, *… – continued* en *Exercise BLASTP*, gelezen op 18 december 2026; de vragen zijn in eigen woorden samengevat
+- Brightspace, Week 6 – less 12 Blast and alignments: de lespagina's *Understand E-value when you do DNA search*, *Understand E-value with Amino Acids search* en *Multiple sequence alignment*, en de quizzen *Exercises for E value and score*, *… – continued* en *Exercise BLASTP*, gelezen op 18 december 2026; de vragen zijn in eigen woorden samengevat
+- NCBI Nucleotide NM_000552.5 (VWF-mRNA); Ensembl ENSP00000261405.5 (VWF, mens) en ENSRBIP00000027817.1 (VWF, zwarte stompneusaap), gelijk aan de sequenties op Brightspace; eigen BLASTn (core_nt) en BLASTp (nr en blast2seq) via NCBI, 18 december 2026
 - NCBI Protein NP_000198.1 (insuline, mens) en NP_001123565.1 (insuline, hond); eigen BLASTp via NCBI blast2seq, 18 december 2026
 - NCBI Gene [HBB](https://www.ncbi.nlm.nih.gov/gene/3043); NCBI Protein [NP_000509.1](https://www.ncbi.nlm.nih.gov/protein/NP_000509.1); NCBI Nucleotide, globines: NM_000518.5 (HBB), NM_000519.4 (HBD), NM_005330.4 (HBE1), NM_000559.3 (HBG1), NM_000184.3 (HBG2), NM_000558.5 (HBA1), NM_005368.3 (MB) en NM_008220.5 (muis Hbb-bt), geraadpleegd 16 december 2026
 - NCBI: [BLAST](https://blast.ncbi.nlm.nih.gov/) en de [BLAST-handleiding](https://blast.ncbi.nlm.nih.gov/doc/blast-help/); eigen controle met BLAST+ 2.12 (blastp, BLOSUM62)
 - EMBL-EBI: [Job Dispatcher](https://www.ebi.ac.uk/jdispatcher/docs/) (Clustal Omega, MAFFT, MUSCLE, EMBOSS Needle en Water); eigen controle met Clustal Omega 1.2.4 en EMBOSS needle 6.6 (gap open 10, extend 0,5)
-- E-values in 12.4 tot 12.7 en de globine-alignment zijn eigen berekeningen; de hittabel in 12.8 is een verzonnen oefenvoorbeeld
+- E-values in 12.8 tot 12.11 en de globine-alignment zijn eigen berekeningen; de hittabel in 12.12 is een verzonnen oefenvoorbeeld
 - RsaI-herkenningsplaats GTAC en het gebruik van universele cytochroom-b-primers: algemene vakkennis; zie voor soortidentificatie ook [Dalton en Kotze 2011](https://pubmed.ncbi.nlm.nih.gov/21277124/)
 
 ## Les 13 – Fylogenetische bomen
@@ -1089,7 +1247,7 @@ Myoglobine (MB) is geschikt. Het is een homoloog zuurstofbindend eiwit dat zich 
 | MB tegen de groepsleden                        | {rood:21,1 tot 27,2%} |
 | Groepsleden onderling, laagste waarde          | {groen:33,8%}    |
 
-MB lijkt op elk groepslid minder dan de groepsleden op elkaar. Het aligneert nog wel: de heembindende histidines en de tryptofaan uit opdracht 12.11 staan in dezelfde kolommen.
+MB lijkt op elk groepslid minder dan de groepsleden op elkaar. Het aligneert nog wel: de heembindende histidines en de tryptofaan uit opdracht 12.15 staan in dezelfde kolommen.
 
 #### Veelgemaakte fouten
 
@@ -1562,7 +1720,7 @@ TGT G{rood:T}T ATA   Cys Val Ile   → {rood:missense}
 
 5.  Zoek op of je aminozuurpositie binnen een domein ligt.
 
-6.  Controleer met een MSA of de positie geconserveerd is (opdracht 12.11).
+6.  Controleer met een MSA of de positie geconserveerd is (opdracht 12.15).
 
 7.  Combineer: ligt de positie in een domein, is zij geconserveerd en verandert het aminozuurtype, dan is een effect waarschijnlijker.
 
@@ -1573,7 +1731,7 @@ TGT G{rood:T}T ATA   Cys Val Ile   → {rood:missense}
 | AMELX isovorm 1 (191 aa) | Amelogenin, smart00818 | 28 tot 191 |
 | HBB (147 aa)             | Hb-beta-like, cd08925  | 8 tot 146  |
 
-Bij HBB valt bijna het hele eiwit binnen het domein. De domeinnaam alleen zegt dan weinig; kijk ook naar conservering en naar de afstand tot het heem. InterPro markeert bij cd08925 de heembindende plaatsen en het contact met de andere ketens (tetramer interface). Voorbeeld: de proximale histidine (His93 in HGVS-telling, His92 zonder methionine) is in alle globines uit opdracht 12.11 gelijk en bindt het ijzer. Een missense-variant daar heeft vrijwel zeker effect.
+Bij HBB valt bijna het hele eiwit binnen het domein. De domeinnaam alleen zegt dan weinig; kijk ook naar conservering en naar de afstand tot het heem. InterPro markeert bij cd08925 de heembindende plaatsen en het contact met de andere ketens (tetramer interface). Voorbeeld: de proximale histidine (His93 in HGVS-telling, His92 zonder methionine) is in alle globines uit opdracht 12.15 gelijk en bindt het ijzer. Een missense-variant daar heeft vrijwel zeker effect.
 
 #### Veelgemaakte fouten
 
@@ -1674,7 +1832,7 @@ Het doorlopende voorbeeld is menselijk bèta-globine (HBB). Het laat zien hoe ee
 
 #### Stappenplan
 
-1.  Open [www.ensembl.org](https://www.ensembl.org/). Heb je alleen een sequentie gekregen? Zoek het gen dan eerst met BLAST (opdracht 12.9).
+1.  Open [www.ensembl.org](https://www.ensembl.org/). Heb je alleen een sequentie gekregen? Zoek het gen dan eerst met BLAST (opdracht 12.13).
 
 2.  Zoek op gennaam en kies de juiste soort (Human). Noteer bovenaan de genpagina: naam, Ensembl-ID, chromosoom, posities en streng (ring 1).
     ![Echte screenshot van de nieuwe Ensembl-genpagina van HBB: rode ring om de positie 11:5,225,464-5,229,395 in de genbalk](img/bioinformatica/e-1-stap-1.webp =1400x416)
@@ -1740,7 +1898,7 @@ NCBI geeft voor hetzelfde gen 5.225.464 tot 5.227.071. Ensembl telt langere tran
 5.  Klik op **Download paralogues** (ring 3) en kies FASTA. Download eiwit en coderend DNA.
     ![Schematische weergave van de tabel Paralogues in het Ensembl-archief release 116, met de echte waarden: ring 1 om Paralogues in het menu, ring 2 om de kolom Target %id, ring 3 om Download paralogues](img/bioinformatica/e-2-stap-2.webp =1400x1180)
 
-6.  Controleer elke keuze met BLASTp tegen menselijke eiwitten (opdracht 12.9). Noteer E-value, query cover en identiteit. Schrijf per gen één zin motivatie.
+6.  Controleer elke keuze met BLASTp tegen menselijke eiwitten (opdracht 12.13). Noteer E-value, query cover en identiteit. Schrijf per gen één zin motivatie.
 
 #### Stappenplan: orthologen in het archief
 
@@ -1790,7 +1948,7 @@ Target %id is het deel van het andere eiwit dat gelijk is aan HBB; Query %id het
 1.  Maak eiwit.fasta en cds.fasta met dezelfde genen in dezelfde volgorde.
 2.  Controleer de CDS: begint met ATG, lengte deelbaar door drie, eindigt op een stopcodon. Verwijder het stopcodon bij alle sequenties.
 3.  Controleer dat de vertaling van elke CDS gelijk is aan het eiwit.
-4.  Aligneer het eiwit met MUSCLE, MAFFT of Clustal Omega (opdracht 12.11).
+4.  Aligneer het eiwit met MUSCLE, MAFFT of Clustal Omega (opdracht 12.15).
 5.  Aligneer het DNA per codon, bijvoorbeeld met MUSCLE (Codons) in MEGA (opdracht 13.6).
 6.  Maak een screenshot van beide ruwe alignments.
 7.  Verwijder uiteinden waar niet alle sequenties aanwezig zijn.
@@ -1832,7 +1990,7 @@ Controle: 465 = 3 × 155 en 420 = 3 × 140. Dat het DNA precies drie keer zo lan
 
 #### Voorbeelduitwerking
 
-De kolomnummers verwijzen naar de eiwitalignment in opdracht 12.11.
+De kolomnummers verwijzen naar de eiwitalignment in opdracht 12.15.
 
 - **Goed, kolom 62 tot 70:** het motief KVKAHGKKV, met in kolom 66 de distale histidine. Die ligt bij het heem en stabiliseert gebonden zuurstof. Een verandering zou de functie direct schaden.
 - **Goed, kolom 91 tot 106:** het gebied LSELHCDKLHVDPENF in de bèta-achtige globines, met in kolom 95 de proximale histidine die het heemijzer bindt. Die histidine is in alle acht sequenties gelijk, ook in MB.

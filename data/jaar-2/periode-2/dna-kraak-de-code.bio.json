@@ -65,6 +65,14 @@
   {
    "les": 12,
    "na": "De E-value",
+   "kop": "Uit Brightspace: E-value, raw score en bit-score",
+   "md": "Brightspace heeft bij les 12 lespagina's over het lezen van een BLAST-uitslag. Hieronder de kern, in eigen woorden.\n\n**De drie delen van een uitslag.** Bovenaan de **Graphic Summary**: elke hit is een lijn onder de query, gekleurd naar score (zwart < 40, blauw 40–50, groen 50–80, roze/paars 80–200, rood ≥ 200 bits). Daaronder **Descriptions**, een tabel met per hit Max score, Total score, Query cover, E value, Per. Ident en Accession. Onderaan de **Alignments**. Elk deel klap je in en uit door op de titel te klikken.\n\n**Max score en Total score.** Max score is de score van de beste lokale alignment met die hit; Total score telt alle alignments met dezelfde hit op. Is er maar één alignment, dan zijn ze gelijk.\n\n**E-value.** Het aantal hits met minstens deze score dat je in een database van deze grootte door toeval verwacht. Hoe dichter bij 0, hoe significanter. Let op: een korte, bijna identieke alignment heeft tóch een vrij hoge E-value, omdat korte stukken vaak toevallig voorkomen. De standaarddrempel op de BLAST-pagina is 10; zet je hem hoger, dan krijg je meer zwakke hits te zien.\n\n**Raw score.** De som van de substitutiescores (uit een matrix als BLOSUM of PAM, bij DNA een vaste beloning en straf) min de gapkosten. Een gap van *n* posities kost G + L × n: een hoge openingsprijs G (10–15) en een lage verlengprijs L (1–2). Een mismatch of gap verlaagt de score. Lukt het echt niet, dan laat BLAST een slecht passend uiteinde weg: dat zag je bij de degeneratieve primer in opdracht 11.5.\n\n**Bit-score.** De raw score, genormaliseerd: S' = (λ × S − ln K) / ln 2, met λ en K uit het scoresysteem. Daardoor kun je bit-scores van verschillende scoresystemen vergelijken. Brightspace rekent een voorbeeld met λ = 1,37, K = 0,711 en S = 32 en komt op 62,2; met deze getallen krijg je zelf 63,7. Reken het na en noem het verschil als het in de les terugkomt.\n\n**Van bit-score naar E-value.** E = m × n / 2^S', met m de querylengte en n de totale databaselengte. De bit-score hangt niet af van de database, de E-value wel: dezelfde hit krijgt in een kleinere database een betere E-value. Elke bit erbij halveert E. Vuistregel: bij een goede hit is de bit-score ongeveer 2 × de alignmentlengte. Hogere bit-score, lagere E-value, betere hit.\n\n**Eiwit is lastiger dan DNA.** Bij eiwitten zijn er 20 aminozuren en 210 mogelijke paren (190 verschillende vervangingen plus 20 identieke). Een substitutiematrix geeft elk paar een score. PAM komt van Dayhoff (jaren zeventig): 1 PAM is één vervanging per 100 posities; bij 256 PAM is ongeveer 80% vervangen, maar tryptofaan, cysteïne en histidine blijven vaker staan omdat ze structuur of functie dragen. BLOSUM (Henikoff, 1992) komt uit blokken zonder gaps met een minimaal percentage identiteit: BLOSUM62 uit blokken met minstens 62% identiteit. Hoog BLOSUM-getal voor nauwe verwanten, hoog PAM-getal voor verre. BLASTp gebruikt standaard BLOSUM62 (te zien onder *Algorithm parameters*).\n",
+   "tag": "verplicht",
+   "noot": "Samengevat uit de lespagina's van les 12 op Brightspace (18 december 2026), in eigen woorden."
+  },
+  {
+   "les": 12,
+   "na": "Uit Brightspace: E-value",
    "kop": "Extra: de E-value lezen in een echte uitslag",
    "md": "De les leidt de E-value af vanuit kansrekening. Voor het lezen van een echte BLAST-uitslag helpen deze vuistregels:\n\n- **Kleiner is beter.** Onder ongeveer 1 × 10⁻⁵ noem je een treffer in de praktijk betekenisvol; boven 1 is het vrijwel zeker toeval.\n- **0,0** in de hit list betekent niet dat de kans nul is, maar dat hij kleiner is dan wat BLAST nog weergeeft (ongeveer 1 × 10⁻¹⁸⁰).\n- **Vergelijk E-values niet tussen zoekopdrachten** in verschillende databases: de E-value hangt af van de databasegrootte. Een tien keer grotere database geeft bij dezelfde score een tien keer hogere E-value.\n- **Kijk altijd ook naar query cover en identiteit.** Een lage E-value over 40 van de 800 basen zegt iets over dat stukje, niet over het hele gen.\n- Een korte query (bijvoorbeeld een primer) geeft altijd een hogere E-value. Gebruik daarvoor *Primer-BLAST* of de optie voor korte sequenties."
   },
@@ -135,7 +143,7 @@
    "titel": "Bèta-globine (HBB), eiwit",
    "uitleg": "NP_000509.1 · 147 aminozuren",
    "opdrachten": [
-    "12.9",
+    "12.13",
     "14.8"
    ]
   },
@@ -144,8 +152,43 @@
    "titel": "Acht globines, eiwit",
    "uitleg": "HBB, HBD, HBE1, HBG1, HBG2, HBA1, MB en muis Hbb-bt, met korte namen",
    "opdrachten": [
-    "12.11",
+    "12.15",
     "13.6"
+   ]
+  },
+  {
+   "bestand": "VWF-mrna.fasta",
+   "titel": "VWF, mRNA van de mens",
+   "uitleg": "NM_000552.5 · 8.830 nt",
+   "opdrachten": [
+    "12.4"
+   ]
+  },
+  {
+   "bestand": "VWF-mens-eiwit.fasta",
+   "titel": "VWF, eiwit van de mens",
+   "uitleg": "ENSP00000261405.5 · 2.813 aminozuren",
+   "opdrachten": [
+    "12.5",
+    "12.6",
+    "12.7"
+   ]
+  },
+  {
+   "bestand": "VWF-stompneusaap-eiwit.fasta",
+   "titel": "VWF, eiwit van de zwarte stompneusaap",
+   "uitleg": "ENSRBIP00000027817.1 · 2.813 aminozuren",
+   "opdrachten": [
+    "12.5",
+    "12.7"
+   ]
+  },
+  {
+   "bestand": "VWF-mens-en-stompneusaap.fasta",
+   "titel": "VWF mens en stompneusaap samen",
+   "uitleg": "beide eiwitten in één bestand, klaar voor Clustal Omega",
+   "opdrachten": [
+    "12.7"
    ]
   },
   {
@@ -161,11 +204,15 @@
   "11",
   "12.1",
   "12.2",
-  "12.3"
+  "12.3",
+  "12.4",
+  "12.5",
+  "12.6",
+  "12.7"
  ],
  "lesnoot": {
   "11": "De opdrachten van les 11 zijn de echte Brightspace-opdrachten. Lever ze in via LU1 Les 11 opdracht, vóór de volgende les. De uitwerkingen zijn zelf gemaakt: gebruik ze als controle en schrijf je inlevering in eigen woorden, met eigen screenshots.",
-  "12": "12.1 tot en met 12.3 zijn de drie oefenquizzen die sinds 18 december op Brightspace staan; de vragen zijn hier in eigen woorden samengevat. 12.4 tot en met 12.11 zijn zelf gemaakte oefenopdrachten op basis van de slides."
+  "12": "12.1 tot en met 12.7 staan sinds 18 december op Brightspace: drie oefenquizzen en het VWF-practicum (BLASTn, twee keer BLASTp en een multiple sequence alignment). De vragen zijn in eigen woorden samengevat. 12.8 tot en met 12.15 zijn zelf gemaakte oefenopdrachten op basis van de slides."
  },
  "checklist": [
   "Ik heb de opdrachttekst uit Brightspace gedownload en helemaal gelezen.",
@@ -416,6 +463,18 @@
        },
        "knop": "Naar opdracht 12.1"
       }
+     },
+     {
+      "tekst": "Het VWF-practicum: BLASTn van het mRNA, BLASTp mens tegen stompneusaap, BLASTp tegen alle eiwitten en een multiple sequence alignment (opdracht 12.4 tot en met 12.7).",
+      "tag": "verplicht",
+      "link": {
+       "route": "bio/opdrachten",
+       "params": {
+        "les": 12,
+        "op": "12.4"
+       },
+       "knop": "Naar opdracht 12.4"
+      }
      }
     ],
     "na": [
@@ -436,13 +495,13 @@
       }
      },
      {
-      "tekst": "Oefen met opdracht 12.4 tot en met 12.11: elk met een stappenplan en een uitwerking om je antwoord te controleren.",
+      "tekst": "Oefen met opdracht 12.8 tot en met 12.15: elk met een stappenplan en een uitwerking om je antwoord te controleren.",
       "tag": "zelf",
       "link": {
        "route": "bio/opdrachten",
        "params": {
         "les": 12,
-        "op": "12.4"
+        "op": "12.8"
        },
        "knop": "Naar de oefenopdrachten"
       }
