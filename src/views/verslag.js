@@ -20,8 +20,9 @@ const CHEV = `<svg class="vs-chev" width="12" height="12" viewBox="0 0 12 12" ar
 // "Les 3 – PCR en primer design" → nummer en titel apart, voor de inhoud.
 const lesDelen = t => { const m = /^Les\s+(\d+)\s*[–-]\s*(.+)$/.exec(t); return m ? { nr: m[1], titel: m[2] } : { nr: "", titel: t }; };
 
-// route: het scherm (voor de links in de inhoud), kop: de paginatitel, pad: welk bestand bij de module hoort.
-const lezer = ({ route, kop, pad }) => ({
+// route: het scherm (voor de links in de inhoud), kop: de paginatitel, pad: welk bestand bij de module hoort,
+// melding: optionele HTML die bovenaan de pagina staat, nog voordat het bestand geladen is.
+const lezer = ({ route, kop, pad, melding }) => ({
   async mount({ main, params, signal, zetUpdate }) {
     const m = app.mod;
     const bron = pad(m);
@@ -30,6 +31,7 @@ const lezer = ({ route, kop, pad }) => ({
         <h1 style="view-transition-name:titel">${esc(kop)}</h1>
         <p class="vs-mute vs-sub"><span style="view-transition-name:mod-${esc(m.id)}">${esc(m.titel)}</span> · ${esc(m.periode)}</p>
       </div></div>
+      ${melding ? melding(m) : ""}
       <div id="verslag-vak"><p class="vs-melding" role="status">Verslag laden…</p></div></div>`;
     const vak = $("#verslag-vak", main);
     if (!bron) { vak.innerHTML = `<div class="vs-box vs-melding"><p>Voor deze module is nog geen verslag.</p></div>`; return; }
@@ -157,4 +159,13 @@ const lezer = ({ route, kop, pad }) => ({
 });
 
 export default lezer({ route: "verslag", kop: "Verslag", pad: m => m.verslag });
-export const bioinformatica = lezer({ route: "bioinformatica", kop: "Bioinformatica", pad: m => m.verslag?.replace(/\.md$/, ".bioinformatica.md") });
+// Overgangstab: de opdrachten staan nu in het eigen kopje Bio-informatica links. Deze melding wijst daarheen.
+export const bioinformatica = lezer({
+  route: "bioinformatica", kop: "Bioinformatica", pad: m => m.verslag?.replace(/\.md$/, ".bioinformatica.md"),
+  melding: () => `<div class="vs-verhuisd" role="note">
+    <p><b>Verplaatst naar een eigen deel.</b> Bioinformatica heeft nu een eigen kopje links: <b>Bio-informatica</b>.
+    Daar staan de nieuwste opdrachten (ook die van les 12 op Brightspace), de agenda, de lesstof en de oefeningen.
+    Deze pagina blijft voorlopig staan, maar wordt niet meer als eerste bijgewerkt.</p>
+    <p><a href="${esc(link("bio/opdrachten"))}">Naar Bio-informatica › Opdrachten</a></p>
+  </div>`,
+});
