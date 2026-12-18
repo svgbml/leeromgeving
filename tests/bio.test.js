@@ -50,7 +50,7 @@ test("elke aanvulling landt in een bestaande les, op de bedoelde plek", () => {
     assert.ok(les, `les ${a.les} bestaat niet`);
     const i = les.secties.findIndex(s => s.kop === a.kop);
     assert.ok(i > 0, `${a.kop} staat er niet in`);
-    assert.equal(les.secties[i].tag, "zelf");
+    assert.equal(les.secties[i].tag, a.tag || "zelf");
     if (a.na) assert.ok(les.secties[i - 1].kop.startsWith(a.na), `${a.kop} staat niet na "${a.na}"`);
   }
 });
@@ -167,7 +167,7 @@ test("de vleugeltabel heeft bio, en geen andere vleugel is per module beperkt", 
 test("deelOpdrachten: elke opdracht van les 11 t/m 14 met stappenplan en uitwerking", () => {
   const op = deelOpdrachten(lees("data/verslagen/dna-kraak-de-code.bioinformatica.md"));
   assert.deepEqual(op.lessen.map(l => l.nr), [11, 12, 13, 14]);
-  assert.deepEqual(op.lessen.map(l => l.opdrachten.length), [6, 11, 7, 9]);
+  assert.deepEqual(op.lessen.map(l => l.opdrachten.length), [6, 15, 7, 9]);
   for (const l of op.lessen) for (const [i, o] of l.opdrachten.entries()) {
     assert.equal(o.nr, `${l.nr}.${i + 1}`, "opdrachten op volgorde");
     assert.ok(o.vraag.length > 20, `${o.nr} mist de vraag of inleiding`);
