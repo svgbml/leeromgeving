@@ -113,8 +113,10 @@ export function markdown(bron) {
       while (i < regels.length && isTabelRij(regels[i])) rijen.push(cellen(regels[i++]));
       // Google Docs exporteert een lege kopregel en zet de echte kop in de eerste rij.
       if (kopCellen.every(c => !c) && rijen.length) kopCellen = rijen.shift().map(c => c.replace(/^(\\?\*){2}|(\\?\*){2}$/g, ""));
+      // Kolomnaam per cel (platte tekst): op de telefoon staan cellen onder elkaar en is de kop niet zichtbaar.
+      const label = kopCellen.map(c => inline(c).replace(/<[^>]*>/g, "").replace(/"/g, "&quot;").trim());
       uit.push(`<div class="tabelwrap" tabindex="0"><table><thead><tr>${kopCellen.map(c => `<th scope="col">${inline(c)}</th>`).join("")}</tr></thead>
-        <tbody>${rijen.map(r => `<tr>${r.map(c => `<td>${inline(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`);
+        <tbody>${rijen.map(r => `<tr>${r.map((c, k) => `<td${k && label[k] ? ` data-kop="${label[k]}"` : ""}>${inline(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`);
       continue;
     }
 

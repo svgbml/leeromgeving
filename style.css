@@ -814,6 +814,7 @@ th,td{border-bottom-color:var(--line-zacht);overflow-wrap:anywhere}
 @media(max-width:900px){
   .tabelwrap table,.tabelwrap thead,.tabelwrap tbody,.tabelwrap tfoot,.tabelwrap tr,.tabelwrap th,.tabelwrap td{display:block;width:auto}
   .tabelwrap thead{position:absolute;left:-9999px}
+  .tabelwrap td[data-kop]::before{content:attr(data-kop) ": ";font-weight:600;color:var(--muted)}
   .tabelwrap tr{border-bottom:1px solid var(--line);padding:6px 0}
   .tabelwrap th,.tabelwrap td{border:0;padding:2px 12px;text-align:left}
 }

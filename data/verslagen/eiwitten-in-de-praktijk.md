@@ -53,6 +53,9 @@ Een paar praktische punten uit de weekplanning:
 
 ## **Les 1 – Eiwitten: vorm, functie en basisbiochemie**
 
+> [!NUT]
+> Eiwitten verraden waar een spoor vandaan komt. Met massaspectrometrie kun je bloed, speeksel en sperma herkennen aan kenmerkende eiwitten, ook als een gewone voortest geen uitsluitsel geeft ([Van Steendam 2013](https://pubmed.ncbi.nlm.nih.gov/22843116/)). DNA zegt van wie een spoor is, eiwit zegt wat het is.
+
 ### Waarom eiwitten?
 
 > [!KERN]
@@ -97,7 +100,7 @@ Negen aminozuren zijn essentieel: die kan het lichaam niet zelf maken en moeten 
 > Een keten van 150 aminozuren heeft 149 peptidebindingen; bij de vorming kwamen 149 watermoleculen vrij. Met een gemiddelde restmassa van 110 Da weegt het eiwit ongeveer 150 × 110 = 16 500 Da = {groen:16,5 kDa}.
 
 > [!LET OP] Veelgemaakte fout
-> N peptidebindingen bij n aminozuren tellen; het zijn er n − 1.
+> n peptidebindingen bij n aminozuren tellen; het zijn er n − 1.
 
 > [!VRAAG]
 > 1. Welke groepen reageren bij het vormen van een peptidebinding, en wat komt er vrij?
@@ -161,6 +164,13 @@ De pH bepaalt de lading van zure en basische zijketens. Bij de pH gelijk aan het
 - **Andere modificaties:** glycosylering (suikers), acetylering, en het afknippen van een stuk keten bij de activatie van verteringsenzymen.
 - **Membraaneiwitten en signalen:** een hormoon bindt een receptor; bij een G-eiwitgekoppelde receptor (GPCR) wordt via een G-eiwit het enzym adenylaatcyclase actief, dat veel cAMP (second messenger) maakt. cAMP activeert proteïnekinase A, dat weer veel doeleiwitten fosforyleert. Omdat elke stap een enzym is, wordt het signaal versterkt (amplificatie).
 
+**Verdieping: versterking in getallen**
+
+> [!VOORBEELD] Een vereenvoudigde cascade
+> 1 receptor activeert 10 G-eiwitten, elk zet 1 adenylaatcyclase aan, elk maakt 100 cAMP. Dat zijn 1000 moleculen cAMP. Per 4 cAMP komt één proteïnekinase A vrij met 2 actieve delen: 500 actieve delen. Elk fosforyleert 100 eiwitten: {groen:50.000 doelmoleculen} uit één hormoonmolecuul. De aantallen zijn gekozen om het principe te laten zien.
+
+Een signaal moet ook weer uit: GTP op het G-eiwit wordt gesplitst, fosfodiësterase breekt cAMP af en fosfatasen halen fosfaatgroepen weg. Cafeïne remt fosfodiësterase (naast zijn hoofdeffect op adenosinereceptoren). Choleratoxine houdt het G-eiwit vast in de aan-stand, waardoor darmcellen veel zout en water verliezen.
+
 > [!VRAAG]
 > 1. Waarom heeft een kleine hoeveelheid hormoon via een GPCR toch een groot effect?
 > 2. Welk enzym haalt een fosfaatgroep van een eiwit af?
@@ -171,6 +181,19 @@ De pH bepaalt de lading van zure en basische zijketens. Bij de pH gelijk aan het
 > Sequenties van genen en eiwitten zoek je op in databanken en vergelijk je met software; ook dat in-silico-werk is onderzoek.
 
 In de les werk je met NCBI, een van de grote databanken (naast bijvoorbeeld UniProt). Je zoekt de sequentie van een eiwit op, vergelijkt die met BLAST met verwante eiwitten en kijkt welke stukken geconserveerd zijn. Zo zie je ook wat het effect kan zijn van een mutatie op het eiwit. Leg vast welke databank, welke zoekterm en welke instellingen je gebruikte, zodat iemand anders je resultaat kan herhalen.
+
+**Verdieping: wat je in UniProt vindt**
+
+| Onderdeel | Wat het je vertelt |
+|---|---|
+| Function | wat het eiwit doet, met bronnen |
+| Subcellular location | cytosol, membraan of uitgescheiden: bepaalt hoe je het isoleert |
+| PTM / Processing | signaalpeptide, knipplaatsen, suikers: verklaart een andere massa op de gel |
+| Sequence | lengte en berekende massa per isovorm |
+| Variants | bekende mutaties en hun gevolg |
+
+> [!VOORBEELD] Massa schatten
+> Een aminozuur in een keten weegt gemiddeld 110 Da. Een eiwit van 430 aminozuren is dus ongeveer {groen:47 kDa}. Zie je op de gel 60 kDa, denk dan aan suikergroepen of een tag.
 
 > [!VRAAG] Controlevraag
 > Waarom is een aminozuur dat in alle verwante soorten hetzelfde is, waarschijnlijk belangrijk voor de functie?
@@ -1065,12 +1088,26 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 ## **Les 2 – Hart, vaten en bloed**
 
+> [!NUT]
+> Een ECG, bloeddruk en bloedbeeld zijn de eerste metingen bij een patiënt. Forensisch telt mee dat stoffen als koolmonoxide en insuline via het bloed werken en soms alleen aan te tonen zijn als het juiste monster op tijd is afgenomen.
+
 ### Transport in een groot lichaam
 
 > [!KERN]
 > Diffusie werkt alleen over korte afstanden; een groot dier heeft daarom een bloedsomloop die stoffen snel door het lichaam pompt.
 
 De tijd die diffusie kost, neemt toe met het kwadraat van de afstand. Over een paar micrometer (van capillair naar cel) gaat het snel, over centimeters zou het uren tot dagen duren. Het hart pompt bloed door de vaten (bulkstroom); pas in de capillairen gaat de uitwisseling met de weefsels weer via diffusie.
+
+**Verdieping: hoe traag is diffusie?**
+
+Vuistregel: t ≈ x² / (2D), met voor een kleine stof in water D ≈ 1 · 10⁻⁹ m²/s.
+
+> [!VOORBEELD]
+> - 10 µm (cel naast een capillair): (10⁻⁵)² / (2 · 10⁻⁹) = {groen:0,05 s}
+> - 1 mm: (10⁻³)² / (2 · 10⁻⁹) = 500 s, ruim {oranje:8 minuten}
+> - 1 cm: (10⁻²)² / (2 · 10⁻⁹) = 50.000 s, bijna {rood:14 uur}
+
+Tien keer zo ver kost honderd keer zoveel tijd. Daarom ligt vrijwel elke cel binnen ongeveer 100 µm van een capillair, en daarom moet een groeiende tumor nieuwe bloedvaten aantrekken.
 
 ### De dubbele bloedsomloop en het hart
 
@@ -1118,6 +1155,20 @@ Kleppen tussen boezems en kamers (AV-kleppen) en bij de uitgang van de kamers (h
 
 De sympathicus (noradrenaline, en adrenaline uit het bijniermerg) verhoogt de frequentie en de kracht; de parasympathicus (nervus vagus, acetylcholine) verlaagt de frequentie. Op een ECG zie je deze elektrische activiteit terug.
 
+**Verdieping: een ECG lezen**
+
+| Deel | Wat er gebeurt |
+|---|---|
+| P-top | boezems depolariseren |
+| PR-interval ({oranje:0,12–0,20 s}) | geleiding inclusief de vertraging in de AV-knoop |
+| QRS-complex (korter dan 0,12 s) | kamers depolariseren |
+| T-top | kamers repolariseren |
+
+De repolarisatie van de boezems valt in het QRS-complex en is niet apart te zien. Een lang PR-interval wijst op vertraagde AV-geleiding, een breed QRS op een geleidingsstoornis in de kamers ([Hegde 2026](https://pubmed.ncbi.nlm.nih.gov/31747210/)).
+
+> [!VOORBEELD] Hartfrequentie
+> Papiersnelheid 25 mm/s. Afstand tussen twee R-toppen: 20 mm = 0,80 s. Frequentie = 60 / 0,80 = {groen:75 slagen per minuut}.
+
 > [!VRAAG] Controlevraag
 > Wat zou er gebeuren als de AV-knoop de impuls niet vertraagt?
 
@@ -1157,6 +1208,25 @@ Bloeddruk noteer je als systolisch/diastolisch, bijvoorbeeld 120/80 mmHg. Bij ee
 - Witte bloedcellen: afweer (zie les 5 en 6).
 - Bloedplaatjes: stolling.
 
+**Verdieping: plasma, serum en de buis die je kiest**
+
+**Hematocriet** is het volumedeel rode bloedcellen: ongeveer 0,40–0,50 bij mannen en 0,35–0,45 bij vrouwen.
+
+| | {blauw:Plasma} | {paars:Serum} |
+|---|---|---|
+| Stolling | tegengehouden met een antistollingsmiddel | bloed is gestold |
+| Fibrinogeen | aanwezig | verbruikt |
+
+| Buis | Toevoeging | Waarvoor |
+|---|---|---|
+| Paars | EDTA (bindt Ca²⁺) | celtelling, DNA |
+| Lichtblauw | citraat | stollingsonderzoek |
+| Groen | heparine | klinische chemie |
+| Grijs | fluoride met oxalaat | glucose en alcohol: fluoride remt de glycolyse en microbiële activiteit |
+
+> [!LET OP]
+> Zonder fluoride daalt de glucose in de buis, omdat bloedcellen doorgaan met glycolyse. Heparine kan een PCR remmen; kies voor DNA-onderzoek daarom EDTA.
+
 ### Hormonen en signalering
 
 > [!KERN]
@@ -1170,6 +1240,18 @@ Bloeddruk noteer je als systolisch/diastolisch, bijvoorbeeld 120/80 mmHg. Bij ee
 | Snelheid | seconden tot minuten | uren |
 
 De fight-or-flightreactie is een voorbeeld: adrenaline laat het hart sneller kloppen, de luchtwegen verwijden en glycogeen in de lever afbreken.
+
+**Verdieping: insuline als bewijs**
+
+Het lichaam maakt insuline uit pro-insuline. Daarbij komt {oranje:C-peptide} vrij, in dezelfde hoeveelheid als insuline. Farmaceutische insuline bevat geen C-peptide.
+
+| Insuline | C-peptide | Verklaring bij een lage glucose |
+|---|---|---|
+| hoog | hoog | eigen aanmaak: tumor van de alvleesklier of tabletten die de afgifte stimuleren |
+| {rood:hoog} | {rood:laag} | {rood:insuline van buiten: ingespoten} |
+| laag | laag | andere oorzaak |
+
+Moord met insuline is zeldzaam: een overzicht uit 2009 vond wereldwijd 66 zaken. Een zeer hoge insulinespiegel met een niet aantoonbaar C-peptide is daarbij het beslissende patroon ([Marks 2009](https://pubmed.ncbi.nlm.nih.gov/20355194/)).
 
 > [!VRAAG] Controlevraag
 > Waarom werkt adrenaline sneller dan cortisol?
@@ -1948,12 +2030,25 @@ De fight-or-flightreactie is een voorbeeld: adrenaline laat het hart sneller klo
 
 ## **Les 3 – Nieren en longen**
 
+> [!NUT]
+> Nieren en longen houden bloed-pH en osmolariteit constant. Afwijkingen in creatinine, ureum of bloedgassen zijn vaak de eerste aanwijzing voor een vergiftiging of orgaanfalen.
+
 ### Osmoregulatie
 
 > [!KERN]
 > Het lichaam houdt de osmolariteit van het bloed rond {oranje:290–300 mOsm/L}. Water verplaatst zich door osmose naar de kant met de hoogste osmolariteit.
 
 In een hypertone omgeving verliest een cel water en krimpt; in een hypotone omgeving neemt hij water op en zwelt (en kan een dierlijke cel barsten). Dieren lossen hun stikstofhoudend afval op verschillende manieren op: waterdieren scheiden vaak ammoniak uit, zoogdieren ureum, vogels en reptielen urinezuur (dat weinig water kost).
+
+**Verdieping: de osmol gap**
+
+Je kunt de osmolariteit schatten uit de belangrijkste stoffen: 2 × [Na⁺] + [glucose] + [ureum], alles in mmol/L.
+
+> [!VOORBEELD]
+> Na⁺ 140, glucose 5, ureum 5: 2 × 140 + 5 + 5 = {groen:290 mOsm/kg}.
+> Meet het lab 340, dan is er een verschil van {rood:50}: er zit een stof in het bloed die je niet hebt meegeteld.
+
+Een grote osmol gap past bij alcoholen zoals ethanol, methanol of ethyleenglycol (antivries). Het is een snelle aanwijzing; de stof zelf toon je aan met gaschromatografie ([Najem 2024](https://pubmed.ncbi.nlm.nih.gov/33620841/)).
 
 ### De nier en het nefron
 
@@ -2039,12 +2134,32 @@ Lucht gaat via luchtpijp, bronchiën en bronchiolen naar de alveoli. Die hebben 
 - Bohr-effect: bij een lagere pH (meer CO₂, melkzuur) daalt de affiniteit; de curve schuift naar rechts en werkende spieren krijgen extra zuurstof.
 - CO₂: ongeveer 70% als HCO₃⁻ (gevormd in de rode bloedcel door koolzuuranhydrase), de rest gebonden aan hemoglobine of opgelost.
 
+**Verdieping: zuurstof in getallen, en koolmonoxide**
+
+> [!VOORBEELD] Hoeveel O₂ zit er in een liter bloed?
+> 150 g hemoglobine × 1,34 mL O₂ per gram × 98% verzadiging = {groen:197 mL}. Opgelost in plasma: ongeveer 3 mL. Hemoglobine vervoert dus bijna 99%.
+
+Koolmonoxide (CO) bindt op dezelfde plaats als O₂, met een meer dan {rood:tweehonderd keer} hogere affiniteit. Het richt op twee manieren schade aan: er is minder plaats voor O₂, en de overgebleven O₂ laat slechter los, waardoor de curve naar {oranje:links} schuift ([McMahon 2025](https://pubmed.ncbi.nlm.nih.gov/28613491/)). Dat laatste is het omgekeerde van het Bohr-effect ([Benner 2023](https://pubmed.ncbi.nlm.nih.gov/30252284/)).
+
+> [!LET OP]
+> Een gewone saturatiemeter ziet COHb aan voor oxyhemoglobine en geeft een normale waarde. Je meet COHb met een CO-oximeter in bloed. Bij een overledene kan een kersrode kleur van de lijkvlekken op CO wijzen.
+
 ### Regeling van de ademhaling
 
 > [!KERN]
 > De ademhaling wordt vooral geregeld op het CO₂-gehalte (de pH) van het bloed, door het ademcentrum in de hersenstam.
 
 Een stijgend CO₂ verlaagt de pH van bloed en hersenvloeistof. Sensoren in het verlengde merg merken dat en het ademcentrum laat sneller en dieper ademen. Sensoren in de aorta en halsslagaders meten ook O₂; een laag zuurstofgehalte wordt pas bij een sterke daling een belangrijke prikkel. Dit is negatieve terugkoppeling (homeostase).
+
+**Verdieping: drie situaties doorredeneren**
+
+| Situatie | Wat verandert | Reactie |
+|---|---|---|
+| Adem inhouden | CO₂ stijgt, pH daalt | sterke drang om te ademen |
+| Vooraf hyperventileren en dan duiken | CO₂ is kunstmatig laag | de prikkel komt te laat; O₂ kan zo ver dalen dat je {rood:bewusteloos raakt vóór je moet ademen} |
+| Diepe metabole acidose | pH laag door zuur, niet door CO₂ | snel en diep ademen (kussmaul) om CO₂ kwijt te raken |
+
+Opioïden dempen het ademcentrum: het reageert minder op CO₂. Bij een overdosis is ademstilstand daarom de doodsoorzaak. Naloxon verdringt het opioïde van de receptor.
 
 > [!VRAAG]
 > 1. Waarom is het Bohr-effect nuttig voor een spier die hard werkt?
@@ -3082,6 +3197,9 @@ These sensors exert secondary control over breathing
 
 ## **Les 4 – Neurologie**
 
+> [!NUT]
+> Veel gifstoffen werken op zenuwen. Zenuwgassen en sommige insecticiden remmen acetylcholinesterase. Acetylcholine blijft dan in de synaps en spieren en klieren worden voortdurend geprikkeld ([Schaffer 2025](https://pubmed.ncbi.nlm.nih.gov/29630210/)). Je begrijpt zo'n vergiftiging pas als je de synaps stap voor stap kent.
+
 ### Bouw van het zenuwstelsel
 
 > [!KERN]
@@ -3114,6 +3232,18 @@ These sensors exert secondary control over breathing
 *Een piramidecel met cellichaam en vertakte uitlopers. Foto: MethoxyRoxy, CC BY-SA 2.5, Wikimedia Commons.*
 
 Typen neuronen: sensorische neuronen, schakelneuronen (interneuronen) en motorische neuronen. Gliacellen: astrocyten (ondersteuning, ionbalans, bloed-hersenbarrière), oligodendrocyten (myeline in het CZS), Schwanncellen (myeline in het PZS) en microglia (afweer en opruimen).
+
+**Verdieping: optellen bij de axonheuvel**
+
+Een neuron krijgt duizenden signalen tegelijk. Prikkelende signalen (EPSP) brengen de membraanpotentiaal dichter bij de drempel, remmende (IPSP) verder weg.
+
+- **Temporele sommatie:** één synaps vuurt snel achter elkaar.
+- **Spatiële sommatie:** meerdere synapsen vuren tegelijk.
+
+> [!VOORBEELD]
+> Rust −70 mV, drempel −55 mV. Vier EPSP's van +5 mV en één IPSP van −3 mV: −70 + 20 − 3 = {groen:−53 mV}. Dat is boven de drempel, dus er volgt een actiepotentiaal. Met twee IPSP's is het −56 mV: {rood:geen signaal}.
+
+Een actiepotentiaal is alles of niets. Een sterkere prikkel geeft geen grotere, maar {oranje:vaker} een actiepotentiaal.
 
 ### Rustpotentiaal en actiepotentiaal
 
@@ -3157,6 +3287,16 @@ Tijdens de refractaire periode kunnen de Na⁺-kanalen niet meteen opnieuw open;
 > Myeline isoleert het axon; de actiepotentiaal springt van knoop van Ranvier naar knoop (saltatoire geleiding) en gaat daardoor veel sneller.
 
 Alleen in de knopen van Ranvier zitten Na⁺-kanalen en kan de membraan depolariseren. Een andere evolutionaire oplossing voor snelle geleiding is een dikker axon, zoals de reuzenaxonen van inktvissen. Bij multiple sclerose wordt de myeline in het CZS aangetast en verloopt de geleiding trager of valt uit.
+
+**Verdieping: snelheid en blokkade**
+
+| Vezel | Diameter | Myeline | Snelheid |
+|---|---|---|---|
+| Motorische zenuw (Aα) | 12–20 µm | dik | 70–120 m/s |
+| Scherpe pijn (Aδ) | 1–5 µm | dun | 5–30 m/s |
+| Doffe pijn (C) | minder dan 1,5 µm | geen | 0,5–2 m/s |
+
+Stoot je je teen, dan voel je daarom eerst een scherpe en pas daarna een zeurende pijn. Tetrodotoxine uit de kogelvis blokkeert de spanningsafhankelijke Na⁺-kanalen: er ontstaat geen actiepotentiaal meer, en verlamming van de ademspieren kan dodelijk zijn ([Kotipoyina 2023](https://pubmed.ncbi.nlm.nih.gov/29939536/)). Lokale verdoving zoals lidocaïne werkt op dezelfde kanalen, maar plaatselijk en omkeerbaar. Bij multiple sclerose is niet het kanaal maar de isolatie beschadigd ([Tafti 2024](https://pubmed.ncbi.nlm.nih.gov/29763024/)).
 
 ### De chemische synaps
 
@@ -3804,6 +3944,9 @@ The summed effect of EPSPs and IPSPs determines whether an axon hillock will rea
 
 ## **Les 5 – Immunologie deel 1**
 
+> [!NUT]
+> Het immuunsysteem levert ook het gereedschap van het lab: antilichamen. ELISA, western blot, immunohistochemie en een zwangerschapstest gebruiken allemaal dat één antilichaam precies één epitoop herkent.
+
 ### Eisen aan een afweersysteem en de eerste verdedigingslinie
 
 > [!KERN]
@@ -3814,6 +3957,17 @@ The summed effect of EPSPs and IPSPs determines whether an axon hillock will rea
 | Fysiek | huid, slijmvliezen met slijm en trilharen |
 | Chemisch | zuur zweet en maagzuur, lysozym in tranen en speeksel, antimicrobiële peptiden |
 | Biologisch | de normale bacteriële flora die ziekteverwekkers verdringt |
+
+**Verdieping: aangeboren tegenover verworven**
+
+| | {blauw:Aangeboren} | {paars:Verworven (adaptief)} |
+|---|---|---|
+| Snelheid | minuten tot uren | dagen bij een eerste contact |
+| Herkent | algemene patronen (PAMP's), zoals LPS of dubbelstrengs RNA | één specifiek epitoop |
+| Receptoren | vast in het genoom, zoals Toll-like receptoren | per cel anders door herschikking |
+| Geheugen | nauwelijks | {groen:ja} |
+
+De eerste linie faalt vooral waar de barrière weg is: brandwonden, een infuus of een beademingsbuis. Daarom zijn dat in het ziekenhuis bekende bronnen van infecties.
 
 ### Aangeboren (innate) afweer
 
@@ -3854,6 +4008,16 @@ Daarnaast zijn er antimicrobiële eiwitten: interferonen (waarschuwen buurcellen
 - **Diversiteit:** tijdens de rijping knipt elke B- of T-cel willekeurig één V-, (D-) en J-segment aan elkaar. Bijvoorbeeld 40 V × 25 D × 6 J = 6000 zware ketens en 40 V × 5 J = 200 lichte ketens geeft 1,2 miljoen combinaties; door onnauwkeurig koppelen nog veel meer.
 - **B-celreceptor** bindt antigeen in zijn oorspronkelijke vorm. **T-celreceptor** herkent alleen een peptide dat op een MHC-molecuul wordt gepresenteerd.
 
+**Verdieping: lineaire en conformationele epitopen**
+
+| | Lineair epitoop | Conformationeel epitoop |
+|---|---|---|
+| Bestaat uit | aminozuren achter elkaar in de keten | aminozuren die door vouwing bij elkaar komen |
+| Na denaturatie | {groen:nog herkenbaar} | {rood:verdwenen} |
+| Geschikt antilichaam voor | western blot na SDS-PAGE | ELISA of kleuring van gevouwen eiwit |
+
+Dit verklaart een bekend probleem: een antilichaam dat in ELISA goed werkt, kan in een western blot niets laten zien. Kijk dus in de bijsluiter voor welke techniek het gevalideerd is. Een {oranje:polyklonaal} antilichaam herkent meerdere epitopen en is robuuster; een {oranje:monoklonaal} herkent er één en is specifieker.
+
 ### Adaptieve afweer: T-cellen
 
 > [!KERN]
@@ -3865,6 +4029,16 @@ Daarnaast zijn er antimicrobiële eiwitten: interferonen (waarschuwen buurcellen
 | Herkent | peptide op {blauw:MHC I} | peptide op {paars:MHC II} |
 | MHC zit op | vrijwel alle cellen met een kern | antigeenpresenterende cellen (dendritische cel, macrofaag, B-cel) |
 | Actie | perforine en granzymen → apoptose van de doelcel | cytokinen die B-cellen en cytotoxische T-cellen activeren |
+
+**Verdieping: van infectie tot gedode cel**
+
+1. Een dendritische cel neemt een virusdeeltje op en reist naar de lymfeklier.
+2. Ze toont peptiden op MHC II aan T-helpercellen en op MHC I aan cytotoxische T-cellen.
+3. De T-cel heeft {oranje:twee signalen} nodig: herkenning van het peptide én een costimulerend signaal (CD28 met B7). Alleen signaal 1 schakelt de cel juist uit.
+4. T-helpercellen geven cytokinen af, zoals IL-2; de passende T-cellen delen.
+5. Een cytotoxische T-cel vindt een lichaamscel met hetzelfde peptide op MHC I en doodt die met perforine en granzymen.
+
+De hoofdregel is: eiwitten die in de cel gemaakt zijn, komen op MHC I; eiwitten die van buiten zijn opgenomen, op MHC II. Hiv infecteert CD4-cellen. Zonder hulp van die cellen valt de rest van de adaptieve afweer ook uit.
 
 > [!LET OP] Veelgemaakte fout
 > CD4 en CD8 omwisselen. Ezelsbruggetje: 4 × 2 = 8 en 8 × 1 = 8: CD4 hoort bij MHC II, CD8 bij MHC I.
@@ -3879,6 +4053,14 @@ Daarnaast zijn er antimicrobiële eiwitten: interferonen (waarschuwen buurcellen
 > Een B-cel die zijn antigeen bindt en hulp krijgt van een T-helpercel, deelt en wordt plasmacel (maakt antilichamen) of geheugencel.
 
 Antilichamen werken door neutralisatie (virussen en toxines blokkeren), opsonisatie (bacteriën bedekken zodat fagocyten ze beter opnemen), agglutinatie (antigenen aan elkaar koppelen) en complementactivatie. Ze werken vooral tegen ziekteverwekkers buiten de cellen (humorale afweer); T-cellen ruimen de geïnfecteerde cellen op (cellulaire afweer).
+
+**Verdieping: antilichamen worden steeds beter**
+
+- **Affiniteitsrijping:** in de lymfeklier krijgen delende B-cellen kleine mutaties in het bindende deel. Cellen die het antigeen sterker binden, overleven. Bij een tweede contact zijn de antilichamen daardoor beter, niet alleen talrijker.
+- **Klassewisseling:** de B-cel verandert het constante deel, bijvoorbeeld van IgM naar IgG. Het epitoop dat ze herkent, blijft hetzelfde.
+
+> [!VOORBEELD] Titer
+> Een serum wordt verdund: 1:100, 1:200, 1:400, 1:800, 1:1600. Tot en met 1:800 is de test positief. De titer is {groen:800}. Een viervoudige stijging tussen twee monsters met enkele weken ertussen wijst op een recente infectie; één losse titer zegt weinig.
 
 > [!VRAAG] Controlevraag
 > Waarom is de T-helpercel nodig voor zowel de humorale als de cellulaire afweer?
@@ -4475,12 +4657,31 @@ The humoral response is characterized by secretion of antibodies by B cells
 
 ## **Les 6 – Immunologie deel 2**
 
+> [!NUT]
+> Bloedgroepen beslissen over leven en dood bij een transfusie. Een fout in de identificatie van patiënt of buis is een belangrijke oorzaak van ernstige transfusiereacties ([Suddock 2023](https://pubmed.ncbi.nlm.nih.gov/29489247/)). Goed etiketteren is dus onderdeel van de test.
+
 ### Rijping en zelftolerantie
 
 > [!KERN]
 > B-cellen rijpen in het beenmerg, T-cellen in de thymus. Cellen die sterk op lichaamseigen moleculen reageren, worden daar opgeruimd.
 
 Zo ontstaat zelftolerantie. Gaat dit mis, dan kan een auto-immuunziekte ontstaan (bijvoorbeeld diabetes type 1). Rijpe lymfocyten circuleren door bloed en lymfe en verzamelen zich in lymfeklieren, milt en tonsillen, waar ze antigeen tegenkomen.
+
+**Verdieping: twee examens in de thymus**
+
+| Selectie | Vraag | Uitslag |
+|---|---|---|
+| Positief | bindt de receptor aan eigen MHC? | nee: cel sterft |
+| Negatief | bindt hij te sterk aan een eigen peptide? | ja: cel sterft of wordt een regulatoire T-cel |
+
+Wat door de mazen glipt, wordt buiten de thymus afgeremd: cellen zonder costimulatie vallen stil en regulatoire T-cellen onderdrukken de rest. Schieten beide tekort, dan ontstaat auto-immuniteit ([Kurup 2022](https://pubmed.ncbi.nlm.nih.gov/35015443/)).
+
+| Ziekte | Doelwit |
+|---|---|
+| Diabetes type 1 | β-cellen in de alvleesklier |
+| Myasthenia gravis | acetylcholinereceptor op de spier |
+| Ziekte van Graves | TSH-receptor; het antilichaam {oranje:activeert} hem |
+| Multiple sclerose | myeline in het CZS |
 
 ### Klonale selectie en geheugen
 
@@ -4531,6 +4732,16 @@ Zo ontstaat zelftolerantie. Gaat dit mis, dan kan een auto-immuunziekte ontstaan
 
 **Groepsimmuniteit.** Als genoeg mensen immuun zijn, kan een ziekteverwekker zich nauwelijks verspreiden en worden ook niet-gevaccineerden beschermd. Bij een zeer besmettelijke ziekte als mazelen moet ongeveer 95% immuun zijn; zakt de vaccinatiegraad daaronder, dan komen uitbraken terug.
 
+**Verdieping: de drempel voor groepsimmuniteit berekenen**
+
+Drempel = 1 − 1/R₀, met R₀ het aantal mensen dat één patiënt besmet als niemand immuun is.
+
+> [!VOORBEELD] Mazelen
+> R₀ wordt vaak op 12 tot 18 geschat ([Guerra 2017](https://pubmed.ncbi.nlm.nih.gov/28757186/)). 1 − 1/12 = {groen:92%} en 1 − 1/18 = {groen:94%}. Omdat een vaccin niet bij iedereen aanslaat, streef je naar 95% gevaccineerd.
+> Bij R₀ = 3 is de drempel maar 67%.
+
+Passieve immuniteit gebruik je als er geen tijd is om zelf antilichamen te maken: antiserum na een slangenbeet, of antilichamen tegen rabiës direct na een beet, samen met het vaccin.
+
 ### Afstoting, bloedgroepen en transplantatie
 
 > [!KERN]
@@ -4562,6 +4773,17 @@ Bij een transplantatie wordt gezocht naar een donor met zoveel mogelijk dezelfde
 4. Bij een reactie in het hele lichaam kan anafylactische shock ontstaan; behandeling met adrenaline.
 
 NK-cellen en cytotoxische T-cellen kunnen tumorcellen doden; tumoren ontsnappen soms door minder MHC I te tonen of de afweer te remmen. Nieuwe behandelingen zetten het eigen afweersysteem weer tegen de tumor in.
+
+**Verdieping: vier typen overgevoeligheid**
+
+| Type | Via | Snelheid | Voorbeeld |
+|---|---|---|---|
+| I | IgE en mestcellen | minuten | hooikoorts, anafylaxie |
+| II | IgG of IgM op een cel | uren | transfusie met de verkeerde bloedgroep |
+| III | neergeslagen immuuncomplexen | uren tot dagen | serumziekte |
+| IV | T-cellen, geen antilichamen | 1 tot 3 dagen | nikkelallergie, tuberculinetest |
+
+**Anafylaxie achteraf aantonen.** Histamine verdwijnt binnen een uur uit het bloed. Tryptase uit dezelfde mestcellen blijft langer aantoonbaar ([McLendon 2023](https://pubmed.ncbi.nlm.nih.gov/29489197/)). Bij overledenen is de uitslag lastig: in een onderzoek had ruim de helft van de niet-verdachte sterfgevallen ook een verhoogde waarde. Pas boven 110 µg/L in aortabloed was de specificiteit 92%, en de auteurs raden af op deze test alleen te vertrouwen ([McLean-Tooke 2014](https://pubmed.ncbi.nlm.nih.gov/23940134/)).
 
 > [!VRAAG]
 > 1. Waarom lijkt de reactie op een nieuw antigeen op dag 28 op een primaire respons?
@@ -4910,6 +5132,9 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 ## **Les 7 – Onderzoeksplan: informatietrechter**
 
+> [!NUT]
+> Een onderzoeksplan dwingt je om de vraag, de controles en de analyse vast te leggen vóór je gegevens hebt. Wie pas achteraf kiest wat hij vergelijkt, vindt altijd wel iets.
+
 ### Waarom een onderzoeksplan?
 
 > [!KERN]
@@ -4918,6 +5143,18 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 Schrijven helpt je om gestructureerd voor te bereiden, vast te leggen wat je deed en zag, en uit te leggen wat het betekent. Zo weet je wat je moet doen, werk je snel en gericht, kan jij of een ander het experiment herhalen en kun je je conclusies onderbouwen tegenover een leidinggevende of opdrachtgever.
 
 In LU3 kies je een project: biotechnologie (bijvoorbeeld *E. coli* als eiwitfabriek voor een cashewallergeen), oncologie (in welk stadium van kanker een cel zich bevindt) of infectieziekten (wanneer een bacterie toxines maakt). Het onderzoeksplan lever je in week 8 in; daarna volgt een mondeling assessment.
+
+**Verdieping: haalbaarheid toetsen**
+
+Loop deze vragen langs vóór je begint te schrijven:
+
+| Vraag | Als het antwoord nee is |
+|---|---|
+| Kan het binnen de beschikbare dagdelen, met incubaties erbij? | schrap een vergelijking, niet de controles |
+| Is er materiaal voor minstens drie herhalingen? | beperk het aantal condities |
+| Meet de methode in het verwachte concentratiebereik? | plan een verdunningsreeks of kies een andere methode |
+| Weet je welke uitkomst je hypothese zou weerleggen? | herschrijf de hypothese |
+| Is er een plan als stap 1 mislukt? | regel een reservemonster of een bekende standaard |
 
 ### Opbouw van het onderzoeksplan
 
@@ -4937,6 +5174,16 @@ In LU3 kies je een project: biotechnologie (bijvoorbeeld *E. coli* als eiwitfabr
 | Bijlagen | samenvatting veiligheidsvoorschriften, originele protocollen |
 
 **Titel.** Kies een informatieve titel, niet ‘Project periode 3’ maar bijvoorbeeld ‘Productie van een cashewallergeen in *E. coli* en detectie met ELISA’.
+
+**Verdieping: titels vergelijken**
+
+| Titel | Oordeel |
+|---|---|
+| "Project infectieziekten" | {rood:zegt niets over de inhoud} |
+| "Onderzoek naar *S. aureus*" | {oranje:onderwerp wel, vraag niet} |
+| "Invloed van de temperatuur op de enterotoxineproductie van *S. aureus*, gemeten met ELISA" | {groen:variabele, uitkomst, organisme en methode} |
+
+Schrijf de onderdelen niet in de volgorde waarin ze staan. Werk van doel naar hypothese, experimentele opzet, flowschema, protocollen en achtergrond; de inleiding en de titel schrijf je het laatst.
 
 ### De theoretische achtergrond en de informatietrechter
 
@@ -5169,12 +5416,26 @@ Eisen aan een goede TA:
 
 ## **Les 8 – Onderzoeksplan: doel en hypothese**
 
+> [!NUT]
+> Een toetsbare hypothese en betrouwbare bronnen bepalen of anderen je conclusie accepteren. In een forensisch rapport vergelijk je zelfs altijd twee hypothesen: hoe waarschijnlijk zijn de bevindingen als de verdachte de bron is, en als dat iemand anders is?
+
 ### Doelstelling: onderzoek en experiment
 
 > [!KERN]
 > De doelstelling van het onderzoek gaat over het geheel; elk experiment heeft een eigen, kleiner doel. Samen moeten de experimentdoelen het onderzoeksdoel dekken.
 
 Voorbeeld: onderzoeksdoel ‘bepalen onder welke omstandigheden *S. aureus* enterotoxine maakt’; experimentdoel ‘de enterotoxineconcentratie in het medium bepalen met ELISA na 24 uur groei bij 25 en 37 °C’. Een ander voorbeeld van een experimentdoel: ethanol isoleren uit bloedplasma.
+
+**Verdieping: een onderzoeksdoel opdelen**
+
+> [!VOORBEELD] Onderzoeksdoel: "Bepalen of *S. aureus* bij 37 °C meer enterotoxine maakt dan bij 25 °C"
+> | Experiment | Eigen doel | Levert |
+> |---|---|---|
+> | 1. Groeicurve | bepalen wanneer beide kweken dezelfde celdichtheid hebben | eerlijk vergelijkingsmoment |
+> | 2. ELISA | enterotoxine in het supernatant meten | ng/mL per kweek |
+> | 3. Kiemgetal | aantal cellen bepalen | toxine per cel |
+
+Zonder experiment 1 en 3 meet je misschien alleen dat er bij 37 °C meer bacteriën zijn. De deeldoelen sluiten die andere verklaring uit.
 
 ### Een goede hypothese
 
@@ -5190,6 +5451,15 @@ Voorbeeld: onderzoeksdoel ‘bepalen onder welke omstandigheden *S. aureus* ente
 
 Een hypothese moet ook fout kunnen blijken. Een verworpen hypothese is een resultaat, geen mislukt onderzoek.
 
+**Verdieping: een zwakke hypothese verbeteren**
+
+> [!VOORBEELD] In drie stappen
+> 1. {rood:"Temperatuur heeft invloed op de bacterie."} Welke invloed, op wat?
+> 2. {oranje:"Bij 37 °C groeit de bacterie sneller."} Er is een richting, maar nog geen reden of maat.
+> 3. {groen:"Bij 37 °C is de verdubbelingstijd minstens twee keer zo kort als bij 25 °C, omdat 37 °C dicht bij het optimum van *S. aureus* ligt."} Richting, maat en reden.
+
+Een verwachting dat er **geen** verschil is, kun je met een gewone toets niet bewijzen. Formuleer dan welk verschil nog onbelangrijk is, en laat zien dat het betrouwbaarheidsinterval daarbinnen valt.
+
 ### Bronnen zoeken en beoordelen
 
 > [!KERN]
@@ -5199,6 +5469,18 @@ Een hypothese moet ook fout kunnen blijken. Een verworpen hypothese is een resul
 - Zoek gericht in Google Scholar of Kaluga.
 - Beoordeel: wie is de auteur, is het gepubliceerd in een vaktijdschrift, is het recent, sluit het aan bij jouw onderwerp?
 - Gebruik bronnen uit de literatuurlijst van Wikipedia alleen als je ze zelf hebt gelezen.
+
+**Verdieping: gericht zoeken**
+
+| Techniek | Voorbeeld |
+|---|---|
+| Exacte woordgroep | "staphylococcal enterotoxin" |
+| Combineren | enterotoxin AND temperature AND ELISA |
+| Synoniemen | (qPCR OR "real-time PCR") |
+| In de titel (PubMed) | enterotoxin[Title] |
+| Vooruit zoeken | "Geciteerd door" in Google Scholar: nieuwer werk dat op een artikel voortbouwt |
+
+**Soorten bronnen.** Een primaire bron is het onderzoek zelf. Een review vat er veel samen en is een goed begin. Een preprint is nog niet door vakgenoten beoordeeld; vermeld dat erbij. Verwijs voor een meetwaarde naar het oorspronkelijke artikel, niet naar de review die het aanhaalt.
 
 ### Plagiaat, citeren en parafraseren
 
@@ -5222,6 +5504,17 @@ Uitgangspunt is het auteursrecht: intellectueel werk is automatisch beschermd, e
 > In de maatschappelijke verantwoording laat je zien hoe je project samenhangt met duurzame ontwikkeling.
 
 De 17 Sustainable Development Goals van de VN (169 subdoelen, ondertekend door 193 lidstaten) lopen tot 2030. Je onderzoekt welke SDG’s je project raakt, bijvoorbeeld via de toepassing (gezondheid, voedselveiligheid) of de productie (materiaal, energie, afval). Er is vaak geen goed of fout, zolang je het onderbouwt. Systeemdenken betekent dat je naar de hele levenscyclus van een product kijkt, van grondstof tot afval; in het lab gaat de grootste impact vaak over ‘spullen’ (wegwerpplastic, koeling, chemisch afval).
+
+**Verdieping: concreet maken in het lab**
+
+| Keuze | Effect | Voorwaarde |
+|---|---|---|
+| −80 °C-vriezer op −70 °C | duidelijk lager stroomverbruik | controleer of het monster dat verdraagt |
+| Kleiner reactievolume (25 naar 10 µL PCR) | minder reagens en plastic | valideer eerst de gevoeligheid |
+| Glazen pipetten autoclaveren | minder wegwerpplastic | kost water en energie; niet bij DNA-werk |
+| Minder schadelijke DNA-kleurstof dan ethidiumbromide | minder gevaarlijk afval | controleer de gevoeligheid |
+
+Benoem ook de keerzijde. In een forensisch DNA-lab zijn wegwerpmaterialen nodig tegen contaminatie; daar is hergebruik geen verbetering.
 
 > [!VRAAG]
 > 1. Waarom is ‘we gaan de concentratie bepalen’ geen hypothese?
@@ -5706,6 +5999,9 @@ De 17 Sustainable Development Goals van de VN (169 subdoelen, ondertekend door 1
 
 ## **Les 9 – Onderzoeksplan: materiaal en methode**
 
+> [!NUT]
+> Een protocol is goed als een collega het zonder jou kan uitvoeren. In geaccrediteerde labs is dat een eis: elke stap, elk apparaat en elke afwijking moet te herleiden zijn.
+
 ### De experimentele opzet
 
 > [!KERN]
@@ -5715,6 +6011,18 @@ Per experiment beschrijf je doel, methode, controles en analyse, in doorlopende 
 
 > [!VOORBEELD]
 > Om te bepalen of *S. aureus* enterotoxine maakt, wordt een kweek gecentrifugeerd en het supernatant in seriële verdunningen met ELISA onderzocht. Als positieve controle gaat een monster met zuiver enterotoxine mee, als negatieve controle niet-beënt kweekmedium. De concentraties worden met een kalibratielijn berekend.
+
+**Verdieping: controles kiezen**
+
+| Controle | Sluit uit dat … |
+|---|---|
+| Negatief (geen analiet) | het signaal uit de reagentia komt |
+| Positief (bekende hoeveelheid) | de test niet werkte |
+| Blanco (alleen buffer) | achtergrond wordt meegemeten |
+| Matrixcontrole (analiet toegevoegd aan het monster) | het monster zelf de meting remt |
+
+> [!VOORBEELD] Terugvinding
+> Je voegt 50 ng/mL toe aan een monster dat 20 ng/mL gaf. Verwacht: 70. Gemeten: 56. Terugvinding = (56 − 20) / 50 = {rood:72%}. Vaak wordt 80–120% geaccepteerd; hier stoort het monster dus. Verdun en meet opnieuw.
 
 > [!LET OP] Veelgemaakte fout
 > De protocollen overschrijven in plaats van de samenhang en de keuzes (aantallen, controles) uit te leggen.
@@ -5728,6 +6036,13 @@ Voordelen: je werkt efficiënter, je kunt anderen makkelijk uitleggen wat je doe
 
 > [!VOORBEELD] Voorbeeld (enterotoxine)
 > Kweek → centrifugeren → supernatant → seriële verdunningen → ELISA met standaardreeks en controles → extinctie meten → concentratie berekenen.
+
+**Verdieping: een flowschema met beslismomenten**
+
+> [!VOORBEELD] Enterotoxine, met terugkoppeling
+> Kweek → OD-meting → {oranje:groei voldoende? nee: langer incuberen} → centrifugeren → supernatant → verdunnen → ELISA → {oranje:signaal binnen de kalibratielijn? nee: andere verdunning} → concentratie berekenen → vergelijken met de hypothese
+
+Zet bij elke pijl hoeveel materiaal je doorgeeft en waar je veilig kunt stoppen, bijvoorbeeld "supernatant bij −20 °C". Dan zie je meteen of er genoeg overblijft voor een herhaling.
 
 ### Protocollen en pipetteerschema
 
@@ -5757,6 +6072,18 @@ Houd in de planning rekening met wachttijden (incubaties, overnachtkweken) en de
 - of er een veiliger alternatief is;
 - of de stof een CMR-stof is (H340, H350, H360, H361, H362) of een zeer zorgwekkende stof (ZZS);
 - in welke categorie de stof valt; stoffen in de zwaarste categorie (explosief, H200–H205) worden niet besteld.
+
+**Verdieping: planning met kritieke stappen**
+
+| Dagdeel | Student A | Student B | Wachttijd |
+|---|---|---|---|
+| Ma middag | media maken | veiligheidsanalyse | autoclaaf 2 uur |
+| Di ochtend | platen gieten | kweek inzetten | overnacht 37 °C |
+| Wo ochtend | OD meten, oogsten | ELISA-plaat coaten | overnacht 4 °C |
+| Do ochtend | ELISA uitvoeren | verdunningsreeks | incubaties 3 × 1 uur |
+| Do middag | uitlezen | berekenen | reserve |
+
+De stappen die de rest ophouden, vormen het {oranje:kritieke pad}: hier de overnachtkweek en het coaten. Plan reservetijd na zo'n stap, niet aan het eind.
 
 > [!VRAAG]
 > 1. Wat is het verschil tussen de experimentele opzet en een protocol?
@@ -6000,6 +6327,9 @@ Houd in de planning rekening met wachttijden (incubaties, overnachtkweken) en de
 
 ## **Les 10 – ELISA-resultaten verwerken**
 
+> [!NUT]
+> ELISA is de standaard om een eiwit in bloed of voedsel te meten, van hormonen tot allergenen. Dezelfde techniek dient als snelle screening op drugs in urine; een positieve uitslag moet daarna met massaspectrometrie worden bevestigd, omdat verwante stoffen ook kunnen binden ([Zubair 2026](https://pubmed.ncbi.nlm.nih.gov/32310382/)).
+
 ### ELISA: principe en plaatindeling
 
 > [!KERN]
@@ -6011,6 +6341,20 @@ Houd in de planning rekening met wachttijden (incubaties, overnachtkweken) en de
 Bij een sandwich-ELISA zit een vangantilichaam aan de plaat. Na blokkeren (vrije plekken bezetten) en het monster bindt het antigeen; een tweede antilichaam met HRP bindt het antigeen; HRP zet TMB om in een blauw product, dat na het stoppen met zuur geel wordt en bij 450 nm wordt gemeten. Tussen elke stap wordt gewassen.
 
 De plaat deel je logisch in: rijen met de standaardreeks (in duplo), rijen met de monsters in verschillende verdunningen (bijvoorbeeld onverdund, 5× en 100×) en wells voor de controles.
+
+**Verdieping: vier vormen, en het hook-effect**
+
+| Vorm | Wat zit er op de plaat | Signaal bij meer analiet |
+|---|---|---|
+| Direct | antigeen | hoger |
+| Indirect | antigeen; meet antilichaam in serum | hoger |
+| Sandwich | vangantilichaam | hoger |
+| Competitief | antigeen of antilichaam; analiet concurreert | {rood:lager} |
+
+Competitief gebruik je voor kleine moleculen zoals drugs of steroïden: daar passen geen twee antilichamen tegelijk op ([Zubair 2026](https://pubmed.ncbi.nlm.nih.gov/32310382/)).
+
+> [!LET OP] Hook-effect
+> Voeg je bij een eenstaps-sandwich monster en detectie-antilichaam samen toe, dan kan bij een extreem hoge concentratie het signaal weer dalen: vang- en detectie-antilichaam zitten dan elk aan een ander molecuul. Een sterk monster lijkt zo zwak. Meet daarom altijd twee verdunningen.
 
 ### Controles: wat ze laten zien
 
@@ -6061,6 +6405,14 @@ Bij 400 ng/mL buigt de lijn af (verzadiging); door de punten 0–200 gaat de lij
 > [!VOORBEELD] Rekenvoorbeeld uit de les
 > Bij een reeks met SST = 0,761 en SSR = 0,027: R² = 1 − 0,027/0,761 = {groen:0,965}. De extinctie wordt dus voor 96,5% verklaard door de concentratie.
 
+**Verdieping: verder kijken dan R²**
+
+> [!VOORBEELD] Standaarden terugrekenen
+> Lijn: y = 0,020x + 0,050. Standaard 5 ng/mL geeft 0,190: teruggerekend (0,190 − 0,050) / 0,020 = {rood:7,0}, dus 40% te hoog. Standaard 80 ng/mL geeft 1,630: {groen:79}, dus 1% te laag.
+> R² kan hier boven 0,99 liggen, omdat de hoge punten de lijn bepalen.
+
+Maak ook een residuenplot: gemeten min voorspeld, uitgezet tegen x. Liggen de punten willekeurig rond nul, dan past een rechte. Zie je een boog, dan is het verband krom en heb je een kleiner bereik of een S-vormige (4-parameter) curve nodig. Bij ELISA is dat laatste gebruikelijk.
+
 > [!LET OP] Veelgemaakte fout
 > Een hoge R² zien als bewijs dat je monsters goed zijn. R² zegt alleen iets over hoe goed de standaarden op de lijn liggen.
 
@@ -6077,6 +6429,20 @@ Bij 400 ng/mL buigt de lijn af (verzadiging); door de punten 0–200 gaat de lij
 | Ratio | absoluut nulpunt | concentratie, extinctie, temperatuur in K | + verhoudingen |
 
 **Chi-kwadraattoets.** Bij categorische uitslagen (positief/negatief) in twee groepen zet je de aantallen in een kruistabel. Verwacht aantal = rijtotaal × kolomtotaal / totaal. Voorbeeld: groep A 30 positief/20 negatief, groep B 15/35: verwacht 22,5 positief en 27,5 negatief per groep; χ² ≈ 9,1 bij df = 1, groter dan 3,84, dus het verschil is significant (α = 0,05).
+
+**Verdieping: sensitiviteit en specificiteit**
+
+| | Ziek | Niet ziek |
+|---|---|---|
+| Test positief | 45 (terecht) | 10 (vals) |
+| Test negatief | 5 (vals) | 90 (terecht) |
+
+> [!VOORBEELD]
+> - Sensitiviteit = 45 / 50 = {groen:90%}: van de zieken wordt 90% gevonden.
+> - Specificiteit = 90 / 100 = {groen:90%}: van de gezonden is 90% terecht negatief.
+> - Positief voorspellende waarde = 45 / 55 = {groen:82%}.
+
+De voorspellende waarde hangt af van hoe vaak de ziekte voorkomt. Test je met dezelfde test 1000 mensen van wie er 10 ziek zijn, dan zijn er 9 terecht en 99 vals positief: de voorspellende waarde is maar {rood:8%}. Een screeningstest vraagt daarom altijd om bevestiging.
 
 ### SDS-PAGE: eiwitten op grootte scheiden
 
@@ -6503,6 +6869,9 @@ relatie afstand-molecuulgewicht in een SDS-PAGE gel.
 
 ## **Les 11 – Microscopiepreparaten fotograferen**
 
+> [!NUT]
+> Een foto is pas bewijs als vaststaat wat erop te zien is, bij welke vergroting en met welke bewerking. Bewaar het originele bestand en pas helderheid of contrast alleen toe op het hele beeld, nooit op een deel.
+
 ### Een goede microscoopfoto
 
 > [!KERN]
@@ -6517,6 +6886,16 @@ Leg altijd vast:
 
 **Witbalans.** Stel de witbalans in op een leeg stuk van het preparaat; anders krijgt de foto een gele (of blauwe) zweem en kun je de kleuring niet goed beoordelen.
 
+**Verdieping: oplossend vermogen**
+
+Meer vergroten laat niet vanzelf meer zien. De kleinste afstand die je kunt onderscheiden is d = 0,61 × λ / NA.
+
+> [!VOORBEELD] Groen licht, λ = 550 nm
+> - 40×-objectief met NA 0,65: 0,61 × 550 / 0,65 = {groen:516 nm}
+> - 100×-olieobjectief met NA 1,25: 0,61 × 550 / 1,25 = {groen:268 nm}
+
+Bacteriën van 1 µm zie je dus wel, een virus van 100 nm niet. Olie verhoogt de NA, omdat licht dan niet afbuigt tussen glas en lucht. Digitaal inzoomen voegt geen detail toe.
+
 ### Schaalstreep en afmetingen
 
 > [!KERN]
@@ -6527,6 +6906,13 @@ Leg altijd vast:
 
 > [!VOORBEELD] Rekenvoorbeeld
 > Op een afdruk is een schaalstreep van 50 µm 2,0 cm lang; een cel is 5,0 cm. 1 cm ≙ 25 µm, {groen:dus de cel is 125 µm}. De vergroting van die afdruk is 20 000 µm / 50 µm = {groen:400×}.
+
+**Verdieping: een oculairmicrometer ijken**
+
+> [!VOORBEELD]
+> Bij 400× vallen 40 streepjes van het oculair samen met 100 µm op het objectglaasje met schaalverdeling. Eén streepje = 100 / 40 = {groen:2,5 µm}. Een cel van 6 streepjes is 6 × 2,5 = {groen:15 µm}.
+
+De ijking geldt alleen voor dat objectief: bij 100× is een streepje vier keer zoveel waard, 10 µm. Hetzelfde geldt voor een camera, met µm per pixel. Zet de schaalstreep erin vóór je de foto bijsnijdt of verkleint, zodat hij meeschaalt.
 
 ### Do’s en don’ts voor poster en verslag
 
@@ -6548,6 +6934,18 @@ Een goed voorbeeld uit eerdere jaren: drie seriële coupes van borstkankerweefse
 *Hartspier, HE-kleuring, 400×: kernen paars, spiervezels roze. Foto: Alexander G. Cheroske, CC BY-SA 4.0, Wikimedia Commons.*
 
 Hematoxyline bindt aan zure, basofiele structuren (DNA en RNA); eosine aan basische, acidofiele structuren (eiwitten in cytoplasma, spiervezels, collageen). Bij immunohistochemie maakt een antilichaam één specifiek eiwit zichtbaar, vaak bruin (DAB) met een blauwe tegenkleuring van de kernen.
+
+**Verdieping: welke kleuring voor welke vraag?**
+
+| Kleuring | Laat zien | Kleur |
+|---|---|---|
+| HE | algemene bouw | kern blauw-paars, rest roze |
+| PAS | glycogeen, slijm, schimmelwand | magenta |
+| Masson-trichroom | bindweefsel | collageen blauw of groen |
+| Pruisisch blauw (Perls) | ijzer (hemosiderine) | blauw |
+| Kernechtrood-picroindigocarmijn | zaadcellen | kop rood, staart groen |
+
+Pruisisch blauw is forensisch bruikbaar: hemosiderine ontstaat pas dagen na een bloeding, dus een positieve kleuring wijst op een oudere kneuzing. De laatste kleuring heet ook "Christmas tree stain" en wordt gebruikt om sperma te bevestigen ([Virkler 2009](https://pubmed.ncbi.nlm.nih.gov/19328638/)). Algemene achtergrond over kleuren: ([Gurina 2023](https://pubmed.ncbi.nlm.nih.gov/32491595/)).
 
 > [!VRAAG]
 > 1. Wat is de totale vergroting bij een 10×-objectief en 10×-oculair?
