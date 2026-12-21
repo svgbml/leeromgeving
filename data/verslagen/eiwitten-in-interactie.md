@@ -2,9 +2,22 @@
 
 Jaar 2 · Periode 1 · Biologie en Medisch Laboratoriumonderzoek
 
-*Laatst bijgewerkt: 5 december 2026 — per les opgedeeld in onderwerpen, met kern, uitleg, tabellen, rekenvoorbeelden, veelgemaakte fouten en controlevragen; enzymkinetiek en microbiologietheorie (deeltoets 2) toegevoegd.*
+*Laatst bijgewerkt: 21 december 2026 — afbeeldingen, kleuren en kaders toegevoegd; eerder op 5 december 2026 — per les opgedeeld in onderwerpen, met kern, uitleg, tabellen, rekenvoorbeelden, veelgemaakte fouten en controlevragen; enzymkinetiek en microbiologietheorie (deeltoets 2) toegevoegd.*
 
 Dit verslag zet de stof van de module achter elkaar, les voor les. Elk onderwerp begint met de kern in een paar zinnen, daarna volgt de uitleg. Waar de stof rekenwerk vraagt, staat er een uitgewerkt voorbeeld met eigen getallen. Aan het eind van elk onderwerp staan de fouten die vaak gemaakt worden en een paar controlevragen om jezelf te overhoren.
+
+> [!TIP] Zo lees je dit verslag
+> Kleur is nooit de enige aanwijzing; de betekenis staat er altijd ook in tekst bij. Klik op een afbeelding om haar groter te openen.
+>
+> | Kleur | Betekenis |
+> |---|---|
+> | {groen:groen} | uitkomst van een berekening, of wat klopt of goed is |
+> | {rood:rood} | fout, gevaar, of een verandering (mutatie, stopcodon) |
+> | {blauw:blauw} en {paars:paars} | twee dingen die je uit elkaar moet houden, zoals forward en reverse primer |
+> | {oranje:oranje} | grenswaarde, richtwaarde of regel om te onthouden, of een knipplaats |
+> | {grijs:grijs} | kleurloos, neutraal of een tussenstuk |
+>
+> Bij kleuringen en voedingsbodems volgt de tekst de echte kleur: {paars:paars} is grampositief, {rood:rood-roze} is gramnegatief.
 
 ## **Lesoverzicht**
 
@@ -28,7 +41,8 @@ Dit verslag zet de stof van de module achter elkaar, les voor les. Elk onderwerp
 - **LU3 Onderzoek en troubleshooting (5 EC)**: presentatie van het troubleshootplan (week 5, 50%), rapportage (week 9, 50%) en projectmatig werken (vld/nvd). Presentatie en rapportage maak je met z'n vieren.
 - In Remindo staan oefentoetsen voor beide deeltoetsen. Het docententeam benadrukt dat je kennis moet kunnen **toepassen**: feitjes kennen is niet genoeg. In week 6 zijn er twee lessen met casusoefeningen en een vragenuur.
 
-> **Let op.** Op deze site heten de lessen met deeltoets 1-stof "RET-toets 1". Enzymkinetiek en microbiologietheorie hebben hier geen eigen les; ze staan bij les 4 en les 7, met de vermelding deeltoets 2.
+> [!LET OP]
+> Op deze site heten de lessen met deeltoets 1-stof "RET-toets 1". Enzymkinetiek en microbiologietheorie hebben hier geen eigen les; ze staan bij les 4 en les 7, met de vermelding deeltoets 2.
 
 ## **Les 1 – Biochemie 1: voeding, vertering en energie**
 
@@ -36,7 +50,8 @@ Je volgt het voedsel van mond tot bloedbaan: wat een dieet moet leveren, hoe het
 
 ### Voeding
 
-**Kern.** Een dieet levert drie dingen: energie, bouwstenen en essentiële nutriënten die je niet zelf kunt maken. Een tekort aan één essentieel nutriënt kan ziek maken, ook als je genoeg calorieën binnenkrijgt.
+> [!KERN]
+> Een dieet levert drie dingen: energie, bouwstenen en essentiële nutriënten die je niet zelf kunt maken. Een tekort aan één essentieel nutriënt kan ziek maken, ook als je genoeg calorieën binnenkrijgt.
 
 #### Wat een dieet moet leveren
 
@@ -91,20 +106,19 @@ Ondervoeding (malnutritie) is het niet binnenkrijgen van voldoende voeding. Een 
 | Vitamines | A, B-groep, C, D, E, K | organische co-enzymen en hulpstoffen in kleine hoeveelheden |
 | Mineralen | Ca, Fe, Mg, K, Na, Zn | anorganisch; onder andere cofactor van enzymen |
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Denken dat 'essentieel' betekent dat het lichaam de stof veel nodig heeft. Het betekent dat het lichaam de stof niet (genoeg) zelf kan maken.
+> - Alle vitamines over één kam scheren: een teveel aan vetoplosbare vitamines stapelt zich op, een teveel aan wateroplosbare plas je uit.
 
-- Denken dat 'essentieel' betekent dat het lichaam de stof veel nodig heeft. Het betekent dat het lichaam de stof niet (genoeg) zelf kan maken.
-- Alle vitamines over één kam scheren: een teveel aan vetoplosbare vitamines stapelt zich op, een teveel aan wateroplosbare plas je uit.
-
-**Controlevragen**
-
-1. Noem de vier klassen essentiële nutriënten met elk een voorbeeld.
-2. Waarom komt een tekort aan essentiële aminozuren vaker voor bij een eenzijdig plantaardig dieet dan bij een gevarieerd dieet?
-3. Waarom kan een teveel aan vitamine A schadelijk zijn en een teveel aan vitamine C meestal niet?
+> [!VRAAG]
+> 1. Noem de vier klassen essentiële nutriënten met elk een voorbeeld.
+> 2. Waarom komt een tekort aan essentiële aminozuren vaker voor bij een eenzijdig plantaardig dieet dan bij een gevarieerd dieet?
+> 3. Waarom kan een teveel aan vitamine A schadelijk zijn en een teveel aan vitamine C meestal niet?
 
 ### Vertering
 
-**Kern.** Voedsel wordt in vier stappen verwerkt: ingestie, digestie, absorptie en eliminatie. De chemische vertering is hydrolyse door enzymen; de meeste vertering en opname gebeurt in de dunne darm.
+> [!KERN]
+> Voedsel wordt in vier stappen verwerkt: ingestie, digestie, absorptie en eliminatie. De chemische vertering is hydrolyse door enzymen; de meeste vertering en opname gebeurt in de dunne darm.
 
 #### De vier stappen van voedselverwerking
 
@@ -195,24 +209,27 @@ Het microbioom is het geheel van micro-organismen in en op het lichaam. De samen
 | Vet | — | — | gal (emulgeert) en pancreaslipase | — | vetzuren en monoglyceriden → chylomicronen |
 | Nucleïnezuren | — | — | nucleasen | nucleotidasen en nucleosidasen | basen, suikers, fosfaat |
 
-**Voorbeeld: waarom de pancreas zo belangrijk is.** Bij een patiënt die te weinig pancreassap maakt, valt in het duodenum de vertering van eiwit, vet en zetmeel grotendeels weg, en wordt de zure chymus niet geneutraliseerd. Het meest zichtbaar is de vetvertering: vet verlaat onverteerd het lichaam (vettige ontlasting), en de vetoplosbare vitamines A, D, E en K gaan mee. Vitamine C blijft normaal, want die wordt los van vet opgenomen.
+> [!VOORBEELD] Voorbeeld: waarom de pancreas zo belangrijk is
+> Bij een patiënt die te weinig pancreassap maakt, valt in het duodenum de vertering van eiwit, vet en zetmeel grotendeels weg, en wordt de zure chymus niet geneutraliseerd. Het meest zichtbaar is de vetvertering: vet verlaat onverteerd het lichaam (vettige ontlasting), en de vetoplosbare vitamines A, D, E en K gaan mee. Vitamine C blijft normaal, want die wordt los van vet opgenomen.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Zeggen dat gal vet verteert. Gal bevat geen enzymen; het emulgeert vet, zodat lipase meer aangrijpingsoppervlak heeft.
+> - Vergeten dat vet via de lymfe (lacteaal, chylomicronen) wordt afgevoerd en niet via de poortader.
+> - Denken dat de maag het meeste verteert. De maag begint de eiwitvertering; het meeste werk gebeurt in het duodenum.
 
-- Zeggen dat gal vet verteert. Gal bevat geen enzymen; het emulgeert vet, zodat lipase meer aangrijpingsoppervlak heeft.
-- Vergeten dat vet via de lymfe (lacteaal, chylomicronen) wordt afgevoerd en niet via de poortader.
-- Denken dat de maag het meeste verteert. De maag begint de eiwitvertering; het meeste werk gebeurt in het duodenum.
-
-**Controlevragen**
-
-1. Waarom wordt pepsine als inactief pepsinogeen uitgescheiden?
-2. Volg een zetmeelmolecuul van mond tot bloed en noem bij elke plek het enzym.
-3. Waarom krijgt iemand met een slecht werkende pancreas eerder een tekort aan vitamine D dan aan vitamine C?
-4. Wat is de functie van villi en microvilli?
+> [!VRAAG]
+> 1. Waarom wordt pepsine als inactief pepsinogeen uitgescheiden?
+> 2. Volg een zetmeelmolecuul van mond tot bloed en noem bij elke plek het enzym.
+> 3. Waarom krijgt iemand met een slecht werkende pancreas eerder een tekort aan vitamine D dan aan vitamine C?
+> 4. Wat is de functie van villi en microvilli?
 
 ### Energieopslag
 
-**Kern.** Overtollige energie wordt eerst als glycogeen en daarna als vet opgeslagen. De lever houdt de bloedglucose stabiel met twee tegenwerkende hormonen: insuline en glucagon.
+> [!KERN]
+> Overtollige energie wordt eerst als glycogeen en daarna als vet opgeslagen. De lever houdt de bloedglucose stabiel met twee tegenwerkende hormonen: insuline en glucagon.
+
+![Microscopisch beeld van een eilandje van Langerhans in de pancreas: blauw gekleurde cellen in het midden, rood gekleurde cellen vooral aan de rand, eromheen lichtroze exocrien weefsel.](img/toets/eiwitten-in-interactie/eilandje.jpg =533x400)
+*Een eilandje van Langerhans in de pancreas, met een dubbele immuunkleuring. Foto: Afferent, CC BY-SA 3.0, Wikimedia Commons.*
 
 #### Opslag van energie bij de mens
 
@@ -226,7 +243,8 @@ De lever is de plek waar de glucosehomeostase wordt geregeld, met twee hormonen 
 
 > **Aanvulling.** Homeostase is het vermogen van een organisme of cel om de inwendige omstandigheden met terugkoppeling stabiel te houden, ongeacht wat er buiten verandert. Oxidatie van glucose levert de ATP voor de celprocessen.
 
-**Rekenvoorbeeld: energie-inhoud.** Vet levert ongeveer 9 kcal (38 kJ) per gram, koolhydraat en eiwit ongeveer 4 kcal (17 kJ) per gram. Een snack met 12 g vet, 20 g koolhydraat en 5 g eiwit levert dus 12 × 9 + 25 × 4 = 108 + 100 = 208 kcal. Vet is daarmee de compactste opslagvorm.
+> [!VOORBEELD] Rekenvoorbeeld: energie-inhoud
+> Vet levert ongeveer 9 kcal (38 kJ) per gram, koolhydraat en eiwit ongeveer 4 kcal (17 kJ) per gram. Een snack met 12 g vet, 20 g koolhydraat en 5 g eiwit levert dus 12 × 9 + 25 × 4 = 108 + 100 = {groen:208 kcal}. Vet is daarmee de compactste opslagvorm.
 
 **Na de maaltijd en tussen de maaltijden**
 
@@ -235,20 +253,19 @@ De lever is de plek waar de glucosehomeostase wordt geregeld, met twee hormonen 
 | Bloedglucose hoog, na een maaltijd | insuline (β-cellen) | glucose opnemen, glycogeen opbouwen, overschot omzetten in vet |
 | Bloedglucose laag, tussen maaltijden | glucagon (α-cellen) | glycogeen afbreken en glucose aan het bloed afgeven |
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Denken dat spierglycogeen de bloedglucose op peil houdt. Alleen de lever kan glucose aan het bloed afgeven.
+> - Insuline en glucagon verwisselen: insuline verlaagt de bloedglucose, glucagon verhoogt hem.
 
-- Denken dat spierglycogeen de bloedglucose op peil houdt. Alleen de lever kan glucose aan het bloed afgeven.
-- Insuline en glucagon verwisselen: insuline verlaagt de bloedglucose, glucagon verhoogt hem.
-
-**Controlevragen**
-
-1. Beschrijf wat er met de bloedglucose en de insuline gebeurt in de twee uur na een broodmaaltijd.
-2. Waarom gaat het bloed uit de darm eerst langs de lever?
-3. In welke volgorde spreekt het lichaam zijn reserves aan als je minder eet dan je verbruikt?
+> [!VRAAG]
+> 1. Beschrijf wat er met de bloedglucose en de insuline gebeurt in de twee uur na een broodmaaltijd.
+> 2. Waarom gaat het bloed uit de darm eerst langs de lever?
+> 3. In welke volgorde spreekt het lichaam zijn reserves aan als je minder eet dan je verbruikt?
 
 ### Zelfstudie Biochemie 0: dierlijk lichaam en energiebudget
 
-**Kern.** Biochemie 0 is zelfstudie (Campbell H40.1–40.4) en hoort bij deeltoets 1. Het gaat over hoe een dierlijk lichaam is opgebouwd, hoe het zijn binnenmilieu constant houdt en hoeveel energie het verbruikt.
+> [!KERN]
+> Biochemie 0 is zelfstudie (Campbell H40.1–40.4) en hoort bij deeltoets 1. Het gaat over hoe een dierlijk lichaam is opgebouwd, hoe het zijn binnenmilieu constant houdt en hoeveel energie het verbruikt.
 
 #### Weefsels en organen
 
@@ -266,15 +283,13 @@ Endotherme dieren (zoogdieren, vogels) maken hun warmte vooral zelf via het meta
 
 Het **basaal metabolisme (BMR)** is het energieverbruik van een endotherm in rust: nuchter, niet gestrest en in een temperatuurgebied waarin het geen energie aan opwarmen of afkoelen kwijt is. Bij ectothermen heet dat het standaardmetabolisme (SMR), gemeten bij een vaste temperatuur. Per kilogram lichaamsgewicht hebben kleine dieren een hoger metabolisme dan grote.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Negatieve terugkoppeling opvatten als iets 'slechts'; het is de normale manier om een waarde stabiel te houden.
 
-- Negatieve terugkoppeling opvatten als iets 'slechts'; het is de normale manier om een waarde stabiel te houden.
-
-**Controlevragen**
-
-1. Geef een voorbeeld van negatieve en van positieve terugkoppeling.
-2. Onder welke voorwaarden meet je het basaal metabolisme?
-3. Waarom heeft een muis per kilogram een hoger metabolisme dan een olifant?
+> [!VRAAG]
+> 1. Geef een voorbeeld van negatieve en van positieve terugkoppeling.
+> 2. Onder welke voorwaarden meet je het basaal metabolisme?
+> 3. Waarom heeft een muis per kilogram een hoger metabolisme dan een olifant?
 
 *Bronnen bij deze les: Biochemie 1 (2627).pptx.*
 
@@ -284,7 +299,8 @@ Hoe haal je één eiwit actief en zo zuiver mogelijk uit een cel? Deze les behan
 
 ### Werken met eiwitten
 
-**Kern.** Een eiwit is alleen actief zolang zijn driedimensionale vorm intact is, en die vorm hangt aan zwakke bindingen. Daarom werk je koel, gebufferd en snel.
+> [!KERN]
+> Een eiwit is alleen actief zolang zijn driedimensionale vorm intact is, en die vorm hangt aan zwakke bindingen. Daarom werk je koel, gebufferd en snel.
 
 #### Waarom werken met eiwitten lastiger is dan met DNA
 
@@ -306,19 +322,18 @@ De zijketens (R-groepen) van de aminozuren bepalen de vorm: waterstofbruggen, io
 
 > **Aanvulling.** Juist omdat het vooral zwakke, niet-covalente bindingen zijn, is een eiwit zo gevoelig voor temperatuur, pH en zout.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Denken dat denaturatie de peptidebindingen verbreekt. De primaire structuur blijft intact; alleen de vouwing gaat verloren.
+> - Aannemen dat een eiwit na koken weer terugvouwt. Hittedenaturatie is meestal onomkeerbaar.
 
-- Denken dat denaturatie de peptidebindingen verbreekt. De primaire structuur blijft intact; alleen de vouwing gaat verloren.
-- Aannemen dat een eiwit na koken weer terugvouwt. Hittedenaturatie is meestal onomkeerbaar.
-
-**Controlevragen**
-
-1. Welke bindingen houden de tertiaire structuur bij elkaar, en welke daarvan is covalent?
-2. Waarom is werken met eiwitten lastiger dan werken met DNA?
+> [!VRAAG]
+> 1. Welke bindingen houden de tertiaire structuur bij elkaar, en welke daarvan is covalent?
+> 2. Waarom is werken met eiwitten lastiger dan werken met DNA?
 
 ### Eiwitisolatie
 
-**Kern.** Eerst moet het eiwit uit de cel en in oplossing. Je kiest een lysismethode die past bij het monster en houdt het eiwit tegelijk heel en actief.
+> [!KERN]
+> Eerst moet het eiwit uit de cel en in oplossing. Je kiest een lysismethode die past bij het monster en houdt het eiwit tegelijk heel en actief.
 
 #### Strategie van een eiwitzuivering
 
@@ -393,20 +408,19 @@ Wassen verwijdert verontreinigingen. Veelgebruikte buffers zijn PBS (phosphate b
 | Detergens (SDS, ureum) | chemisch | cellen en membranen | kan het eiwit zelf denatureren |
 | Lysozym, cellulase, lyticase | enzymatisch | bacteriën, planten, gist | bij gramnegatieven EDTA toevoegen voor de buitenmembraan |
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Een krachtige methode kiezen zonder te koelen, waardoor het eiwit denatureert.
+> - Protease-remmers vergeten: zodra de cel open is, beginnen de eigen proteasen aan je eiwit.
 
-- Een krachtige methode kiezen zonder te koelen, waardoor het eiwit denatureert.
-- Protease-remmers vergeten: zodra de cel open is, beginnen de eigen proteasen aan je eiwit.
-
-**Controlevragen**
-
-1. Welke lysismethode kies je voor gistcellen, en waarom niet osmotische lysis?
-2. Waarom start je een zuivering met een stap met hoge capaciteit en lage resolutie?
-3. Waarom combineer je technieken die op verschillende eigenschappen scheiden?
+> [!VRAAG]
+> 1. Welke lysismethode kies je voor gistcellen, en waarom niet osmotische lysis?
+> 2. Waarom start je een zuivering met een stap met hoge capaciteit en lage resolutie?
+> 3. Waarom combineer je technieken die op verschillende eigenschappen scheiden?
 
 ### Eiwitkwantificatie
 
-**Kern.** Je moet bij elke stap weten hoeveel eiwit je hebt. Er is geen beste methode: UV-absorptie, Bradford, biureet en BCA hebben elk hun eigen sterke en zwakke kanten.
+> [!KERN]
+> Je moet bij elke stap weten hoeveel eiwit je hebt. Er is geen beste methode: UV-absorptie, Bradford, biureet en BCA hebben elk hun eigen sterke en zwakke kanten.
 
 #### Methoden om de hoeveelheid eiwit te bepalen
 
@@ -432,7 +446,8 @@ Eiwit bindt aan de Coomassie-kleurstof, waardoor de absorptie verschuift van 465
 
 > **Aanvulling.** Goedkoop en snel, maar de respons hangt af van de eiwitsamenstelling: de keuze van de standaard is daarom belangrijk.
 
-**Rekenvoorbeeld: Bradford-ijklijn.** De ijklijn met BSA geeft A595 = 0,050 × c (c in µg/mL). Een monster dat je 5 keer hebt verdund, meet na aftrek van de blanco A595 = 0,450. In de meetoplossing zit dan 0,450 ÷ 0,050 = 9,0 µg/mL; in het onverdunde monster 9,0 × 5 = 45 µg/mL. Valt de gemeten absorptie boven het hoogste ijkpunt, dan verdun je verder en meet je opnieuw.
+> [!VOORBEELD] Rekenvoorbeeld: Bradford-ijklijn
+> De ijklijn met BSA geeft A595 = 0,050 × c (c in µg/mL). Een monster dat je 5 keer hebt verdund, meet na aftrek van de blanco A595 = 0,450. In de meetoplossing zit dan 0,450 ÷ 0,050 = 9,0 µg/mL; in het onverdunde monster 9,0 × 5 = {groen:45 µg/mL}. Valt de gemeten absorptie boven het hoogste ijkpunt, dan verdun je verder en meet je opnieuw.
 
 | Methode | Detecteert | Voordeel | Nadeel |
 | :-- | :-- | :-- | :-- |
@@ -440,20 +455,19 @@ Eiwit bindt aan de Coomassie-kleurstof, waardoor de absorptie verschuift van 465
 | Bradford | vooral Arg en aromatische zijketens | gevoelig, snel, goedkoop | respons per eiwit verschillend, detergentia storen |
 | Biureet / BCA | peptidebindingen | minder afhankelijk van de samenstelling | trager; reductoren storen |
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - De verdunningsfactor vergeten bij het terugrekenen.
+> - Extrapoleren buiten de ijklijn.
+> - Een A280-meting gebruiken in een ruw lysaat vol DNA.
 
-- De verdunningsfactor vergeten bij het terugrekenen.
-- Extrapoleren buiten de ijklijn.
-- Een A280-meting gebruiken in een ruw lysaat vol DNA.
-
-**Controlevragen**
-
-1. Waarom verschilt de Bradford-respons per eiwit, en wat betekent dat voor de keuze van de standaard?
-2. Bereken: ijklijn A595 = 0,040 × c, monster 10× verdund, A595 = 0,320. Wat is de concentratie?
+> [!VRAAG]
+> 1. Waarom verschilt de Bradford-respons per eiwit, en wat betekent dat voor de keuze van de standaard?
+> 2. Bereken: ijklijn A595 = 0,040 × c, monster 10× verdund, A595 = 0,320. Wat is de concentratie?
 
 ### Ammoniumsulfaatprecipitatie
 
-**Kern.** Met een stijgende zoutconcentratie slaan eiwitten één voor één neer. Zo raak je in een grove eerste stap veel ander eiwit kwijt.
+> [!KERN]
+> Met een stijgende zoutconcentratie slaan eiwitten één voor één neer. Zo raak je in een grove eerste stap veel ander eiwit kwijt.
 
 #### Uitzouten met ammoniumsulfaat (ASP)
 
@@ -487,23 +501,30 @@ Door bij oplopende percentages ammoniumsulfaat te meten hoeveel totaal eiwit en 
 
 > **Aanvulling.** Die curve gebruik je om de precipitatiestap zo te kiezen dat je enzym in oplossing blijft terwijl de rest neerslaat (of andersom).
 
-**Rekenvoorbeeld: ionsterkte.** I = ½ Σ cᵢ·zᵢ². Voor 1 M NaCl: ½ × (1 × 1² + 1 × 1²) = 1 M. Voor 1 M (NH₄)₂SO₄: ½ × (2 × 1² + 1 × 2²) = 3 M. Het tweewaardige sulfaation telt zwaar mee; daarom zout ammoniumsulfaat zo goed uit.
+> [!VOORBEELD] Rekenvoorbeeld: ionsterkte
+> I = ½ Σ cᵢ·zᵢ². Voor 1 M NaCl: ½ × (1 × 1² + 1 × 1²) {groen:= 1 M}. Voor 1 M (NH₄)₂SO₄: ½ × (2 × 1² + 1 × 2²) {groen:= 3 M}. Het tweewaardige sulfaation telt zwaar mee; daarom zout ammoniumsulfaat zo goed uit.
 
-**Valkuil in de praktijk.** Na een ammoniumsulfaatstap zit er veel zout in je monster. Breng je dat zonder ontzouten op een ionwisselaar, dan bindt je eiwit niet en vind je het in de doorloop. Dialyseer of ontzout dus eerst naar de bindingsbuffer.
+> [!LET OP] Valkuil in de praktijk
+> Na een ammoniumsulfaatstap zit er veel zout in je monster. Breng je dat zonder ontzouten op een ionwisselaar, dan bindt je eiwit niet en vind je het in de doorloop. Dialyseer of ontzout dus eerst naar de bindingsbuffer.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Inzouten en uitzouten verwisselen: weinig zout maakt een eiwit beter oplosbaar, veel zout laat het neerslaan.
+> - Vergeten dat een hydrofoob eiwit bij een láge zoutconcentratie al neerslaat.
 
-- Inzouten en uitzouten verwisselen: weinig zout maakt een eiwit beter oplosbaar, veel zout laat het neerslaan.
-- Vergeten dat een hydrofoob eiwit bij een láge zoutconcentratie al neerslaat.
-
-**Controlevragen**
-
-1. Leg met het begrip vrij water uit waarom een eiwit bij hoge zoutconcentratie neerslaat.
-2. Eiwit A slaat neer bij 30%, eiwit B bij 70% verzadiging. Welk eiwit is hydrofober?
+> [!VRAAG]
+> 1. Leg met het begrip vrij water uit waarom een eiwit bij hoge zoutconcentratie neerslaat.
+> 2. Eiwit A slaat neer bij 30%, eiwit B bij 70% verzadiging. Welk eiwit is hydrofober?
 
 ### Ionwisselingschromatografie
 
-**Kern.** IEC scheidt op netto lading. Of een eiwit positief of negatief is, hangt af van de pH ten opzichte van zijn pI; de lading bepaalt welke kolom je kiest.
+> [!KERN]
+> IEC scheidt op netto lading. Of een eiwit positief of negatief is, hangt af van de pH ten opzichte van zijn pI; de lading bepaalt welke kolom je kiest.
+
+![Chromatogram met A280 per fractie: piek 1 rond fractie 5 vóór de zoutgradiënt, piek 2 rond fractie 19 en piek 3 rond fractie 29 tijdens de oplopende zoutgradiënt.](img/toets/eiwitten-in-interactie/iec-chromatogram.svg =640x363)
+*Piek 1 bindt niet en komt vóór de zoutgradiënt; piek 2 en 3 laten pas los als het zout oploopt. Eigen figuur.*
+
+![Een chromatografiesysteem in een kast, met pompen, kleppen, bufferflessen en buisjes.](img/toets/eiwitten-in-interactie/akta.jpg =300x400)
+*Een chromatografiesysteem voor eiwitzuivering. Foto: TheBartgry, CC0, Wikimedia Commons.*
 
 #### Iso-elektrisch punt (pI)
 
@@ -543,23 +564,23 @@ Scheiding op basis van lading. Eiwitten binden aan de matrix van de kolom door t
 | pH gelijk aan pI | nul | geen van beide |
 | pH hoger dan pI | negatief | anionwisselaar (Q-kolom, matrix positief) |
 
-**Uitgewerkt voorbeeld.** Een mengsel van X (pI 4,8), Y (pI 6,5) en Z (pI 9,5) gaat bij pH 7,5 op een Q-kolom. X en Y zijn negatief en binden; Z is positief en loopt door (piek 1, vóór de gradiënt). Bij oplopend zout laat eerst Y los, dat maar één pH-eenheid van zijn pI zit en dus zwak geladen is; X, bijna drie eenheden van zijn pI, laat pas bij hoog zout los. Wil je Z vangen, dan kies je een S-kolom bij ongeveer pH 8,5.
+> [!VOORBEELD] Uitgewerkt voorbeeld
+> Een mengsel van X (pI 4,8), Y (pI 6,5) en Z (pI 9,5) gaat bij pH 7,5 op een Q-kolom. X en Y zijn negatief en binden; Z is positief en loopt door (piek 1, vóór de gradiënt). Bij oplopend zout laat eerst Y los, dat maar één pH-eenheid van zijn pI zit en dus zwak geladen is; X, bijna drie eenheden van zijn pI, laat pas bij hoog zout los. Wil je Z vangen, dan kies je een S-kolom bij ongeveer pH 8,5.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - De naam van de kolom verwarren met haar lading: een anionwisselaar is zelf positief.
+> - Het monster in hoog zout opbrengen, waardoor niets bindt.
+> - Een pH ver van de pI kiezen; één eenheid is genoeg en is zachter voor het eiwit.
 
-- De naam van de kolom verwarren met haar lading: een anionwisselaar is zelf positief.
-- Het monster in hoog zout opbrengen, waardoor niets bindt.
-- Een pH ver van de pI kiezen; één eenheid is genoeg en is zachter voor het eiwit.
-
-**Controlevragen**
-
-1. Een eiwit heeft pI 5,5. Welke kolom en welke pH kies je om het te laten binden?
-2. Waarom elueert een sterk geladen eiwit later dan een zwak geladen eiwit?
-3. Wat vind je in de doorloopfractie?
+> [!VRAAG]
+> 1. Een eiwit heeft pI 5,5. Welke kolom en welke pH kies je om het te laten binden?
+> 2. Waarom elueert een sterk geladen eiwit later dan een zwak geladen eiwit?
+> 3. Wat vind je in de doorloopfractie?
 
 ### Iso-elektrische focussering
 
-**Kern.** Bij IEF loopt elk eiwit in een pH-gradiënt tot de plek waar de pH gelijk is aan zijn pI. Daar is de netto lading nul en stopt het.
+> [!KERN]
+> Bij IEF loopt elk eiwit in een pH-gradiënt tot de plek waar de pH gelijk is aan zijn pI. Daar is de netto lading nul en stopt het.
 
 #### Iso-electric focusing (IEF)
 
@@ -567,17 +588,16 @@ Elektroforese in een pH-gradiënt. Eiwitten bewegen naar de anode als hun netto 
 
 > **Aanvulling.** IEF scheidt eiwitten die maar 0,02 pH-eenheid in pI verschillen en is zowel analytisch als preparatief te gebruiken.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Denken dat IEF op grootte scheidt. Alleen de pI bepaalt waar een eiwit stopt.
 
-- Denken dat IEF op grootte scheidt. Alleen de pI bepaalt waar een eiwit stopt.
-
-**Controlevragen**
-
-1. Waar stopt een eiwit met pI 7,0 in een gradiënt van pH 3 tot 10, en waarom komt het daar niet meer weg?
+> [!VRAAG]
+> 1. Waar stopt een eiwit met pI 7,0 in een gradiënt van pH 3 tot 10, en waarom komt het daar niet meer weg?
 
 ### Een zuivering volgen: de zuiveringstabel
 
-**Kern.** Bij elke zuiveringsstap meet je het totale eiwit en de activiteit van je enzym. Daaruit volgen de specifieke activiteit, de opbrengst en de zuiveringsfactor.
+> [!KERN]
+> Bij elke zuiveringsstap meet je het totale eiwit en de activiteit van je enzym. Daaruit volgen de specifieke activiteit, de opbrengst en de zuiveringsfactor.
 
 | Grootheid | Formule | Eenheid |
 | :-- | :-- | :-- |
@@ -585,25 +605,22 @@ Elektroforese in een pH-gradiënt. Eiwitten bewegen naar de anode als hun netto 
 | Opbrengst | activiteit na de stap ÷ activiteit in het lysaat × 100 | % |
 | Zuiveringsfactor | specifieke activiteit na de stap ÷ specifieke activiteit lysaat | keer |
 
-**Uitgewerkt voorbeeld (eigen getallen).**
+> [!VOORBEELD] Uitgewerkt voorbeeld (eigen getallen)
+> | Stap | Totaal eiwit (mg) | Activiteit (U) | Specifieke activiteit (U/mg) | Opbrengst | Zuiveringsfactor |
+> | :-- | :-: | :-: | :-: | :-: | :-: |
+> | Lysaat | 400 | 800 | 2,0 | 100% | 1 |
+> | ASP-pellet | 120 | 640 | 5,3 | 80% | 2,7 |
+> | IEC-pool | 15 | 480 | 32 | 60% | 16 |
+>
+> De opbrengst daalt bij elke stap, maar de specifieke activiteit stijgt: je verliest een beetje enzym en veel ander eiwit. Een stap die de specifieke activiteit nauwelijks verhoogt maar veel activiteit kost, kun je beter weglaten.
 
-| Stap | Totaal eiwit (mg) | Activiteit (U) | Specifieke activiteit (U/mg) | Opbrengst | Zuiveringsfactor |
-| :-- | :-: | :-: | :-: | :-: | :-: |
-| Lysaat | 400 | 800 | 2,0 | 100% | 1 |
-| ASP-pellet | 120 | 640 | 5,3 | 80% | 2,7 |
-| IEC-pool | 15 | 480 | 32 | 60% | 16 |
+> [!LET OP] Veelgemaakte fouten
+> - Opbrengst berekenen met eiwit in plaats van met activiteit.
+> - Denken dat een dalende opbrengst betekent dat de zuivering mislukt.
 
-De opbrengst daalt bij elke stap, maar de specifieke activiteit stijgt: je verliest een beetje enzym en veel ander eiwit. Een stap die de specifieke activiteit nauwelijks verhoogt maar veel activiteit kost, kun je beter weglaten.
-
-**Veelgemaakte fouten**
-
-- Opbrengst berekenen met eiwit in plaats van met activiteit.
-- Denken dat een dalende opbrengst betekent dat de zuivering mislukt.
-
-**Controlevragen**
-
-1. Bereken de specifieke activiteit als 20 mg eiwit 600 U activiteit heeft.
-2. Waarom stijgt de specifieke activiteit terwijl de opbrengst daalt?
+> [!VRAAG]
+> 1. Bereken de specifieke activiteit als 20 mg eiwit 600 U activiteit heeft.
+> 2. Waarom stijgt de specifieke activiteit terwijl de opbrengst daalt?
 
 *Bronnen bij deze les: Theorie technieken_ week 1.pptx.*
 
@@ -613,7 +630,8 @@ De zuivering gaat verder met scheiding op hydrofobiciteit, grootte en specifieke
 
 ### Hydrofobe-interactiechromatografie
 
-**Kern.** HIC scheidt op hydrofobe plekken aan het eiwitoppervlak. Je bindt bij hoog zout en elueert met dalend zout.
+> [!KERN]
+> HIC scheidt op hydrofobe plekken aan het eiwitoppervlak. Je bindt bij hoog zout en elueert met dalend zout.
 
 #### Hydrofobe-interactiechromatografie (HIC)
 
@@ -633,18 +651,17 @@ De stationaire fase bestaat uit agarosebeads met hydrofobe groepen (octyl- of fe
 
 > **Aanvulling.** Zout stabiliseert eiwitten en legt hydrofobe gebieden bloot; hoe hydrofober het eiwit, hoe minder zout er nodig is om het te laten binden.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - De zoutgradiënt omdraaien: bij HIC daalt het zout tijdens de elutie, bij IEC stijgt het.
 
-- De zoutgradiënt omdraaien: bij HIC daalt het zout tijdens de elutie, bij IEC stijgt het.
-
-**Controlevragen**
-
-1. Waarom sluit HIC goed aan op een ammoniumsulfaatstap?
-2. Welk eiwit elueert het laatst van een HIC-kolom?
+> [!VRAAG]
+> 1. Waarom sluit HIC goed aan op een ammoniumsulfaatstap?
+> 2. Welk eiwit elueert het laatst van een HIC-kolom?
 
 ### Gelfiltratie
 
-**Kern.** Gelfiltratie scheidt op grootte en vorm van het natieve eiwit: groot komt eerst, klein komt laatst. Er is geen binding aan de kolom.
+> [!KERN]
+> Gelfiltratie scheidt op grootte en vorm van het natieve eiwit: groot komt eerst, klein komt laatst. Er is geen binding aan de kolom.
 
 #### Gelfiltratie (size exclusion chromatography)
 
@@ -658,20 +675,20 @@ Bij SDS-PAGE wordt gewerkt onder denaturerende omstandigheden (SDS en DTT), dus 
 
 > **Aanvulling.** Gelfiltratie meet dus eigenlijk de hydrodynamische straal, niet het molecuulgewicht.
 
-**Voorbeeld.** Enolase loopt op SDS-PAGE als één band van ongeveer 47 kDa, maar elueert bij gelfiltratie alsof het rond de 90 kDa is. Dat is geen fout: enolase is in de cel een dimeer van twee subeenheden. Gelfiltratie werkt natief en ziet het dimeer; SDS-PAGE breekt het op in losse ketens.
+> [!VOORBEELD]
+> Enolase loopt op SDS-PAGE als één band van {blauw:ongeveer 47 kDa}, maar elueert bij gelfiltratie alsof het {paars:rond de 90 kDa} is. Dat is geen fout: enolase is in de cel een dimeer van twee subeenheden. Gelfiltratie werkt natief en ziet het dimeer; SDS-PAGE breekt het op in losse ketens.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - De volgorde omdraaien: bij gelfiltratie komt groot eerst, bij gelelektroforese loopt klein het verst.
 
-- De volgorde omdraaien: bij gelfiltratie komt groot eerst, bij gelelektroforese loopt klein het verst.
-
-**Controlevragen**
-
-1. In welke volgorde elueren eiwitten van 150, 47 en 12 kDa?
-2. Waarom kan gelfiltratie een ander molecuulgewicht geven dan SDS-PAGE?
+> [!VRAAG]
+> 1. In welke volgorde elueren eiwitten van 150, 47 en 12 kDa?
+> 2. Waarom kan gelfiltratie een ander molecuulgewicht geven dan SDS-PAGE?
 
 ### Affiniteitschromatografie
 
-**Kern.** Een ligand op de kolom bindt alleen je doeleiwit. Daarmee kun je in één stap sterk zuiveren en tegelijk concentreren.
+> [!KERN]
+> Een ligand op de kolom bindt alleen je doeleiwit. Daarmee kun je in één stap sterk zuiveren en tegelijk concentreren.
 
 Een scheidingstechniek gebaseerd op specifieke én omkeerbare biospecifieke interacties tussen moleculen. Het is zowel een zuiverings- als een concentreringstechniek en kan in één stap honderd- tot duizendvoudig zuiveren, tot wel 99%.
 
@@ -703,18 +720,20 @@ Een scheidingstechniek gebaseerd op specifieke én omkeerbare biospecifieke inte
 
 **His-tag in de praktijk.** De bindingsbuffer bevat een lage concentratie imidazool, zodat eigen eiwitten van de gastheer met een paar histidines niet blijven plakken. De elutiebuffer bevat veel imidazool, dat de his-tag van het nikkel verdringt.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Te veel imidazool in de bindingsbuffer, waardoor ook je eigen eiwit doorloopt.
 
-- Te veel imidazool in de bindingsbuffer, waardoor ook je eigen eiwit doorloopt.
-
-**Controlevragen**
-
-1. Noem de vier stappen van een affiniteitsscheiding.
-2. Wat is het verschil tussen specifieke en aspecifieke elutie?
+> [!VRAAG]
+> 1. Noem de vier stappen van een affiniteitsscheiding.
+> 2. Wat is het verschil tussen specifieke en aspecifieke elutie?
 
 ### SDS-PAGE
 
-**Kern.** SDS-PAGE scheidt gedenatureerde eiwitketens op lengte. Je gebruikt het om zuiverheid te controleren en het molecuulgewicht te schatten.
+> [!KERN]
+> SDS-PAGE scheidt gedenatureerde eiwitketens op lengte. Je gebruikt het om zuiverheid te controleren en het molecuulgewicht te schatten.
+
+![Uitsnede van een polyacrylamidegel met drie lanen; in alle lanen een sterke blauwe band en daaronder enkele zwakkere banden.](img/toets/eiwitten-in-interactie/coomassie-gel.jpg =184x400)
+*Eiwitbanden, gekleurd met Coomassie. Foto: GrahamColm, CC BY-SA 3.0, Wikimedia Commons.*
 
 #### Waarvoor gebruik je SDS-PAGE?
 
@@ -770,7 +789,8 @@ De stackinggel (Tris-HCl pH 6,8, 4% PAA) concentreert het monster, de runninggel
 
 > **Aanvulling.** Zo start elk eiwit op dezelfde lijn, ongeacht hoe hoog het in het slotje begon.
 
-**Rekenvoorbeeld: molecuulgewicht.** Markers van 70 en 35 kDa lopen 2,0 en 4,0 cm; je eiwit loopt 3,0 cm. Omdat log(MW) lineair is met de looplengte, ligt log(MW) halverwege log 70 (1,845) en log 35 (1,544): 1,695. Het molecuulgewicht is 10^1,695 ≈ 50 kDa, niet het rekenkundige gemiddelde van 52,5 kDa.
+> [!VOORBEELD] Rekenvoorbeeld: molecuulgewicht
+> Markers van 70 en 35 kDa lopen 2,0 en 4,0 cm; je eiwit loopt 3,0 cm. Omdat log(MW) lineair is met de looplengte, ligt log(MW) halverwege log 70 (1,845) en log 35 (1,544): 1,695. Het molecuulgewicht is 10^1,695 {groen:≈ 50 kDa}, niet het rekenkundige gemiddelde van {rood:52,5 kDa}.
 
 **SDS-PAGE en native PAGE**
 
@@ -781,21 +801,20 @@ De stackinggel (Tris-HCl pH 6,8, 4% PAA) concentreert het monster, de runninggel
 | Subeenheden | los | bij elkaar |
 | Activiteit na de run | nee | vaak nog wel |
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Denken dat β-mercapto-ethanol waterstofbruggen verbreekt; het verbreekt disulfidebruggen.
+> - Lineair interpoleren in plaats van met log(MW).
+> - Zeggen dat de stackinggel scheidt; hij concentreert.
 
-- Denken dat β-mercapto-ethanol waterstofbruggen verbreekt; het verbreekt disulfidebruggen.
-- Lineair interpoleren in plaats van met log(MW).
-- Zeggen dat de stackinggel scheidt; hij concentreert.
-
-**Controlevragen**
-
-1. Welke functie hebben glycerol, broomfenolblauw, SDS en β-mercapto-ethanol in de monsterbuffer?
-2. Leg uit waarom glycine in de stackinggel traag is en in de runninggel snel.
-3. Bereken het MW van een band die halverwege markers van 100 en 25 kDa loopt.
+> [!VRAAG]
+> 1. Welke functie hebben glycerol, broomfenolblauw, SDS en β-mercapto-ethanol in de monsterbuffer?
+> 2. Leg uit waarom glycine in de stackinggel traag is en in de runninggel snel.
+> 3. Bereken het MW van een band die halverwege markers van 100 en 25 kDa loopt.
 
 ### 2D-elektroforese
 
-**Kern.** Een 2D-gel scheidt eerst op pI en daarna op molecuulgewicht. Zo kun je honderden eiwitten tegelijk als losse spots zien.
+> [!KERN]
+> Een 2D-gel scheidt eerst op pI en daarna op molecuulgewicht. Zo kun je honderden eiwitten tegelijk als losse spots zien.
 
 #### Twee-dimensionale gelelektroforese
 
@@ -813,18 +832,23 @@ Eerst worden de eiwitten gescheiden met IEF op lading (pI), daarna wordt die IEF
 
 > **Aanvulling.** De 2D-gel werkt als een vingerafdruk van een celtype, net als een RNA-expressiepatroon.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - De twee assen verwarren: horizontaal pI (IEF), verticaal molecuulgewicht (SDS-PAGE).
 
-- De twee assen verwarren: horizontaal pI (IEF), verticaal molecuulgewicht (SDS-PAGE).
-
-**Controlevragen**
-
-1. Twee eiwitten van 40 kDa met pI 5 en pI 8: hoe liggen hun spots?
-2. Waarvoor gebruik je 2D-elektroforese in proteomics?
+> [!VRAAG]
+> 1. Twee eiwitten van 40 kDa met pI 5 en pI 8: hoe liggen hun spots?
+> 2. Waarvoor gebruik je 2D-elektroforese in proteomics?
 
 ### Western blot
 
-**Kern.** Een western blot laat zien welke band op de gel jóuw eiwit is. Je brengt de eiwitten over op een membraan en spoort je eiwit op met antilichamen.
+> [!KERN]
+> Een western blot laat zien welke band op de gel jóuw eiwit is. Je brengt de eiwitten over op een membraan en spoort je eiwit op met antilichamen.
+
+![Links een Coomassie-gel met veel banden in het lysaat, minder in de ASP-pellet en een sterke band rond 47 kDa met twee zwakke banden in de IEC-pool. Rechts de blot met alleen een band rond 47 kDa in laan 1 tot en met 3 en niets in laan 4.](img/toets/eiwitten-in-interactie/gel-en-blot.svg =640x372)
+*Coomassie kleurt elk eiwit; de blot met anti-enolase laat alleen enolase zien. Eigen figuur.*
+
+![Membraan in een doorzichtig bakje met roze gekleurde eiwitbanden in meerdere lanen en een gekleurde marker aan de rand.](img/toets/eiwitten-in-interactie/westernblot.jpg =640x360)
+*Een blotmembraan na de transfer. Foto: Ekaterina Fomenko, CC BY 4.0, Wikimedia Commons.*
 
 #### Waarom blotten?
 
@@ -891,17 +915,15 @@ Het primaire antilichaam bindt specifiek aan het antigeen in het eiwitmengsel. N
 | Ponceau goed, maar geen signaal | secundair past niet bij primair, primair vergeten, substraat verlopen | combinatie van diersoorten en reagentia nalopen |
 | Veel extra banden | antilichaam te geconcentreerd of afbraak van het eiwit | verder verdunnen, protease-remmers |
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Het membraan aan de kathodekant leggen: de negatieve eiwitten lopen dan de verkeerde kant op.
+> - Denken dat een lege gel na transfer bewijst dat het eiwit op het membraan zit.
+> - Een secundair antilichaam kiezen dat niet tegen de diersoort van het primaire is gericht.
 
-- Het membraan aan de kathodekant leggen: de negatieve eiwitten lopen dan de verkeerde kant op.
-- Denken dat een lege gel na transfer bewijst dat het eiwit op het membraan zit.
-- Een secundair antilichaam kiezen dat niet tegen de diersoort van het primaire is gericht.
-
-**Controlevragen**
-
-1. Waarom moet je blokken voordat het primaire antilichaam erop gaat?
-2. Je primaire antilichaam komt uit een konijn. Welk secundair antilichaam kies je?
-3. Waarom laat Coomassie meer banden zien dan de blot?
+> [!VRAAG]
+> 1. Waarom moet je blokken voordat het primaire antilichaam erop gaat?
+> 2. Je primaire antilichaam komt uit een konijn. Welk secundair antilichaam kies je?
+> 3. Waarom laat Coomassie meer banden zien dan de blot?
 
 *Bronnen bij deze les: Theorie technieken_ week 2.pptx.*
 
@@ -911,7 +933,8 @@ Waarom verlopen reacties in een cel, en hoe zorgen enzymen dat dat snel genoeg g
 
 ### Metabolisme
 
-**Kern.** Het metabolisme is het geheel van afbraak- en opbouwroutes in een organisme. Elke stap wordt gekatalyseerd door een eigen enzym.
+> [!KERN]
+> Het metabolisme is het geheel van afbraak- en opbouwroutes in een organisme. Elke stap wordt gekatalyseerd door een eigen enzym.
 
 Het geheel van chemische reacties van een organisme. Het is een emergente eigenschap van leven: hij ontstaat uit de geordende interacties tussen moleculen.
 
@@ -929,17 +952,16 @@ Katabole routes maken energie vrij door complexe moleculen af te breken tot eenv
 
 > **Aanvulling.** Bio-energetica is de studie van hoe energie door levende organismen stroomt.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Katabool en anabool verwisselen: katabool is afbraak en levert energie, anabool is opbouw en kost energie.
 
-- Katabool en anabool verwisselen: katabool is afbraak en levert energie, anabool is opbouw en kost energie.
-
-**Controlevragen**
-
-1. Geef een voorbeeld van een katabole en een anabole route.
+> [!VRAAG]
+> 1. Geef een voorbeeld van een katabole en een anabole route.
 
 ### Thermodynamica
 
-**Kern.** Energie gaat niet verloren, maar bij elke omzetting wordt een deel warmte en neemt de wanorde van het universum toe. Levende cellen zijn open systemen die dat compenseren met een constante aanvoer van energie.
+> [!KERN]
+> Energie gaat niet verloren, maar bij elke omzetting wordt een deel warmte en neemt de wanorde van het universum toe. Levende cellen zijn open systemen die dat compenseren met een constante aanvoer van energie.
 
 #### Vormen van energie
 
@@ -973,18 +995,17 @@ Cellen maken geordende structuren uit minder geordend materiaal, bijvoorbeeld ee
 
 > **Aanvulling.** Dat complexere organismen evolueren is geen schending van de tweede wet: de entropie kán in een organisme dalen, maar die van het universum stijgt, want we ademen CO2 uit en produceren warmte.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Denken dat levende wezens de tweede hoofdwet schenden. De entropie in een organisme kan dalen, die van de omgeving stijgt meer.
 
-- Denken dat levende wezens de tweede hoofdwet schenden. De entropie in een organisme kan dalen, die van de omgeving stijgt meer.
-
-**Controlevragen**
-
-1. Waarom is een organisme een open systeem?
-2. Welke energievorm gaat bij elke omzetting 'verloren'?
+> [!VRAAG]
+> 1. Waarom is een organisme een open systeem?
+> 2. Welke energievorm gaat bij elke omzetting 'verloren'?
 
 ### Vrije energie
 
-**Kern.** ΔG vertelt of een reactie vanzelf kan verlopen: negatief betekent spontaan. Over de snelheid zegt ΔG niets.
+> [!KERN]
+> ΔG vertelt of een reactie vanzelf kan verlopen: negatief betekent spontaan. Over de snelheid zegt ΔG niets.
 
 #### Vrije energie (G) en ΔG
 
@@ -1010,7 +1031,7 @@ De vrije energie van een levend systeem is de energie die arbeid kan verrichten 
 
 #### Exergoon en endergoon
 
-Een exergone reactie verloopt met een netto afgifte van vrije energie en is spontaan (ΔG negatief). Een endergone reactie neemt vrije energie op uit de omgeving en is dus niet spontaan (ΔG positief).
+Een exergone reactie verloopt met een netto afgifte van vrije energie en is spontaan (ΔG negatief). Een endergone reactie neemt vrije energie op uit de omgeving en is dus {rood:niet spontaan} (ΔG positief).
 
 > **Aanvulling.** Vrije energie is een maat voor de instabiliteit van een systeem: bij een spontane verandering daalt de vrije energie en neemt de stabiliteit toe.
 
@@ -1020,29 +1041,29 @@ Evenwicht is de toestand van maximale stabiliteit, met ΔG = 0. Een proces is al
 
 > **Aanvulling.** Een levend systeem streeft naar evenwicht maar bereikt het nooit; evenwicht in een cel betekent de dood.
 
-**Rekenvoorbeeld.** Een reactie heeft ΔH⁰ = −20 kJ/mol en ΔS⁰ = −0,10 kJ/(mol·K). Bij 298 K is ΔG⁰ = −20 − 298 × (−0,10) = −20 + 29,8 = +9,8 kJ/mol. Ondanks de vrijkomende warmte is de reactie bij kamertemperatuur niet spontaan, omdat de wanorde afneemt.
+> [!VOORBEELD] Rekenvoorbeeld
+> Een reactie heeft ΔH⁰ = −20 kJ/mol en ΔS⁰ = −0,10 kJ/(mol·K). Bij 298 K is ΔG⁰ = −20 − 298 × (−0,10) = −20 + 29,8 = {groen:+9,8 kJ/mol}. Ondanks de vrijkomende warmte is de reactie bij kamertemperatuur {rood:niet spontaan}, omdat de wanorde afneemt.
 
 | ΔH | ΔS | ΔG = ΔH − TΔS |
 | :-: | :-: | :-- |
 | negatief | positief | altijd negatief: spontaan |
-| positief | negatief | altijd positief: niet spontaan |
+| positief | negatief | altijd positief: {rood:niet spontaan} |
 | negatief | negatief | spontaan bij lage temperatuur |
 | positief | positief | spontaan bij hoge temperatuur |
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Het minteken bij −TΔS vergeten.
+> - Temperatuur in °C invullen in plaats van in kelvin.
+> - Spontaan verwarren met snel.
 
-- Het minteken bij −TΔS vergeten.
-- Temperatuur in °C invullen in plaats van in kelvin.
-- Spontaan verwarren met snel.
-
-**Controlevragen**
-
-1. Waarom is het oplossen van keukenzout spontaan terwijl het warmte kost?
-2. Wat is ΔG bij evenwicht?
+> [!VRAAG]
+> 1. Waarom is het oplossen van keukenzout spontaan terwijl het warmte kost?
+> 2. Wat is ΔG bij evenwicht?
 
 ### ATP
 
-**Kern.** ATP koppelt energie leverende aan energie vragende reacties. De cel maakt het voortdurend opnieuw uit ADP en fosfaat.
+> [!KERN]
+> ATP koppelt energie leverende aan energie vragende reacties. De cel maakt het voortdurend opnieuw uit ADP en fosfaat.
 
 #### Energiekoppeling
 
@@ -1066,20 +1087,20 @@ ATP is een hernieuwbare bron: het wordt opnieuw gemaakt door een fosfaatgroep aa
 
 > **Aanvulling.** ATP-synthase is het enzym dat ADP en anorganisch fosfaat aan elkaar zet; het is letterlijk een moleculaire machine.
 
-**Rekenvoorbeeld: koppeling.** Glucose + Pi → glucose-6-fosfaat kost +13,8 kJ/mol. ATP-hydrolyse levert −30,5 kJ/mol. Gekoppeld in hexokinase: +13,8 − 30,5 = −16,7 kJ/mol, dus de gekoppelde reactie verloopt wel. In de cel levert ATP-hydrolyse zelfs ongeveer −50 kJ/mol, omdat de verhouding ATP:ADP ver van evenwicht ligt.
+> [!VOORBEELD] Rekenvoorbeeld: koppeling
+> Glucose + Pi → glucose-6-fosfaat kost +13,8 kJ/mol. ATP-hydrolyse levert −30,5 kJ/mol. Gekoppeld in hexokinase: +13,8 − 30,5 = {groen:−16,7 kJ/mol}, dus de gekoppelde reactie verloopt wel. In de cel levert ATP-hydrolyse zelfs ongeveer −50 kJ/mol, omdat de verhouding ATP:ADP ver van evenwicht ligt.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Zeggen dat de energie 'in de fosfaatbinding' zit. De energie komt uit het verschil in vrije energie tussen ATP en de producten.
 
-- Zeggen dat de energie 'in de fosfaatbinding' zit. De energie komt uit het verschil in vrije energie tussen ATP en de producten.
-
-**Controlevragen**
-
-1. Noem de drie soorten arbeid die een cel met ATP verricht.
-2. Bereken de ΔG van een reactie van +20 kJ/mol die aan ATP-hydrolyse is gekoppeld.
+> [!VRAAG]
+> 1. Noem de drie soorten arbeid die een cel met ATP verricht.
+> 2. Bereken de ΔG van een reactie van +20 kJ/mol die aan ATP-hydrolyse is gekoppeld.
 
 ### Enzymen
 
-**Kern.** Enzymen verlagen de activeringsenergie en versnellen zo reacties, zonder de ΔG of het evenwicht te veranderen. Temperatuur, pH, cofactoren en remmers beïnvloeden hun werking.
+> [!KERN]
+> Enzymen verlagen de activeringsenergie en versnellen zo reacties, zonder de ΔG of het evenwicht te veranderen. Temperatuur, pH, cofactoren en remmers beïnvloeden hun werking.
 
 #### Katalysator en enzym
 
@@ -1143,20 +1164,19 @@ Een competitieve remmer bindt in de actieve plaats en concurreert dus met het su
 | Niet-competitief | andere plek (allosterisch) | ja | nee | veel allosterische remmers |
 | Irreversibel | meestal de actieve plaats, covalent | nee | nee | sarin op acetylcholinesterase, penicilline op het celwandenzym |
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Zeggen dat een enzym het evenwicht verschuift of de ΔG verlaagt.
+> - Denken dat een enzym boven zijn temperatuuroptimum alleen 'trager' wordt; het denatureert.
 
-- Zeggen dat een enzym het evenwicht verschuift of de ΔG verlaagt.
-- Denken dat een enzym boven zijn temperatuuroptimum alleen 'trager' wordt; het denatureert.
-
-**Controlevragen**
-
-1. Leg met induced fit uit hoe een enzym zijn substraat bindt.
-2. Waarom werkt pepsine niet in de dunne darm?
-3. Waarom kan een vitaminetekort een hele reeks reacties stilleggen?
+> [!VRAAG]
+> 1. Leg met induced fit uit hoe een enzym zijn substraat bindt.
+> 2. Waarom werkt pepsine niet in de dunne darm?
+> 3. Waarom kan een vitaminetekort een hele reeks reacties stilleggen?
 
 ### Regulatie
 
-**Kern.** De cel regelt haar metabolisme door de hoeveelheid enzym aan te passen (traag) of de activiteit van bestaande enzymen (snel), bijvoorbeeld met allosterische regulatie en feedbackremming.
+> [!KERN]
+> De cel regelt haar metabolisme door de hoeveelheid enzym aan te passen (traag) of de activiteit van bestaande enzymen (snel), bijvoorbeeld met allosterische regulatie en feedbackremming.
 
 #### Twee manieren om het metabolisme te regelen
 
@@ -1186,18 +1206,23 @@ Structuren in de cel brengen orde in de metabole routes: lysosomen, kern, ER, go
 
 > **Aanvulling.** In het mitochondrion zelf is dat nog verder verdeeld: een deel van de enzymen zit opgelost in de matrix, een ander deel zit vast in de binnenmembraan.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Allosterische regulatie gelijkstellen aan remming; een allosterische activator stimuleert juist.
 
-- Allosterische regulatie gelijkstellen aan remming; een allosterische activator stimuleert juist.
-
-**Controlevragen**
-
-1. Waarom remt een eindproduct meestal het eerste enzym van zijn route?
-2. Wat is coöperativiteit, en welk eiwit is het bekendste voorbeeld?
+> [!VRAAG]
+> 1. Waarom remt een eindproduct meestal het eerste enzym van zijn route?
+> 2. Wat is coöperativiteit, en welk eiwit is het bekendste voorbeeld?
 
 ### Enzymkinetiek (deeltoets 2)
 
-**Kern.** Enzymkinetiek beschrijft hoe snel een enzym werkt bij verschillende substraatconcentraties. Twee getallen vatten een enzym samen: Vmax, de maximale snelheid, en Km, de substraatconcentratie bij de halve maximale snelheid. Deze stof wordt getoetst in deeltoets 2.
+> [!KERN]
+> Enzymkinetiek beschrijft hoe snel een enzym werkt bij verschillende substraatconcentraties. Twee getallen vatten een enzym samen: Vmax, de maximale snelheid, en Km, de substraatconcentratie bij de halve maximale snelheid. Deze stof wordt getoetst in deeltoets 2.
+
+![Michaelis-Mentencurve met de zes meetpunten; de curve vlakt af naar 80 µM/min en bereikt 40 µM/min bij 2 mM.](img/toets/eiwitten-in-interactie/michaelis-menten.svg =640x389)
+*Vmax = 80 µM/min; de halve snelheid (40) hoort bij Km = 2 mM. Eigen figuur.*
+
+![Lineweaver-Burkplot met een doorgetrokken blauwe lijn zonder remmer en een steilere rode stippellijn met remmer R; beide snijden de y-as in hetzelfde punt.](img/toets/eiwitten-in-interactie/lineweaver-burk.svg =640x411)
+*Beide lijnen snijden de y-as op dezelfde plek: Vmax blijft gelijk en Km stijgt. Dat past bij competitieve remming. Eigen figuur.*
 
 #### Waarom enzymactiviteit meten?
 
@@ -1262,19 +1287,17 @@ Een competitieve remmer kun je wegconcurreren met extra substraat, een niet-comp
 - **LDH:** LDH zet pyruvaat om in lactaat met NADH. NADH absorbeert bij 340 nm, NAD⁺ niet; de daling van de extinctie per minuut is de activiteit.
 - **Enolase:** de omzetting van 2-fosfoglyceraat in fosfo-enolpyruvaat volg je eveneens fotometrisch, bij verschillende substraatconcentraties, zodat je Km en Vmax kunt bepalen.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Vmax aflezen als de hoogste meting; Vmax is een asymptoot die je in de curve nooit haalt.
+> - Een lage Km uitleggen als een lage affiniteit; het is precies andersom.
+> - Denken dat meer enzym de Km verandert.
+> - De snijpunten in de Lineweaver-Burkplot verwisselen: y-as is 1/Vmax, x-as is −1/Km.
 
-- Vmax aflezen als de hoogste meting; Vmax is een asymptoot die je in de curve nooit haalt.
-- Een lage Km uitleggen als een lage affiniteit; het is precies andersom.
-- Denken dat meer enzym de Km verandert.
-- De snijpunten in de Lineweaver-Burkplot verwisselen: y-as is 1/Vmax, x-as is −1/Km.
-
-**Controlevragen**
-
-1. Een enzymvariant heeft Km 0,5 mM in plaats van 2,0 mM bij dezelfde Vmax. Wat betekent dat, en hoe verschuift de curve?
-2. Een remmer halveert Vmax en laat Km gelijk. Welk type remming is dit, en helpt extra substraat?
-3. Bereken v bij [S] = 0,5 mM voor een enzym met Vmax = 120 µM/min en Km = 1,5 mM.
-4. Een Lineweaver-Burklijn snijdt de x-as bij −0,25 mM⁻¹. Wat is Km?
+> [!VRAAG]
+> 1. Een enzymvariant heeft Km 0,5 mM in plaats van 2,0 mM bij dezelfde Vmax. Wat betekent dat, en hoe verschuift de curve?
+> 2. Een remmer halveert Vmax en laat Km gelijk. Welk type remming is dit, en helpt extra substraat?
+> 3. Bereken v bij [S] = 0,5 mM voor een enzym met Vmax = 120 µM/min en Km = 1,5 mM.
+> 4. Een Lineweaver-Burklijn snijdt de x-as bij −0,25 mM⁻¹. Wat is Km?
 
 *Bronnen bij deze les: Biochemie 2 (2627).pptx.*
 
@@ -1284,7 +1307,8 @@ De volledige aerobe afbraak van glucose: glycolyse, pyruvaatoxidatie, citroenzuu
 
 ### Celademhaling
 
-**Kern.** Celademhaling oxideert glucose stap voor stap tot CO₂ en vangt de vrijkomende energie op in ATP. Elektronen gaan daarbij via NAD⁺ en FAD naar zuurstof.
+> [!KERN]
+> Celademhaling oxideert glucose stap voor stap tot CO₂ en vangt de vrijkomende energie op in ATP. Elektronen gaan daarbij via NAD⁺ en FAD naar zuurstof.
 
 #### Celademhaling in één vergelijking
 
@@ -1304,18 +1328,17 @@ De elektronen gaan niet rechtstreeks naar zuurstof, maar worden stap voor stap o
 
 > **Aanvulling.** Die stapsgewijze afgifte voorkomt dat alle energie in één keer als warmte vrijkomt, zoals bij verbranding.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Denken dat glucose gereduceerd wordt; glucose wordt geoxideerd, zuurstof gereduceerd.
 
-- Denken dat glucose gereduceerd wordt; glucose wordt geoxideerd, zuurstof gereduceerd.
-
-**Controlevragen**
-
-1. Schrijf de totaalvergelijking van de celademhaling op.
-2. Waarom geeft de cel elektronen stap voor stap door in plaats van in één keer?
+> [!VRAAG]
+> 1. Schrijf de totaalvergelijking van de celademhaling op.
+> 2. Waarom geeft de cel elektronen stap voor stap door in plaats van in één keer?
 
 ### Glycolyse
 
-**Kern.** De glycolyse splitst glucose in het cytosol in twee pyruvaat en levert netto 2 ATP en 2 NADH. Er is geen zuurstof voor nodig.
+> [!KERN]
+> De glycolyse splitst glucose in het cytosol in twee pyruvaat en levert {oranje:netto 2 ATP en 2 NADH}. Er is geen zuurstof voor nodig.
 
 #### Glycolyse: plaats, opbrengst en producten
 
@@ -1335,18 +1358,17 @@ Enolase katalyseert de negende stap van de glycolyse: de dehydratatie van 2-fosf
 
 > **Aanvulling.** Enolase-γ is de biomarker uit het project: bij neuronale schade komt het vrij in het hersenvocht.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - De bruto opbrengst (4 ATP) noemen in plaats van de netto opbrengst (2 ATP).
 
-- De bruto opbrengst (4 ATP) noemen in plaats van de netto opbrengst (2 ATP).
-
-**Controlevragen**
-
-1. Welke reactie katalyseert enolase, en in welke stap van de glycolyse?
-2. Waarom kan de glycolyse zonder zuurstof verlopen?
+> [!VRAAG]
+> 1. Welke reactie katalyseert enolase, en in welke stap van de glycolyse?
+> 2. Waarom kan de glycolyse zonder zuurstof verlopen?
 
 ### Oxidatieve decarboxylering
 
-**Kern.** In de matrix wordt pyruvaat omgezet in acetyl-CoA, de brandstof van de citroenzuurcyclus. Hier komt het eerste CO₂ vrij.
+> [!KERN]
+> In de matrix wordt pyruvaat omgezet in acetyl-CoA, de brandstof van de citroenzuurcyclus. Hier komt het eerste CO₂ vrij.
 
 #### Van pyruvaat naar acetyl-CoA
 
@@ -1354,17 +1376,16 @@ Pyruvaat gaat de mitochondriale matrix in en wordt daar door het pyruvaatdehydro
 
 > **Aanvulling.** Per glucose gebeurt dit twee keer, dus 2 CO2 en 2 NADH.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Vergeten dat dit per glucose twee keer gebeurt.
 
-- Vergeten dat dit per glucose twee keer gebeurt.
-
-**Controlevragen**
-
-1. Hoeveel CO₂ en NADH levert deze stap per glucose?
+> [!VRAAG]
+> 1. Hoeveel CO₂ en NADH levert deze stap per glucose?
 
 ### Citroenzuurcyclus
 
-**Kern.** De citroenzuurcyclus oxideert acetyl-CoA volledig tot CO₂ en laadt daarbij NAD⁺ en FAD op. Directe ATP-winst is klein; de waarde zit in de NADH en FADH₂.
+> [!KERN]
+> De citroenzuurcyclus oxideert acetyl-CoA volledig tot CO₂ en laadt daarbij NAD⁺ en FAD op. Directe ATP-winst is klein; de waarde zit in de NADH en FADH₂.
 
 #### Citroenzuurcyclus: plaats en opbrengst
 
@@ -1372,17 +1393,19 @@ De citroenzuurcyclus (krebscyclus) draait in de mitochondriale matrix. Acetyl-Co
 
 > **Aanvulling.** Per glucose draait de cyclus twee keer: 6 NADH, 2 FADH2, 2 ATP en 4 CO2.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Denken dat de cyclus zonder zuurstof doorgaat omdat er geen O₂ in de cyclus wordt gebruikt. Zonder O₂ raakt het NAD⁺ op.
 
-- Denken dat de cyclus zonder zuurstof doorgaat omdat er geen O₂ in de cyclus wordt gebruikt. Zonder O₂ raakt het NAD⁺ op.
-
-**Controlevragen**
-
-1. Hoeveel NADH, FADH₂, ATP en CO₂ levert de cyclus per glucose?
+> [!VRAAG]
+> 1. Hoeveel NADH, FADH₂, ATP en CO₂ levert de cyclus per glucose?
 
 ### Elektronentransportketen
 
-**Kern.** In de binnenmembraan geven NADH en FADH₂ hun elektronen door aan zuurstof. De vrijkomende energie pompt protonen, en de terugstroom via ATP-synthase levert het grootste deel van de ATP.
+> [!KERN]
+> In de binnenmembraan geven NADH en FADH₂ hun elektronen door aan zuurstof. De vrijkomende energie pompt protonen, en de terugstroom via ATP-synthase levert het grootste deel van de ATP.
+
+![Elektronenmicroscopische foto van twee mitochondriën met een glad buitenmembraan en dwarse plooien van het binnenmembraan.](img/toets/eiwitten-in-interactie/mitochondrion.jpg =533x400)
+*Mitochondriën: het binnenmembraan met zijn plooien bevat de elektronentransportketen. Foto: Louisa Howard, publiek domein, Wikimedia Commons.*
 
 #### De elektronentransportketen
 
@@ -1411,24 +1434,23 @@ NADH geeft zijn elektronen af aan complex I, FADH2 pas aan complex II. FADH2 pas
 | Oligomycine | ATP-synthase | daalt (gradiënt remt de keten) | stopt |
 | DNP, thermogenine | binnenmembraan lek voor H⁺ (ontkoppelaar) | stijgt | daalt; energie wordt warmte |
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - De richting van het pompen omdraaien: protonen gaan van de matrix naar de intermembraanruimte.
+> - Denken dat oligomycine het zuurstofverbruik niet beïnvloedt.
 
-- De richting van het pompen omdraaien: protonen gaan van de matrix naar de intermembraanruimte.
-- Denken dat oligomycine het zuurstofverbruik niet beïnvloedt.
-
-**Controlevragen**
-
-1. Waarom levert FADH₂ minder ATP op dan NADH?
-2. Wat zijn de twee componenten van de proton motive force?
-3. Waarom stijgt het zuurstofverbruik bij een ontkoppelaar?
+> [!VRAAG]
+> 1. Waarom levert FADH₂ minder ATP op dan NADH?
+> 2. Wat zijn de twee componenten van de proton motive force?
+> 3. Waarom stijgt het zuurstofverbruik bij een ontkoppelaar?
 
 ### Opbrengst en andere brandstoffen
 
-**Kern.** Eén glucose levert ongeveer 30 tot 32 ATP. Ontkoppelaars en remmers verstoren die opbrengst, en vetten en eiwitten komen op verschillende plekken de routes binnen.
+> [!KERN]
+> Eén glucose levert {oranje:ongeveer 30 tot 32 ATP}. Ontkoppelaars en remmers verstoren die opbrengst, en vetten en eiwitten komen op verschillende plekken de routes binnen.
 
 #### ATP-opbrengst per glucose
 
-Theoretisch levert de volledige aerobe afbraak van één glucose ongeveer 30 tot 32 ATP op: 2 uit de glycolyse, 2 uit de citroenzuurcyclus en de rest uit de oxidatieve fosforylering.
+Theoretisch levert de volledige aerobe afbraak van één glucose {oranje:ongeveer 30 tot 32 ATP} op: 2 uit de glycolyse, 2 uit de citroenzuurcyclus en de rest uit de oxidatieve fosforylering.
 
 > **Aanvulling.** Het is geen vast getal: het hangt af van hoe het cytosolische NADH naar binnen wordt gebracht en van hoeveel van de gradiënt voor transport wordt gebruikt.
 
@@ -1455,14 +1477,12 @@ Vetten, eiwitten en andere koolhydraten komen op verschillende punten de route b
 
 Met 2,5 ATP per NADH en 1,5 per FADH₂: 10 × 2,5 + 2 × 1,5 + 4 = 32 ATP. Komt het NADH uit de glycolyse via een shuttle als FADH₂ binnen, dan is het 30 ATP.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Het getal 32 als vaste waarde presenteren; het hangt af van de shuttle en van ander gebruik van de gradiënt.
 
-- Het getal 32 als vaste waarde presenteren; het hangt af van de shuttle en van ander gebruik van de gradiënt.
-
-**Controlevragen**
-
-1. Reken de opbrengst uit als beide glycolyse-NADH als FADH₂ binnenkomen.
-2. Waar komt glycerol de afbraakroutes binnen, en waar vetzuren?
+> [!VRAAG]
+> 1. Reken de opbrengst uit als beide glycolyse-NADH als FADH₂ binnenkomen.
+> 2. Waar komt glycerol de afbraakroutes binnen, en waar vetzuren?
 
 *Bronnen bij deze les: Campbell Biology H10.1–10.5 (stof van Biochemie 3).*
 
@@ -1472,7 +1492,11 @@ Wat doet een cel zonder zuurstof, hoe maakt ze NADPH en bouwstenen, en hoe stemt
 
 ### Gisting
 
-**Kern.** Zonder zuurstof houdt de cel de glycolyse draaiende door NADH weer te oxideren tot NAD⁺ met een organische acceptor. De opbrengst blijft 2 ATP per glucose.
+> [!KERN]
+> Zonder zuurstof houdt de cel de glycolyse draaiende door NADH weer te oxideren tot NAD⁺ met een organische acceptor. De opbrengst blijft {oranje:2 ATP per glucose}.
+
+![Microscopisch beeld van ovale gistcellen, sommige met een knop.](img/toets/eiwitten-in-interactie/gist.jpg =400x400)
+*Bakkersgist; enkele cellen hebben een knop. Foto: Masur, publiek domein, Wikimedia Commons.*
 
 #### Waarom gisting bestaat
 
@@ -1513,20 +1537,20 @@ Een obligaat aeroob heeft zuurstof nodig. Een facultatief anaeroob kan met én z
 | Waar | spier bij zuurstoftekort, melkzuurbacteriën | gist, sommige bacteriën |
 | ATP per glucose | 2 (uit de glycolyse) | 2 (uit de glycolyse) |
 
-**Voorbeeld: het Pasteur-effect.** Gist zonder zuurstof verbruikt veel meer glucose dan gist met zuurstof, omdat één glucose anaeroob maar 2 ATP oplevert in plaats van ruim 30. Komt er zuurstof bij, dan daalt het glucoseverbruik.
+> [!VOORBEELD] Voorbeeld: het Pasteur-effect
+> Gist zonder zuurstof verbruikt veel meer glucose dan gist met zuurstof, omdat één glucose anaeroob maar 2 ATP oplevert in plaats van ruim 30. Komt er zuurstof bij, dan daalt het glucoseverbruik.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Denken dat gisting extra ATP oplevert; de winst is alleen het terugwinnen van NAD⁺.
 
-- Denken dat gisting extra ATP oplevert; de winst is alleen het terugwinnen van NAD⁺.
-
-**Controlevragen**
-
-1. Waarom ontstaat bij alcoholische gisting CO₂ en bij melkzuurgisting niet?
-2. Wat gebeurt er met het lactaat uit een sprintende spier?
+> [!VRAAG]
+> 1. Waarom ontstaat bij alcoholische gisting CO₂ en bij melkzuurgisting niet?
+> 2. Wat gebeurt er met het lactaat uit een sprintende spier?
 
 ### Pentosefosfaatroute
 
-**Kern.** De pentosefosfaatroute maakt geen ATP, maar NADPH en ribose-5-fosfaat: reductiekracht en bouwstenen voor biosynthese en bescherming tegen oxidatieve stress.
+> [!KERN]
+> De pentosefosfaatroute maakt geen ATP, maar NADPH en ribose-5-fosfaat: reductiekracht en bouwstenen voor biosynthese en bescherming tegen oxidatieve stress.
 
 #### Pentosefosfaatroute: waarvoor dient die?
 
@@ -1558,20 +1582,20 @@ Chemisch verschillen ze maar in één fosfaatgroep, maar ze hebben een andere ta
 
 > **Aanvulling.** Een tekort aan glucose-6-fosfaatdehydrogenase, het eerste enzym van de route, maakt rode bloedcellen daarom gevoelig voor oxidatieve stress.
 
-**Voorbeeld: G6PD-deficiëntie.** Bij een tekort aan glucose-6-fosfaatdehydrogenase, het eerste enzym van de route, maken rode bloedcellen te weinig NADPH. Zonder NADPH blijft glutathion niet gereduceerd en kan de cel waterstofperoxide niet opruimen. Na oxidatieve stress (bepaalde medicijnen of tuinbonen) gaan de cellen kapot: hemolyse. Rode bloedcellen zijn extra kwetsbaar omdat ze geen mitochondriën hebben en de pentosefosfaatroute hun enige NADPH-bron is.
+> [!VOORBEELD] Voorbeeld: G6PD-deficiëntie
+> Bij een tekort aan glucose-6-fosfaatdehydrogenase, het eerste enzym van de route, maken rode bloedcellen te weinig NADPH. Zonder NADPH blijft glutathion niet gereduceerd en kan de cel waterstofperoxide niet opruimen. Na oxidatieve stress (bepaalde medicijnen of tuinbonen) gaan de cellen kapot: hemolyse. Rode bloedcellen zijn extra kwetsbaar omdat ze geen mitochondriën hebben en de pentosefosfaatroute hun enige NADPH-bron is.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - NADH en NADPH door elkaar halen: NADH voor ATP, NADPH voor biosynthese en bescherming.
 
-- NADH en NADPH door elkaar halen: NADH voor ATP, NADPH voor biosynthese en bescherming.
-
-**Controlevragen**
-
-1. Wat levert de oxidatieve fase op, en wat de niet-oxidatieve?
-2. Waarom hebben sneldelende cellen veel pentosefosfaatroute nodig?
+> [!VRAAG]
+> 1. Wat levert de oxidatieve fase op, en wat de niet-oxidatieve?
+> 2. Waarom hebben sneldelende cellen veel pentosefosfaatroute nodig?
 
 ### Metabole samenhang
 
-**Kern.** Alle routes hangen aan elkaar via gedeelde tussenproducten. Glucose-6-fosfaat is het kruispunt waar de cel kiest tussen energie, bouwstenen en opslag.
+> [!KERN]
+> Alle routes hangen aan elkaar via gedeelde tussenproducten. Glucose-6-fosfaat is het kruispunt waar de cel kiest tussen energie, bouwstenen en opslag.
 
 #### Hoe de routes op elkaar aansluiten
 
@@ -1579,32 +1603,30 @@ Glucose-6-fosfaat is het kruispunt: het kan de glycolyse in, de pentosefosfaatro
 
 > **Aanvulling.** Dat sturen gebeurt met de regulatiemechanismen uit Biochemie 2: allosterische regulatie en feedbackremming op de eerste enzymen van elke route.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Routes los van elkaar leren; de toets vraagt vaak hoe ze via gedeelde tussenproducten samenhangen.
 
-- Routes los van elkaar leren; de toets vraagt vaak hoe ze via gedeelde tussenproducten samenhangen.
-
-**Controlevragen**
-
-1. Noem drie routes die bij glucose-6-fosfaat beginnen.
+> [!VRAAG]
+> 1. Noem drie routes die bij glucose-6-fosfaat beginnen.
 
 ### Regulatie van de celademhaling
 
-**Kern.** De cel past de snelheid van de afbraak aan de vraag naar ATP aan. Het belangrijkste regelpunt is fosfofructokinase, het enzym van de eerste specifieke en onomkeerbare stap van de glycolyse.
+> [!KERN]
+> De cel past de snelheid van de afbraak aan de vraag naar ATP aan. Het belangrijkste regelpunt is fosfofructokinase, het enzym van de eerste specifieke en onomkeerbare stap van de glycolyse.
 
 Fosfofructokinase is allosterisch gereguleerd. **ATP** en **citraat** remmen het enzym: er is energie genoeg en de citroenzuurcyclus loopt vol. **AMP** activeert het: een teken dat de energievoorraad laag is. Zo werkt de cel met feedbackremming op het begin van de route.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Hexokinase als belangrijkste regelpunt noemen; in Campbell is dat fosfofructokinase.
 
-- Hexokinase als belangrijkste regelpunt noemen; in Campbell is dat fosfofructokinase.
-
-**Controlevragen**
-
-1. Welke stoffen remmen fosfofructokinase, en welke activeert het?
-2. Waarom is het logisch dat citraat de glycolyse remt?
+> [!VRAAG]
+> 1. Welke stoffen remmen fosfofructokinase, en welke activeert het?
+> 2. Waarom is het logisch dat citraat de glycolyse remt?
 
 ### Glycogeenmetabolisme (zelfstudie)
 
-**Kern.** Glycogeen is de snelle glucosevoorraad van lever en spier. De cel bouwt het op na een maaltijd en breekt het af als de bloedglucose daalt; daarnaast kan de lever nieuwe glucose maken.
+> [!KERN]
+> Glycogeen is de snelle glucosevoorraad van lever en spier. De cel bouwt het op na een maaltijd en breekt het af als de bloedglucose daalt; daarnaast kan de lever nieuwe glucose maken.
 
 | Proces | Wat er gebeurt | Aangezet door | Waar |
 | :-- | :-- | :-- | :-- |
@@ -1614,14 +1636,12 @@ Fosfofructokinase is allosterisch gereguleerd. **ATP** en **citraat** remmen het
 
 De spier mist het enzym glucose-6-fosfatase. Spierglycogeen wordt daarom in de spier zelf verbrand en komt niet als glucose in het bloed. Lactaat uit een werkende spier gaat naar de lever, die er via gluconeogenese weer glucose van maakt.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Glycogenese, glycogenolyse en gluconeogenese door elkaar halen.
 
-- Glycogenese, glycogenolyse en gluconeogenese door elkaar halen.
-
-**Controlevragen**
-
-1. Waarom kan spierglycogeen de bloedglucose niet verhogen?
-2. Uit welke stoffen maakt de lever nieuwe glucose?
+> [!VRAAG]
+> 1. Waarom kan spierglycogeen de bloedglucose niet verhogen?
+> 2. Uit welke stoffen maakt de lever nieuwe glucose?
 
 *Bronnen bij deze les: Campbell Biology H10.6 (stof van Biochemie 4); Brock, pentose phosphate pathway (stof van Biochemie 4).*
 
@@ -1631,7 +1651,14 @@ In de eerste week determineer je twee onbekende stammen en maak je een antibiogr
 
 ### Kweekmedia
 
-**Kern.** De keuze van het medium bepaalt wat er groeit en wat je ziet. Selectieve media remmen bepaalde bacteriën, differentiële media maken een biochemische eigenschap zichtbaar.
+> [!KERN]
+> De keuze van het medium bepaalt wat er groeit en wat je ziet. {blauw:Selectieve media} remmen bepaalde bacteriën, {paars:differentiële media} maken een biochemische eigenschap zichtbaar.
+
+![MacConkey-agar: links roze uitstrijken van een lactosevergister, rechts kleurloze kolonies op geelachtig medium van een niet-lactosevergister.](img/toets/eiwitten-in-interactie/macconkey.jpg =533x400)
+*MacConkey: links een lactosevergister (roze), rechts een niet-vergister (kleurloos). Foto: Medimicro, publiek domein, Wikimedia Commons.*
+
+![Bloedagarplaat tegen het licht met kleine kolonies; rondom de groei is de rode agar opgehelderd.](img/toets/eiwitten-in-interactie/bloedagar.jpg =533x400)
+*Hemolyse op bloedagar. Foto: Pavel Dušek, CC BY 3.0, Wikimedia Commons.*
 
 #### Gedefinieerd en complex medium
 
@@ -1663,21 +1690,23 @@ Een selectief medium bevat componenten die de groei van bepaalde bacteriën remm
 | :-- | :-- | :-- |
 | Bloedagar | complex, niet-selectief | hemolyse rond de kolonies; zwermen van Proteus |
 | Chocolade-agar | verrijkt | groei van veeleisende bacteriën zoals Haemophilus |
-| MacConkey | selectief (remt grampositieven) en differentieel (lactose) | lactosefermenteerders roze, de rest kleurloos |
+| MacConkey | selectief (remt grampositieven) en differentieel (lactose) | {rood:lactosefermenteerders roze}, {grijs:de rest kleurloos} |
 | XLD | selectief en differentieel | Salmonella en Shigella onderscheiden in feces |
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Selectief en differentieel verwarren: selectief bepaalt wát groeit, differentieel maakt zichtbaar wat het kan.
 
-- Selectief en differentieel verwarren: selectief bepaalt wát groeit, differentieel maakt zichtbaar wat het kan.
-
-**Controlevragen**
-
-1. Waarom groeit een grampositieve kok niet op MacConkey?
-2. Wat betekent een roze kolonie op MacConkey?
+> [!VRAAG]
+> 1. Waarom groeit een grampositieve kok niet op MacConkey?
+> 2. Wat betekent een roze kolonie op MacConkey?
 
 ### Kweken
 
-**Kern.** Voor een betrouwbare determinatie heb je een reinkweek nodig. Op vaste media tel je kolonies om het aantal levende bacteriën te bepalen.
+> [!KERN]
+> Voor een betrouwbare determinatie heb je een reinkweek nodig. Op vaste media tel je kolonies om het aantal levende bacteriën te bepalen.
+
+![Agarplaat met gele uitstrijken en losse ronde kolonies aan het eind van de strijk.](img/toets/eiwitten-in-interactie/kolonies.jpg =533x400)
+*Aan het eind van de strijk liggen losse kolonies. Foto: onbekende maker, publiek domein, Wikimedia Commons.*
 
 #### Reinkweek, mengcultuur en contaminant
 
@@ -1685,17 +1714,28 @@ Een reinkweek bevat één soort bacterie, een mengcultuur meerdere soorten, en b
 
 > **Aanvulling.** Het aantal levende bacteriën druk je uit in kolonievormende eenheden (KVE of CFU) en bepaal je door de kolonies te tellen.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Kolonies tellen op een plaat met te veel of te weinig kolonies; tel alleen platen in een betrouwbaar bereik.
 
-- Kolonies tellen op een plaat met te veel of te weinig kolonies; tel alleen platen in een betrouwbaar bereik.
-
-**Controlevragen**
-
-1. Wat is het verschil tussen een reinkweek, een mengcultuur en een contaminatie?
+> [!VRAAG]
+> 1. Wat is het verschil tussen een reinkweek, een mengcultuur en een contaminatie?
 
 ### Determinatie
 
-**Kern.** Je identificeert een onbekende stam door testen te combineren volgens een schema: van gramkleuring en morfologie via losse testen naar een API-strip, aangevuld met een antibiogram.
+> [!KERN]
+> Je identificeert een onbekende stam door testen te combineren volgens een schema: van gramkleuring en morfologie via losse testen naar een API-strip, aangevuld met een antibiogram.
+
+![Gramkleuring met paarse bolletjes in trosjes, schaalbalk 10 µm.](img/toets/eiwitten-in-interactie/saureus-gram.jpg =500x375)
+*Grampositieve kokken in trosjes: paars. Foto: Y. Tambe, CC BY-SA 3.0, Wikimedia Commons.*
+
+![Gramkleuring met roze staafjes, los en in kleine groepjes, schaalbalk 10 µm.](img/toets/eiwitten-in-interactie/ecoli-gram.jpg =500x375)
+*Gramnegatieve staven: roze. Foto: Y. Tambe, CC BY-SA 3.0, Wikimedia Commons.*
+
+![Rond filtreerpapiertje op een objectglaasje met een paarse vlek waar celmateriaal is opgebracht.](img/toets/eiwitten-in-interactie/oxidase.jpg =533x400)
+*Een positieve oxidasetest: paarse vlek. Foto: Ajay Kumar Chaurasiya, CC BY-SA 4.0, Wikimedia Commons.*
+
+![Agarplaat met vier schijfjes: rond AMP geen remmingszone, rond AMC 20 mm, rond CIP 28 mm en rond GEN 19 mm.](img/toets/eiwitten-in-interactie/antibiogram.svg =440x440)
+*Antibiogram: rond AMP is er geen remming (6 mm is het schijfje zelf), rond CIP is de zone het grootst. Eigen figuur.*
 
 #### Kwalitatief tegenover kwantitatief microbiologisch onderzoek
 
@@ -1739,24 +1779,24 @@ Dit zijn geen gewone experimenten: je werkt uit per stam of monster, zoals in de
 
 > **Aanvulling.** De gebruikelijke opbouw met doel, hypothese en conclusie past daar maar deels op: de conclusie is de identificatie van de stam, onderbouwd met alle testen samen.
 
-**Voorbeeld van een determinatieroute.** Een stam geeft roze staven in de gramkleuring, groeit met roze kolonies op MacConkey, is oxidase-negatief, katalase-positief en indol-positief. Gramnegatief, oxidase-negatief en lactose-positief wijst op een darmbacterie (Enterobacterales); indol-positief past bij Escherichia coli. Een API 20E bevestigt dat. Was de stam oxidase-positief geweest, dan had je API 20NE gekozen.
+> [!VOORBEELD] Voorbeeld van een determinatieroute
+> Een stam geeft {rood:roze staven} in de gramkleuring, groeit met {rood:roze kolonies} op MacConkey, is oxidase-negatief, katalase-positief en indol-positief. Gramnegatief, oxidase-negatief en lactose-positief wijst op een darmbacterie (Enterobacterales); indol-positief past bij {groen:Escherichia coli}. Een API 20E bevestigt dat. Was de stam oxidase-positief geweest, dan had je API 20NE gekozen.
 
-**Antibiogram lezen.** Bij de diskdiffusiemethode meet je de diameter van de remmingszone rond elk schijfje en vergelijk je die met de grenswaarden (EUCAST): gevoelig, verhoogde blootstelling nodig of resistent. Een zone van 6 mm is het schijfje zelf: geen remming. De ATCC-controlestam moet binnen zijn bekende bereik vallen, anders is de hele test onbetrouwbaar. Een E-test geeft daarnaast direct de MIC: de laagste concentratie die de groei remt.
+**Antibiogram lezen.** Bij de diskdiffusiemethode meet je de diameter van de remmingszone rond elk schijfje en vergelijk je die met de grenswaarden (EUCAST): gevoelig, verhoogde blootstelling nodig of resistent. Een zone van {oranje:6 mm} is het schijfje zelf: geen remming. De ATCC-controlestam moet binnen zijn bekende bereik vallen, anders is de hele test onbetrouwbaar. Een E-test geeft daarnaast direct de MIC: de laagste concentratie die de groei remt.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Eén test als bewijs gebruiken; determinatie is altijd een combinatie.
+> - De controlestam overslaan of niet beoordelen.
 
-- Eén test als bewijs gebruiken; determinatie is altijd een combinatie.
-- De controlestam overslaan of niet beoordelen.
-
-**Controlevragen**
-
-1. Waarom doe je de oxidasetest vóór je een API-strip kiest?
-2. Wat zegt een zone van 6 mm rond een schijfje?
-3. Waarom loopt er een ATCC-stam mee?
+> [!VRAAG]
+> 1. Waarom doe je de oxidasetest vóór je een API-strip kiest?
+> 2. Wat zegt een zone van 6 mm rond een schijfje?
+> 3. Waarom loopt er een ATCC-stam mee?
 
 ### Labjournaal
 
-**Kern.** Het labjournaal legt vast wat je vooraf plande, wat je deed en zag, en wat het betekent. Bij de microbiologie werk je uit per stam.
+> [!KERN]
+> Het labjournaal legt vast wat je vooraf plande, wat je deed en zag, en wat het betekent. Bij de microbiologie werk je uit per stam.
 
 #### Opbouw van het labjournaal
 
@@ -1768,20 +1808,20 @@ Dit zijn geen gewone experimenten: je werkt uit per stam of monster, zoals in de
 
 > **Aanvulling.** In de discussie bespreek je wat de resultaten betekenen én de betrouwbaarheid: wat vertellen de controlegegevens je?
 
-**Tip uit de feedback op eerdere labjournaals.** Lever ook de ruwe meetbestanden in, bijvoorbeeld de exports van de spectrofotometer. Ontbreken die, of staat er iets inhoudelijk fout in dat niet door de beoordelingsvragen wordt opgevangen, dan kan het hele labjournaal als onvoldoende worden beoordeeld. Voor LU2 en LU3 mag je AI alleen gebruiken op niveau 2 (taalcorrectie) en niveau 3 (brainstormen en bronnen zoeken), en je vermeldt dat in een AI-verklaring.
+> [!TIP] Tip uit de feedback op eerdere labjournaals
+> Lever ook de ruwe meetbestanden in, bijvoorbeeld de exports van de spectrofotometer. Ontbreken die, of staat er iets inhoudelijk fout in dat niet door de beoordelingsvragen wordt opgevangen, dan kan het hele labjournaal als onvoldoende worden beoordeeld. Voor LU2 en LU3 mag je AI alleen gebruiken op niveau 2 (taalcorrectie) en niveau 3 (brainstormen en bronnen zoeken), en je vermeldt dat in een AI-verklaring.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Resultaten en conclusie door elkaar schrijven.
+> - Afwijkingen van het protocol niet noteren.
 
-- Resultaten en conclusie door elkaar schrijven.
-- Afwijkingen van het protocol niet noteren.
-
-**Controlevragen**
-
-1. Wat schrijf je vooraf, tijdens en na een experiment in je labjournaal?
+> [!VRAAG]
+> 1. Wat schrijf je vooraf, tijdens en na een experiment in je labjournaal?
 
 ### Microbiologie theorie 1: de bacteriecel (deeltoets 2)
 
-**Kern.** Bacteriën zijn prokaryoten: geen kern, geen membraanomsloten organellen. Hun celwand bepaalt de gramkleuring en is het doelwit van veel antibiotica. Deze stof (Brock H1–H4) hoort bij deeltoets 2.
+> [!KERN]
+> Bacteriën zijn prokaryoten: geen kern, geen membraanomsloten organellen. Hun celwand bepaalt de gramkleuring en is het doelwit van veel antibiotica. Deze stof (Brock H1–H4) hoort bij deeltoets 2.
 
 #### Celvorm, grootte en gram
 
@@ -1821,9 +1861,13 @@ Bacteriën delen door binaire deling: één cel wordt twee. De **generatietijd**
 
 **N = N₀ × 2ⁿ**, met n = tijd ÷ generatietijd, en omgekeerd n = (log N − log N₀) ÷ log 2.
 
-**Rekenvoorbeeld (eigen getallen).** Een cultuur groeit in twee uur van 4 × 10⁴ naar 6,4 × 10⁵ KVE/mL. Dat is een factor 16 = 2⁴, dus vier generaties in 120 minuten: de generatietijd is 30 minuten.
+> [!VOORBEELD] Rekenvoorbeeld (eigen getallen)
+> Een cultuur groeit in twee uur van 4 × 10⁴ naar 6,4 × 10⁵ KVE/mL. Dat is een factor 16 = 2⁴, dus vier generaties in 120 minuten: de {groen:generatietijd is 30 minuten}.
 
 In een gesloten kweek (batch) zie je vier fasen: de **lagfase** (aanpassen, nog geen deling), de **logfase** (exponentiële groei; hier bepaal je de generatietijd), de **stationaire fase** (voedsel op, afval stapelt op, groei en sterfte in evenwicht) en de **sterftefase**.
+
+![Groeicurve op logaritmische schaal: vlak tot 1 uur (A), rechte stijging tot 5 uur (B), plateau van 6 tot 9 uur (C) en daarna een daling (D).](img/toets/eiwitten-in-interactie/groeicurve.svg =640x389)
+*A = lagfase, B = logfase, C = stationaire fase, D = afstervingsfase. Eigen figuur.*
 
 #### Controle op groei
 
@@ -1852,23 +1896,22 @@ Bacteriën worden resistent doordat ze het aangrijpingspunt missen of veranderen
 
 Gevoeligheid bepaal je met de agardiffusiemethode (EUCAST) of met een E-test, die direct de MIC geeft.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Denken dat alle kokken grampositief zijn (Neisseria is een gramnegatieve kok).
+> - De generatietijd bepalen buiten de logfase.
+> - Sterilisatie en desinfectie als synoniemen gebruiken.
+> - Resistentie toeschrijven aan de patiënt in plaats van aan de bacterie.
 
-- Denken dat alle kokken grampositief zijn (Neisseria is een gramnegatieve kok).
-- De generatietijd bepalen buiten de logfase.
-- Sterilisatie en desinfectie als synoniemen gebruiken.
-- Resistentie toeschrijven aan de patiënt in plaats van aan de bacterie.
-
-**Controlevragen**
-
-1. Leg met de opbouw van de celwand uit waarom grampositieven paars kleuren.
-2. Een cultuur met 500 cellen en een generatietijd van 20 minuten groeit 2 uur. Hoeveel cellen zijn er?
-3. Waarom werkt amoxicilline met clavulaanzuur tegen een β-lactamasevormer?
-4. Hoe is MRSA resistent tegen β-lactams?
+> [!VRAAG]
+> 1. Leg met de opbouw van de celwand uit waarom grampositieven paars kleuren.
+> 2. Een cultuur met 500 cellen en een generatietijd van 20 minuten groeit 2 uur. Hoeveel cellen zijn er?
+> 3. Waarom werkt amoxicilline met clavulaanzuur tegen een β-lactamasevormer?
+> 4. Hoe is MRSA resistent tegen β-lactams?
 
 ### Microbiologie theorie 2: groeiomstandigheden, trofie en biotechnologie (deeltoets 2)
 
-**Kern.** Bacteriën gebruiken in grote lijnen dezelfde afbraakroutes als onze cellen, maar ze halen hun energie, koolstof en elektronen uit een veel grotere verscheidenheid aan bronnen. Die diversiteit maakt ze bruikbaar in de biotechnologie.
+> [!KERN]
+> Bacteriën gebruiken in grote lijnen dezelfde afbraakroutes als onze cellen, maar ze halen hun energie, koolstof en elektronen uit een veel grotere verscheidenheid aan bronnen. Die diversiteit maakt ze bruikbaar in de biotechnologie.
 
 #### Groeiomstandigheden
 
@@ -1903,20 +1946,19 @@ Grotendeels niet. Ook bacteriën maken ATP met glycolyse, citroenzuurcyclus en o
 
 Biotechnologie is het inzetten van organismen of biologische processen voor de productie van goederen en diensten. Je onderscheidt rode (medisch), witte (industrieel en milieu) en groene (landbouw en voeding) biotechnologie. Bekende voorbeelden zijn bier, antibiotica, vaccins en antilichamen.
 
-**Voorbeeld: bioplastic uit bacteriën.** Polyhydroxybutyraat (PHB) is een bioafbreekbaar plastic dat sommige bacteriën als energievoorraad opslaan. Door de genen phaA (β-ketothiolase), phaB (acetoacetyl-CoA-reductase) en phaC (PHB-synthase) uit Cupriavidus necator in E. coli te zetten, maakt E. coli PHB uit acetyl-CoA. Probleem: PHB blijft als korrels in de cel en is lastig te zuiveren. Vervang je phaC door een thioesterase (tesB), dan scheidt de bacterie het losse monomeer 3-hydroxybutyraat uit, dat veel makkelijker uit het medium te halen is.
+> [!VOORBEELD] Voorbeeld: bioplastic uit bacteriën
+> Polyhydroxybutyraat (PHB) is een bioafbreekbaar plastic dat sommige bacteriën als energievoorraad opslaan. Door de genen phaA (β-ketothiolase), phaB (acetoacetyl-CoA-reductase) en phaC (PHB-synthase) uit Cupriavidus necator in E. coli te zetten, maakt E. coli PHB uit acetyl-CoA. Probleem: PHB blijft als korrels in de cel en is lastig te zuiveren. Vervang je phaC door een thioesterase (tesB), dan scheidt de bacterie het losse monomeer 3-hydroxybutyraat uit, dat veel makkelijker uit het medium te halen is.
 
 Het genetisch aanpassen van een bacterie heet **metabolic engineering**; het sturen met groeiomstandigheden (temperatuur, pH, koolstofbron, zuurstof) heet **metabolic steering**.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Autotroof en lithotroof door elkaar halen: autotroof gaat over koolstof, lithotroof over elektronen.
+> - Denken dat bacteriën een fundamenteel andere ATP-productie hebben; het verschil zit vooral in de plaats (celmembraan).
 
-- Autotroof en lithotroof door elkaar halen: autotroof gaat over koolstof, lithotroof over elektronen.
-- Denken dat bacteriën een fundamenteel andere ATP-productie hebben; het verschil zit vooral in de plaats (celmembraan).
-
-**Controlevragen**
-
-1. Noem de trofie van een bacterie die Fe²⁺ oxideert en CO₂ vastlegt.
-2. Waarom concurreren een chemo-organoheterotroof en een chemolitho-autotroof in dezelfde aerobe kweek om zuurstof, maar niet om de koolstofbron?
-3. Wat is het verschil tussen metabolic engineering en metabolic steering?
+> [!VRAAG]
+> 1. Noem de trofie van een bacterie die Fe²⁺ oxideert en CO₂ vastlegt.
+> 2. Waarom concurreren een chemo-organoheterotroof en een chemolitho-autotroof in dezelfde aerobe kweek om zuurstof, maar niet om de koolstofbron?
+> 3. Wat is het verschil tussen metabolic engineering en metabolic steering?
 
 *Bronnen bij deze les: Biochemie 1 (2627).pptx.*
 
@@ -1926,7 +1968,8 @@ In LU3 werk je in een groep van vier aan een project rond het enzym enolase. Dit
 
 ### Opzet van LU3: drie thema's rond enolase
 
-**Kern.** In LU3 werk je met z'n vieren aan een onderzoek naar enolase, met de nadruk op troubleshooting van de technieken uit de praktijk. Elke groep kiest een thema; in een cluster van zestien studenten komt elk thema aan bod.
+> [!KERN]
+> In LU3 werk je met z'n vieren aan een onderzoek naar enolase, met de nadruk op troubleshooting van de technieken uit de praktijk. Elke groep kiest een thema; in een cluster van zestien studenten komt elk thema aan bod.
 
 | Thema | Casus | Monsters |
 | :-- | :-- | :-- |
@@ -1944,18 +1987,17 @@ In alle thema's bepaal je de hoeveelheid en de activiteit van enolase op twee ti
 
 Bij het Warburg-effect breken cellen glucose vooral af via de glycolyse tot lactaat, ook als er genoeg zuurstof is (aerobe glycolyse). Dat levert per glucose weinig ATP, maar wel snel, en de tussenproducten dienen als bouwstenen voor nieuwe cellen. Het treedt op in tumorcellen, maar ook in geactiveerde afweercellen en in cellen die door bacteriën zijn geïnfecteerd. Glycolyse-enzymen zoals enolase zijn in zulke cellen vaak verhoogd; ENO1 hangt in veel tumoren samen met groei, migratie en invasie.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - De thema's door elkaar halen: ENO1 hoort bij oncologie, NSE (ENO2) bij infectieziekten en forensisch.
 
-- De thema's door elkaar halen: ENO1 hoort bij oncologie, NSE (ENO2) bij infectieziekten en forensisch.
-
-**Controlevragen**
-
-1. Welk monster en welke tijdstippen horen bij jouw thema?
-2. Wat is het Warburg-effect en waarom is het relevant voor enolase?
+> [!VRAAG]
+> 1. Welk monster en welke tijdstippen horen bij jouw thema?
+> 2. Wat is het Warburg-effect en waarom is het relevant voor enolase?
 
 ### Casus
 
-**Kern.** Een jongen van veertien met acute bacteriële meningitis is het uitgangspunt van het project. Je bepaalt de verwekker, volgt de hersenschade met enolase en stelt een behandelplan op.
+> [!KERN]
+> Een jongen van veertien met acute bacteriële meningitis is het uitgangspunt van het project. Je bepaalt de verwekker, volgt de hersenschade met enolase en stelt een behandelplan op.
 
 #### De casus van het project
 
@@ -1973,18 +2015,17 @@ Een jongen van veertien komt binnen op de neurologie met het vermoeden van acute
 
 > **Aanvulling.** De hypothese is dat er na de behandeling minder enolase aanwezig is, wat erop wijst dat het hersenletsel niet verder is toegenomen; meer enolase-gamma zou juist op toename wijzen.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - De hypothese verkeerd om formuleren: minder enolase-gamma na behandeling wijst op minder nieuwe schade.
 
-- De hypothese verkeerd om formuleren: minder enolase-gamma na behandeling wijst op minder nieuwe schade.
-
-**Controlevragen**
-
-1. Wat zijn de drie doelen van het project infectieziekte?
-2. Waarom krijgt de patiënt eerst een breedspectrumantibioticum?
+> [!VRAAG]
+> 1. Wat zijn de drie doelen van het project infectieziekte?
+> 2. Waarom krijgt de patiënt eerst een breedspectrumantibioticum?
 
 ### Meningitis
 
-**Kern.** Bacteriële meningitis is een ernstige infectie van de hersenvliezen. Een groot deel van de schade komt van de eigen ontstekingsreactie.
+> [!KERN]
+> Bacteriële meningitis is een ernstige infectie van de hersenvliezen. Een groot deel van de schade komt van de eigen ontstekingsreactie.
 
 #### Bacteriële meningitis
 
@@ -1998,18 +2039,20 @@ Bacteriële componenten activeren het immuunsysteem, wat leidt tot activatie van
 
 > **Aanvulling.** De schade komt dus niet alleen van de bacterie zelf, maar voor een groot deel van de eigen ontstekingsreactie.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Denken dat alle schade van de bacterie zelf komt; de ontstekingsreactie draagt veel bij.
 
-- Denken dat alle schade van de bacterie zelf komt; de ontstekingsreactie draagt veel bij.
-
-**Controlevragen**
-
-1. Welke drie bacteriën veroorzaken de meeste bacteriële meningitis bij volwassenen?
-2. Hoe leidt de ontstekingsreactie via PARP tot energietekort in de cel?
+> [!VRAAG]
+> 1. Welke drie bacteriën veroorzaken de meeste bacteriële meningitis bij volwassenen?
+> 2. Hoe leidt de ontstekingsreactie via PARP tot energietekort in de cel?
 
 ### Enolase
 
-**Kern.** Enolase is een glycolyse-enzym met drie isovormen. De neuronale vorm, enolase-gamma (NSE), komt vrij als neuronen kapotgaan en dient daarom als biomarker.
+> [!KERN]
+> Enolase is een glycolyse-enzym met drie isovormen. De neuronale vorm, enolase-gamma (NSE), komt vrij als neuronen kapotgaan en dient daarom als biomarker.
+
+![Lintmodel van enolase uit gist: twee subeenheden, elk met een tonvormig gebied van bètastrengen en alfahelices.](img/toets/eiwitten-in-interactie/enolase.jpg =504x400)
+*Gistenolase is een dimeer van twee subeenheden (PDB 1ONE). Foto: Larsen, Wedekind, Rayment e.a. (PDB 1ONE), CC BY-SA 4.0, Wikimedia Commons.*
 
 #### Neuronspecifiek enolase (NSE) als biomarker
 
@@ -2033,18 +2076,17 @@ Enolase-alfa (enolase 1) komt in alle weefsels voor, enolase-gamma (enolase 2, N
 
 Enolase is in de cel een dimeer en heeft Mg²⁺ nodig in de actieve plaats. Een buffer met EDTA kan het enzym dus stilleggen.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Een hoge enolase-activiteit direct als neuronale schade lezen, zonder te controleren welke isovorm het is.
 
-- Een hoge enolase-activiteit direct als neuronale schade lezen, zonder te controleren welke isovorm het is.
-
-**Controlevragen**
-
-1. Waarom is enolase-gamma bruikbaar als maat voor hersenschade?
-2. Waarom kan hemolyse de NSE-uitslag verstoren?
+> [!VRAAG]
+> 1. Waarom is enolase-gamma bruikbaar als maat voor hersenschade?
+> 2. Waarom kan hemolyse de NSE-uitslag verstoren?
 
 ### Isolatie
 
-**Kern.** Je zuivert enolase uit het monster met technieken die op verschillende eigenschappen scheiden: eerst oplosbaarheid (ASP), dan lading (IEC).
+> [!KERN]
+> Je zuivert enolase uit het monster met technieken die op verschillende eigenschappen scheiden: eerst oplosbaarheid (ASP), dan lading (IEC).
 
 #### Waarom ASP en IEC worden gecombineerd
 
@@ -2058,17 +2100,16 @@ Bij IEC is er anion- en cation-exchange. Aan de Q-kolom binden negatief geladen 
 
 > **Aanvulling.** De elutie wordt in fracties opgevangen; per fractie meet je de absorptie bij 280 nm en zet je die uit tegen de tijd tot een chromatogram.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Het monster na de ASP-stap niet ontzouten voordat het op de IEC-kolom gaat.
 
-- Het monster na de ASP-stap niet ontzouten voordat het op de IEC-kolom gaat.
-
-**Controlevragen**
-
-1. Bij welke pH bind je een eiwit met pI 6,8 aan een Q-kolom?
+> [!VRAAG]
+> 1. Bij welke pH bind je een eiwit met pI 6,8 aan een Q-kolom?
 
 ### Analyse
 
-**Kern.** Je combineert een totaaleiwitkleuring, een specifieke western blot en een activiteitsmeting. Pas samen zeggen ze hoeveel actief enolase-gamma er is.
+> [!KERN]
+> Je combineert een totaaleiwitkleuring, een specifieke western blot en een activiteitsmeting. Pas samen zeggen ze hoeveel actief enolase-gamma er is.
 
 #### SDS-PAGE met Coomassie-kleuring in het project
 
@@ -2088,19 +2129,19 @@ De hoeveelheid enolase meet je met een eiwitbepaling en de western blot; de acti
 
 > **Aanvulling.** Veel eiwit met weinig activiteit kan betekenen dat het enzym gedenatureerd of geremd is: dat is een heel ander verhaal dan weinig eiwit.
 
-**Rekenvoorbeeld.** In de liquor bij binnenkomst is het totale eiwit 1,8 g/L en de enolase-activiteit 24 U/L; na 48 uur is dat 0,9 g/L en 9 U/L. De activiteit per gram eiwit daalt van 24 ÷ 1,8 = 13 naar 9 ÷ 0,9 = 10 U/g. De activiteit daalt met (24 − 9) ÷ 24 = 62,5%, sterker dan het totale eiwit: het aandeel enolase neemt af.
+> [!VOORBEELD] Rekenvoorbeeld
+> In de liquor bij binnenkomst is het totale eiwit 1,8 g/L en de enolase-activiteit 24 U/L; na 48 uur is dat 0,9 g/L en 9 U/L. De activiteit per gram eiwit daalt van 24 ÷ 1,8 = 13 naar 9 ÷ 0,9 = 10 U/g. De activiteit daalt met (24 − 9) ÷ 24 = {groen:62,5%}, sterker dan het totale eiwit: het aandeel enolase neemt af.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Alleen de hoeveelheid meten en niet de activiteit, of andersom.
 
-- Alleen de hoeveelheid meten en niet de activiteit, of andersom.
-
-**Controlevragen**
-
-1. Wat zegt een monster met veel enolase-eiwit op de blot maar weinig activiteit?
+> [!VRAAG]
+> 1. Wat zegt een monster met veel enolase-eiwit op de blot maar weinig activiteit?
 
 ### Behandeling
 
-**Kern.** Met de determinatie en het antibiogram vervang je de breedspectrumbehandeling door een gerichte.
+> [!KERN]
+> Met de determinatie en het antibiogram vervang je de breedspectrumbehandeling door een gerichte.
 
 #### Van determinatie naar behandelplan
 
@@ -2108,17 +2149,16 @@ Met het determinatieschema, de gramkleuring, de oxidase- en katalasetest en het 
 
 > **Aanvulling.** Een controlestam (ATCC) loopt mee om te bewijzen dat het antibiogram zelf betrouwbaar is uitgevoerd.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Het antibiogram interpreteren zonder naar de controlestam te kijken.
 
-- Het antibiogram interpreteren zonder naar de controlestam te kijken.
-
-**Controlevragen**
-
-1. Hoe kom je van een determinatie en een antibiogram tot een gericht behandelplan?
+> [!VRAAG]
+> 1. Hoe kom je van een determinatie en een antibiogram tot een gericht behandelplan?
 
 ### Troubleshooting in de praktijk
 
-**Kern.** Troubleshooting is systematisch uitzoeken waarom een experiment niet gaf wat je verwachtte. Je formuleert een verklaring, test die met één aanpassing tegelijk en gebruikt controles om echte effecten van toeval te scheiden.
+> [!KERN]
+> Troubleshooting is systematisch uitzoeken waarom een experiment niet gaf wat je verwachtte. Je formuleert een verklaring, test die met één aanpassing tegelijk en gebruikt controles om echte effecten van toeval te scheiden.
 
 **Werkwijze**
 
@@ -2128,25 +2168,22 @@ Met het determinatieschema, de gramkleuring, de oxidase- en katalasetest en het 
 4. Verander één variabele tegelijk, met een positieve en een negatieve controle, en meet in meervoud.
 5. Trek een conclusie en onderbouw die met je eigen data.
 
-**Voorbeelden uit de enolasezuivering**
-
-| Probleem | Mogelijke oorzaak | Test of oplossing |
-| :-- | :-- | :-- |
-| Enzym in de doorloop van de Q-kolom | pH onder de pI (eiwit positief), of te veel zout na de ASP | pH verhogen of S-kolom kiezen; monster eerst ontzouten |
-| Wel een band op de blot, geen activiteit | EDTA haalt het Mg²⁺ weg; denaturatie door warmte of pH | assay herhalen zonder EDTA of met extra Mg²⁺; op ijs werken |
-| Activiteit hoger dan verwacht in het patiëntmonster | hemolyse; enolase van bacteriën of ontstekingscellen | monster beoordelen op hemolyse; blot met anti-enolase-γ |
-| Geen lineaire beginsnelheid | te veel enzym, substraat raakt snel op | monster verdunnen en opnieuw meten |
+> [!VOORBEELD] Voorbeelden uit de enolasezuivering
+> | Probleem | Mogelijke oorzaak | Test of oplossing |
+> | :-- | :-- | :-- |
+> | Enzym in de doorloop van de Q-kolom | pH onder de pI (eiwit positief), of te veel zout na de ASP | pH verhogen of S-kolom kiezen; monster eerst ontzouten |
+> | Wel een band op de blot, geen activiteit | EDTA haalt het Mg²⁺ weg; denaturatie door warmte of pH | assay herhalen zonder EDTA of met extra Mg²⁺; op ijs werken |
+> | Activiteit hoger dan verwacht in het patiëntmonster | hemolyse; enolase van bacteriën of ontstekingscellen | monster beoordelen op hemolyse; blot met anti-enolase-γ |
+> | Geen lineaire beginsnelheid | te veel enzym, substraat raakt snel op | monster verdunnen en opnieuw meten |
 
 AI kan helpen om mogelijke oorzaken te verzamelen, maar je moet zelf beoordelen welke verklaring bij jouw assay en jouw data past, en dat in de discussie onderbouwen.
 
-**Veelgemaakte fouten**
+> [!LET OP] Veelgemaakte fouten
+> - Meerdere dingen tegelijk aanpassen, waardoor je niet weet wat hielp.
+> - Een verklaring van internet of AI overnemen zonder te checken of het om dezelfde assay gaat.
 
-- Meerdere dingen tegelijk aanpassen, waardoor je niet weet wat hielp.
-- Een verklaring van internet of AI overnemen zonder te checken of het om dezelfde assay gaat.
-
-**Controlevragen**
-
-1. Waarom heb je bij een troubleshoot-experiment zowel een positieve als een negatieve controle nodig?
-2. Je enolase is inactief en de buffer bevat 5 mM EDTA. Hoe test je of dat de oorzaak is?
+> [!VRAAG]
+> 1. Waarom heb je bij een troubleshoot-experiment zowel een positieve als een negatieve controle nodig?
+> 2. Je enolase is inactief en de buffer bevat 5 mM EDTA. Hoe test je of dat de oorzaak is?
 
 *Bronnen bij deze les: Werkplan project infectieziekte.*
