@@ -89,6 +89,9 @@ De module telt 15 EC, verdeeld over drie leeruitkomsten:
 
 ## Les 1 – Biochemie & Microbiologie 1
 
+> [!NUT]
+> Groeicurven, media en het kiemgetal gebruik je bij voedselcontrole, in de medische microbiologie en bij sterilisatie. Er is ook forensisch onderzoek naar: op een lichaam volgen bacteriesoorten elkaar na het overlijden in een voorspelbare volgorde op, en dat kan helpen het tijdstip van overlijden te schatten ([Metcalf 2016](https://pubmed.ncbi.nlm.nih.gov/26657285/)).
+
 ### Waar de les over gaat
 
 Microbiologie in De cel draait om twee soorten onderzoek. Bij **kwalitatief** onderzoek wil je weten wélke bacterie je hebt: je kijkt naar groei op voedingsbodems, naar koloniemorfologie (met het blote oog) en naar een Gramkleuring (onder de microscoop). Bij **kwantitatief** onderzoek wil je weten hoevéél levende bacteriën er in een monster zitten: je bepaalt het aantal kolonievormende eenheden per milliliter (KVE/ml). Steeds werk je aseptisch en veilig. De achtergrond staat in Brock hoofdstuk 4. In 2026-2027 hoort hier de theorieles microbiologie van week 3 bij; de begrippen uit de eerdere collegeslides (celbouw, celwand, groei, antibiotica) staan verderop in deze les.
@@ -1048,6 +1051,9 @@ Strip met een concentratiegradiënt antibioticum op agar; de MIC lees je af waar
 
 ## Les 2 – Biochemie & Microbiologie 2
 
+> [!NUT]
+> Een determinatieschema is een reeks ja/nee-testen die elk een groep uitsluiten. Dezelfde manier van redeneren gebruik je bij elk onbekend monster: begin met de test die het meest onderscheidt, zoals de Gramkleuring ([Tripathi 2025](https://pubmed.ncbi.nlm.nih.gov/32965827/)).
+
 ### Waar de les over gaat
 
 Deze les gaat over de enorme diversiteit van micro-organismen en over de vraag hoe je een onbekende bacterie op naam brengt (determineren). In 2026-2027 hoort hier de theorieles microbiologie van week 4 bij: taxonomie, determinatiemethoden van macroscopisch tot moleculair, het determinatieschema dat je op school gebruikt, en de katalase- en oxidasetest die je in de praktijk uitvoert. De begrippen uit de eerdere slides (typen bacteriën, metabolisme, trofie, PHB) staan verderop.
@@ -1581,6 +1587,9 @@ Volatile fatty acids (vluchtige vetzuren), bijv. acetaat of propionaat; grondsto
 
 ## Les 3 – Celbiologie 1
 
+> [!NUT]
+> Celtypen herkennen is dagelijks werk in de hematologie: het percentage neutrofielen of lymfocyten stuurt de diagnose. Ook de vraag "welke cel heeft een kern?" is praktisch: DNA uit bloed komt van de witte bloedcellen, want rijpe rode bloedcellen hebben er geen.
+
 ### Waar de les over gaat
 
 De eerste celbiologieles (Campbell H7) gaat over de bouw van de cel: het verschil tussen prokaryote en eukaryote cellen, de organellen en hun functie, en hoe het endomembraansysteem eiwitten maakt, bewerkt en verstuurt. In de bijbehorende praktijkles bekijk je dierlijke cellen (wangslijmvlies), plantencellen (uienvlies) en bloed (leukocytendifferentiatie) onder de microscoop. De eerste vier celbiologielessen hebben dezelfde opbouw: recap, nieuwe theorie, verwerkingsopdrachten en een vooruitblik op de praktijkles. De vijfde les is kort theorie plus herhaling.
@@ -1613,6 +1622,20 @@ De eerste celbiologieles (Campbell H7) gaat over de bouw van de cel: het verschi
 - In de kern ligt het DNA als **chromatine** (DNA + eiwitten). Bij deling condenseert het tot zichtbare chromosomen.
 - In de **nucleolus** wordt rRNA gemaakt en worden ribosoom-subeenheden in elkaar gezet.
 - **Vrije ribosomen** in het cytosol maken eiwitten die in het cytosol blijven (bijvoorbeeld glycolyse-enzymen). **Gebonden ribosomen** op het ruw ER maken eiwitten voor membranen, voor organellen zoals lysosomen of voor export.
+
+**Verdieping: de route van een secretie-eiwit**
+
+1. Het mRNA verlaat de kern door een kernporie.
+2. Een vrij ribosoom begint met de translatie. De eerste aminozuren vormen een {oranje:signaalpeptide}.
+3. Dat signaal brengt het ribosoom naar het ruw ER; het eiwit schuift tijdens de aanmaak naar binnen.
+4. In het ER wordt het gevouwen en krijgt het de eerste suikers.
+5. Een blaasje brengt het naar het Golgi-apparaat, dat het bewerkt en sorteert.
+6. Een secretieblaasje versmelt met het plasmamembraan (exocytose).
+
+Of een ribosoom vrij of gebonden is, ligt dus niet aan het ribosoom maar aan het eiwit dat het maakt.
+
+> [!VOORBEELD] Twee soorten DNA in één cel
+> Een lichaamscel heeft twee kopieën van elk kerngen, maar honderden tot duizenden kopieën mitochondriaal DNA. Een haarschacht zonder wortel bevat nauwelijks bruikbaar kern-DNA, maar vaak nog wel mtDNA. Nadeel: mtDNA erft via de moeder en is binnen een moederlijn gelijk, dus het wijst geen individu aan.
 
 > [!VRAAG] Controlevraag
 > Een cel maakt veel spijsverteringsenzym dat ze uitscheidt. Zijn de ribosomen die dit eiwit maken vrij of gebonden?
@@ -1721,6 +1744,9 @@ Met de **chi-kwadraattoets** (Datavaardigheden) toets je of de getelde verdeling
 > Waarom tel je liever 500 dan 100 cellen als je een chi-kwadraattoets wilt doen op de basofielen?
 
 ## Les 4 – Celbiologie 2
+
+> [!NUT]
+> Osmose verklaart waarom bloedcellen barsten in water en waarom een infuus isotoon moet zijn. Bij verdrinking onderzoekt men onder meer of diatomeeën (kiezelwieren) uit het water via de longen in organen zijn gekomen; de waarde van die test staat al lang ter discussie ([Ludes 2025](https://pubmed.ncbi.nlm.nih.gov/39556128/)).
 
 ### Waar de les over gaat
 
@@ -1854,6 +1880,18 @@ Alleen stoffen die het membraan **niet** kunnen passeren bepalen de tonie op lan
 | Pinocytose ('celdrinken') | Cel neemt druppeltjes extracellulaire vloeistof op, niet-specifiek | Veel lichaamscellen |
 | Receptorgemedieerde endocytose | Specifieke binding aan receptoren, daarna instulping | LDL-cholesterolopname |
 
+**Verdieping: LDL en wat er misgaat**
+
+LDL-deeltjes binden aan LDL-receptoren, die samenkomen in putjes met een laag clathrine. Het putje snoert af. In het zure endosoom laat LDL los en keert de receptor terug naar het membraan; LDL gaat naar het lysosoom en levert cholesterol.
+
+Bij familiaire hypercholesterolemie is er een erfelijk defect in deze opname, meestal in het gen van de LDL-receptor. LDL blijft in het bloed en hart- en vaatziekten komen al op jonge leeftijd voor ([Vaezi 2022](https://pubmed.ncbi.nlm.nih.gov/32310469/)).
+
+| Vraag | Fagocytose | Receptorgemedieerd |
+|---|---|---|
+| Specifiek? | deels (herkenning van het deeltje) | {groen:ja}, één ligand per receptor |
+| Grootte | groter dan ongeveer 0,5 µm | kleine deeltjes, blaasje rond 0,1 µm |
+| Verzadigbaar? | nauwelijks | {groen:ja}, als alle receptoren bezet zijn |
+
 > [!VRAAG] Controlevraag
 > Met welk mechanisme nemen witte bloedcellen bacteriën op, en welk organel verteert ze daarna?
 
@@ -1869,10 +1907,22 @@ Alleen stoffen die het membraan **niet** kunnen passeren bepalen de tonie op lan
 | Gap junction | Kanaaltje tussen twee cellen voor ionen en kleine moleculen (communicatie) |
 | Plasmodesma (planten) | Kanaal door de celwand dat het cytoplasma van buurcellen verbindt |
 
+**Verdieping: de matrix en waarom dit ertoe doet**
+
+- **Collageen** geeft trekkracht, **elastine** veerkracht en **proteoglycanen** houden water vast.
+- **Fibronectine** verbindt de matrix met **integrines** in het membraan. Via integrines weet een cel of ze vastzit.
+- De meeste cellen moeten vastzitten om te kunnen delen (verankeringsafhankelijkheid). Tumorcellen verliezen die eis, en dat helpt ze uit te zaaien.
+
+> [!VOORBEELD] Cellen loskweken in het lab
+> Trypsine knipt de eiwitten waarmee cellen aan de bodem en aan elkaar vastzitten. EDTA vangt Ca²⁺ weg, dat cadherines nodig hebben. Samen maken ze een cellaag los. Serum in het medium stopt de reactie, omdat het trypsineremmers bevat.
+
 > [!VRAAG] Controlevraag
 > Welke celverbinding zorgt dat een signaal snel van de ene hartspiercel naar de volgende gaat?
 
 ## Les 5 – Celbiologie 3
+
+> [!NUT]
+> Mitose en meiose verklaren waarom al je lichaamscellen hetzelfde DNA-profiel geven, en waarom een kind van elke ouder precies één allel per kenmerk krijgt. Op dat laatste berust een vaderschapstest.
 
 ### Waar de les over gaat
 
@@ -1997,6 +2047,17 @@ Drie gebeurtenissen zijn uniek voor meiose I: synaps en crossing-over, het samen
 > [!VOORBEELD] Rekenvoorbeeld
 > Wat is de kans dat een menselijke eicel alleen chromosomen van de moeder van die vrouw bevat (zonder crossing-over)? Per paar is de kans ½, dus (½)²³ ≈ {groen:1 op 8,4 miljoen}. Bij een organisme met n = 3 is dat (½)³ {groen:= 1/8}.
 
+**Verdieping: als de verdeling misgaat**
+
+Gaan chromosomen niet goed uit elkaar, dan heet dat {rood:non-disjunctie}. Het moment bepaalt het resultaat ([Gottlieb 2023](https://pubmed.ncbi.nlm.nih.gov/29494069/)).
+
+| Fout in | Gameten uit één cel |
+|---|---|
+| Meiose I (homologen blijven bij elkaar) | 2 × n + 1 en 2 × n − 1: geen enkele normaal |
+| Meiose II (zusterchromatiden blijven bij elkaar) | 1 × n + 1, 1 × n − 1 en 2 × normaal |
+
+Voorbeelden: trisomie 21 (syndroom van Down), XXY (klinefelter) en X0 (turner). In een DNA-profiel kan dit zichtbaar zijn: bij trisomie 21 vind je op een merker op chromosoom 21 soms {oranje:drie pieken}. Dat lijkt op een mengsel van twee personen, maar dan zouden ook andere merkers extra pieken geven.
+
 > [!VRAAG]
 > 1. Hoeveel combinaties door onafhankelijke verdeling zijn er bij een soort met 2n = 8?
 > 2. Leg uit waarom crossing-over het aantal mogelijke gameten nog verder vergroot.
@@ -2050,6 +2111,9 @@ Aandachtspunten: knip de hele wortel af en gebruik echt het puntje; noteer lengt
 > 2. Waarom moeten alle bietstukjes even groot zijn?
 
 ## Les 6 – Celbiologie 4
+
+> [!NUT]
+> Oxidatieve fosforylering is het doelwit van een aantal snelwerkende gifstoffen. Cyanide blokkeert cytochroom-c-oxidase, de laatste stap waar O₂ elektronen opneemt. De cel kan zuurstof dan niet gebruiken, ook al is er genoeg ([Schaffer 2025](https://pubmed.ncbi.nlm.nih.gov/29939573/)).
 
 ### Waar de les over gaat
 
@@ -2131,6 +2195,21 @@ Het O₂ dat vrijkomt is afkomstig uit **water**, niet uit CO₂ (aangetoond met
 > [!VOORBEELD] Rekenvoorbeeld
 > Voor netto één G3P (3 koolstofatomen) moet de cyclus drie keer rond: 3 CO₂ vastleggen. Dat kost **9 ATP en 6 NADPH**. Voor één glucose (6C) zijn twee G3P nodig, dus {groen:6 CO₂, 18 ATP en 12 NADPH}.
 
+**Verdieping: de koolstofbalans kloppend maken**
+
+| Per drie rondes | Aantal C-atomen |
+|---|---|
+| 3 RuBP (5C) + 3 CO₂ | 15 + 3 = 18 |
+| 6 × 3-fosfoglyceraat (3C) | 18 |
+| 6 × G3P (3C) | 18 |
+| waarvan 5 G3P terug naar 3 RuBP | 15 |
+| waarvan 1 G3P winst | {groen:3} |
+
+Vijf van de zes G3P zijn dus nodig om de cyclus draaiend te houden. ATP-telling: 6 voor de reductie en 3 voor de regeneratie, samen {groen:9}. NADPH: {groen:6}, allemaal in de reductie.
+
+> [!LET OP]
+> De Calvincyclus heet soms "donkerreactie", maar draait overdag: hij heeft ATP en NADPH uit de lichtreacties nodig en rubisco wordt in het licht geactiveerd.
+
 > [!VRAAG]
 > 1. Hoeveel CO₂, ATP en NADPH kost één G3P?
 > 2. Waarom heet de Calvincyclus anabool?
@@ -2147,6 +2226,17 @@ Het O₂ dat vrijkomt is afkomstig uit **water**, niet uit CO₂ (aangetoond met
 | CAM | Huidmondjes 's nachts open; CO₂ wordt opgeslagen als organisch zuur en overdag vrijgegeven aan de Calvincyclus: scheiding in de tijd | Cactussen, ananas, vetplanten |
 
 **Fotorespiratie** kost energie en levert geen suiker of ATP op; er komt zelfs CO₂ bij vrij.
+
+**Verdieping: wat het oplevert en kost**
+
+| | C3 | C4 | CAM |
+|---|---|---|---|
+| Eerste product | 3-fosfoglyceraat (3C) | oxaalacetaat (4C) | oxaalacetaat, opgeslagen als appelzuur |
+| Extra ATP nodig | nee | ja, 2 ATP per CO₂ | ja |
+| Waterverbruik per gram suiker | hoog | lager | {groen:laagst} |
+| Voordeel bij | koel en vochtig | heet en licht | heet en droog |
+
+C4 is meer dan zestig keer onafhankelijk ontstaan ([Sage 2012](https://pubmed.ncbi.nlm.nih.gov/22404472/)). Bij koel weer is een C4-plant in het nadeel: er is dan weinig fotorespiratie, maar de extra ATP betaalt hij wel.
 
 > [!VRAAG] Controlevraag
 > Waarom heeft een C4-plant in een heet, droog klimaat een voordeel boven een C3-plant?
@@ -2165,6 +2255,18 @@ Het O₂ dat vrijkomt is afkomstig uit **water**, niet uit CO₂ (aangetoond met
 
 In totaal levert één glucose ongeveer 30–32 ATP op. Bijna 90% daarvan komt uit oxidatieve fosforylering; de rest ontstaat door **substraatfosforylering** (een enzym zet direct een fosfaatgroep van een substraat op ADP).
 
+**Verdieping: waar komt het getal 30–32 vandaan?**
+
+Reken met ongeveer {oranje:2,5 ATP per NADH} en {oranje:1,5 ATP per FADH₂} ([Ahmad 2023](https://pubmed.ncbi.nlm.nih.gov/30252361/)).
+
+> [!VOORBEELD]
+> - NADH: 2 (glycolyse) + 2 (pyruvaatoxidatie) + 6 (citroenzuurcyclus) = 10 × 2,5 = 25
+> - FADH₂: 2 × 1,5 = 3
+> - Direct: 2 (glycolyse) + 2 (cyclus) = 4
+> - Totaal {groen:32 ATP}
+
+NADH uit de glycolyse kan het binnenmembraan niet passeren. Geeft het zijn elektronen via een shuttle af aan FAD, dan leveren die twee maar 1,5 ATP per stuk en kom je op {groen:30}. Oudere boeken noemen 36–38; die rekenden met 3 en 2 ATP en zonder de kosten van transport.
+
 > [!VRAAG] Controlevraag
 > Welke stap van de celademhaling levert het meeste ATP en waarom heeft die zuurstof nodig?
 
@@ -2175,10 +2277,29 @@ In totaal levert één glucose ongeveer 30–32 ATP op. Bijna 90% daarvan komt u
 
 Denk na over: wat verwacht je bij gekiemde versus droge (rustende) of gekookte kikkererwten? Gekookte erwten zijn een negatieve controle (enzymen gedenatureerd), droge erwten ademen nauwelijks. Houd temperatuur, massa en tijd constant, en werk in duplo.
 
+**Verdieping: het respiratoir quotiënt**
+
+RQ = geproduceerd CO₂ / verbruikt O₂. Het laat zien welke brandstof de cel gebruikt.
+
+| Brandstof | RQ |
+|---|---|
+| Koolhydraten | {groen:1,0} (C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O) |
+| Vetten | ongeveer 0,7 |
+| Eiwitten | ongeveer 0,8 |
+| Koolhydraten met gisting erbij | groter dan 1: wel CO₂, geen O₂ |
+
+> [!VOORBEELD]
+> 25 g gekiemde erwten verbruiken in 20 minuten 6,0 mL O₂. Snelheid = 6,0 / 25 / 20 = 0,012 mL per gram per minuut = {groen:0,72 mL per gram per uur}. Trek de waarde van de gekookte erwten hier eerst af.
+
+Meet je het O₂-verbruik als drukdaling in een gesloten buis, vang het gevormde CO₂ dan weg met KOH. Bij RQ = 1 zou de druk anders niet veranderen.
+
 > [!VRAAG] Controlevraag
 > Welke controle gebruik je om te laten zien dat de gemeten gasverandering door levende cellen komt?
 
 ## Les 7 – Celbiologie 5
+
+> [!NUT]
+> Stoffen die het cytoskelet of de energievoorziening raken, zijn vaak giftig én bruikbaar als medicijn. Colchicine uit de herfsttijloos bindt tubuline en legt de celdeling stil. Het wordt gebruikt bij jicht en is in een te hoge dosis dodelijk ([Güven 1999](https://pubmed.ncbi.nlm.nih.gov/10499320/)).
 
 ### Waar de les over gaat
 
@@ -2197,6 +2318,17 @@ Celbiologie 5 is de laatste theorieles: kort nieuwe theorie over het cytoskelet 
 
 Bij dierlijke cellen groeien microtubuli vanuit het **centrosoom**, dat een paar centriolen bevat.
 
+**Verdieping: stoffen die het cytoskelet treffen**
+
+| Stof | Aangrijpingspunt | Gevolg | Gebruik |
+|---|---|---|---|
+| Colchicine | tubuline, remt opbouw | geen spoelfiguur, cel stopt in metafase | jichtmedicijn; chromosomen stilzetten voor een karyogram |
+| Vincristine | tubuline, remt opbouw | idem | chemotherapie |
+| Paclitaxel (Taxol) | microtubuli, remt {oranje:afbraak} | spoelfiguur kan niet verkorten | chemotherapie |
+| Phalloïdine (groene knolamaniet) | actine, remt afbraak | actine raakt vastgezet | actine kleuren onder de fluorescentiemicroscoop |
+
+Opbouw remmen en afbraak remmen hebben hetzelfde eindresultaat: het cytoskelet werkt alleen als het voortdurend kan veranderen.
+
 > [!VRAAG]
 > 1. Welke vezel van het cytoskelet is nodig voor de spoelfiguur, en welke voor de insnoeringsgroeve?
 > 2. Welk type vezel is het meest blijvend en zorgt vooral voor stevigheid?
@@ -2210,6 +2342,13 @@ Bij dierlijke cellen groeien microtubuli vanuit het **centrosoom**, dat een paar
 - **NAD⁺ → NADH**: NAD⁺ neemt twee elektronen en één proton op (de geoxideerde vorm is NAD⁺, de gereduceerde NADH). NADH is in de celademhaling de 'elektronentaxi' naar de ademhalingsketen.
 - **NADP⁺ → NADPH** werkt hetzelfde, maar wordt vooral gebruikt in anabole routes zoals de Calvincyclus.
 - In de **elektronentransportketen** zakken elektronen in kleine stapjes naar O₂, de sterkste elektronenacceptor. De vrijgekomen energie pompt protonen; ATP-synthase gebruikt die gradiënt (chemiosmose).
+
+**Verdieping: redox zichtbaar maken**
+
+> [!VOORBEELD] Wie wordt geoxideerd?
+> Lactaat + NAD⁺ → pyruvaat + NADH + H⁺. Lactaat verliest twee elektronen en twee H-atomen: lactaat wordt {rood:geoxideerd} en is de reductor. NAD⁺ wordt {blauw:gereduceerd} en is de oxidator.
+
+NADH absorbeert licht bij {oranje:340 nm}, NAD⁺ niet. Daarop berusten veel enzymbepalingen in het klinisch lab: je koppelt de reactie aan de vorming of het verbruik van NADH en volgt de extinctie. Met ε = 6220 L/(mol·cm) is een toename van 0,311 in een cuvet van 1 cm gelijk aan 0,311 / 6220 = {groen:50 µmol/L} NADH. Ethanol in bloed is zo te meten, met alcoholdehydrogenase.
 
 > [!LET OP] Veelgemaakte fout
 > NADH en NADPH als hetzelfde zien. Ze lijken op elkaar, maar NADH hoort bij afbraak (catabolisme), NADPH bij opbouw (anabolisme).
@@ -2261,6 +2400,9 @@ Gebruik deze lijst als checklist voor de lessen 3 tot en met 7.
 **Herhaalvraag osmose.** Een membraan laat water en monosachariden door, maar geen disachariden. Binnen zit 0,03 M sucrose en 0,02 M glucose, buiten 0,01 M sucrose en 0,05 M glucose. Wat gebeurt er? Glucose diffundeert naar binnen (van 0,05 naar 0,02 M) tot beide kanten 0,035 M bevatten. Sucrose blijft waar het is. Voor de tonie telt de sucrose: binnen 0,03 M, buiten 0,01 M, dus de buitenoplossing is hypotoon ten opzichte van de cel en water gaat netto naar binnen.
 
 ## Les 8 – Datavaardigheden 1
+
+> [!NUT]
+> Met de chi-kwadraattoets beoordeel je of getelde aantallen passen bij een verwachting: een kruising, een leukocytentelling, of de verdeling van sporen over twee locaties. De p-waarde is een van de meest verkeerd uitgelegde getallen in de wetenschap ([Greenland 2016](https://pubmed.ncbi.nlm.nih.gov/27209009/)).
 
 ### Waar de les over gaat
 
@@ -2331,6 +2473,18 @@ Voor aA + bB ⇌ cC + dD geldt: **Kc = [C]ᶜ · [D]ᵈ / ([A]ᵃ · [B]ᵇ)**.
 - **Discreet** (telbaar, hele getallen: aantal kolonies) versus **continu** (elke waarde mogelijk: absorbantie, lengte).
 - **Onafhankelijke variabele**: wat je zelf instelt (x-as). **Afhankelijke variabele**: wat je meet (y-as).
 
+**Verdieping: van meetniveau naar toets**
+
+| Vraag | Data | Toets |
+|---|---|---|
+| Past de verdeling bij een verwachting? | nominaal, één groep | chi-kwadraat goodness of fit |
+| Hangen twee kenmerken samen? | nominaal, twee kenmerken | chi-kwadraat onafhankelijkheid |
+| Verschillen twee gemiddelden? | interval of ratio | t-toets |
+| Verschillen twee groepen in rangorde? | ordinaal | rangtoets (Mann-Whitney) |
+| Hangen twee metingen lineair samen? | interval of ratio | correlatie of regressie |
+
+Je kunt altijd naar een lager niveau, nooit terug. Van een concentratie kun je "boven of onder de grens" maken, maar uit "boven" haal je de concentratie niet meer terug. Bewaar dus de ruwe waarden.
+
 > [!VRAAG] Controlevraag
 > Op welk meetniveau liggen: kleur van een kolonie, temperatuur in kelvin, groei beoordeeld als 'geen, weinig, veel'?
 
@@ -2342,6 +2496,18 @@ Voor aA + bB ⇌ cC + dD geldt: **Kc = [C]ᶜ · [D]ᵈ / ([A]ᵃ · [B]ᵇ)**.
 - p < 0,05 (het gebruikelijke significantieniveau α): je verwerpt H₀; het resultaat is statistisch significant.
 - p ≥ 0,05: je **behoudt** H₀. Dat bewijst niet dat H₀ waar is; het verschil kan te klein zijn of de steekproef te klein.
 - Een kleine p-waarde zegt niets over oorzaak en gevolg, en ook niets over hoe groot of belangrijk het effect is.
+
+**Verdieping: twee soorten fouten**
+
+| | H₀ is waar | H₀ is niet waar |
+|---|---|---|
+| H₀ verworpen | {rood:type I-fout}, kans α | {groen:juist}, kans = power (1 − β) |
+| H₀ behouden | {groen:juist} | {rood:type II-fout}, kans β |
+
+Maak je α kleiner, dan daalt de kans op een type I-fout maar stijgt die op een type II-fout. Alleen meer metingen verlagen β zonder α te verhogen.
+
+> [!VOORBEELD] Veel toetsen tegelijk
+> Doe je 20 toetsen met α = 0,05 terwijl nergens een verschil is, dan is de kans op minstens één "significant" resultaat 1 − 0,95²⁰ = {groen:64%}. Vermeld dus hoeveel toetsen je deed, of corrigeer: met Bonferroni wordt α = 0,05 / 20 = 0,0025.
 
 > [!LET OP] Veelgemaakte fout
 > "p = 0,03, dus er is 3% kans dat H₀ waar is." Fout: de p-waarde is een kans op de data gegeven H₀, niet een kans op H₀.
@@ -2380,6 +2546,9 @@ Voor aA + bB ⇌ cC + dD geldt: **Kc = [C]ᶜ · [D]ᵈ / ([A]ᵃ · [B]ᵇ)**.
 > 2. Waarom mag een verwacht aantal niet kleiner zijn dan 5, en wat doe je als dat toch zo is?
 
 ## Les 9 – Datavaardigheden 2
+
+> [!NUT]
+> Evenwichten en pH bepalen of een enzym werkt en of een geneesmiddel wordt opgenomen. Een leukocytentelling krijgt pas betekenis als je toetst of de afwijking groter is dan het toeval bij honderd of tweehonderd getelde cellen.
 
 ### Waar de les over gaat
 
@@ -2456,6 +2625,19 @@ Datavaardigheden 2 past de chi-kwadraattoets toe op de leukocytentelling uit de 
 
 Water kan dus zowel als zuur als als base reageren (amfoteer).
 
+**Verdieping: de sterkte van een geconjugeerd paar**
+
+Voor een geconjugeerd paar geldt Ka × Kb = Kw = 10⁻¹⁴ (bij 25 °C), dus pKa + pKb = 14. Hoe sterker het zuur, hoe {oranje:zwakker} zijn geconjugeerde base.
+
+| Zuur | pKa | Geconjugeerde base | pKb |
+|---|---|---|---|
+| HCl | ongeveer −7 | Cl⁻ | ongeveer 21: reageert niet als base |
+| CH₃COOH | 4,74 | CH₃COO⁻ | {groen:9,26} |
+| NH₄⁺ | 9,25 | NH₃ | {groen:4,75} |
+
+> [!VOORBEELD] Is een oplossing van natriumacetaat zuur of basisch?
+> Na⁺ doet niets. CH₃COO⁻ is een zwakke base: CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻. De oplossing is {groen:licht basisch}. Een oplossing van NH₄Cl is om dezelfde reden licht zuur.
+
 > [!VRAAG] Controlevraag
 > Geef de geconjugeerde base van H₂PO₄⁻ en het geconjugeerde zuur van HCO₃⁻.
 
@@ -2485,6 +2667,9 @@ Water kan dus zowel als zuur als als base reageren (amfoteer).
 > 2. Hoeveel keer groter is [H₃O⁺] bij pH 3 dan bij pH 6?
 
 ## Les 10 – Datavaardigheden 3
+
+> [!NUT]
+> Logaritmen zitten in de pH, in extincties, in groeicurven en in qPCR. Wie vlot heen en weer rekent tussen een macht van 10 en een log, heeft daar in elke volgende module voordeel van.
 
 ### Waar de les over gaat
 
@@ -2573,10 +2758,24 @@ Datavaardigheden 3 rekent de pH uit van zwakke zuren (met Ka en een molbalanssch
 - **Horizontale asymptoot**: de waarde die y nadert als x heel groot wordt. Bij een breuk van twee lineaire termen houd je dan alleen de termen met x over.
 
 > [!VOORBEELD]
-> Y = (−2x − 3) / (x − 5). {groen:Verticale asymptoot: x = 5}. Horizontale asymptoot: voor grote x is y ≈ −2x / x = −2, {groen:dus y = −2}.
+> y = (−2x − 3) / (x − 5). {groen:Verticale asymptoot: x = 5}. Horizontale asymptoot: voor grote x is y ≈ −2x / x = −2, {groen:dus y = −2}.
 
 > [!VOORBEELD] Biologisch voorbeeld: Monod
-> Μ = μmax · S / (Ks + S) is een gebroken functie van de substraatconcentratie S. Voor grote S nadert μ de horizontale asymptoot μ = μmax. Zie les 11.
+> μ = μmax · S / (Ks + S) is een gebroken functie van de substraatconcentratie S. Voor grote S nadert μ de horizontale asymptoot μ = μmax. Zie les 11.
+
+**Verdieping: Ks aflezen en het verschil met een rechte**
+
+Vul S = Ks in bij Monod: μ = μmax × Ks / (2Ks) = {groen:½ μmax}. De constante is dus de concentratie bij de halve maximale snelheid.
+
+> [!VOORBEELD] Met μmax = 1,2 h⁻¹ en Ks = 0,5 g/L
+> | S (g/L) | μ (h⁻¹) | Deel van μmax |
+> |---|---|---|
+> | 0,5 | 0,60 | 50% |
+> | 2,0 | 0,96 | 80% |
+> | 4,5 | 1,08 | {oranje:90%} |
+> | 49,5 | 1,19 | 99% |
+
+Voor 90% van het maximum heb je 9 × Ks nodig, voor 99% al 99 × Ks. Michaelis-Menten voor enzymen heeft precies dezelfde vorm, met Km in plaats van Ks.
 
 > [!VRAAG] Controlevraag
 > Wat zijn de asymptoten van y = 4x / (x + 2)?
@@ -2604,6 +2803,9 @@ Datavaardigheden 3 rekent de pH uit van zwakke zuren (met Ka en een molbalanssch
 > Waarom wordt de grafiek van ln(N) tegen t een rechte lijn, en wat is de betekenis van de helling?
 
 ## Les 11 – Datavaardigheden 4
+
+> [!NUT]
+> Met de specifieke groeisnelheid voorspel je hoeveel bacteriën er na een bepaalde tijd zijn. Dat gebruik je om de houdbaarheid van voedsel te onderbouwen, of om te beoordelen of een besmetting vóór of na een bepaald moment is ontstaan.
 
 ### Waar de les over gaat
 
@@ -2675,7 +2877,7 @@ Brock gebruikt het symbool k voor de specifieke groeisnelheid; de meeste andere 
 | S ≪ Ks | μ ≈ (μmax / Ks) · S | Weinig voedsel: μ evenredig met S (rechte lijn door de oorsprong) |
 
 > [!VOORBEELD] Rekenvoorbeeld
-> Μmax = 1,4 h⁻¹, Ks = 0,55 g/L. Bij S = 5,0 g/L: μ = 1,4 · 5,0 / 5,55 = {groen:1,26 h⁻¹}. Bij S = 0,05 g/L: μ ≈ 1,4 · 0,05 / 0,60 = {groen:0,12 h⁻¹}.
+> μmax = 1,4 h⁻¹, Ks = 0,55 g/L. Bij S = 5,0 g/L: μ = 1,4 · 5,0 / 5,55 = {groen:1,26 h⁻¹}. Bij S = 0,05 g/L: μ ≈ 1,4 · 0,05 / 0,60 = {groen:0,12 h⁻¹}.
 
 Volgens de docenten kan er in de toets een vraag zitten over wat er met de Monod-vergelijking gebeurt in deze extreme situaties.
 
@@ -2733,6 +2935,9 @@ Omdat alleen de verhouding telt, mag je ook aantallen mol invullen (het volume v
 > 2. Waarom is een mengsel van HCl en NaCl geen buffer?
 
 ## Les 12 – Datavaardigheden 5
+
+> [!NUT]
+> De onafhankelijkheidstoets beantwoordt vragen als "komt deze uitslag vaker voor bij groep A dan bij B?" De toets zegt niet hoe sterk het verband is. Daarvoor bereken je een effectmaat, zoals Cramérs V ([McHugh 2013](https://pubmed.ncbi.nlm.nih.gov/23894860/)).
 
 ### Waar de les over gaat
 
@@ -2820,7 +3025,22 @@ Na deel B tot en met D kun je:
 - een formule uit de literatuur herschrijven en gebruiken voor een voorspelling (deel C);
 - de Monod-vergelijking interpreteren, inclusief de asymptoot μ = μmax en de vereenvoudigingen voor S ≫ Ks en S ≪ Ks (deel D).
 
+**Verdieping: hoe sterk is een verband?**
+
+De chi-kwadraattoets zegt alleen of er een verband is. Bij grote aantallen wordt ook een klein verschil significant. Rapporteer daarom een effectmaat:
+
+V = √( χ² / (n × (k − 1)) ), met k = het kleinste van het aantal rijen en kolommen.
+
+> [!VOORBEELD]
+> χ² = 9,1 met n = 100 in een 2 × 2-tabel: V = √(9,1 / 100) = {groen:0,30}. Bij n = 1000 en dezelfde χ² is V = {groen:0,10}: even significant, maar een veel zwakker verband.
+
+> [!LET OP] Voorwaarden
+> Reken met aantallen, niet met percentages. Elke waarneming telt één keer mee. De verwachte waarde moet in minstens 80% van de cellen 5 of hoger zijn en nergens onder 1 ([McHugh 2013](https://pubmed.ncbi.nlm.nih.gov/23894860/)).
+
 ## Les 13 – Datavaardigheden 6
+
+> [!NUT]
+> Bijna elk protocol begint met een buffer. Is de pH een halve eenheid fout, dan kan een enzym stilvallen of een eiwit neerslaan. Het betrouwbaarheidsinterval uit deze les vermeld je bij elk gemiddelde dat je rapporteert.
 
 ### Waar de les over gaat
 
@@ -2839,6 +3059,20 @@ Datavaardigheden 6 gaat over het zelf ontwerpen en maken van een buffer, en in d
 | 8,5–10 | NH₄⁺ / NH₃ | 9,25 |
 
 Biologische experimenten vragen meestal een pH rond 7; daarom zijn fosfaatbuffers (en bijvoorbeeld Tris of HEPES) zo gangbaar.
+
+**Verdieping: eisen aan een biologische buffer**
+
+Norman Good en collega's stelden in 1966 eisen op en ontwikkelden daarmee buffers zoals HEPES en MES ([Good 1966](https://pubmed.ncbi.nlm.nih.gov/5942950/)). Een goede buffer heeft een pKa tussen 6 en 8, lost goed op in water, passeert geen membranen, reageert niet mee en absorbeert geen licht op de golflengte waarop je meet.
+
+| Buffer | Let op |
+|---|---|
+| Fosfaat | slaat neer met Ca²⁺ en Mg²⁺; remt sommige enzymen |
+| Tris (pKa 8,1) | de pKa daalt ongeveer {oranje:0,03 per °C}: ingesteld op 7,5 bij 25 °C is het bij 4 °C ongeveer 8,1 |
+| HEPES (pKa 7,5) | weinig gevoelig voor temperatuur; maakt in licht waterstofperoxide |
+
+> [!VOORBEELD] 100 mM fosfaatbuffer met pH 7,40
+> [HPO₄²⁻]/[H₂PO₄⁻] = 10^(7,40 − 7,21) = 1,55. Aandeel HPO₄²⁻ = 1,55 / 2,55 = 61%.
+> Dus {groen:61 mM HPO₄²⁻ en 39 mM H₂PO₄⁻}.
 
 ### Een buffer maken: drie manieren
 
@@ -2870,6 +3104,16 @@ log([A⁻]/[HA]) = 5,00 − 4,74 = 0,26 → [A⁻]/[HA] = 1,82. Nodig: 0,182 mol
 - **Standaardfout (SE)**: spreiding van het gemiddelde. Wordt kleiner naarmate n groter wordt; vier keer zoveel metingen halveert de SE.
 - Volgens de 68-95-99,7-regel ligt 95% van een normaalverdeling binnen ongeveer 2 standaarddeviaties van het midden (precies 1,96).
 
+**Verdieping: SD of SE in je figuur?**
+
+| | {blauw:SD} | {paars:SE} |
+|---|---|---|
+| Vraag | hoe verschillend zijn de metingen? | hoe zeker is het gemiddelde? |
+| Bij meer metingen | blijft ongeveer gelijk | wordt kleiner |
+| Gebruik | variatie beschrijven | gemiddelden vergelijken |
+
+Foutbalken met SE zijn korter en ogen dus netter. Vermeld daarom altijd in het bijschrift wat de balken zijn, met n erbij. Zonder die informatie kan de lezer het verschil niet beoordelen.
+
 ### Betrouwbaarheidsinterval
 
 > [!KERN]
@@ -2883,10 +3127,10 @@ log([A⁻]/[HA]) = 5,00 − 4,74 = 0,26 → [A⁻]/[HA] = 1,82. Nodig: 0,182 mol
 De t-verdeling heeft dikkere staarten dan de normaalverdeling, omdat s zelf ook een schatting is. Bij grote n gaat t* naar 1,96.
 
 > [!VOORBEELD] Voorbeeld met z
-> N = 36 glucosemetingen, x̄ = 5,2 mmol/L, σ = 0,9 mmol/L. SE = 0,9 / 6 = 0,15. BI = 5,2 ± 1,96 × 0,15 = 5,2 ± 0,29 → {groen:[4,91; 5,49] mmol/L}.
+> n = 36 glucosemetingen, x̄ = 5,2 mmol/L, σ = 0,9 mmol/L. SE = 0,9 / 6 = 0,15. BI = 5,2 ± 1,96 × 0,15 = 5,2 ± 0,29 → {groen:[4,91; 5,49] mmol/L}.
 
 > [!VOORBEELD] Voorbeeld met t
-> N = 10 metingen, x̄ = 12,4 µg/ml, s = 1,5 µg/ml. SE = 1,5 / √10 = 0,47. t*(df = 9) = 2,262. BI = 12,4 ± 1,07 → {groen:[11,3; 13,5] µg/ml}.
+> n = 10 metingen, x̄ = 12,4 µg/ml, s = 1,5 µg/ml. SE = 1,5 / √10 = 0,47. t*(df = 9) = 2,262. BI = 12,4 ± 1,07 → {groen:[11,3; 13,5] µg/ml}.
 
 In Excel: =BETROUWBAARHEID.NORM(0,05; σ; n) of =BETROUWBAARHEID.T(0,05; s; n) geeft de halve breedte (de ± waarde).
 
@@ -2903,6 +3147,9 @@ In Excel: =BETROUWBAARHEID.NORM(0,05; σ; n) of =BETROUWBAARHEID.T(0,05; s; n) g
 > 3. Bereken het 95%-BI voor n = 16, x̄ = 48 en s = 8 (t* bij df = 15 is 2,131).
 
 ## Les 14 – (Bio)moleculen week 2.1
+
+> [!NUT]
+> Verdunnen is de handeling die je het vaakst doet en waarbij een rekenfout het langst onopgemerkt blijft. Een vaste controle helpt: het eindvolume moet kloppen en de eindconcentratie moet altijd lager zijn dan de stock.
 
 ### Waar de les over gaat
 
@@ -2932,7 +3179,7 @@ Deze les komt uit module 1.1 (Biomoleculen, week 2.1) en staat hier omdat de toe
 **Verdunningsfactor.** Eindvolume / volume stock. 1 ml in 10 ml totaal is een 10× verdunning (1:10). Bij een seriële verdunning vermenigvuldig je de factoren: drie keer 10× is 1000×.
 
 > [!LET OP] Veelgemaakte fouten
-> MM en M door elkaar; het water berekenen als 100 ml − één stock, terwijl alle stocks samen van het eindvolume af gaan; 1:10 lezen als 1 + 10.
+> mM en M door elkaar; het water berekenen als 100 ml − één stock, terwijl alle stocks samen van het eindvolume af gaan; 1:10 lezen als 1 + 10.
 
 > [!VRAAG]
 > 1. Hoeveel µl van een 10 mg/ml stock heb je nodig voor 500 µl van 0,2 mg/ml?
@@ -2974,6 +3221,17 @@ Deze les komt uit module 1.1 (Biomoleculen, week 2.1) en staat hier omdat de toe
 - De **onafhankelijke variabele** stel je zelf in (x-as), de **afhankelijke variabele** meet je (y-as).
 - Het meetniveau (nominaal, ordinaal, interval, ratio) bepaalt welke statistiek past; zie les 8.
 
+**Verdieping: verstorende variabelen uitschakelen**
+
+| Probleem | Voorbeeld | Oplossing |
+|---|---|---|
+| Verstorende variabele | erwten bij 30 °C zijn ook langer geweekt | houd de weektijd gelijk |
+| Volgorde-effect | alle warme metingen aan het eind van de dag | {oranje:randomiseer} de volgorde |
+| Verwachting van de waarnemer | je telt "ruimer" bij het verwachte monster | {oranje:blindeer}: codeer de monsters |
+| Toeval | één meting per temperatuur | herhaal, minstens in drievoud |
+
+**Technische en biologische herhaling** zijn niet hetzelfde. Drie keer hetzelfde buisje meten zegt iets over je pipet en apparaat. Drie losse kweken zeggen iets over de bacterie. Alleen de tweede telt als n voor een uitspraak over het organisme.
+
 > [!VRAAG] Controlevraag
 > Je meet de ademhaling van kikkererwten bij 10, 20 en 30 °C. Wat is de onafhankelijke en wat de afhankelijke variabele, en op welk meetniveau liggen ze?
 
@@ -3007,3 +3265,10 @@ Vrije elektronenparen stoten sterker af dan bindende paren; daardoor worden de h
 ### Het labjournaal: titel en principe
 
 Een goede titel is kort, specifiek en bevat de sleutelwoorden van het experiment (bijvoorbeeld "Bepaling van het kiemgetal van rauwe melk met de spread-platemethode"), geen algemene titel als "Practicum 3". In het principe leg je in eigen woorden uit hoe de gebruikte techniek werkt en waarom die geschikt is voor je doel. Bij materialen en methoden noteer je ook catalogus- en lotnummers en de instellingen van apparaten, zodat een ander je experiment kan herhalen.
+
+**Verdieping: een principe schrijven**
+
+> [!VOORBEELD] Principe van een kiemgetalbepaling
+> "Van het monster wordt een tienvoudige verdunningsreeks gemaakt. Van elke verdunning wordt 0,1 mL uitgestreken. Elke levende cel groeit uit tot één kolonie, dus uit het aantal kolonies en de verdunning volgt het aantal KVE/mL. Platen met 30 tot 300 kolonies zijn bruikbaar: daaronder is de toevalsfout groot, daarboven overlappen kolonies."
+
+Een principe legt uit **waarom** een stap werkt. Schrijf je alleen op wat je doet, dan heb je een protocol. Controle: staat er bij elke stap een "want" of "dus" achter?

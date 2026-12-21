@@ -1088,7 +1088,7 @@ Gateway is een systeem om een insert snel in een groot aantal verschillende vect
 Het is een in-vitroversie van de recombinatie die plaatsvindt wanneer de lambda-faag een bacterie infecteert en zichzelf in het gastheergenoom invoegt. Het berust op recombinatie tussen attachment sites van de faag en de bacterie, attP en attB.
 
 > [!KERN] Belangrijk
-> AttB en attP lijken sterk op elkaar maar zijn niet identiek, en ze zijn níét complementair. De recombinatie berust niet op Watson-Crick-basenparing maar op eiwit-gemedieerde plaatsspecifieke recombinatie. De recombinase-enzymen binden aan motieven binnen attB en attP, lijnen de sites uit en katalyseren een strenguitwisseling.
+> attB en attP lijken sterk op elkaar maar zijn niet identiek, en ze zijn níét complementair. De recombinatie berust niet op Watson-Crick-basenparing maar op eiwit-gemedieerde plaatsspecifieke recombinatie. De recombinase-enzymen binden aan motieven binnen attB en attP, lijnen de sites uit en katalyseren een strenguitwisseling.
 
 #### **De BP-reactie**
 

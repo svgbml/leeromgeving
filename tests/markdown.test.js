@@ -35,13 +35,18 @@ test("lijsten, ook genummerd en genest", () => {
 test("tabellen", () => {
   const { html } = markdown("| Enzym | Plek |\n| --- | --- |\n| NdeI | 484 |");
   assert.match(html, /<th scope="col">Enzym<\/th>/);
-  assert.match(html, /<td>NdeI<\/td><td>484<\/td>/);
+  assert.match(html, /<td>NdeI<\/td><td data-kop="Plek">484<\/td>/);
+});
+
+test("tabelcellen dragen hun kolomnaam als platte tekst, behalve de eerste kolom", () => {
+  const { html } = markdown('| A | **Snel** "x" |\n|---|---|\n| r | 1 |');
+  assert.match(html, /<td>r<\/td><td data-kop="Snel &quot;x&quot;">1<\/td>/);
 });
 
 test("tabel uit Google Docs: lege kop, :-: scheiding, kop in eerste rij", () => {
   const { html } = markdown("|  |  |\n| :-: | :-: |\n| \\*\\*Enzym\\*\\* | \\*\\*Banden\\*\\* |\n| NdeI | 1 |\n\nNa de tabel.");
   assert.match(html, /<th scope="col">Enzym<\/th><th scope="col">Banden<\/th>/);
-  assert.match(html, /<td>NdeI<\/td><td>1<\/td>/);
+  assert.match(html, /<td>NdeI<\/td><td data-kop="Banden">1<\/td>/);
   assert.match(html, /<p>Na de tabel.<\/p>/);
 });
 
