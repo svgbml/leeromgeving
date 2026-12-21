@@ -2,9 +2,20 @@
 
 Jaar 1 · Periode 1 · Biomoleculen in de praktijk en Labveiligheid
 
-*Laatst bijgewerkt: 5 december 2026 — alle 18 lessen herschreven per onderwerp, met uitleg, tabellen, rekenvoorbeelden, veelgemaakte fouten en controlevragen; daaronder per les het materiaal uit de collegeslides.*
+*Laatst bijgewerkt: 21 december 2026 — afbeeldingen, kleuren en kaders toegevoegd; eerder op 5 december 2026 — alle 18 lessen herschreven per onderwerp, met uitleg, tabellen, rekenvoorbeelden, veelgemaakte fouten en controlevragen; daaronder per les het materiaal uit de collegeslides.*
 
 Dit verslag volgt de theorielessen van de module. Elke les begint met de onderwerpen in eigen woorden: eerst de kern, dan de uitleg met tabellen en uitgewerkte voorbeelden, de valkuilen en een paar controlevragen. Onder **Uit de collegeslides** staat per les wat er op de slides stond, met de bron erbij.
+
+> [!TIP] Zo lees je dit verslag
+> Kleur is nooit de enige aanwijzing; de betekenis staat er altijd ook in tekst bij. Klik op een afbeelding om haar groter te openen.
+>
+> | Kleur | Betekenis |
+> |---|---|
+> | {groen:groen} | uitkomst van een berekening, of wat klopt of goed is |
+> | {rood:rood} | fout, gevaar, of een verandering (mutatie, stopcodon) |
+> | {blauw:blauw} en {paars:paars} | twee dingen die je uit elkaar moet houden, zoals forward en reverse primer |
+> | {oranje:oranje} | grenswaarde, richtwaarde of regel om te onthouden, of een knipplaats |
+> | {grijs:grijs} | kleurloos, neutraal of een tussenstuk |
 
 ## Lesoverzicht
 
@@ -45,9 +56,13 @@ In deze les leer je veilig werken op het lab: de labregels, gevaren van stoffen 
 
 ### Labregels en persoonlijke bescherming
 
-**Kern.** De labregels voorkomen dat stoffen op je huid, in je ogen of in je mond komen, en dat besmetting het lab uit gaat.
+> [!KERN]
+> De labregels voorkomen dat stoffen op je huid, in je ogen of in je mond komen, en dat besmetting het lab uit gaat.
 
-Op het lab draag je altijd een dichte labjas met je naam en een labbril. Je draagt een lange broek zonder gaten, dichte schoenen met een platte zool en geen blote enkels; lang haar zit in een staart. Tassen en jassen gaan in een kluisje buiten het lab. Eten, drinken en roken zijn verboden, je laat een lopende opstelling niet alleen en je wast na afloop je handen. De labjas blijft op het lab, behalve als je chemicaliën verplaatst. Meld bijzondere omstandigheden (zwangerschap, allergie, een chronische ziekte) vooraf aan docent, TOA en je labpartner.
+![Zuurkast met omlaag geschoven glazen schuifraam in een laboratorium](img/toets/biomoleculen-labveiligheid/zuurkast.jpg =533x400)
+*Een zuurkast: werk met het schuifraam zo ver mogelijk naar beneden. Foto: onbekende maker, publiek domein, Wikimedia Commons.*
+
+Op het lab draag je altijd een dichte labjas met je naam en een {oranje:labbril}. Je draagt een lange broek zonder gaten, dichte schoenen met een platte zool en geen blote enkels; lang haar zit in een staart. Tassen en jassen gaan in een kluisje buiten het lab. Eten, drinken en roken zijn verboden, je laat een lopende opstelling niet alleen en je wast na afloop je handen. De labjas blijft op het lab, behalve als je chemicaliën verplaatst. Meld bijzondere omstandigheden (zwangerschap, allergie, een chronische ziekte) vooraf aan docent, TOA en je labpartner.
 
 | Regel | Waarom |
 |---|---|
@@ -57,20 +72,30 @@ Op het lab draag je altijd een dichte labjas met je naam en een labbril. Je draa
 | Handschoenen goed uittrekken | Binnenstebuiten, zodat de besmette buitenkant je huid niet raakt |
 | Niets aanraken met handschoenen buiten je werk | Deurklinken, telefoon en laptop worden anders besmet |
 
-**Veelgemaakte fouten.**
-- Je bril op je hoofd zetten "omdat je even niets doet": je buurman kan wel spatten.
-- Met handschoenen je telefoon of het toetsenbord aanraken.
-- De labjas aanhouden in de kantine.
+> [!LET OP] Veelgemaakte fouten
+> - Je bril op je hoofd zetten "omdat je even niets doet": je buurman kan wel spatten.
+> - Met handschoenen je telefoon of het toetsenbord aanraken.
+> - De labjas aanhouden in de kantine.
 
-**Controlevragen.**
-1. Waarom mag een tas niet onder de labtafel staan?
-2. Beschrijf hoe je handschoenen uittrekt zonder je huid te besmetten.
+> [!VRAAG]
+> 1. Waarom mag een tas niet onder de labtafel staan?
+> 2. Beschrijf hoe je handschoenen uittrekt zonder je huid te besmetten.
 
 ### Gevaren lezen: GHS-pictogrammen, H- en P-zinnen en het SDS
 
-**Kern.** Rubriek 2 van het veiligheidsinformatieblad (SDS) vertelt welke gevaren een stof heeft; daaruit leid je af of je een veiligheidsanalyse moet schrijven.
+> [!KERN]
+> Rubriek 2 van het veiligheidsinformatieblad (SDS) vertelt welke gevaren een stof heeft; daaruit leid je af of je een veiligheidsanalyse moet schrijven.
 
-Elk gevaarlijk product draagt een of meer GHS-pictogrammen: een rode ruit met een zwart symbool. Daarnaast staat er een signaalwoord (*Gevaar* voor ernstig, *Waarschuwing* voor minder ernstig) en staan er H-zinnen (wat is het gevaar) en P-zinnen (wat moet je doen).
+![GHS-ruit met druppels die een plaatje en een hand aantasten](img/toets/biomoleculen-labveiligheid/ghs-acid.png =110x110)
+*Bijtend: tast huid, ogen en metaal aan. GHS-pictogram, publiek domein, Wikimedia Commons.*
+
+![GHS-ruit met een menselijk silhouet met een stervormige vlek op de borst](img/toets/biomoleculen-labveiligheid/ghs-silhouette.png =110x110)
+*Ernstig gezondheidsgevaar, bijvoorbeeld kankerverwekkend. GHS-pictogram, publiek domein, Wikimedia Commons.*
+
+![GHS-ruit met een zwart uitroepteken](img/toets/biomoleculen-labveiligheid/ghs-exclam.png =110x110)
+*Schadelijk of irriterend. GHS-pictogram, publiek domein, Wikimedia Commons.*
+
+Elk gevaarlijk product draagt een of meer GHS-pictogrammen: een rode ruit met een zwart symbool. Daarnaast staat er een signaalwoord ({rood:*Gevaar* voor ernstig}, {oranje:*Waarschuwing* voor minder ernstig}) en staan er {rood:H-zinnen (wat is het gevaar)} en {groen:P-zinnen (wat moet je doen)}.
 
 | Pictogram | Betekenis | Voorbeeld van een maatregel |
 |---|---|---|
@@ -90,20 +115,28 @@ Je schrijft niet voor elke stof een veiligheidsanalyse. Het stappenplan:
 
 Het SDS gaat mee in het labjournaal omdat de Arbowet eist dat je de nieuwste veiligheidsinformatie kent, en omdat je het bij een ongeval meegeeft aan de arts.
 
-**Voorbeeld.** Voor het verdunnen van geconcentreerd zwavelzuur noemt rubriek 2 H314 (ernstige brandwonden en oogletsel), het pictogram bijtend en het signaalwoord *Gevaar*. Je schrijft dus een veiligheidsanalyse. Belangrijkste maatregel: altijd het zuur langzaam bij het water gieten, omdat het oplossen sterk exotherm is.
+> [!VOORBEELD]
+> Voor het verdunnen van geconcentreerd zwavelzuur noemt rubriek 2 H314 (ernstige brandwonden en oogletsel), het pictogram bijtend en het signaalwoord *Gevaar*. Je schrijft dus een veiligheidsanalyse. Belangrijkste maatregel: {groen:altijd het zuur langzaam bij het water gieten}, omdat het oplossen sterk exotherm is.
 
-**Veelgemaakte fouten.**
-- H-zinnen en P-zinnen omdraaien: H = hazard (gevaar), P = precaution (voorzorg).
-- Een Engelstalig SDS gebruiken terwijl het Nederlandse beschikbaar is.
+> [!LET OP] Veelgemaakte fouten
+> - H-zinnen en P-zinnen omdraaien: H = hazard (gevaar), P = precaution (voorzorg).
+> - Een Engelstalig SDS gebruiken terwijl het Nederlandse beschikbaar is.
 
-**Controlevragen.**
-1. Wat is het verschil tussen het signaalwoord *Gevaar* en *Waarschuwing*?
-2. Waarom hoeft er voor glucose geen veiligheidsanalyse te komen?
-3. Waarom giet je zuur bij water en niet andersom?
+> [!VRAAG]
+> 1. Wat is het verschil tussen het signaalwoord *Gevaar* en *Waarschuwing*?
+> 2. Waarom hoeft er voor glucose geen veiligheidsanalyse te komen?
+> 3. Waarom giet je zuur bij water en niet andersom?
 
 ### Brandpreventie, EHBO en BHV
 
-**Kern.** Ken de blusmiddelen per brandklasse en de eerste handelingen bij een ongeval: eerst de persoon veilig, dan alarmeren, dan de bron aanpakken.
+> [!KERN]
+> Ken de blusmiddelen per brandklasse en de eerste handelingen bij een ongeval: eerst de persoon veilig, dan alarmeren, dan de bron aanpakken.
+
+![Rode CO2-brandblusser met zwarte hoorn op een tegelvloer](img/toets/biomoleculen-labveiligheid/co2-blusser.jpg =300x400)
+*Een CO₂-blusser herken je aan de zwarte hoorn. Foto: Eunosfire986, CC0, Wikimedia Commons.*
+
+![Oogdouche en nooddouche aan de wand in een gang van een laboratoriumgebouw](img/toets/biomoleculen-labveiligheid/oogdouche.jpg =300x400)
+*Oogdouche en nooddouche. Kijk vóór je begint waar ze hangen. Foto: Mbrickn, CC BY 4.0, Wikimedia Commons.*
 
 | Brandklasse | Brandstof | Geschikt blusmiddel |
 |---|---|---|
@@ -111,21 +144,25 @@ Het SDS gaat mee in het labjournaal omdat de Arbowet eist dat je de nieuwste vei
 | B | Vloeistoffen (ethanol, aceton) | CO₂, schuim, poeder, blusdeken (klein) |
 | C | Gassen | Gastoevoer dicht; poeder |
 | D | Metalen | Speciaal poeder, droog zand |
-| F | Frituurvet en olie | Speciale F-blusser of blusdeken; nooit water |
+| F | Frituurvet en olie | Speciale F-blusser of blusdeken; {rood:nooit water} |
 
-Een CO₂-blusser verdringt de zuurstof, geleidt geen stroom en laat geen residu achter; daarom is hij geschikt in het lab en bij elektrische apparatuur. Spat er iets in je oog, dan spoel je minstens 15 minuten bij de oogdouche met het oog wijd open. Brandt je kleding, gebruik dan de nooddouche of een blusdeken.
+Een CO₂-blusser verdringt de zuurstof, geleidt geen stroom en laat geen residu achter; daarom is hij geschikt in het lab en bij elektrische apparatuur. Spat er iets in je oog, dan spoel je {oranje:minstens 15 minuten} bij de oogdouche met het oog wijd open. Brandt je kleding, gebruik dan de nooddouche of een blusdeken.
 
-**Veelgemaakte fouten.**
-- Water op brandende olie: dat geeft een steekvlam.
-- Na een spat in het oog maar kort spoelen; 15 minuten is het minimum.
+> [!LET OP] Veelgemaakte fouten
+> - Water op brandende olie: dat geeft een steekvlam.
+> - Na een spat in het oog maar kort spoelen; 15 minuten is het minimum.
 
-**Controlevragen.**
-1. Welk blusmiddel gebruik je voor een bekerglas brandende ethanol?
-2. Wat doe je als eerste als je labpartner zuur in het oog krijgt?
+> [!VRAAG]
+> 1. Welk blusmiddel gebruik je voor een bekerglas brandende ethanol?
+> 2. Wat doe je als eerste als je labpartner zuur in het oog krijgt?
 
 ### Chemisch afval scheiden
 
-**Kern.** Afval wordt eerst gescheiden op oplosmiddel (waterig of organisch) en daarna op zuur/basisch of halogeenarm/halogeenrijk.
+> [!KERN]
+> Afval wordt eerst gescheiden op oplosmiddel ({blauw:waterig of organisch}) en daarna op zuur/basisch of {paars:halogeenarm/halogeenrijk}.
+
+![Beslisschema chemisch afval: eerst waterig of organisch, dan zuur of basisch, of halogeenrijk of halogeenarm](img/toets/biomoleculen-labveiligheid/afval-beslisschema.svg =627x440)
+*Beslisschema: eerst het oplosmiddel, dan zuur of basisch, of halogeenrijk of halogeenarm. Volg op het lab altijd de werkinstructie van de locatie. Eigen figuur.*
 
 Afvalverwerkers scheiden metalen en opgeloste stoffen uit waterige stromen en verbranden organisch afval. Halogeenrijk afval wordt bij een hogere temperatuur verbrand; de vrijkomende halogenen worden met een filter afgevangen. Elk bedrijf heeft eigen afvalregels, maar de scheiding in zuur, basisch, halogeenarm en halogeenrijk is overal hetzelfde.
 
@@ -135,31 +172,36 @@ Werkwijze:
 3. Organisch: is het oplosmiddel zelf een zuur (bijvoorbeeld ijsazijn)? Dan altijd in het zure vat, want zuren reageren met andere organische stoffen.
 4. Organisch en niet zuur: bevat het oplosmiddel of de opgeloste stof een halogeen (F, Cl, Br, I)? Dan halogeenrijk, anders halogeenarm.
 
-**Voorbeeld.** Jood opgelost in ethanol: ethanol is halogeenarm, maar jood is een halogeen. Het geheel gaat dus in het vat halogeenrijk.
+> [!VOORBEELD]
+> Jood opgelost in ethanol: ethanol is halogeenarm, maar jood is een halogeen. Het geheel gaat dus in het {groen:vat halogeenrijk}.
 
-**Veelgemaakte fouten.**
-- Alleen naar het oplosmiddel kijken en de opgeloste stof vergeten.
-- Organische zuren bij het organische afval gieten.
+> [!LET OP] Veelgemaakte fouten
+> - Alleen naar het oplosmiddel kijken en de opgeloste stof vergeten.
+> - Organische zuren bij het organische afval gieten.
 
-**Controlevragen.**
-1. In welk vat gaat een oplossing in dichloormethaan? En een waterige NaOH-oplossing?
-2. Waarom wordt halogeenrijk afval apart ingezameld?
+> [!VRAAG]
+> 1. In welk vat gaat een oplossing in dichloormethaan? En een waterige NaOH-oplossing?
+> 2. Waarom wordt halogeenrijk afval apart ingezameld?
 
 ### Het labjournaal
 
-**Kern.** Het labjournaal maakt je werk reproduceerbaar en controleerbaar; je schrijft het vóór, tijdens en direct na het experiment.
+> [!KERN]
+> Het labjournaal maakt je werk reproduceerbaar en controleerbaar; je schrijft het vóór, tijdens en direct na het experiment.
+
+![Opengeslagen oud labjournaal met handgeschreven aantekeningen](img/toets/biomoleculen-labveiligheid/labjournaal.jpg =533x400)
+*Een labjournaal van vroeger: ook toen met aantekeningen tijdens het werk. Foto: Daderot, publiek domein, Wikimedia Commons.*
 
 Vooraf zet je doel, methode, berekeningen, materialen en veiligheidsanalyse klaar. Tijdens het experiment noteer je waarnemingen en ruwe data: afgewogen massa’s, afgelezen volumes, meetwaarden, tijden, afwijkingen van het protocol en onverwachte dingen (kleuromslag, troebeling, gemorste vloeistof). Het journaal is bewijs dat je het experiment hebt gedaan en stelt een ander in staat het te herhalen. Bij deze module werk je digitaal in LabArchives en lever je elk experiment in met de functie *Handed-in*.
 
 Goed voorbereiden voorkomt fouten: je hoeft niet onder tijdsdruk te rekenen, je weet welke spullen je nodig hebt en je werkt rustiger en duurzamer (één pipetpunt in plaats van vijf).
 
-**Veelgemaakte fouten.**
-- Achteraf uit je hoofd invullen.
-- Alleen het eindresultaat noteren en geen ruwe data.
+> [!LET OP] Veelgemaakte fouten
+> - Achteraf uit je hoofd invullen.
+> - Alleen het eindresultaat noteren en geen ruwe data.
 
-**Controlevragen.**
-1. Noem drie redenen om een labjournaal bij te houden.
-2. Wat noteer je tijdens het experiment, en wat pas daarna?
+> [!VRAAG]
+> 1. Noem drie redenen om een labjournaal bij te houden.
+> 2. Wat noteer je tijdens het experiment, en wat pas daarna?
 
 ### Uit de collegeslides
 
@@ -567,7 +609,8 @@ In deze les leer je functionele groepen herkennen en organische stoffen een syst
 
 ### Koolwaterstoffen benoemen
 
-**Kern.** De naam bestaat uit de langste koolstofketen (stam), het type binding (-aan, -een, -yn) en zijketens met plaatsnummers.
+> [!KERN]
+> De naam bestaat uit de langste koolstofketen (stam), het type binding (-aan, -een, -yn) en zijketens met plaatsnummers.
 
 | Aantal C | Stam | Alkaan |
 |---|---|---|
@@ -586,19 +629,24 @@ Stappenplan:
 
 Een koolstofatoom dat aan twee andere C-atomen vastzit heet secundair, aan drie tertiair.
 
-**Voorbeeld.** CH₃–CH(CH₃)–CH₂–CH₃: de langste keten heeft vier C-atomen (butaan), de methyl zit op C2: 2-methylbutaan. "3-methylbutaan" is dezelfde stof, maar verkeerd genummerd.
+> [!VOORBEELD]
+> CH₃–CH(CH₃)–CH₂–CH₃: de langste keten heeft vier C-atomen (butaan), de methyl zit op C2: {groen:2-methylbutaan}. {rood:"3-methylbutaan"} is dezelfde stof, maar verkeerd genummerd.
 
-**Veelgemaakte fouten.**
-- Niet de langste keten kiezen omdat die "om een hoek" loopt.
-- Van de verkeerde kant nummeren.
+> [!LET OP] Veelgemaakte fouten
+> - Niet de langste keten kiezen omdat die "om een hoek" loopt.
+> - Van de verkeerde kant nummeren.
 
-**Controlevragen.**
-1. Geef de naam van CH₃–CH₂–CH(CH₃)–CH₂–CH₂–CH₃.
-2. Waarom bestaat "1-methylpropaan" niet als naam?
+> [!VRAAG]
+> 1. Geef de naam van CH₃–CH₂–CH(CH₃)–CH₂–CH₂–CH₃.
+> 2. Waarom bestaat "1-methylpropaan" niet als naam?
 
 ### Functionele groepen herkennen
 
-**Kern.** Een functionele groep is een atoomgroep die de eigenschappen en reacties van een molecuul bepaalt.
+> [!KERN]
+> Een functionele groep is een atoomgroep die de eigenschappen en reacties van een molecuul bepaalt.
+
+![Skeletformule HO–CH2–CH2–C(=O)–O–CH2–CH(NH2)–COOH met vier gemarkeerde groepen A tot en met D](img/toets/biomoleculen-labveiligheid/functionele-groepen.svg =640x366)
+*A = hydroxylgroep, B = ester, C = aminogroep, D = carboxylgroep. Eigen figuur.*
 
 | Groep | Structuur | Stofklasse | Uitgang of voorvoegsel | Voorbeeld |
 |---|---|---|---|---|
@@ -617,28 +665,30 @@ Een carbonzuur is zuur omdat de OH-groep naast een C=O zit: na afgifte van H⁺ 
 
 Een aldehyde is makkelijk te oxideren (het is reducerend, zie de Benedict-test in les 7); een keton niet. ATP heeft drie fosfaatgroepen achter elkaar en is de energiedrager van de cel ("life’s battery").
 
-**Veelgemaakte fouten.**
-- Ether en ester verwarren: bij een ester zit er een C=O naast de C–O–C.
-- Amine en amide verwarren: bij een amide zit N direct aan C=O (de peptidebinding is een amidebinding).
-- Benzeen en fenyl verwarren: fenyl is een benzeenring die aan iets anders vastzit.
+> [!LET OP] Veelgemaakte fouten
+> - Ether en ester verwarren: bij een ester zit er een C=O naast de C–O–C.
+> - Amine en amide verwarren: bij een amide zit N direct aan C=O (de peptidebinding is een amidebinding).
+> - Benzeen en fenyl verwarren: fenyl is een benzeenring die aan iets anders vastzit.
 
-**Controlevragen.**
-1. Waarom is een carbonzuur zuur en een amine basisch?
-2. Wat is het verschil tussen een aldehyde en een keton, en waarom is dat chemisch relevant?
+> [!VRAAG]
+> 1. Waarom is een carbonzuur zuur en een amine basisch?
+> 2. Wat is het verschil tussen een aldehyde en een keton, en waarom is dat chemisch relevant?
 
 ### Naamgeving bij meerdere functionele groepen
 
-**Kern.** De groep met de hoogste prioriteit bepaalt de uitgang; de andere groepen worden voorvoegsels.
+> [!KERN]
+> De groep met de hoogste prioriteit bepaalt de uitgang; de andere groepen worden voorvoegsels.
 
 Volgorde van prioriteit (hoog naar laag): carbonzuur > ester > amide > aldehyde > keton > alcohol > amine. Een aminozuur heeft een carboxylgroep en een aminogroep; de naam eindigt dus op -zuur en de aminogroep wordt amino-: alanine is 2-aminopropaanzuur.
 
 Een ester ontstaat uit een carbonzuur en een alcohol (onder afsplitsing van water). In de naam komt eerst het alcoholdeel als alkylgroep en dan het zuurdeel met -oaat. Vetten zijn esters van glycerol met drie vetzuren.
 
-**Voorbeeld.** CH₃–COO–CH₂–CH₃ ontstaat uit ethaanzuur en ethanol en heet ethylethanoaat.
+> [!VOORBEELD]
+> CH₃–COO–CH₂–CH₃ ontstaat uit ethaanzuur en ethanol en heet {groen:ethylethanoaat}.
 
-**Controlevragen.**
-1. Welke groep geeft de uitgang bij een molecuul met een OH-groep en een COOH-groep?
-2. Welke twee stoffen ontstaan bij hydrolyse van ethylethanoaat?
+> [!VRAAG]
+> 1. Welke groep geeft de uitgang bij een molecuul met een OH-groep en een COOH-groep?
+> 2. Welke twee stoffen ontstaan bij hydrolyse van ethylethanoaat?
 
 ### Uit de collegeslides
 
@@ -1460,7 +1510,8 @@ In deze les leer je het verschil tussen waarneming en resultaat, de bouw van ato
 
 ### Waarnemingen en resultaten
 
-**Kern.** Een waarneming is wat je tijdens het werk ziet, ruikt of afleest; een resultaat is een uitkomst die je daarna uit je data afleidt.
+> [!KERN]
+> Een waarneming is wat je tijdens het werk ziet, ruikt of afleest; een resultaat is een uitkomst die je daarna uit je data afleidt.
 
 | Waarneming | Resultaat |
 |---|---|
@@ -1470,30 +1521,33 @@ In deze les leer je het verschil tussen waarneming en resultaat, de bouw van ato
 
 Een valkuil is dat je in je waarneming al interpreteert ("de reactie is gelukt"). Schrijf eerst feitelijk op wat je zag; foto’s helpen, mits ze een bijschrift hebben met wat er te zien is.
 
-**Controlevragen.**
-1. Is "de pH was 7,4" een waarneming of een resultaat als je hem van de pH-meter afleest?
-2. Waarom hoort "de reactie is mislukt" niet bij je waarnemingen?
+> [!VRAAG]
+> 1. Is "de pH was 7,4" een waarneming of een resultaat als je hem van de pH-meter afleest?
+> 2. Waarom hoort "de reactie is mislukt" niet bij je waarnemingen?
 
 ### Atoombouw, ionen en isotopen
 
-**Kern.** Het atoomnummer (protonen) bepaalt het element; neutronen bepalen de isotoop; elektronen bepalen lading en chemisch gedrag.
+> [!KERN]
+> Het atoomnummer (protonen) bepaalt het element; neutronen bepalen de isotoop; elektronen bepalen lading en chemisch gedrag.
 
 - Atoomnummer Z = aantal protonen.
 - Massagetal A = protonen + neutronen.
 - Een ion heeft meer (negatief) of minder (positief) elektronen dan protonen.
 - Isotopen hebben evenveel protonen maar een ander aantal neutronen; ze reageren chemisch hetzelfde, want hun elektronen zijn gelijk.
 
-**Voorbeeld.** ³⁵Cl⁻ heeft 17 protonen, 35 − 17 = 18 neutronen en 17 + 1 = 18 elektronen.
+> [!VOORBEELD]
+> ³⁵Cl⁻ heeft 17 protonen, 35 − 17 = {groen:18 neutronen} en 17 + 1 = {groen:18 elektronen}.
 
 Valentie-elektronen zijn de elektronen in de buitenste schil. Atomen streven naar een edelgasconfiguratie (octetregel: acht valentie-elektronen; voor H twee). Natrium (één valentie-elektron) staat er één af en wordt Na⁺; chloor (zeven) neemt er één op en wordt Cl⁻. Tussen niet-metalen ontstaan covalente bindingen: gedeelde elektronenparen.
 
-**Controlevragen.**
-1. Hoeveel protonen, neutronen en elektronen heeft ²³Na⁺?
-2. Waarom reageren ³⁵Cl en ³⁷Cl chemisch hetzelfde?
+> [!VRAAG]
+> 1. Hoeveel protonen, neutronen en elektronen heeft ²³Na⁺?
+> 2. Waarom reageren ³⁵Cl en ³⁷Cl chemisch hetzelfde?
 
 ### Lewisstructuren tekenen
 
-**Kern.** Een Lewisstructuur laat alle valentie-elektronen zien als bindingen (streepjes) en vrije elektronenparen.
+> [!KERN]
+> Een Lewisstructuur laat alle valentie-elektronen zien als bindingen (streepjes) en vrije elektronenparen.
 
 1. Tel alle valentie-elektronen op (bij een negatief ion elektronen erbij, bij een positief ion eraf).
 2. Zet het minst elektronegatieve atoom (niet H) in het midden en verbind de atomen met enkele bindingen.
@@ -1501,17 +1555,22 @@ Valentie-elektronen zijn de elektronen in de buitenste schil. Atomen streven naa
 4. Heeft het centrale atoom nog geen octet, maak dan dubbele of drievoudige bindingen.
 5. Controleer de formele ladingen (les 7).
 
-**Voorbeeld.** CO₂: 4 + 2 × 6 = 16 elektronen. Met alleen enkele bindingen heeft C geen octet; met twee dubbele bindingen wel: O=C=O, met twee vrije paren op elk O.
+> [!VOORBEELD]
+> CO₂: 4 + 2 × 6 = {groen:16 elektronen}. Met alleen enkele bindingen heeft C geen octet; met twee dubbele bindingen wel: {groen:O=C=O}, met twee vrije paren op elk O.
 
-**Controlevragen.**
-1. Hoeveel valentie-elektronen verdeel je in NH₃, en hoeveel vrije paren heeft N?
-2. Welke stappen loop je af om een Lewisstructuur te tekenen?
+> [!VRAAG]
+> 1. Hoeveel valentie-elektronen verdeel je in NH₃, en hoeveel vrije paren heeft N?
+> 2. Welke stappen loop je af om een Lewisstructuur te tekenen?
 
 ### Zuren, basen, pH en pOH
 
-**Kern.** Een zuur staat H⁺ af, een base neemt H⁺ op; pH en pOH zijn logaritmische maten voor de concentraties H₃O⁺ en OH⁻.
+> [!KERN]
+> {rood:Een zuur staat H⁺ af}, {blauw:een base neemt H⁺ op}; pH en pOH zijn logaritmische maten voor de concentraties H₃O⁺ en OH⁻.
 
-Een zuur en zijn geconjugeerde base verschillen één H⁺ (azijnzuur CH₃COOH en acetaat CH₃COO⁻). Water reageert een klein beetje met zichzelf: 2 H₂O ⇌ H₃O⁺ + OH⁻. Bij 25 °C geldt [H₃O⁺] × [OH⁻] = 1,0 · 10⁻¹⁴, dus pH + pOH = 14,00.
+![Tafel-pH-meter met elektrode in een statief](img/toets/biomoleculen-labveiligheid/ph-meter.jpg =267x400)
+*Een pH-meter met elektrode. Foto: OER CampLev, CC BY-SA 4.0, Wikimedia Commons.*
+
+Een zuur en zijn geconjugeerde base verschillen één H⁺ (azijnzuur CH₃COOH en acetaat CH₃COO⁻). Water reageert een klein beetje met zichzelf: 2 H₂O ⇌ H₃O⁺ + OH⁻. Bij 25 °C geldt [H₃O⁺] × [OH⁻] = 1,0 · 10⁻¹⁴, dus {oranje:pH + pOH = 14,00}.
 
 | Formule | Gebruik |
 |---|---|
@@ -1520,17 +1579,18 @@ Een zuur en zijn geconjugeerde base verschillen één H⁺ (azijnzuur CH₃COOH 
 | pOH = 14,00 − pH | bij 25 °C |
 | [OH⁻] = 10^(−pOH) | van pOH naar concentratie |
 
-**Rekenvoorbeeld.** pH = 3,5. [H₃O⁺] = 10^(−3,5) = 3 · 10⁻⁴ mol/L. pOH = 10,5 en [OH⁻] = 3 · 10⁻¹¹ mol/L.
+> [!VOORBEELD] Rekenvoorbeeld
+> PH = 3,5. [H₃O⁺] = 10^(−3,5) = {groen:3 · 10⁻⁴ mol/L}. pOH = 10,5 en [OH⁻] = {groen:3 · 10⁻¹¹ mol/L}.
 
-Significante cijfers: het aantal decimalen van de pH is het aantal significante cijfers van de concentratie. pH 7,40 geeft [H₃O⁺] = 4,0 · 10⁻⁸ mol/L (twee cijfers).
+Significante cijfers: het aantal decimalen van de pH is het aantal significante cijfers van de concentratie. pH 7,40 geeft [H₃O⁺] = {groen:4,0 · 10⁻⁸ mol/L} (twee cijfers).
 
-**Veelgemaakte fouten.**
-- Het minteken vergeten bij 10^(−pH).
-- Denken dat pH 3 "twee keer zo zuur" is als pH 6: het verschil is een factor 10³ = 1000.
+> [!LET OP] Veelgemaakte fouten
+> - Het minteken vergeten bij 10^(−pH).
+> - Denken dat pH 3 "twee keer zo zuur" is als pH 6: het verschil is een factor 10³ = 1000.
 
-**Controlevragen.**
-1. Van een oplossing is de pH 3,5. Bereken [H₃O⁺], pOH en [OH⁻].
-2. Hoeveel keer zo hoog is [H₃O⁺] bij pH 2,9 als bij pH 7,40?
+> [!VRAAG]
+> 1. Van een oplossing is de pH 3,5. Bereken [H₃O⁺], pOH en [OH⁻].
+> 2. Hoeveel keer zo hoog is [H₃O⁺] bij pH 2,9 als bij pH 7,40?
 
 ### Uit de collegeslides
 
@@ -2116,7 +2176,8 @@ In deze les begin je met beschrijvende statistiek: soorten data en meetniveaus, 
 
 ### Soorten variabelen en meetniveaus
 
-**Kern.** Het meetniveau bepaalt welke berekeningen en grafieken zinvol zijn.
+> [!KERN]
+> Het meetniveau bepaalt welke berekeningen en grafieken zinvol zijn.
 
 | Meetniveau | Kenmerk | Voorbeeld | Centrummaat |
 |---|---|---|---|
@@ -2127,13 +2188,14 @@ In deze les begin je met beschrijvende statistiek: soorten data en meetniveaus, 
 
 Nominaal en ordinaal zijn kwalitatief (categorisch); interval en ratio kwantitatief. Kwantitatieve variabelen zijn discreet (tellingen) of continu (metingen). De onafhankelijke variabele stel je zelf in (x-as), de afhankelijke meet je als gevolg (y-as).
 
-**Controlevragen.**
-1. Noem de vier meetniveaus en geef per niveau aan welke centrummaat je mag gebruiken.
-2. Wat is de onafhankelijke variabele als je het effect van temperatuur op enzymactiviteit onderzoekt?
+> [!VRAAG]
+> 1. Noem de vier meetniveaus en geef per niveau aan welke centrummaat je mag gebruiken.
+> 2. Wat is de onafhankelijke variabele als je het effect van temperatuur op enzymactiviteit onderzoekt?
 
 ### Centrum en spreiding
 
-**Kern.** Het gemiddelde is een eenvoudig model van je data; de standaarddeviatie zegt hoe goed dat model past.
+> [!KERN]
+> Het gemiddelde is een eenvoudig model van je data; de standaarddeviatie zegt hoe goed dat model past.
 
 - Gemiddelde: som gedeeld door n. Gevoelig voor uitschieters.
 - Mediaan: de middelste waarde na sorteren. Robuust bij uitschieters.
@@ -2151,21 +2213,26 @@ De som van de afwijkingen van het gemiddelde is altijd nul, dus die zegt niets o
 
 Je werkt bijna altijd met een steekproef: je metingen zijn een kleine greep uit alle metingen die je zou kunnen doen. Delen door n − 1 corrigeert ervoor dat een steekproef de spreiding onderschat.
 
-**Rekenvoorbeeld.** Vijf wegingen glucose: 0,5012; 0,5008; 0,5021; 0,4995; 0,5014 g. Gemiddelde 0,5010 g, mediaan 0,5012 g. Afwijkingen in mg: +0,2; −0,2; +1,1; −1,5; +0,4. Kwadraten samen 3,70 mg², gedeeld door 4 is 0,925 mg², wortel 0,96 mg. De SD is dus ongeveer 1 mg.
+> [!VOORBEELD] Rekenvoorbeeld
+> Vijf wegingen glucose: 0,5012; 0,5008; 0,5021; 0,4995; 0,5014 g. Gemiddelde {groen:0,5010 g}, mediaan 0,5012 g. Afwijkingen in mg: +0,2; −0,2; +1,1; −1,5; +0,4. Kwadraten samen 3,70 mg², gedeeld door 4 is 0,925 mg², wortel 0,96 mg. De SD is dus {groen:ongeveer 1 mg}.
 
 Een histogram laat de verdeling van je data zien. Kies even brede klassen die op elkaar aansluiten en een redelijk aantal (vaak 5 tot 10).
 
-**Veelgemaakte fouten.**
-- STDEV.P gebruiken voor een steekproef.
-- Het gemiddelde gebruiken bij ordinale data.
+> [!LET OP] Veelgemaakte fouten
+> - STDEV.P gebruiken voor een steekproef.
+> - Het gemiddelde gebruiken bij ordinale data.
 
-**Controlevragen.**
-1. Waarom is het gemiddelde een statistisch model, en hoe beoordeel je hoe goed dat model past?
-2. Bereken de steekproef-SD van 4,0; 6,0 en 8,0 mL.
+> [!VRAAG]
+> 1. Waarom is het gemiddelde een statistisch model, en hoe beoordeel je hoe goed dat model past?
+> 2. Bereken de steekproef-SD van 4,0; 6,0 en 8,0 mL.
 
 ### Nauwkeurig, precies en juist
 
-**Kern.** Precisie gaat over de spreiding van herhaalde metingen, juistheid over de afstand van het gemiddelde tot de werkelijke waarde.
+> [!KERN]
+> Precisie gaat over de spreiding van herhaalde metingen, juistheid over de afstand van het gemiddelde tot de werkelijke waarde.
+
+![Analytische balans met glazen windkap en digitale display](img/toets/biomoleculen-labveiligheid/analytische-balans.jpg =300x400)
+*Een analytische balans; de windkap voorkomt dat luchtstroming de weging verstoort. Foto: US Drug Enforcement Administration, publiek domein, Wikimedia Commons.*
 
 | | Kleine spreiding | Grote spreiding |
 |---|---|---|
@@ -2174,15 +2241,17 @@ Een histogram laat de verdeling van je data zien. Kies even brede klassen die op
 
 Een systematische fout (bijvoorbeeld een verkeerd gekalibreerde balans) verschuift alle metingen dezelfde kant op; meer metingen helpen daar niet tegen. Toevallige fouten geven spreiding en worden kleiner in het gemiddelde als je vaker meet.
 
-**Voorbeeld.** In het weegvoorbeeld wijkt het gemiddelde 1,0 mg af van het doel (0,5000 g) bij een SD van 1 mg.
+> [!VOORBEELD]
+> In het weegvoorbeeld wijkt het gemiddelde 1,0 mg af van het doel (0,5000 g) bij een SD van 1 mg.
 
-**Controlevragen.**
-1. Kan een meting precies zijn maar niet juist? Geef een voorbeeld.
-2. Welk soort fout verdwijnt niet door vaker te meten?
+> [!VRAAG]
+> 1. Kan een meting precies zijn maar niet juist? Geef een voorbeeld.
+> 2. Welk soort fout verdwijnt niet door vaker te meten?
 
 ### Molecuulgeometrie (VSEPR)
 
-**Kern.** Elektronenparen rond een centraal atoom stoten elkaar af en gaan zo ver mogelijk uit elkaar liggen.
+> [!KERN]
+> Elektronenparen rond een centraal atoom stoten elkaar af en gaan zo ver mogelijk uit elkaar liggen.
 
 | Molecuul | Elektronenparen (bindend + vrij) | Elektronengeometrie | Molecuulvorm | Hoek |
 |---|---|---|---|---|
@@ -2194,9 +2263,9 @@ Een systematische fout (bijvoorbeeld een verkeerd gekalibreerde balans) verschui
 
 Vrije elektronenparen nemen meer ruimte in dan bindende paren en duwen de bindingen dichter naar elkaar. In de les bouw je dit na met ballonnen: twee, drie of vier ballonnen nemen vanzelf deze vormen aan.
 
-**Controlevragen.**
-1. Waarom is NH₃ piramidaal en BF₃ vlak?
-2. Wat is het verschil tussen elektronengeometrie en molecuulvorm?
+> [!VRAAG]
+> 1. Waarom is NH₃ piramidaal en BF₃ vlak?
+> 2. Wat is het verschil tussen elektronengeometrie en molecuulvorm?
 
 ### Uit de collegeslides
 
@@ -2798,7 +2867,11 @@ In deze les staan chemisch rekenen (mol, molaire massa, molariteit), reactieverg
 
 ### Rekenen met mol en molariteit
 
-**Kern.** De mol verbindt massa (g), hoeveelheid stof (mol) en concentratie (mol/L).
+> [!KERN]
+> De mol verbindt massa (g), hoeveelheid stof (mol) en concentratie (mol/L).
+
+![Maatkolf van 100 mL met stop en maatstreep op de hals](img/toets/biomoleculen-labveiligheid/maatkolf.jpg =267x400)
+*Een maatkolf van 100 mL: je vult aan tot de maatstreep op de hals. Foto: Lucasbosch, CC BY-SA 3.0, Wikimedia Commons.*
 
 | Grootheid | Formule | Eenheid |
 |---|---|---|
@@ -2809,17 +2882,19 @@ In deze les staan chemisch rekenen (mol, molaire massa, molariteit), reactieverg
 
 Stappenplan: schrijf gegeven en gevraagd op, reken om naar mol, gebruik de molverhouding als er een reactie is, en reken terug naar de gevraagde eenheid. Met dimensieanalyse zet je de berekening als een keten van factoren waarin de eenheden wegvallen.
 
-**Rekenvoorbeeld.** 250,0 mL glucose van 0,100 M maken (M = 180,16 g/mol): n = 0,100 × 0,2500 = 0,02500 mol; m = 0,02500 × 180,16 = 4,504 g, dus 4,50 g afwegen.
+> [!VOORBEELD] Rekenvoorbeeld
+> 250,0 mL glucose van 0,100 M maken (M = 180,16 g/mol): n = 0,100 × 0,2500 = 0,02500 mol; m = 0,02500 × 180,16 = 4,504 g, dus {groen:4,50 g} afwegen.
 
 Je brengt de afgewogen stof kwantitatief over in een maatkolf: oplossen, naspoelen van bekerglas, weegschuitje en trechter, aanvullen tot net onder de streep en daarna druppelsgewijs tot de onderkant van de meniscus op de streep staat, en mengen.
 
-**Controlevragen.**
-1. Je lost 4,20 g NaCl (58,44 g/mol) op tot 250,0 mL. Bereken de molariteit.
-2. Hoeveel mL van een 1,00 M oplossing verdun je tot 100,0 mL van 0,050 M?
+> [!VRAAG]
+> 1. Je lost 4,20 g NaCl (58,44 g/mol) op tot 250,0 mL. Bereken de molariteit.
+> 2. Hoeveel mL van een 1,00 M oplossing verdun je tot 100,0 mL van 0,050 M?
 
 ### Reactievergelijkingen en het molbalansschema
 
-**Kern.** De coëfficiënten in een kloppende reactievergelijking geven de molverhouding; daarmee reken je van de ene stof naar de andere.
+> [!KERN]
+> De coëfficiënten in een kloppende reactievergelijking geven de molverhouding; daarmee reken je van de ene stof naar de andere.
 
 Een reactievergelijking zegt niet of een reactie echt verloopt, hoe snel, of hoeveel energie er vrijkomt. Het molbalansschema heeft drie regels:
 
@@ -2831,17 +2906,24 @@ Een reactievergelijking zegt niet of een reactie echt verloopt, hoe snel, of hoe
 
 Daaronder reken je eventueel om naar gram: 0,1500 mol CO₂ × 44,01 g/mol = 6,60 g.
 
-**Veelgemaakte fouten.**
-- Rekenen met grammen in plaats van mol bij de verhouding.
-- Een niet-kloppende vergelijking gebruiken.
+> [!LET OP] Veelgemaakte fouten
+> - Rekenen met grammen in plaats van mol bij de verhouding.
+> - Een niet-kloppende vergelijking gebruiken.
 
-**Controlevragen.**
-1. Wat zegt een reactievergelijking je wél en wat juist niet?
-2. Hoe werkt een molbalansschema en wat zet je op elk van de drie regels?
+> [!VRAAG]
+> 1. Wat zegt een reactievergelijking je wél en wat juist niet?
+> 2. Hoe werkt een molbalansschema en wat zet je op elk van de drie regels?
 
 ### Spectrofotometrie en de wet van Lambert-Beer
 
-**Kern.** Een opgeloste stof absorbeert licht van een bepaalde golflengte; de extinctie is evenredig met de concentratie.
+> [!KERN]
+> Een opgeloste stof absorbeert licht van een bepaalde golflengte; de extinctie is evenredig met de concentratie.
+
+![Absorptiespectrum met een maximum van ongeveer 0,82 bij 620 nm](img/toets/biomoleculen-labveiligheid/absorptiespectrum.svg =640x400)
+*Absorptiespectrum met λmax bij 620 nm; op die golflengte meet je. Fictieve kleurstof. Eigen figuur.*
+
+![Kwarts- en plastic cuvetten naast elkaar](img/toets/biomoleculen-labveiligheid/cuvetten.jpg =300x400)
+*Cuvetten van kwarts en van plastic. Voor UV-metingen heb je kwarts of UV-doorlatend plastic nodig. Foto: Retama, CC BY-SA 4.0, Wikimedia Commons.*
 
 De spectrofotometer stuurt licht van één golflengte door een cuvet en meet hoeveel er doorheen komt. Transmissie T = I/I₀; extinctie (absorbantie) E = −log T. Je meet bij λmax, de golflengte waar de stof het sterkst absorbeert: daar is de meting het gevoeligst. Een gekleurde oplossing absorbeert de complementaire kleur van wat je ziet: een blauwe oplossing absorbeert oranje-rood licht.
 
@@ -2854,17 +2936,18 @@ Wet van Lambert-Beer: **E = ε · l · c**, met ε de molaire extinctiecoëffici
 | 1,0 | 10% |
 | 2,0 | 1% |
 
-**Rekenvoorbeeld.** E = 0,82 bij λmax, ε = 2,05 · 10⁴ L·mol⁻¹·cm⁻¹, l = 1,00 cm. c = 0,82 / (2,05 · 10⁴ × 1,00) = 4,0 · 10⁻⁵ mol/L.
+> [!VOORBEELD] Rekenvoorbeeld
+> E = 0,82 bij λmax, ε = 2,05 · 10⁴ L·mol⁻¹·cm⁻¹, l = 1,00 cm. c = 0,82 / (2,05 · 10⁴ × 1,00) = {groen:4,0 · 10⁻⁵ mol/L}.
 
 Eerst meet je altijd een blanco (oplosmiddel in dezelfde cuvet) om de absorptie van cuvet en oplosmiddel op nul te zetten.
 
-**Veelgemaakte fouten.**
-- Met transmissie rekenen in plaats van met extinctie.
-- De cuvet aan de doorzichtige kant vastpakken.
+> [!LET OP] Veelgemaakte fouten
+> - Met transmissie rekenen in plaats van met extinctie.
+> - De cuvet aan de doorzichtige kant vastpakken.
 
-**Controlevragen.**
-1. Waarom meet je bij λmax?
-2. Wat gebeurt er met E als je een cuvet van 0,5 cm gebruikt?
+> [!VRAAG]
+> 1. Waarom meet je bij λmax?
+> 2. Wat gebeurt er met E als je een cuvet van 0,5 cm gebruikt?
 
 ### Uit de collegeslides
 
@@ -3310,7 +3393,11 @@ In deze les maak je een kalibratielijn in Excel en leer je wat R² betekent, je 
 
 ### De kalibratielijn en R²
 
-**Kern.** Met standaarden van bekende concentratie maak je een rechte lijn E = a · c + b; daarmee reken je de concentratie van een monster uit.
+> [!KERN]
+> Met standaarden van bekende concentratie maak je een rechte lijn E = a · c + b; daarmee reken je de concentratie van een monster uit.
+
+![Kalibratielijn met zes punten op een rechte lijn, y = 0,00583x + 0,0022, R² = 0,9994](img/toets/biomoleculen-labveiligheid/kalibratielijn-eiwit.svg =640x400)
+*Kalibratielijn y = 0,00583x + 0,0022 met R² = 0,9994. Fictieve meetwaarden. Eigen figuur.*
 
 Werkwijze in Excel:
 1. Zet de concentraties (x) en extincties (y) in twee kolommen.
@@ -3322,17 +3409,19 @@ R² is de fractie van de variatie in y die door x wordt verklaard: R² = SSR/SST
 
 Een meetwaarde buiten het bereik van de standaarden reken je niet uit (niet extrapoleren): verdun het monster en meet opnieuw.
 
-**Rekenvoorbeeld.** y = 0,00583x + 0,0022, monster E = 0,301: c = (0,301 − 0,0022) / 0,00583 = 51 g/L.
+> [!VOORBEELD] Rekenvoorbeeld
+> Y = 0,00583x + 0,0022, monster E = 0,301: c = (0,301 − 0,0022) / 0,00583 = {groen:51 g/L}.
 
 Voor het praktijkverslag en de praktijktoets maak je een kalibratielijn van een (on)afhankelijke duplo in Excel. Het docententeam heeft daarvoor een Excel-bestand gemaakt (‘Hoe maak je de kalibratielijn’, onder Excel-vaardigheden) dat drie manieren laat zien, waarvan er twee niet goed zijn. Lees de uitleg erbij, zodat je weet waarom.
 
-**Controlevragen.**
-1. Wat betekent R² bij een kalibratielijn, en hoe is die waarde opgebouwd uit SST en SSR?
-2. Wat doe je met een monster waarvan de extinctie boven de hoogste standaard ligt?
+> [!VRAAG]
+> 1. Wat betekent R² bij een kalibratielijn, en hoe is die waarde opgebouwd uit SST en SSR?
+> 2. Wat doe je met een monster waarvan de extinctie boven de hoogste standaard ligt?
 
 ### Significante cijfers en exacte getallen
 
-**Kern.** Een antwoord is nooit nauwkeuriger dan de minst nauwkeurige meetwaarde.
+> [!KERN]
+> Een antwoord is nooit nauwkeuriger dan de minst nauwkeurige meetwaarde.
 
 | Bewerking | Regel | Voorbeeld |
 |---|---|---|
@@ -3341,31 +3430,33 @@ Voor het praktijkverslag en de praktijktoets maak je een kalibratielijn van een 
 
 Nullen vóór het eerste cijfer tellen niet mee (0,0050 heeft twee significante cijfers), nullen erachter wel. Exacte getallen (definities zoals 1 L = 1000 mL, tellingen zoals 5 metingen) beperken het aantal significante cijfers niet. Rond pas aan het eind af.
 
-**Controlevragen.**
-1. Welke twee regels gelden voor significante cijfers bij rekenen met meetwaarden?
-2. Hoeveel significante cijfers heeft 2,50 · 10³?
+> [!VRAAG]
+> 1. Welke twee regels gelden voor significante cijfers bij rekenen met meetwaarden?
+> 2. Hoeveel significante cijfers heeft 2,50 · 10³?
 
 ### Resultaten schrijven
 
-**Kern.** De resultaten laten zien wat je gevonden hebt, in figuren en tabellen met een korte tekst; verklaringen komen in de discussie.
+> [!KERN]
+> De resultaten laten zien wat je gevonden hebt, in figuren en tabellen met een korte tekst; verklaringen komen in de discussie.
 
 - Begin met de belangrijkste uitkomst en verwijs naar de figuur of tabel.
 - Figuren hebben een nummer en titel onder de figuur, aslabels met eenheden; tabellen een nummer en titel erboven.
 - Geen ruwe data of tussenberekeningen (die staan in je labjournaal), geen verklaringen.
 
-**Controlevragen.**
-1. Waarom hoort "de waarde was te hoog door een vieze cuvet" niet in de resultaten?
-2. Wat moet er bij een figuur in een verslag staan?
+> [!VRAAG]
+> 1. Waarom hoort "de waarde was te hoog door een vieze cuvet" niet in de resultaten?
+> 2. Wat moet er bij een figuur in een verslag staan?
 
 ### Polariteit van moleculen
 
-**Kern.** Een molecuul is polair als het polaire bindingen heeft én de dipolen elkaar door de vorm niet opheffen.
+> [!KERN]
+> Een molecuul is polair als het polaire bindingen heeft én de dipolen elkaar door de vorm niet opheffen.
 
 Een binding is polair als de atomen verschillen in elektronegativiteit (O en N trekken sterker aan elektronen dan C en H). CO₂ heeft twee polaire bindingen, maar is lineair: de dipolen heffen elkaar op en het molecuul is apolair. Water is gebogen en dus polair. NH₃ (piramide) is polair, CH₄ (symmetrische tetraëder) apolair.
 
-**Controlevragen.**
-1. Waarom is CO₂ apolair en H₂O polair?
-2. Is CH₂Cl₂ polair? Leg uit.
+> [!VRAAG]
+> 1. Waarom is CO₂ apolair en H₂O polair?
+> 2. Is CH₂Cl₂ polair? Leg uit.
 
 ### Uit de collegeslides
 
@@ -3805,7 +3896,8 @@ In deze les bouw je verder aan Lewisstructuren (uitzonderingen op de octetregel 
 
 ### Uitzonderingen op de octetregel en formele lading
 
-**Kern.** Niet elk atoom heeft in een Lewisstructuur precies acht elektronen; met de formele lading kies je de beste structuur.
+> [!KERN]
+> Niet elk atoom heeft in een Lewisstructuur precies acht elektronen; met de formele lading kies je de beste structuur.
 
 | Uitzondering | Voorbeeld | Toelichting |
 |---|---|---|
@@ -3815,53 +3907,62 @@ In deze les bouw je verder aan Lewisstructuren (uitzonderingen op de octetregel 
 
 Formele lading (FL) = valentie-elektronen − vrije elektronen − ½ × bindende elektronen. De som van de formele ladingen is gelijk aan de lading van het deeltje. De beste structuur heeft zo klein mogelijke formele ladingen, en een eventuele negatieve lading op het meest elektronegatieve atoom.
 
-**Rekenvoorbeeld.** N in NH₄⁺: 5 − 0 − ½ × 8 = +1. In :C≡O: heeft C een FL van −1 en O van +1; de som is 0.
+> [!VOORBEELD] Rekenvoorbeeld
+> N in NH₄⁺: 5 − 0 − {groen:½ × 8 = +1}. In :C≡O: heeft C een FL van −1 en O van +1; {groen:de som is 0}.
 
-**Controlevragen.**
-1. Wanneer mag een atoom in een Lewisstructuur van de octetregel afwijken, en hoe controleer je zo’n structuur?
-2. Bereken de formele lading van O in OH⁻.
+> [!VRAAG]
+> 1. Wanneer mag een atoom in een Lewisstructuur van de octetregel afwijken, en hoe controleer je zo’n structuur?
+> 2. Bereken de formele lading van O in OH⁻.
 
 ### Skeletformules
 
-**Kern.** In een skeletformule is elk hoekpunt en uiteinde een koolstofatoom; H-atomen aan koolstof teken je niet.
+> [!KERN]
+> In een skeletformule is elk hoekpunt en uiteinde een koolstofatoom; H-atomen aan koolstof teken je niet.
 
 - Elke lijn is een binding; een dubbele lijn een dubbele binding.
 - Heteroatomen (O, N, S, halogenen) en de H-atomen daaraan schrijf je wel uit (–OH, –NH₂).
 - Vul bij elk C-atoom aan tot vier bindingen met H-atomen.
 
-**Voorbeeld.** Een zigzaglijn met vijf punten en OH aan één uiteinde is pentaan-1-ol, C₅H₁₂O.
+> [!VOORBEELD]
+> Een zigzaglijn met vijf punten en OH aan één uiteinde is {groen:pentaan-1-ol, C₅H₁₂O}.
 
-**Voorbeeld.** HO–CH₂–CH₂–C(=O)–O–CH₂–CH(NH₂)–COOH bevat een hydroxylgroep, een ester, een aminogroep en een carboxylgroep. Bij hydrolyse van de ester ontstaan 3-hydroxypropaanzuur en het aminozuur serine.
+> [!VOORBEELD]
+> HO–CH₂–CH₂–C(=O)–O–CH₂–CH(NH₂)–COOH bevat een hydroxylgroep, een ester, een aminogroep en een carboxylgroep. Bij hydrolyse van de ester ontstaan 3-hydroxypropaanzuur en het aminozuur serine.
 
-**Controlevragen.**
-1. Hoeveel H-atomen zitten er aan een C-atoom met twee lijnen eraan?
-2. Noem vier functionele groepen die je in biomoleculen tegenkomt en zeg per groep waar ze voorkomen.
+> [!VRAAG]
+> 1. Hoeveel H-atomen zitten er aan een C-atoom met twee lijnen eraan?
+> 2. Noem vier functionele groepen die je in biomoleculen tegenkomt en zeg per groep waar ze voorkomen.
 
 ### Reducerende suikers en Benedicts reagens
 
-**Kern.** Benedicts reagens (blauw, Cu²⁺) wordt door een reducerende suiker bij verwarmen omgezet in een steenrood neerslag van Cu₂O.
+> [!KERN]
+> Benedicts reagens {blauw:(blauw, Cu²⁺)} wordt door een reducerende suiker bij verwarmen omgezet in een {rood:steenrood neerslag van Cu₂O}.
+
+![Reageerbuis met oranje vloeistof en neerslag op de bodem, met blauwe buizen ernaast](img/toets/biomoleculen-labveiligheid/benedict-neerslag.jpg =533x400)
+*Oranje neerslag: er is een reducerende suiker aanwezig. De blauwe buizen ernaast zijn niet omgeslagen. Foto: HunterRSC, CC0, Wikimedia Commons.*
 
 Een reducerende suiker heeft een vrije aldehydegroep of kan die vormen (de ring kan openklappen). De suiker wordt geoxideerd en Cu²⁺ wordt gereduceerd tot Cu⁺. De kleur loopt van groen (weinig) via geel en oranje naar steenrood (veel), dus de test is semikwantitatief.
 
 | Suiker | Benedict | Waarom |
 |---|---|---|
-| glucose | positief | vrije aldehydegroep in de open vorm |
-| fructose | positief | ketose, maar legt in basisch milieu om tot een vorm met aldehydegroep |
-| maltose, lactose | positief | één anomeer C-atoom is nog vrij |
-| sacharose | negatief | beide anomere C-atomen zitten in de glycosidische binding |
-| zetmeel | negatief | vrijwel geen vrije reducerende uiteinden |
+| glucose | {groen:positief} | vrije aldehydegroep in de open vorm |
+| fructose | {groen:positief} | ketose, maar legt in basisch milieu om tot een vorm met aldehydegroep |
+| maltose, lactose | {groen:positief} | één anomeer C-atoom is nog vrij |
+| sacharose | {rood:negatief} | beide anomere C-atomen zitten in de glycosidische binding |
+| zetmeel | {rood:negatief} | vrijwel geen vrije reducerende uiteinden |
 
-**Veelgemaakte fouten.**
-- Vergeten te verwarmen.
-- Denken dat sacharose reducerend is omdat het uit glucose en fructose bestaat.
+> [!LET OP] Veelgemaakte fouten
+> - Vergeten te verwarmen.
+> - Denken dat sacharose reducerend is omdat het uit glucose en fructose bestaat.
 
-**Controlevragen.**
-1. Waarom geeft sacharose geen neerslag?
-2. Wat betekent een groene kleur na de test?
+> [!VRAAG]
+> 1. Waarom geeft sacharose geen neerslag?
+> 2. Wat betekent een groene kleur na de test?
 
 ### Doel en hypothese schrijven
 
-**Kern.** Het doel zegt wat je wilt weten (SMART); de hypothese is een onderbouwde, toetsbare verwachting.
+> [!KERN]
+> Het doel zegt wat je wilt weten (SMART); de hypothese is een onderbouwde, toetsbare verwachting.
 
 SMART: specifiek, meetbaar, acceptabel, realistisch, tijdgebonden. Een hypothese bevat een voorspelling én een reden ("... omdat ..."). In de conclusie beantwoord je het doel en bevestig of verwerp je de hypothese.
 
@@ -3870,9 +3971,9 @@ SMART: specifiek, meetbaar, acceptabel, realistisch, tijdgebonden. Een hypothese
 | "Onderzoeken of glucose interessant is." | "Bepalen of de glucoseconcentratie in monster X lager is dan 5 mmol/L, met een kalibratielijn, tijdens het practicum van week 4." |
 | "Het experiment gaat lukken." | "Monster X bevat weinig reducerende suiker, omdat de Benedict-test groen kleurde." |
 
-**Controlevragen.**
-1. Waaraan moet een goede doelstelling van een experiment voldoen, en hoe verhoudt die zich tot de hypothese?
-2. Herschrijf "zo goed mogelijk meten" tot een SMART doel.
+> [!VRAAG]
+> 1. Waaraan moet een goede doelstelling van een experiment voldoen, en hoe verhoudt die zich tot de hypothese?
+> 2. Herschrijf "zo goed mogelijk meten" tot een SMART doel.
 
 ### Uit de collegeslides
 
@@ -4368,9 +4469,10 @@ In deze les gaat het over het verschil tussen labjournaal en praktijkverslag, he
 
 ### Labjournaal versus praktijkverslag
 
-**Kern.** Het labjournaal is je werkdocument; het verslag is een lopende tekst voor een lezer.
+> [!KERN]
+> Het labjournaal is je werkdocument; het verslag is een lopende tekst voor een lezer.
 
-| | Labjournaal | Praktijkverslag |
+| | {blauw:Labjournaal} | {paars:Praktijkverslag} |
 |---|---|---|
 | Wanneer | voor, tijdens en direct na het werk | achteraf |
 | Vorm | steekwoorden, schema’s, berekeningen | lopende tekst met vaste opbouw |
@@ -4381,7 +4483,8 @@ Opbouw van het verslag: inleiding, materiaal en methoden, resultaten, discussie,
 
 ### Materiaal en methoden en resultaten
 
-**Kern.** Materiaal en methoden beschrijft in de verleden tijd wat er gedaan is, zodat een vakgenoot het kan herhalen; de resultaten tonen wat er gevonden is, zonder verklaring.
+> [!KERN]
+> Materiaal en methoden beschrijft in de verleden tijd wat er gedaan is, zodat een vakgenoot het kan herhalen; de resultaten tonen wat er gevonden is, zonder verklaring.
 
 Materiaal en methoden:
 - Verleden tijd, beschrijvend ("Er werd 1,00 g glucose afgewogen..."), geen instructies ("Pak een maatkolf").
@@ -4394,30 +4497,34 @@ Resultaten:
 - Geen verklaringen; die horen in de discussie.
 - Afwijkende waarden laat je zien en je vermeldt of je ze hebt meegenomen.
 
-**Controlevragen.**
-1. Wat zijn de belangrijkste verschillen tussen een labjournaal en een praktijkverslag?
-2. Welke regels gelden voor het hoofdstuk Resultaten van een praktijkverslag?
+> [!VRAAG]
+> 1. Wat zijn de belangrijkste verschillen tussen een labjournaal en een praktijkverslag?
+> 2. Welke regels gelden voor het hoofdstuk Resultaten van een praktijkverslag?
 
 ### Isomerie
 
-**Kern.** Isomeren hebben dezelfde molecuulformule maar een andere structuur (constitutie-isomerie) of een andere ruimtelijke bouw (stereo-isomerie).
+> [!KERN]
+> Isomeren hebben dezelfde molecuulformule maar een andere structuur (constitutie-isomerie) of een andere ruimtelijke bouw (stereo-isomerie).
+
+![Automatische polarimeter met vultrechter en monsterflesjes](img/toets/biomoleculen-labveiligheid/polarimeter.jpg =600x400)
+*Een polarimeter meet hoe ver een oplossing gepolariseerd licht draait. Enantiomeren draaien even ver, in tegengestelde richting. Foto: Margarete Platzer, CC BY-SA 4.0, Wikimedia Commons.*
 
 | Soort | Kenmerk | Voorbeeld |
 |---|---|---|
-| Constitutie-isomerie | atomen in een andere volgorde | butaan en 2-methylpropaan; ethanol en dimethylether |
-| Cis-trans-isomerie | groepen aan dezelfde of tegenovergestelde kant van een dubbele binding of ring | cis- en trans-but-2-een |
-| Spiegelbeeldisomerie | niet-overlapbare spiegelbeelden (enantiomeren) door een chiraal C-atoom | L- en D-alanine |
-| Conformatie (géén isomerie) | draaiing om een enkelvoudige binding | eclipsed en staggered ethaan |
+| {oranje:Constitutie-isomerie} | atomen in een andere volgorde | butaan en 2-methylpropaan; ethanol en dimethylether |
+| {oranje:Cis-trans-isomerie} | groepen aan dezelfde of tegenovergestelde kant van een dubbele binding of ring | cis- en trans-but-2-een |
+| {oranje:Spiegelbeeldisomerie} | niet-overlapbare spiegelbeelden (enantiomeren) door een chiraal C-atoom | L- en D-alanine |
+| Conformatie ({rood:géén isomerie}) | draaiing om een enkelvoudige binding | eclipsed en staggered ethaan |
 
 Een chiraal koolstofatoom heeft vier verschillende groepen. In eiwitten komen vrijwel alleen L-aminozuren voor, in de natuur vooral D-suikers. Onderzoekers waarschuwen voor het maken van "spiegelbacteriën" die volledig uit spiegelbeeldmoleculen bestaan: enzymen en afweer herkennen moleculen op hun ruimtelijke vorm, dus zo’n bacterie zou mogelijk aan het immuunsysteem en natuurlijke vijanden ontsnappen.
 
-**Veelgemaakte fouten.**
-- Conformaties isomeren noemen.
-- Cis-trans zoeken bij een dubbele binding met twee gelijke groepen aan één C-atoom (zoals but-1-een).
+> [!LET OP] Veelgemaakte fouten
+> - Conformaties isomeren noemen.
+> - Cis-trans zoeken bij een dubbele binding met twee gelijke groepen aan één C-atoom (zoals but-1-een).
 
-**Controlevragen.**
-1. Wat is het verschil tussen constitutie-isomerie, stereo-isomerie en een conformatie?
-2. Welk C-atoom in melkzuur (CH₃–CH(OH)–COOH) is chiraal?
+> [!VRAAG]
+> 1. Wat is het verschil tussen constitutie-isomerie, stereo-isomerie en een conformatie?
+> 2. Welk C-atoom in melkzuur (CH₃–CH(OH)–COOH) is chiraal?
 
 ### Uit de collegeslides
 
@@ -4749,7 +4856,14 @@ In deze les reken je aan titraties, leer je waarom je een titrant titerstelt, be
 
 ### Titratie en titerstellen
 
-**Kern.** Bij een titratie voeg je een oplossing met bekende concentratie toe tot het equivalentiepunt; uit het verbruikte volume bereken je de onbekende hoeveelheid.
+> [!KERN]
+> Bij een titratie voeg je een oplossing met bekende concentratie toe tot het equivalentiepunt; uit het verbruikte volume bereken je de onbekende hoeveelheid.
+
+![Buret boven een erlenmeyer met gele oplossing tijdens een titratie](img/toets/biomoleculen-labveiligheid/titratie.jpg =267x400)
+*De buret staat boven de erlenmeyer met de te titreren oplossing. Foto: Taki Jo, CC BY-SA 4.0, Wikimedia Commons.*
+
+![Titratiecurve: pH begint bij 1, springt bij 12,5 mL natronloog van ongeveer 3 naar 11](img/toets/biomoleculen-labveiligheid/titratiecurve.svg =640x400)
+*Titratiecurve: de pH springt bij 12,5 mL natronloog, het equivalentiepunt. Berekende curve. Eigen figuur.*
 
 Het equivalentiepunt is het punt waarop de stoffen precies in de molverhouding van de reactievergelijking hebben gereageerd. Een indicator laat dat zien als zijn omslagtraject in de steile sprong van de titratiecurve valt.
 
@@ -4759,21 +4873,26 @@ Stappenplan berekening:
 3. Via de molverhouding naar n(onbekende stof).
 4. Omrekenen naar de gevraagde eenheid (mol/L, g, mg/L).
 
-**Rekenvoorbeeld.** 25,00 mL HCl wordt getitreerd met 12,50 mL NaOH van 0,2000 M. n(NaOH) = 2,500 · 10⁻³ mol = n(HCl); c(HCl) = 2,500 · 10⁻³ / 0,02500 = 0,1000 mol/L.
+> [!VOORBEELD] Rekenvoorbeeld
+> 25,00 mL HCl wordt getitreerd met 12,50 mL NaOH van 0,2000 M. n(NaOH) = 2,500 · 10⁻³ mol = n(HCl); c(HCl) = 2,500 · 10⁻³ / 0,02500 = {groen:0,1000 mol/L}.
 
 Titerstellen: NaOH is hygroscopisch en neemt CO₂ uit de lucht op, dus de echte concentratie wijkt af van wat je denkt. Je bepaalt de exacte concentratie met een oertiterstof, zoals kaliumwaterstofftalaat (KHP, 204,22 g/mol), die zuiver, stabiel en goed af te wegen is. Voorbeeld: 0,5105 g KHP vraagt 24,80 mL NaOH: c = (0,5105/204,22)/0,02480 = 0,1008 mol/L.
 
-**Veelgemaakte fouten.**
-- mL niet omrekenen naar L.
-- De buret niet naspoelen met titrant, waardoor de titrant verdund wordt.
+> [!LET OP] Veelgemaakte fouten
+> - mL niet omrekenen naar L.
+> - De buret niet naspoelen met titrant, waardoor de titrant verdund wordt.
 
-**Controlevragen.**
-1. Waarom moet je een titrant titerstellen voordat je er een onbekend gehalte mee bepaalt?
-2. Welke indicator past bij een titratie van een sterk zuur met een sterke base?
+> [!VRAAG]
+> 1. Waarom moet je een titrant titerstellen voordat je er een onbekend gehalte mee bepaalt?
+> 2. Welke indicator past bij een titratie van een sterk zuur met een sterke base?
 
 ### DNA isoleren uit aardbei
 
-**Kern.** Je breekt de cellen open, maakt het DNA los van eiwitten en laat het neerslaan in koude ethanol.
+> [!KERN]
+> Je breekt de cellen open, maakt het DNA los van eiwitten en laat het neerslaan in koude ethanol.
+
+![Reageerbuis met roze aardbeiextract en een witte laag DNA bovenin](img/toets/biomoleculen-labveiligheid/dna-aardbei.jpg =300x400)
+*De witte laag bovenin is het neergeslagen DNA; eronder zit het roze aardbeiextract. Foto: Drkirstyross, CC BY-SA 4.0, Wikimedia Commons.*
 
 | Stap | Functie |
 |---|---|
@@ -4787,7 +4906,8 @@ Gecultiveerde aardbeien hebben acht kopieën van elk chromosoom (octoploïd) en 
 
 ### Discussie en conclusie
 
-**Kern.** De conclusie beantwoordt kort het doel en de hypothese; de discussie legt uit wat de resultaten betekenen.
+> [!KERN]
+> De conclusie beantwoordt kort het doel en de hypothese; de discussie legt uit wat de resultaten betekenen.
 
 Basisregels voor de discussie:
 - Noem het belangrijkste resultaat en vergelijk het met de verwachting of literatuur.
@@ -4799,13 +4919,14 @@ De conclusie bevat geen nieuwe resultaten en geen uitleg.
 
 ### Taalmodellen (LLM’s) en het verslag
 
-**Kern.** Een taalmodel voorspelt woorden die waarschijnlijk volgen; het kan overtuigend klinken en toch feiten of bronnen verzinnen.
+> [!KERN]
+> Een taalmodel voorspelt woorden die waarschijnlijk volgen; het kan overtuigend klinken en toch feiten of bronnen verzinnen.
 
 Voor het praktijkverslag mag je AI alleen gebruiken voor taal en om bronnen te zoeken. Je neemt je prompts op in een promptlijst bij de literatuurlijst en controleert elke bron zelf, want een taalmodel is slecht in het geven van echte bronnen.
 
-**Controlevragen.**
-1. Wat hoort in de discussie van een praktijkverslag, en wat hoort juist in de conclusie?
-2. Welke afspraken gelden voor het gebruik van een taalmodel (LLM) bij je praktijkverslag?
+> [!VRAAG]
+> 1. Wat hoort in de discussie van een praktijkverslag, en wat hoort juist in de conclusie?
+> 2. Welke afspraken gelden voor het gebruik van een taalmodel (LLM) bij je praktijkverslag?
 
 ### Uit de collegeslides
 
@@ -5279,32 +5400,40 @@ In deze les oefen je rekenen met dimensieanalyse en titraties en leer je hoe een
 
 ### Dimensieanalyse
 
-**Kern.** Schrijf een berekening als een keten van omrekenfactoren; de eenheden moeten wegvallen tot de gevraagde eenheid.
+> [!KERN]
+> Schrijf een berekening als een keten van omrekenfactoren; de eenheden moeten wegvallen tot de gevraagde eenheid.
 
-**Voorbeeld.** Hoeveel mg NaCl zit er in 25 mL van 0,150 M? 25 mL × (1 L/1000 mL) × (0,150 mol/L) × (58,44 g/mol) × (1000 mg/g) = 219 mg.
+> [!VOORBEELD]
+> Hoeveel mg NaCl zit er in 25 mL van 0,150 M? 25 mL × (1 L/1000 mL) × (0,150 mol/L) × (58,44 g/mol) × (1000 mg/g) = {groen:219 mg}.
 
 Klopt de eenheid aan het eind niet, dan zit er een fout in de berekening.
 
 ### Buffers
 
-**Kern.** Een buffer bestaat uit een zwak zuur en zijn geconjugeerde base en houdt de pH ongeveer constant bij toevoegen van kleine hoeveelheden sterk zuur of sterke base.
+> [!KERN]
+> Een buffer bestaat uit een zwak zuur en zijn geconjugeerde base en houdt de pH ongeveer constant bij toevoegen van kleine hoeveelheden sterk zuur of sterke base.
+
+![Flesjes bufferoplossing pH 4,01, 7,00 en 10,01 en KCl-elektrolyt naast een pH-elektrode](img/toets/biomoleculen-labveiligheid/ph-buffers.jpg =300x400)
+*Bufferoplossingen van pH 4,01, 7,00 en 10,01, waarmee je een pH-meter kalibreert. Foto: Siduduziwe Nxumalo, CC BY-SA 4.0, Wikimedia Commons.*
 
 - Toegevoegd H₃O⁺ reageert met de base: A⁻ + H₃O⁺ → HA + H₂O.
 - Toegevoegd OH⁻ reageert met het zuur: HA + OH⁻ → A⁻ + H₂O.
 - De pH hangt af van de verhouding base : zuur: pH = pKa + log([A⁻]/[HA]).
 - De buffercapaciteit is het grootst bij pH = pKa en bij hoge concentraties.
 
-**Rekenvoorbeeld.** Azijnzuur/acetaat, pKa 4,76. Verhouding 1 : 1 geeft pH 4,76; verhouding base : zuur = 10 : 1 geeft pH 5,76.
+> [!VOORBEELD] Rekenvoorbeeld
+> Azijnzuur/acetaat, pKa 4,76. Verhouding 1 : 1 {groen:geeft pH 4,76}; verhouding base : zuur = 10 : 1 {groen:geeft pH 5,76}.
 
 Een HF/NaF-buffer werkt hetzelfde: F⁻ vangt toegevoegd zuur weg en HF vangt toegevoegde base weg.
 
-**Veelgemaakte fouten.**
-- Denken dat een sterk zuur met zijn zout (HCl/NaCl) een buffer is.
-- Verwachten dat een buffer onbeperkt zuur kan opvangen.
+> [!LET OP] Veelgemaakte fouten
+> - Denken dat een sterk zuur met zijn zout (HCl/NaCl) een buffer is.
+> - Verwachten dat een buffer onbeperkt zuur kan opvangen.
 
 ### Het bicarbonaatsysteem in het bloed
 
-**Kern.** De pH van het bloed (7,35–7,45) wordt vooral geregeld door CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻, met de longen en nieren als regelaars.
+> [!KERN]
+> De pH van het bloed ({oranje:7,35–7,45}) wordt vooral geregeld door CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻, met de longen en nieren als regelaars.
 
 Met pKa = 6,1 en een verhouding [HCO₃⁻] : [H₂CO₃] van 20 : 1 is de pH 6,1 + log 20 = 7,4. Het systeem is zo effectief omdat het open is: de longen voeren CO₂ af en de nieren sturen HCO₃⁻ bij.
 
@@ -5314,13 +5443,14 @@ Met pKa = 6,1 en een verhouding [HCO₃⁻] : [H₂CO₃] van 20 : 1 is de pH 6,
 | Te langzaam ademen | CO₂ hoopt op, pH daalt |
 | Veel melkzuur bij inspanning | HCO₃⁻ wordt verbruikt, pH daalt; versneld ademen compenseert |
 
-**Controlevragen.**
-1. Wat is een buffer en hoe houdt een HF/NaF-buffer de pH stabiel als je sterk zuur of sterke base toevoegt?
-2. Welke rol speelt bicarbonaat in het bloed en waarom is dat systeem zo effectief?
+> [!VRAAG]
+> 1. Wat is een buffer en hoe houdt een HF/NaF-buffer de pH stabiel als je sterk zuur of sterke base toevoegt?
+> 2. Welke rol speelt bicarbonaat in het bloed en waarom is dat systeem zo effectief?
 
 ### Feedback geven
 
-**Kern.** Nuttige feedback is concreet, gekoppeld aan de criteria en bevat een verbetersuggestie.
+> [!KERN]
+> Nuttige feedback is concreet, gekoppeld aan de criteria en bevat een verbetersuggestie.
 
 Wijs een bepaalde zin of figuur aan, zeg welk criterium niet gehaald wordt en hoe het beter kan, en noem ook wat al goed is.
 
@@ -5490,32 +5620,41 @@ In deze les bepaal je de DNA-concentratie met een kalibratielijn en met de stand
 
 ### DNA-concentratie en zuiverheid meten
 
-**Kern.** DNA absorbeert UV-licht bij 260 nm door de basen; eiwit bij 280 nm door aromatische aminozuren; zouten en andere resten bij 230 nm.
+> [!KERN]
+> DNA absorbeert UV-licht bij {blauw:260 nm} door de basen; eiwit bij {paars:280 nm} door aromatische aminozuren; zouten en andere resten bij 230 nm.
+
+![NanoDrop ND-1000 spectrofotometer met opgeklapte arm](img/toets/biomoleculen-labveiligheid/nanodrop.jpg =267x400)
+*Een NanoDrop meet de absorptie van een druppel. Foto: Nadina Wiórkiewicz (Nadine90), CC BY-SA 3.0, Wikimedia Commons.*
+
+![UV-spectrum van DNA-isolaat A met een piek bij 260 nm, een dal rond 230 nm en een vlakke lijn bij 320 nm](img/toets/biomoleculen-labveiligheid/dna-spectrum.svg =640x400)
+*UV-spectrum van een DNA-isolaat: piek bij 260 nm, dal rond 230 nm en vlak bij 320 nm. Eigen figuur.*
 
 | Golflengte | Wat absorbeert | Gebruik |
 |---|---|---|
-| 230 nm | zouten, koolhydraten, fenol, buffercomponenten | A260/A230 ≈ 2,0–2,2 bij zuiver DNA |
-| 260 nm | basen in DNA en RNA | concentratie |
-| 280 nm | tryptofaan en tyrosine in eiwit | A260/A280 ≈ 1,8 bij zuiver DNA |
+| 230 nm | zouten, koolhydraten, fenol, buffercomponenten | A260/A230 ≈ {oranje:2,0–2,2} bij zuiver DNA |
+| {blauw:260 nm} | basen in DNA en RNA | concentratie |
+| {paars:280 nm} | tryptofaan en tyrosine in eiwit | A260/A280 {oranje:≈ 1,8} bij zuiver DNA |
 | 320 nm | niets; alleen troebelheid | correctie: aftrekken van de andere waarden |
 
 Concentratie met de standaardcoëfficiënt: 1 A260-eenheid ≈ 50 µg/mL dsDNA (33 voor ssDNA, 40 voor RNA). c = (A260 − A320) × 50 µg/mL × verdunningsfactor. Je kunt ook zelf een kalibratielijn van dsDNA maken en daaruit de extinctiecoëfficiënt bepalen.
 
-**Rekenvoorbeeld.** Isolaat 10× verdund: A260 = 0,95, A280 = 0,52, A320 = 0,03. c = 0,92 × 50 × 10 = 460 µg/mL. A260/A280 = 0,92/0,49 = 1,9: weinig eiwit.
+> [!VOORBEELD] Rekenvoorbeeld
+> Isolaat 10× verdund: A260 = 0,95, A280 = 0,52, A320 = 0,03. c = 0,92 × 50 × 10 = {groen:460 µg/mL}. A260/A280 = 0,92/0,49 {groen:= 1,9}: weinig eiwit.
 
 De Ehrlich-test toont indoolringen (tryptofaan) aan; een positieve test wijst op eiwit in het isolaat. Ninhydrine toont aminozuren aan.
 
-**Veelgemaakte fouten.**
-- De verdunningsfactor vergeten.
-- A320 niet aftrekken.
+> [!LET OP] Veelgemaakte fouten
+> - De verdunningsfactor vergeten.
+> - A320 niet aftrekken.
 
-**Controlevragen.**
-1. Waarom trek je bij een DNA-meting de extinctie bij 320 nm af van die bij 260 nm?
-2. Hoe toon je met een spectrofotometer aan dat je DNA-isolaat verontreinigd is?
+> [!VRAAG]
+> 1. Waarom trek je bij een DNA-meting de extinctie bij 320 nm af van die bij 260 nm?
+> 2. Hoe toon je met een spectrofotometer aan dat je DNA-isolaat verontreinigd is?
 
 ### Intermoleculaire krachten
 
-**Kern.** De krachten tussen moleculen bepalen kookpunt, smeltpunt en oplosbaarheid.
+> [!KERN]
+> De krachten tussen moleculen bepalen kookpunt, smeltpunt en oplosbaarheid.
 
 | Interactie | Tussen | Sterkte |
 |---|---|---|
@@ -5524,17 +5663,19 @@ De Ehrlich-test toont indoolringen (tryptofaan) aan; een positieve test wijst op
 | Waterstofbrug | H aan N, O of F en een vrij elektronenpaar op N, O of F | sterk |
 | Ion-dipoolinteractie | ionen en polaire moleculen (zout in water) | sterkst van deze vier |
 
-**Voorbeeld.** Ethanol (78 °C) en dimethylether (−24 °C) hebben dezelfde formule C₂H₆O, maar alleen ethanol vormt waterstofbruggen. "Soort lost op in soort": polaire stoffen lossen op in water, apolaire in apolaire oplosmiddelen.
+> [!VOORBEELD]
+> Ethanol (78 °C) en dimethylether (−24 °C) hebben dezelfde formule C₂H₆O, maar alleen ethanol vormt waterstofbruggen. "Soort lost op in soort": polaire stoffen lossen op in water, apolaire in apolaire oplosmiddelen.
 
 ### Protonatie: van cocablad tot zout
 
-**Kern.** Een geprotoneerde amine is geladen en lost goed op in water; de ongeladen vrije base is minder polair en vluchtiger.
+> [!KERN]
+> Een geprotoneerde amine is geladen en lost goed op in water; de ongeladen vrije base is minder polair en vluchtiger.
 
 Cocaïne komt als zout (cocaïne-HCl) en als vrije base voor; het verschil zit alleen in de protonatie van de aminegroep. Het zout lost goed op in water door ion-dipoolinteracties; de vrije base lost slecht op in water. Veel natuurstoffen uit planten (alkaloïden zoals cocaïne en morfine, waaruit heroïne wordt gemaakt) zijn op die manier te isoleren en om te zetten.
 
-**Controlevragen.**
-1. Rangschik waterstofbrug, dipool-dipool en vanderwaalskracht van zwak naar sterk.
-2. Waarom lost cocaïne-HCl beter op in water dan de vrije base?
+> [!VRAAG]
+> 1. Rangschik waterstofbrug, dipool-dipool en vanderwaalskracht van zwak naar sterk.
+> 2. Waarom lost cocaïne-HCl beter op in water dan de vrije base?
 
 ### Uit de collegeslides
 
@@ -5814,7 +5955,8 @@ In deze les krijg je feedback op het praktijkverslag, bereken je de zuiverheid v
 
 ### Massa- en volumepercentage
 
-**Kern.** Een percentage geeft aan hoeveel opgeloste stof er per 100 eenheden oplossing is; let op of het om massa of volume gaat.
+> [!KERN]
+> Een percentage geeft aan hoeveel opgeloste stof er per 100 eenheden oplossing is; let op of het om massa of volume gaat.
 
 | Notatie | Betekenis | Voorbeeld |
 |---|---|---|
@@ -5822,41 +5964,47 @@ In deze les krijg je feedback op het praktijkverslag, bereken je de zuiverheid v
 | % (m/v) | gram stof per 100 mL oplossing | fysiologisch zout: 0,9 g NaCl per 100 mL |
 | % (v/v) | mL stof per 100 mL oplossing | 70% ethanol: 70 mL ethanol per 100 mL |
 
-**Rekenvoorbeelden.**
-- 250 mL 0,9% (m/v) NaCl: 0,9 × 250/100 = 2,25 g NaCl, aanvullen tot 250 mL.
-- 500 mL 70% ethanol uit 96%: V = 500 × 70/96 = 365 mL, aanvullen met water tot 500 mL (het volume krimpt iets bij mengen).
-- Molariteit van 0,9% NaCl: 9 g/L ÷ 58,44 g/mol = 0,15 mol/L.
+> [!VOORBEELD] Rekenvoorbeelden
+> - 250 mL 0,9% (m/v) NaCl: 0,9 × 250/100 = {groen:2,25 g NaCl}, aanvullen tot 250 mL.
+> - 500 mL 70% ethanol uit 96%: V = 500 × 70/96 = {groen:365 mL}, aanvullen met water tot 500 mL (het volume krimpt iets bij mengen).
+> - Molariteit van 0,9% NaCl: 9 g/L ÷ 58,44 g/mol = {groen:0,15 mol/L}.
 
-**Veelgemaakte fouten.**
-- "Voeg 250 mL water toe" in plaats van "vul aan tot 250 mL".
-- Bij m/m het oplosmiddel als totaal nemen (5 g in 100 g water is 4,8%, niet 5%).
+> [!LET OP] Veelgemaakte fouten
+> - "Voeg 250 mL water toe" in plaats van "vul aan tot 250 mL".
+> - Bij m/m het oplosmiddel als totaal nemen (5 g in 100 g water is 4,8%, niet 5%).
 
-**Controlevragen.**
-1. Wat is het verschil tussen massapercentage (m/m), massa-volumepercentage (m/v) en volumepercentage (v/v)?
-2. Hoeveel gram agarose heb je nodig voor 50 mL 1,5% (m/v) gel?
+> [!VRAAG]
+> 1. Wat is het verschil tussen massapercentage (m/m), massa-volumepercentage (m/v) en volumepercentage (v/v)?
+> 2. Hoeveel gram agarose heb je nodig voor 50 mL 1,5% (m/v) gel?
 
 ### Zuiverheid van je DNA beoordelen en bespreken
 
-**Kern.** Je berekent de verhoudingen A260/A280 en A260/A230 (na aftrekken van A320) en bespreekt in de discussie wat ze betekenen.
+> [!KERN]
+> Je berekent de verhoudingen A260/A280 en A260/A230 (na aftrekken van A320) en bespreekt in de discussie wat ze betekenen.
+
+![Geopende spectrofotometer met een cuvet in de houder](img/toets/biomoleculen-labveiligheid/cuvet-spectrofotometer.jpg =640x360)
+*In de spectrofotometer meet je A230, A260 en A280; daaruit volgen de zuiverheidsratio's. Foto: Ittarusp, CC BY-SA 4.0, Wikimedia Commons.*
 
 Zuiver DNA: A260/A280 ≈ 1,8 en A260/A230 ≈ 2,0–2,2. Lager dan 1,8 wijst op eiwit; een lage A260/A230 op zouten, koolhydraten of andere resten van de isolatie. In de discussie vergelijk je met deze waarden, geef je een concrete verklaring (bijvoorbeeld: pellet niet goed gewassen) en de gevolgen (de concentratie uit A260 kan te hoog zijn), en doe je een aanbeveling.
 
-**Voorbeeldconclusie.** "Het geïsoleerde aardbei-DNA was niet zuiver: het bevatte eiwit en stoffen die bij 230 nm absorberen."
+> [!VOORBEELD] Voorbeeldconclusie
+> "Het geïsoleerde aardbei-DNA was niet zuiver: het bevatte eiwit en stoffen die bij 230 nm absorberen."
 
 ### Resultaten en discussie opbouwen
 
-**Kern.** Resultaten: wat je vond, met verwijzing naar figuren. Discussie: wat het betekent, waarom het afwijkt en wat je zou verbeteren.
+> [!KERN]
+> Resultaten: wat je vond, met verwijzing naar figuren. Discussie: wat het betekent, waarom het afwijkt en wat je zou verbeteren.
 
-| Do | Don’t |
+| {groen:Do} | {rood:Don’t} |
 |---|---|
 | Begin met de belangrijkste uitkomst | Begin met "In dit hoofdstuk..." |
 | Verwijs naar figuur en tabel | Herhaal alle getallen uit de tabel in de tekst |
 | Verklaar met een mechanisme | Schrijf "door menselijke fouten" |
 | Doe een concrete aanbeveling | Schrijf "meer onderzoek is nodig" zonder te zeggen welk |
 
-**Controlevragen.**
-1. Waarom is "het DNA was onzuiver door menselijke fouten" geen goede discussiezin?
-2. Hoort een verklaring van een afwijking in de resultaten of in de discussie?
+> [!VRAAG]
+> 1. Waarom is "het DNA was onzuiver door menselijke fouten" geen goede discussiezin?
+> 2. Hoort een verklaring van een afwijking in de resultaten of in de discussie?
 
 ### Uit de collegeslides
 
@@ -6006,15 +6154,21 @@ In deze dubbele les komen de biomoleculen samen (koolhydraten, lipiden, eiwitten
 
 ### Eiwit in de urine (experiment 8.1)
 
-**Kern.** Of iemand te veel eiwit uitscheidt, beoordeel je op de totale hoeveelheid in 24 uur, niet op een losse concentratie.
+> [!KERN]
+> Of iemand te veel eiwit uitscheidt, beoordeel je op de totale hoeveelheid in 24 uur, niet op een losse concentratie.
+
+![Urineteststrook in een buisje urine, met gekleurde testvakjes](img/toets/biomoleculen-labveiligheid/urinestick.jpg =286x400)
+*Een urineteststrook: elk vakje test een andere stof. Foto: Spicy, CC BY-SA 4.0, Wikimedia Commons (uitsnede).*
 
 Twee patiënten vangen elk 2,15 L urine op in 24 uur. Je bepaalt de eiwitconcentratie (biureetreactie met een kalibratielijn) en vermenigvuldigt met het volume. Meer dan 150 mg per 24 uur wijst op mogelijke nierschade.
 
-**Rekenvoorbeeld.** 110 mg/L × 2,15 L = 237 mg per 24 uur: boven de grens.
+> [!VOORBEELD] Rekenvoorbeeld
+> 110 mg/L × 2,15 L = {groen:237 mg per 24 uur}: boven de grens.
 
 ### Biomoleculen herkennen (experiment 8.2)
 
-**Kern.** Met een slimme volgorde van testen identificeer je onbekende biomoleculen met zo weinig mogelijk indicatortesten.
+> [!KERN]
+> Met een slimme volgorde van testen identificeer je onbekende biomoleculen met zo weinig mogelijk indicatortesten.
 
 | Test | Toont aan | Positief |
 |---|---|---|
@@ -6029,7 +6183,8 @@ Begin met de spectrofotometer: dat kost geen monster en splitst DNA en eiwit met
 
 ### De vier groepen biomoleculen
 
-**Kern.** Elk macromolecuul is opgebouwd uit bouwstenen die via een kenmerkende binding (condensatie) aan elkaar zitten.
+> [!KERN]
+> Elk macromolecuul is opgebouwd uit bouwstenen die via een kenmerkende binding (condensatie) aan elkaar zitten.
 
 | Biomolecuul | Bouwsteen | Binding | Functies |
 |---|---|---|---|
@@ -6052,13 +6207,17 @@ Aminozuren worden ingedeeld op hun zijketen: apolair (valine, leucine), polair o
 | Missense | één ander aminozuur |
 | Nonsense | stopcodon, verkort eiwit |
 
-**Controlevragen.**
-1. Welke vier niveaus van eiwitstructuur zijn er en welke interacties houden elk niveau bij elkaar?
-2. Noem drie typen puntmutaties en beschrijf per type het gevolg voor het eiwit.
+> [!VRAAG]
+> 1. Welke vier niveaus van eiwitstructuur zijn er en welke interacties houden elk niveau bij elkaar?
+> 2. Noem drie typen puntmutaties en beschrijf per type het gevolg voor het eiwit.
 
 ### De normale verdeling en z-scores
 
-**Kern.** Veel meetwaarden zijn normaal verdeeld; met de z-score reken je elke normale verdeling om naar de standaardnormale verdeling.
+> [!KERN]
+> Veel meetwaarden zijn normaal verdeeld; met de z-score reken je elke normale verdeling om naar de standaardnormale verdeling.
+
+![Normale verdeling met gemiddelde 500 mg; 68% tussen 498 en 502 mg, 95% tussen 496 en 504 mg, 99,7% tussen 494 en 506 mg](img/toets/biomoleculen-labveiligheid/normaalverdeling.svg =640x389)
+*Normale verdeling met μ = 500 mg en σ = 2 mg: 68% ligt binnen 1 σ, 95% binnen 2 σ en 99,7% binnen 3 σ. Eigen figuur.*
 
 Eigenschappen van de normale verdeling (gausscurve): symmetrisch rond het gemiddelde μ; gemiddelde, mediaan en modus vallen samen; ongeveer 68% ligt binnen μ ± 1σ, 95% binnen μ ± 2σ en 99,7% binnen μ ± 3σ.
 
@@ -6071,11 +6230,12 @@ z = (x − μ) / σ. De standaardnormale verdeling heeft μ = 0 en σ = 1.
 | NORM.INV(p; μ; σ) | de waarde x bij een kans p |
 | STANDAARDISEREN(x; μ; σ) | de z-score |
 
-**Rekenvoorbeeld.** μ = 500 mg, σ = 2 mg. Een potje van 505 mg heeft z = 2,5. Boven 504 mg (z = 2) ligt ongeveer 2,5% (exact 2,3%).
+> [!VOORBEELD] Rekenvoorbeeld
+> Μ = 500 mg, σ = 2 mg. Een potje van 505 mg heeft {groen:z = 2,5}. Boven 504 mg (z = 2) ligt ongeveer 2,5% (exact 2,3%).
 
-**Controlevragen.**
-1. Noem drie eigenschappen van de normale verdeling en zeg wat je eraan kunt aflezen.
-2. Bereken de kans op een waarde onder 497 mg in Excel.
+> [!VRAAG]
+> 1. Noem drie eigenschappen van de normale verdeling en zeg wat je eraan kunt aflezen.
+> 2. Bereken de kans op een waarde onder 497 mg in Excel.
 
 ### Uit de collegeslides
 
@@ -6719,7 +6879,8 @@ In deze les leer je van een steekproef een uitspraak doen over de populatie: de 
 
 ### Van steekproef naar populatie: de standaardfout
 
-**Kern.** Steekproefgemiddelden variëren minder dan losse metingen; die spreiding is de standaardfout SE = s/√n.
+> [!KERN]
+> Steekproefgemiddelden variëren minder dan losse metingen; die spreiding is de standaardfout SE = s/√n.
 
 - s beschrijft de spreiding van losse metingen.
 - SE beschrijft hoe ver een steekproefgemiddelde van het populatiegemiddelde kan liggen.
@@ -6727,13 +6888,14 @@ In deze les leer je van een steekproef een uitspraak doen over de populatie: de 
 
 **Centrale limietstelling.** Gemiddelden van steekproeven zijn bij voldoende grote n bij benadering normaal verdeeld, ook als de losse waarden dat niet zijn. Daarom mag je met gemiddelden rekenen alsof ze normaal verdeeld zijn.
 
-**Controlevragen.**
-1. Wat zegt de centrale limietstelling, en waarom is die zo belangrijk voor labmetingen?
-2. Wat is het verschil tussen de standaarddeviatie van losse metingen en de standaarddeviatie van het gemiddelde?
+> [!VRAAG]
+> 1. Wat zegt de centrale limietstelling, en waarom is die zo belangrijk voor labmetingen?
+> 2. Wat is het verschil tussen de standaarddeviatie van losse metingen en de standaarddeviatie van het gemiddelde?
 
 ### Het betrouwbaarheidsinterval
 
-**Kern.** Een 95%-betrouwbaarheidsinterval (BI) geeft de grenzen waarbinnen het populatiegemiddelde waarschijnlijk ligt: x̄ ± t* · s/√n.
+> [!KERN]
+> Een 95%-betrouwbaarheidsinterval (BI) geeft de grenzen waarbinnen het populatiegemiddelde waarschijnlijk ligt: x̄ ± t* · s/√n.
 
 Omdat σ van de populatie onbekend is en je s uit een kleine steekproef gebruikt, gebruik je de t-verdeling met df = n − 1 vrijheidsgraden. De t-verdeling heeft dikkere staarten dan de normale verdeling; bij veel vrijheidsgraden nadert t* de 1,96 van de normale verdeling.
 
@@ -6744,23 +6906,29 @@ Omdat σ van de populatie onbekend is en je s uit een kleine steekproef gebruikt
 | 9 | 2,262 |
 | 11 | 2,201 |
 | 19 | 2,093 |
-| ∞ | 1,960 |
+| ∞ | {oranje:1,960} |
 
 Vrijheidsgraden: als het gemiddelde vastligt, zijn nog maar n − 1 waarden vrij te kiezen (zoals een trainer die bij elf spelers voor de laatste positie geen keus meer heeft).
 
-**Rekenvoorbeeld.** Hartslag in rust: n = 12, x̄ = 68, s = 6,3. SE = 1,82; marge = 2,201 × 1,82 = 4,0. BI = 64 tot 72 slagen per minuut.
+> [!VOORBEELD] Rekenvoorbeeld
+> Hartslag in rust: n = 12, x̄ = 68, s = 6,3. SE = 1,82; marge = 2,201 × 1,82 = 4,0. BI = {groen:64 tot 72 slagen per minuut}.
 
 Voorwaarden voor het t-model: onafhankelijke metingen, een willekeurige steekproef en data die bij benadering normaal verdeeld zijn (of een grote n). De vuistregel n > 30 is niet heilig: bij sterk scheve data of uitschieters kijk je altijd naar een histogram.
 
 ### Betrouwbaarheidsintervallen vergelijken
 
-**Kern.** Overlappen twee BI’s niet, dan is het verschil waarschijnlijk significant; overlappen ze wel, dan is een verschil niet aangetoond (wat niet hetzelfde is als "geen verschil").
+> [!KERN]
+> Overlappen twee BI’s niet, dan is het verschil waarschijnlijk significant; overlappen ze wel, dan is een verschil niet aangetoond (wat niet hetzelfde is als "geen verschil").
 
-**Voorbeeld.** Hartslag in rust: 64–72; direct na inspanning: 106–118; na vijf minuten herstel: 69–79 slagen per minuut. Inspanning verschilt duidelijk van rust; na herstel overlapt het interval weer met rust.
+![A: 68 (64–72), B: 112 (106–118), C: 74 (69–79) slagen per minuut](img/toets/biomoleculen-labveiligheid/betrouwbaarheidsintervallen.svg =640x377)
+*A = rust, B = direct na inspanning, C = na herstel. B overlapt niet met A, C wel. Fictieve data. Eigen figuur.*
 
-**Controlevragen.**
-1. Wanneer gebruik je de t-verdeling in plaats van de z-verdeling, en wat zijn de vrijheidsgraden?
-2. Aan welke aannames moet je data voldoen voordat je een t-model mag gebruiken?
+> [!VOORBEELD]
+> Hartslag in rust: 64–72; direct na inspanning: 106–118; na vijf minuten herstel: 69–79 slagen per minuut. Inspanning verschilt duidelijk van rust; na herstel overlapt het interval weer met rust.
+
+> [!VRAAG]
+> 1. Wanneer gebruik je de t-verdeling in plaats van de z-verdeling, en wat zijn de vrijheidsgraden?
+> 2. Aan welke aannames moet je data voldoen voordat je een t-model mag gebruiken?
 
 ### Uit de collegeslides
 
@@ -7066,18 +7234,21 @@ In deze les maak je de statistiekopgaven over het 95%-betrouwbaarheidsinterval a
 
 ### Het 95%-betrouwbaarheidsinterval in Excel
 
-**Kern.** BETROUWBAARHEID.T(α; s; n) geeft de marge; het interval is gemiddelde ± marge.
+> [!KERN]
+> BETROUWBAARHEID.T(α; s; n) geeft de marge; het interval is gemiddelde ± marge.
 
 1. Zet de metingen in een kolom.
 2. Bereken GEMIDDELDE en STDEV.S.
 3. Marge: =BETROUWBAARHEID.T(0,05; s; n) (α = 1 − 0,95).
 4. Ondergrens = gemiddelde − marge; bovengrens = gemiddelde + marge.
 
-**Rekenvoorbeeld.** Glucose acht keer gemeten: 5,40 mmol/L, s = 0,42. SE = 0,148; marge = 2,365 × 0,148 = 0,35. BI = 5,05 tot 5,75 mmol/L.
+> [!VOORBEELD] Rekenvoorbeeld
+> Glucose acht keer gemeten: 5,40 mmol/L, s = 0,42. SE = 0,148; marge = 2,365 × 0,148 = 0,35. BI = {groen:5,05 tot 5,75 mmol/L}.
 
 ### Het BI goed interpreteren
 
-**Kern.** Het BI gaat over het gemiddelde, niet over losse metingen.
+> [!KERN]
+> Het BI gaat over het gemiddelde, niet over losse metingen.
 
 | Uitspraak | Juist? |
 |---|---|
@@ -7086,9 +7257,9 @@ In deze les maak je de statistiekopgaven over het 95%-betrouwbaarheidsinterval a
 | Een 99%-BI is breder dan een 95%-BI | ja |
 | Meer metingen geven een smaller BI | ja |
 
-**Controlevragen.**
-1. Wat gebeurt er met het BI als je het betrouwbaarheidsniveau verhoogt?
-2. Twee methoden geven BI’s van 448–476 en 431–445 µg/mL. Wat concludeer je?
+> [!VRAAG]
+> 1. Wat gebeurt er met het BI als je het betrouwbaarheidsniveau verhoogt?
+> 2. Twee methoden geven BI’s van 448–476 en 431–445 µg/mL. Wat concludeer je?
 
 ### Uit de collegeslides
 
@@ -7124,15 +7295,21 @@ Deze les bevat oefenvragen over de biomoleculen: eiwitstructuur, mutaties, koolh
 
 ### Eiwitten: van mutatie tot functie
 
-**Kern.** Eén ander aminozuur kan de vouwing en de interacties van een eiwit veranderen.
+> [!KERN]
+> Eén ander aminozuur kan de vouwing en de interacties van een eiwit veranderen.
 
-**Voorbeeld: sikkelcelanemie.** In de β-keten van hemoglobine is op positie 6 glutaminezuur (geladen, hydrofiel) vervangen door valine (apolair, hydrofoob) door een missense-mutatie (GAG → GTG). De hydrofobe plek aan het oppervlak laat hemoglobinemoleculen bij weinig zuurstof aan elkaar plakken tot vezels; de rode bloedcellen krijgen een sikkelvorm.
+![Bloeduitstrijkje met ronde rode bloedcellen en langgerekte sikkelcellen](img/toets/biomoleculen-labveiligheid/sikkelcellen.jpg =367x400)
+*Ronde rode bloedcellen en langgerekte sikkelcellen in een bloeduitstrijkje. Foto: SpicyMilkBoy, CC BY-SA 4.0, Wikimedia Commons.*
+
+> [!VOORBEELD] Voorbeeld: sikkelcelanemie
+> In de β-keten van hemoglobine is op positie 6 {blauw:glutaminezuur (geladen, hydrofiel)} vervangen door {rood:valine (apolair, hydrofoob)} door een missense-mutatie ({rood:GAG → GTG}). De hydrofobe plek aan het oppervlak laat hemoglobinemoleculen bij weinig zuurstof aan elkaar plakken tot vezels; de rode bloedcellen krijgen een sikkelvorm.
 
 Bij hoge temperatuur of een extreme pH breken de zwakke interacties: secundaire, tertiaire en quaternaire structuur gaan verloren (denaturatie), de primaire structuur blijft.
 
 ### Koolhydraten
 
-**Kern.** Monosachariden worden via glycosidische bindingen gekoppeld tot di- en polysachariden.
+> [!KERN]
+> Monosachariden worden via glycosidische bindingen gekoppeld tot di- en polysachariden.
 
 | Suiker | Soort | Reducerend |
 |---|---|---|
@@ -7148,7 +7325,8 @@ Het verschil tussen α- en β-bindingen bepaalt de vorm: zetmeel vormt spiralen 
 
 ### Lipiden
 
-**Kern.** Hoe meer cis-dubbele bindingen in een vetzuur, hoe lager het smeltpunt.
+> [!KERN]
+> Hoe meer cis-dubbele bindingen in een vetzuur, hoe lager het smeltpunt.
 
 | Vetzuur | Notatie | Smeltpunt |
 |---|---|---|
@@ -7160,14 +7338,15 @@ Een cis-dubbele binding geeft een knik; de ketens stapelen slechter en de vander
 
 ### Nucleïnezuren
 
-**Kern.** DNA is een dubbele helix van twee nucleotideketens; de basen paren via waterstofbruggen.
+> [!KERN]
+> DNA is een dubbele helix van twee nucleotideketens; de basen paren via waterstofbruggen.
 
 Een nucleotide bestaat uit een fosfaatgroep, een suiker (desoxyribose in DNA, ribose in RNA) en een base. A paart met T (twee waterstofbruggen), G met C (drie). RNA bevat uracil in plaats van thymine. G–C-rijk DNA is stabieler en smelt bij een hogere temperatuur.
 
-**Controlevragen.**
-1. Waarom heeft de vervanging van glutaminezuur door valine aan het oppervlak van hemoglobine zoveel effect?
-2. Verklaar het verschil in smeltpunt tussen stearinezuur en oliezuur.
-3. Waarom is sacharose geen reducerende suiker?
+> [!VRAAG]
+> 1. Waarom heeft de vervanging van glutaminezuur door valine aan het oppervlak van hemoglobine zoveel effect?
+> 2. Verklaar het verschil in smeltpunt tussen stearinezuur en oliezuur.
+> 3. Waarom is sacharose geen reducerende suiker?
 
 ### Uit de collegeslides
 
@@ -7295,7 +7474,8 @@ In de themales oncologie maak je kennis met kankeronderzoek: wat kanker is, de k
 
 ### Wat is kanker?
 
-**Kern.** Kanker is een ziekte waarbij cellen door een opeenstapeling van mutaties ongeremd delen, in omliggend weefsel groeien en kunnen uitzaaien.
+> [!KERN]
+> Kanker is een ziekte waarbij cellen door een opeenstapeling van mutaties ongeremd delen, in omliggend weefsel groeien en kunnen uitzaaien.
 
 Kenmerken van tumorcellen:
 - Ze delen zonder groeisignaal en negeren remmende signalen.
@@ -7308,7 +7488,11 @@ Een goedaardige tumor groeit lokaal en zaait niet uit; een kwaadaardige tumor gr
 
 ### Histologie en de H&E-kleuring
 
-**Kern.** Hematoxyline (basisch) kleurt zure structuren zoals DNA in de kern blauw-paars; eosine (zuur) kleurt basische eiwitten in cytoplasma en bindweefsel roze.
+> [!KERN]
+> Hematoxyline (basisch) kleurt zure structuren zoals DNA in de kern blauw-paars; eosine (zuur) kleurt basische eiwitten in cytoplasma en bindweefsel roze.
+
+![Microscoopbeeld van een met H&E gekleurd weefsel: roze weefsel met donkerpaarse kernen](img/toets/biomoleculen-labveiligheid/he-kleuring.jpg =300x400)
+*H&E-kleuring: kernen donkerpaars, cytoplasma en bindweefsel roze. Foto: Iceclanl, CC BY-SA 3.0, Wikimedia Commons.*
 
 Stappen: weefsel fixeren, inbedden, dunne coupes snijden, kleuren met hematoxyline, tegenkleuren met eosine, afdekken. Een patholoog herkent tumorweefsel onder meer aan grote, donkere, onregelmatige kernen, veel delingsfiguren en verlies van de normale weefselopbouw.
 
@@ -7316,7 +7500,11 @@ Bij het uitwerken van microscopiebeelden geef je een figuurnummer en titel met w
 
 ### De celcyclus en zijn controlepunten
 
-**Kern.** De celcyclus (G1, S, G2, M) wordt bewaakt door controlepunten; in kankercellen werken die vaak niet meer.
+> [!KERN]
+> De celcyclus (G1, S, G2, M) wordt bewaakt door controlepunten; in kankercellen werken die vaak niet meer.
+
+![Celcyclus met fasen G1, S, G2 en M en controlepunten aan het eind van G1, aan het eind van G2 en in de M-fase](img/toets/biomoleculen-labveiligheid/celcyclus.svg =640x434)
+*Controlepunt 1 zit aan het eind van G1, 2 aan het eind van G2 en 3 in de M-fase. Eigen figuur.*
 
 | Fase of controlepunt | Wat gebeurt er |
 |---|---|
@@ -7333,18 +7521,20 @@ p53 is een tumorsuppressor die de cyclus bij DNA-schade stillegt (reparatie of a
 
 ### Proliferatie meten met de WST-1-assay
 
-**Kern.** Levende, metabool actieve cellen zetten het tetrazoliumzout WST-1 om in een gekleurd formazan; de extinctie (rond 450 nm) is een maat voor het aantal levende cellen.
+> [!KERN]
+> Levende, metabool actieve cellen zetten het tetrazoliumzout WST-1 om in een gekleurd formazan; de extinctie (rond 450 nm) is een maat voor het aantal levende cellen.
 
 Levensvatbaarheid (%) = (A − blanco) / (A controle − blanco) × 100%. De blanco bevat medium met WST-1 zonder cellen.
 
-**Rekenvoorbeeld.** Controle 1,20, blanco 0,06, behandeld met 10 µM: 0,66. (0,66 − 0,06)/(1,20 − 0,06) = 53%.
+> [!VOORBEELD] Rekenvoorbeeld
+> Controle 1,20, blanco 0,06, behandeld met 10 µM: 0,66. (0,66 − 0,06)/(1,20 − 0,06) = {groen:53%}.
 
 Let op: de assay meet stofwisseling. Een stof die de stofwisseling remt zonder cellen te doden, lijkt ook giftig.
 
-**Controlevragen.**
-1. Welke eigenschappen onderscheiden een kankercel van een gezonde cel bij het G1-controlepunt?
-2. Hoe werkt een H&E-kleuring, en welke structuren krijgen welke kleur?
-3. Hoe meet je met een WST-1-assay de proliferatie van cellen, en wat meet je precies?
+> [!VRAAG]
+> 1. Welke eigenschappen onderscheiden een kankercel van een gezonde cel bij het G1-controlepunt?
+> 2. Hoe werkt een H&E-kleuring, en welke structuren krijgen welke kleur?
+> 3. Hoe meet je met een WST-1-assay de proliferatie van cellen, en wat meet je precies?
 
 ### Uit de collegeslides
 
@@ -7732,7 +7922,8 @@ In de themales biotechnologie leer je wat biotechnologie is, welke richtingen er
 
 ### Wat is biotechnologie?
 
-**Kern.** Biotechnologie is het doelgericht combineren van technische kennis met organismen (bacteriën, gisten, planten, dieren) om stoffen, medicijnen of voedsel te maken of functies te verbeteren.
+> [!KERN]
+> Biotechnologie is het doelgericht combineren van technische kennis met organismen (bacteriën, gisten, planten, dieren) om stoffen, medicijnen of voedsel te maken of functies te verbeteren.
 
 Een klassiek voorbeeld is insuline. Rond 1910 kregen diabetespatiënten alleen een streng dieet; vanaf 1921 werd dierlijke insuline gebruikt; sinds 1982 maken genetisch gemodificeerde micro-organismen humane insuline, genoeg voor de groeiende vraag. Andere voorbeelden zijn droogteresistente gewassen, eiwitvezels uit micro-organismen voor textiel, en bacteriën die plastic afbreken.
 
@@ -7740,14 +7931,18 @@ Om in de biotechnologie te werken moet je onder meer cellen kweken, DNA knippen 
 
 ### Restrictie-analyse van pUC19 en pGLO
 
-**Kern.** Restrictie-enzymen knippen DNA bij een vaste herkenningssequentie; de lengtes van de fragmenten op een gel verraden welk plasmide er in een bacterie zit.
+> [!KERN]
+> Restrictie-enzymen knippen DNA bij een vaste herkenningssequentie; de lengtes van de fragmenten op een gel verraden welk plasmide er in een bacterie zit.
+
+![Gel: kolonie 1 heeft banden bij ongeveer 1600, 900 en 150 bp; kolonie 2 bij ongeveer 4400 en 960 bp](img/toets/biomoleculen-labveiligheid/gel-puc19-pglo.svg =640x440)
+*Twee kolonies met een verschillend bandenpatroon. Eigen figuur.*
 
 Restrictie-enzymen komen van nature voor in bacteriën, waar ze binnendringend virus-DNA knippen. XbaI herkent 5’-TCTAGA-3’ en PvuI 5’-CGATCG-3’. Een circulair plasmide met n knipplaatsen geeft n fragmenten.
 
 | Plasmide | Lengte | Knipplaatsen | Fragmenten |
 |---|---|---|---|
-| pUC19 | 2686 bp | 656, 803, 1699 | 1699 − 803 = 896; 803 − 656 = 147; (2686 − 1699) + 656 = 1643 |
-| pGLO | 5371 bp | 2090, 3051 | 3051 − 2090 = 961; (5371 − 3051) + 2090 = 4410 |
+| pUC19 | 2686 bp | 656, 803, 1699 | 1699 − 803 = {groen:896}; 803 − 656 = {groen:147}; (2686 − 1699) + 656 = {groen:1643} |
+| pGLO | 5371 bp | 2090, 3051 | 3051 − 2090 = {groen:961}; (5371 − 3051) + 2090 = {groen:4410} |
 
 Controleer altijd dat de fragmenten samen de plasmidelengte geven.
 
@@ -7755,20 +7950,22 @@ Op de gel lopen kleine fragmenten het verst (naar de positieve pool, want DNA is
 
 ### X-gal en GFP
 
-**Kern.** X-gal is een kleurloos substraat dat door β-galactosidase wordt gesplitst in galactose en een blauwe kleurstof; GFP is zelf een fluorescerend eiwit.
+> [!KERN]
+> X-gal is een kleurloos substraat dat door β-galactosidase wordt gesplitst in galactose en een blauwe kleurstof; GFP is zelf een fluorescerend eiwit.
 
 De bacteriestam in dit practicum maakt zelf geen volledig β-galactosidase; pUC19 levert het ontbrekende deel, zodat kolonies met pUC19 op X-gal blauw kleuren. GFP komt oorspronkelijk uit de kwal *Aequorea victoria*; het neemt UV- of blauw licht op en zendt groen licht uit, dus kolonies met pGLO fluoresceren onder UV (bij pGLO alleen als er arabinose in de bodem zit).
 
 ### Normen, waarden en je moreel kompas
 
-**Kern.** Waarden zijn wat mensen belangrijk vinden; normen zijn de gedragsregels die daaruit volgen.
+> [!KERN]
+> Waarden zijn wat mensen belangrijk vinden; normen zijn de gedragsregels die daaruit volgen.
 
 Moraal is het geheel van opvattingen over goed en kwaad in een groep; ethiek is het nadenken daarover. In de biotechnologie botsen waarden vaak: gezondheid en voedselzekerheid tegenover natuurlijkheid, veiligheid of dierenwelzijn. Voorbeelden om over na te denken: genetisch gemodificeerde gewassen, CRISPR tegen sikkelcelanemie, een varkensnier transplanteren naar een mens, insuline uit bacteriën, of embryo-DNA aanpassen voor uiterlijk.
 
-**Controlevragen.**
-1. Hoe werkt een blauw-witselectie met X-gal, en wat laat een blauwe kolonie zien?
-2. Een plasmide van 2686 bp heeft restrictieplaatsen op 656, 803 en 1699 bp. Bereken de lengtes van de drie fragmenten.
-3. Geef een voorbeeld van een norm die volgt uit de waarde "veiligheid" in de biotechnologie.
+> [!VRAAG]
+> 1. Hoe werkt een blauw-witselectie met X-gal, en wat laat een blauwe kolonie zien?
+> 2. Een plasmide van 2686 bp heeft restrictieplaatsen op 656, 803 en 1699 bp. Bereken de lengtes van de drie fragmenten.
+> 3. Geef een voorbeeld van een norm die volgt uit de waarde "veiligheid" in de biotechnologie.
 
 ### Uit de collegeslides
 

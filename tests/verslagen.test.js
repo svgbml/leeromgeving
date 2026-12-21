@@ -49,3 +49,36 @@ test("bioinformatica: bestand bestaat, leskoppen 11 t/m 14 sluiten aan, geen e-m
   }
   assert.ok(!/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/.test(t), "bevat een e-mailadres");
 });
+
+// Afbeeldingen, kleuren en kaders werken in elk verslag, niet alleen bij bioinformatica.
+const opgemaakt = modules.flatMap(m => m.id === "dna-kraak-de-code" ? [m.verslag, m.verslag.replace(/\.md$/, ".bioinformatica.md")] : [m.verslag]);
+
+test("elk verslag gebruikt afbeeldingen, kleuren en kaders", () => {
+  for (const pad of opgemaakt) {
+    const { html } = markdown(readFileSync(pad, "utf8"));
+    assert.match(html, /<img /, `${pad}: geen afbeelding`);
+    assert.match(html, /class="vs-k vs-k-/, `${pad}: geen kleur`);
+    assert.match(html, /class="vs-call /, `${pad}: geen kader`);
+  }
+});
+
+test("afbeeldingen in verslagen bestaan en hebben een alt-tekst en een bijschrift", () => {
+  for (const pad of opgemaakt) {
+    const regels = readFileSync(pad, "utf8").split("\n");
+    regels.forEach((r, i) => {
+      const m = /^!\[(.*)\]\((\S+?)(?:\s+=\d+x\d+)?\)$/.exec(r.trim());
+      if (!m) return;
+      assert.ok(m[1].trim().length > 10, `${pad}:${i + 1}: alt-tekst ontbreekt of is te kort`);
+      assert.ok(existsSync(m[2]), `${pad}:${i + 1}: ${m[2]} bestaat niet`);
+      if (m[2].startsWith("img/toets/")) assert.match(regels[i + 1] || "", /^\*.+\*$/, `${pad}:${i + 1}: geen bijschrift onder de afbeelding`);
+    });
+  }
+});
+
+test("geen onvertaalde opmaakcodes in de verslagen", () => {
+  for (const pad of opgemaakt) {
+    const { html } = markdown(readFileSync(pad, "utf8"));
+    const rest = html.match(/.{0,40}(?:\{(?:groen|rood|blauw|paars|oranje|grijs):|\[![A-Z ]+\]|!\[).{0,40}/);
+    assert.equal(rest?.[0], undefined, `${pad}: opmaakcode staat letterlijk in de tekst`);
+  }
+});

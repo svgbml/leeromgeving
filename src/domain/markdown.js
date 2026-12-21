@@ -3,8 +3,9 @@
 // Ondersteunt: koppen #–####, alinea's, vet/cursief/code, links (alleen http/https), lijsten
 // (genummerd en opsomming, ook ingesprongen), tabellen, citaten, horizontale lijnen, codeblokken
 // tussen ``` (letterlijk, voor alignments en boomtekeningen) en afbeeldingen: ingesloten data-URI's
-// van png en jpeg, of een eigen bestand onder img/ (png, jpeg, webp), nooit een adres van buiten.
-// Uitbreidingen voor uitleg: kaders in GitHub-stijl (> [!NUT], > [!TIP], > [!LET OP]) met een eigen
+// van png en jpeg, of een eigen bestand onder img/ (png, jpeg, webp, svg), nooit een adres van buiten.
+// Een svg staat altijd in een <img>, dus scripts daarin draaien niet. *Cursief* op de regel onder een afbeelding is het bijschrift.
+// Uitbreidingen voor uitleg: kaders in GitHub-stijl (> [!KERN], > [!VOORBEELD], > [!NUT], > [!TIP], > [!LET OP], > [!VRAAG]) met een eigen
 // icoon, en kleur- en grootte-markeringen {groen:…} {rood:…} {blauw:…} {grijs:…} {paars:…} {oranje:…}
 // {groot:…}. Die worden een vaste set klassen; vrije HTML of inline styles bestaan niet. In een codeblok
 // werken de markeringen alleen als het blok met ```kleur begint, zodat gewone blokken letterlijk blijven.
@@ -20,7 +21,7 @@ const kopTekst = s => ontsnap(s.replace(/^\*\*(.*)\*\*$/, "$1").replace(/\*\*/g,
 
 // Eigen afbeeldingen: alleen img/…, kleine letters, cijfers, - _ en /, met een bekende extensie.
 // Geen "..", geen schema, geen query. Optioneel " =BxH" erachter, zodat de browser ruimte reserveert.
-const LOKAAL = /^img\/[a-z0-9_-]+(?:\/[a-z0-9_-]+)*\.(?:png|jpe?g|webp)$/;
+const LOKAAL = /^img\/[a-z0-9_-]+(?:\/[a-z0-9_-]+)*\.(?:png|jpe?g|webp|svg)$/;
 const afbeelding = (alt, src, b, h) => {
   const maat = b && h ? ` width="${b}" height="${h}"` : "";
   if (src.startsWith("data:")) return `<img src="${src}" alt="${esc(alt)}">`;
@@ -41,6 +42,9 @@ export function kleur(t) {
 // Kaders: > [!SOORT] eventueel een eigen titel. Iconen zijn vaste SVG's (decoratief, aria-hidden).
 const ic = d => `<svg class="vs-call-ic" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${d}</g></svg>`;
 const KADERS = {
+  "KERN": { cls: "kern", titel: "Kern", icoon: ic('<circle cx="8" cy="15" r="5"/><path d="m11.5 11.5 8.5-8.5M16 7l3 3"/>') },
+  "VOORBEELD": { cls: "voorbeeld", titel: "Voorbeeld", icoon: ic('<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13 7 4 4"/>') },
+  "VRAAG": { cls: "vraag", titel: "Controlevragen", icoon: ic('<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.8.4-1.1.9-1.1 1.8M12 16.5h.01"/>') },
   "NUT": { cls: "nut", titel: "Waar gebruik je het voor", icoon: ic('<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/><path d="M7.5 15h9"/>') },
   "TIP": { cls: "tip", titel: "Tip", icoon: ic('<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/>') },
   "LET OP": { cls: "letop", titel: "Let op", icoon: ic('<path d="M12 3 2 20h20L12 3z"/><path d="M12 10v4M12 17h.01"/>') }

@@ -39,6 +39,17 @@ opnieuw uit de slides worden gemaakt.
 - Eigen figuren met aanklikbare vlakken: zie `figuren` in `data/jaar-1/periode-1/de-cel.json`.
   Gebruik geen figuren uit de collegeslides (auteursrecht).
 
+### Opmaak in verslagen
+Elk bestand in `data/verslagen/` kan afbeeldingen, kleuren en kaders gebruiken (lezer: `src/domain/markdown.js`):
+- **Afbeelding**: `![alt-tekst](img/toets/<module>/naam.jpg =640x400)` met op de regel eronder
+  `*Bijschrift. Foto: maker, licentie, bron.*`. Alleen bestanden uit `img/`; altijd een alt-tekst en een bijschrift.
+- **Kleur**: `{groen:tekst}`, met `groen` (uitkomst, goed), `rood` (fout, mutatie), `blauw` en `paars` (twee dingen
+  uit elkaar houden), `oranje` (grenswaarde, knipplaats) en `grijs` (neutraal). Kleur is nooit de enige aanwijzing.
+- **Kader**: `> [!SOORT] Titel` met daaronder regels die met `> ` beginnen. Soorten: `KERN`, `VOORBEELD`, `VRAAG`,
+  `LET OP`, `TIP` en `NUT`. De titel mag weg.
+
+`npm test` controleert of de afbeeldingen bestaan en of er geen opmaakcode letterlijk in de tekst blijft staan.
+
 ### Slides
 Zet per bronbestand een Drive-link in `slides`, in de vorm `https://drive.google.com/file/d/<id>/preview`
 (niet `/view`). De app opent de slides dan in een eigen venster, zonder de Drive-pagina waarop de eigenaar

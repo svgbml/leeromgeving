@@ -70,10 +70,13 @@ test("eigen afbeelding onder img/: lazy, met maat en een link naar de volle groo
     '<p><a class="vs-zoom" href="img/bioinformatica/11-1-stap-1.webp" target="_blank" rel="noopener"><img src="img/bioinformatica/11-1-stap-1.webp" alt="Stap 1: klik op Search" width="1400" height="800" loading="lazy" decoding="async"></a></p>');
   assert.match(markdown("![a](img/x.jpg)").html, /<img src="img\/x.jpg" alt="a" loading="lazy"/);
   assert.match(markdown("![a](img/x.png)").html, /<img src="img\/x.png"/);
+  assert.match(markdown("![a](img/x.svg)").html, /<img src="img\/x.svg"/);
+  // Cursief op de volgende regel is het bijschrift; de CSS (.vs-zoom+em) rekent op deze volgorde.
+  assert.match(markdown("![a](img/x.svg)\n*Bijschrift. Foto: A, CC BY 4.0.*").html, /<\/a> <em>Bijschrift\. Foto: A, CC BY 4\.0\.<\/em><\/p>$/);
 });
 
 test("afbeeldingen buiten het veilige patroon worden geen <img>", () => {
-  for (const src of ["img/../geheim.png", "img/x.svg", "img/X.png", "img/a b.png", "/img/x.png", "img//x.png", "img/x.png?a=1",
+  for (const src of ["img/../geheim.png", "img/../x.svg", "https://elders.nl/x.svg", "img/X.png", "img/a b.png", "/img/x.png", "img//x.png", "img/x.png?a=1",
     "https://elders.nl/img/x.png", "//elders.nl/img/x.png", "img/x.png\" onerror=\"x", "javascript:img/x.png", "img/x.webp.svg"])
     assert.ok(!markdown(`![x](${src})`).html.includes("<img"), src);
 });
@@ -84,6 +87,9 @@ test("kaders: NUT, TIP en LET OP met icoon en titel; gewoon citaat blijft citaat
   assert.match(nut, /<span>Waar gebruik je het voor<\/span><\/p><p>Forensisch: <strong>geslacht<\/strong> bepalen.<\/p><\/div>$/);
   assert.match(markdown("> [!TIP]\n> x").html, /vs-call-tip.*<span>Tip<\/span>/);
   assert.match(markdown("> [!LET OP] Eigen <b>titel</b>\n> x").html, /vs-call-letop.*<span>Eigen &lt;b&gt;titel&lt;\/b&gt;<\/span>/);
+  assert.match(markdown("> [!KERN]\n> x").html, /vs-call-kern.*<span>Kern<\/span>/);
+  assert.match(markdown("> [!VOORBEELD] Rekenvoorbeeld\n> x").html, /vs-call-voorbeeld.*<span>Rekenvoorbeeld<\/span>/);
+  assert.match(markdown("> [!VRAAG]\n> 1. x").html, /vs-call-vraag.*<span>Controlevragen<\/span><\/p><ol><li>x<\/li><\/ol>/);
   assert.equal(markdown("> [!ONBEKEND]\n> x").html, "<blockquote><p>[!ONBEKEND]</p>\n<p>x</p></blockquote>".replace("</p>\n<p>", " "));
   assert.equal(markdown("> gewoon citaat").html, "<blockquote><p>gewoon citaat</p></blockquote>");
 });

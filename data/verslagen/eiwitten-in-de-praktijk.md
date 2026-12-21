@@ -2,9 +2,20 @@
 
 Module Eiwitten, onmisbaar voor de cel · jaar 1, periode 3 · Biologie en Medisch Laboratoriumonderzoek
 
-*Laatst bijgewerkt: 5 december 2026 — per les uitgewerkt in onderwerpen (kern, uitleg, voorbeeld, veelgemaakte fouten en controlevragen), met daaronder de collegeslides in steekwoorden.*
+*Laatst bijgewerkt: 21 december 2026 — afbeeldingen, kleuren en kaders toegevoegd; eerder op 5 december 2026 — per les uitgewerkt in onderwerpen (kern, uitleg, voorbeeld, veelgemaakte fouten en controlevragen), met daaronder de collegeslides in steekwoorden.*
 
 Dit verslag volgt de lessen van de module. Per les staan eerst de onderwerpen in eigen woorden uitgewerkt: wat de kern is, hoe het werkt, een uitgewerkt voorbeeld of rekenvoorbeeld, de fouten die vaak gemaakt worden en een paar controlevragen om jezelf te toetsen. Daaronder staan de collegeslides in steekwoorden, zodat je kunt nagaan wat er in de les precies voorbijkwam.
+
+> [!TIP] Zo lees je dit verslag
+> Kleur is nooit de enige aanwijzing; de betekenis staat er altijd ook in tekst bij. Klik op een afbeelding om haar groter te openen.
+>
+> | Kleur | Betekenis |
+> |---|---|
+> | {groen:groen} | uitkomst van een berekening, of wat klopt of goed is |
+> | {rood:rood} | fout, gevaar, of een verandering (mutatie, stopcodon) |
+> | {blauw:blauw} en {paars:paars} | twee dingen die je uit elkaar moet houden, zoals forward en reverse primer |
+> | {oranje:oranje} | grenswaarde, richtwaarde of regel om te onthouden, of een knipplaats |
+> | {grijs:grijs} | kleurloos, neutraal of een tussenstuk |
 
 ## **Lesoverzicht**
 
@@ -44,7 +55,8 @@ Een paar praktische punten uit de weekplanning:
 
 ### Waarom eiwitten?
 
-**Kern.** Eiwitten voeren de meeste processen in de cel uit. Ze zijn er in heel veel vormen, en die vorm bepaalt wat ze kunnen.
+> [!KERN]
+> Eiwitten voeren de meeste processen in de cel uit. Ze zijn er in heel veel vormen, en die vorm bepaalt wat ze kunnen.
 
 Eiwitten maken meer dan de helft van de droge massa van een cel uit. Ze zijn enzym, transporteur, bouwstof, signaalstof, receptor of antilichaam. Daarom komen ze in elk vakgebied van het lab terug: in de biotechnologie (enzymen bij gisting en productie), de oncologie (ontregelde signaaleiwitten), de forensische analyse (eiwitten in sporen) en bij infectieziekten (toxines, antilichamen).
 
@@ -58,16 +70,17 @@ Eiwitten maken meer dan de helft van de droge massa van een cel uit. Ze zijn enz
 | Signalering | insuline, receptoren | geeft boodschappen door |
 | Afweer | antilichamen | herkent ziekteverwekkers |
 
-**Veelgemaakte fout.** Denken dat ‘eiwit’ vooral voeding is. In de cel gaat het om de functie van specifieke eiwitten, en die hangt af van hun 3D-vorm.
+> [!LET OP] Veelgemaakte fout
+> Denken dat ‘eiwit’ vooral voeding is. In de cel gaat het om de functie van specifieke eiwitten, en die hangt af van hun 3D-vorm.
 
-**Controlevragen**
-
-1. Noem vier functies van eiwitten met een voorbeeld.
-2. Waarom is een eiwit dat verkeerd gevouwen is meestal niet meer werkzaam?
+> [!VRAAG]
+> 1. Noem vier functies van eiwitten met een voorbeeld.
+> 2. Waarom is een eiwit dat verkeerd gevouwen is meestal niet meer werkzaam?
 
 ### Aminozuren en de peptidebinding
 
-**Kern.** Een eiwit is een keten van aminozuren (polypeptide), gekoppeld met peptidebindingen. De 20 aminozuren verschillen alleen in hun zijketen.
+> [!KERN]
+> Een eiwit is een keten van aminozuren (polypeptide), gekoppeld met peptidebindingen. De 20 aminozuren verschillen alleen in hun zijketen.
 
 Elk aminozuur heeft een centraal koolstofatoom met een aminogroep, een carboxylgroep, een waterstofatoom en een zijketen (R-groep). Bij een condensatiereactie reageert de carboxylgroep van het ene aminozuur met de aminogroep van het volgende: er ontstaat een peptidebinding en er komt één watermolecuul vrij. De keten heeft een begin met een vrije aminogroep (N-terminus) en een eind met een vrije carboxylgroep (C-terminus); eiwitten worden van N naar C gemaakt en opgeschreven.
 
@@ -80,19 +93,24 @@ Elk aminozuur heeft een centraal koolstofatoom met een aminogroep, een carboxylg
 
 Negen aminozuren zijn essentieel: die kan het lichaam niet zelf maken en moeten uit de voeding komen.
 
-**Rekenvoorbeeld.** Een keten van 150 aminozuren heeft 149 peptidebindingen; bij de vorming kwamen 149 watermoleculen vrij. Met een gemiddelde restmassa van 110 Da weegt het eiwit ongeveer 150 × 110 = 16 500 Da = 16,5 kDa.
+> [!VOORBEELD] Rekenvoorbeeld
+> Een keten van 150 aminozuren heeft 149 peptidebindingen; bij de vorming kwamen 149 watermoleculen vrij. Met een gemiddelde restmassa van 110 Da weegt het eiwit ongeveer 150 × 110 = 16 500 Da = {groen:16,5 kDa}.
 
-**Veelgemaakte fout.** n peptidebindingen bij n aminozuren tellen; het zijn er n − 1.
+> [!LET OP] Veelgemaakte fout
+> N peptidebindingen bij n aminozuren tellen; het zijn er n − 1.
 
-**Controlevragen**
-
-1. Welke groepen reageren bij het vormen van een peptidebinding, en wat komt er vrij?
-2. Hoeveel aminozuren heeft een eiwit van ongeveer 44 kDa?
-3. Waarom zit een valine meestal binnenin een eiwit en een lysine aan de buitenkant?
+> [!VRAAG]
+> 1. Welke groepen reageren bij het vormen van een peptidebinding, en wat komt er vrij?
+> 2. Hoeveel aminozuren heeft een eiwit van ongeveer 44 kDa?
+> 3. Waarom zit een valine meestal binnenin een eiwit en een lysine aan de buitenkant?
 
 ### De vier structuurniveaus
 
-**Kern.** De volgorde van aminozuren (primair) bepaalt de lokale vouwing (secundair), de 3D-vorm (tertiair) en de samenwerking van ketens (quaternair).
+> [!KERN]
+> De volgorde van aminozuren (primair) bepaalt de lokale vouwing (secundair), de 3D-vorm (tertiair) en de samenwerking van ketens (quaternair).
+
+![Microscoopfoto van een bloeduitstrijkje met ronde rode bloedcellen en enkele langgerekte, sikkelvormige cellen.](img/toets/eiwitten-in-de-praktijk/sikkelcellen.jpg =533x400)
+*Sikkelcelanemie: één ander aminozuur verandert de vorm van de rode bloedcel. Foto: Keith Chambers, CC BY-SA 3.0, Wikimedia Commons.*
 
 | Niveau | Wat | Bijeengehouden door |
 | :-- | :-- | :-- |
@@ -103,56 +121,59 @@ Negen aminozuren zijn essentieel: die kan het lichaam niet zelf maken en moeten 
 
 In een alfa-helix vormt de C=O van een aminozuur een waterstofbrug met de N–H van het aminozuur vier plaatsen verder in dezelfde keten. In een bèta-sheet liggen stukken keten naast elkaar (parallel of antiparallel) en lopen de waterstofbruggen tussen die stukken. De belangrijkste drijvende kracht van de tertiaire vouwing is het hydrofobe effect: apolaire zijketens verzamelen zich in de kern, weg van het water. Disulfidebruggen tussen twee cysteïnes zijn de enige covalente bindingen die de vouwing vastzetten.
 
-**Voorbeeld: sikkelcelanemie.** In β-globine staat op positie 6 valine in plaats van glutamaat. Die ene ruil in de primaire structuur legt een hydrofoob plekje op het oppervlak. In de zuurstofarme vorm haken hemoglobinemoleculen daardoor aan elkaar tot vezels, en de rode bloedcel wordt sikkelvormig.
+> [!VOORBEELD] Voorbeeld: sikkelcelanemie
+> In β-globine staat op positie 6 {rood:valine in plaats van glutamaat}. Die ene ruil in de primaire structuur legt een hydrofoob plekje op het oppervlak. In de zuurstofarme vorm haken hemoglobinemoleculen daardoor aan elkaar tot vezels, en de rode bloedcel wordt sikkelvormig.
 
-**Veelgemaakte fouten.**
+> [!LET OP] Veelgemaakte fouten
+> - De secundaire structuur toeschrijven aan zijketens; het gaat om de backbone.
+> - Denken dat elk eiwit een quaternaire structuur heeft; alleen eiwitten met meer dan één keten (hemoglobine, LDH) hebben die.
 
-- De secundaire structuur toeschrijven aan zijketens; het gaat om de backbone.
-- Denken dat elk eiwit een quaternaire structuur heeft; alleen eiwitten met meer dan één keten (hemoglobine, LDH) hebben die.
-
-**Controlevragen**
-
-1. Welke bindingen verbreek je als je een eiwit kookt, en welke niet?
-2. Leg uit waarom één aminozuurverandering de functie van een eiwit kan veranderen.
-3. Hoeveel subeenheden heeft hemoglobine?
+> [!VRAAG]
+> 1. Welke bindingen verbreek je als je een eiwit kookt, en welke niet?
+> 2. Leg uit waarom één aminozuurverandering de functie van een eiwit kan veranderen.
+> 3. Hoeveel subeenheden heeft hemoglobine?
 
 ### Vouwing, denaturatie en de omgeving
 
-**Kern.** Een eiwit vouwt in zijn natuurlijke omgeving in de juiste vorm. Warmte, pH, zout en oplosmiddelen kunnen die vorm verstoren (denaturatie).
+> [!KERN]
+> Een eiwit vouwt in zijn natuurlijke omgeving in de juiste vorm. Warmte, pH, zout en oplosmiddelen kunnen die vorm verstoren (denaturatie).
 
 In de cel helpen chaperonnes nieuwe of beschadigde eiwitten bij het vouwen. Bij denaturatie gaat de 3D-vorm verloren maar blijft de primaire structuur intact. Vaak is het onomkeerbaar, omdat ontvouwen eiwitten met hun hydrofobe delen aan elkaar gaan plakken.
 
 De pH bepaalt de lading van zure en basische zijketens. Bij de pH gelijk aan het iso-elektrisch punt (pI) is de nettolading nul en is het eiwit het minst oplosbaar; boven de pI is het negatief, eronder positief. Een sterke pH-verandering verbreekt ionbindingen en waterstofbruggen.
 
-**Voorbeeld.** Een protease uit wasmiddel is het actiefst bij 50 °C. Bij 70 °C denatureert het en na afkoelen blijft de activiteit laag: de denaturatie is onomkeerbaar.
+> [!VOORBEELD]
+> Een protease uit wasmiddel is het actiefst bij {groen:50 °C}. Bij {rood:70 °C} denatureert het en na afkoelen blijft de activiteit laag: de denaturatie is onomkeerbaar.
 
-**Veelgemaakte fout.** Zeggen dat bij denaturatie ‘de peptidebindingen breken’. Dat is hydrolyse, iets anders.
+> [!LET OP] Veelgemaakte fout
+> Zeggen dat bij denaturatie ‘de peptidebindingen breken’. Dat is hydrolyse, iets anders.
 
-**Controlevragen**
-
-1. Wat is de nettolading van een eiwit met pI 5 bij pH 7?
-2. Waarom vouwt een gekookt eiwit niet terug als het afkoelt?
+> [!VRAAG]
+> 1. Wat is de nettolading van een eiwit met pI 5 bij pH 7?
+> 2. Waarom vouwt een gekookt eiwit niet terug als het afkoelt?
 
 ### Regulatie, modificatie en signalering
 
-**Kern.** Cellen zetten eiwitten snel aan of uit met chemische modificaties, en geven signalen door met cascades van eiwit-eiwitinteracties.
+> [!KERN]
+> Cellen zetten eiwitten snel aan of uit met chemische modificaties, en geven signalen door met cascades van eiwit-eiwitinteracties.
 
 - **Fosforylering:** een kinase zet een fosfaatgroep op serine, threonine of tyrosine; een fosfatase haalt hem eraf. De lading en vaak de vorm veranderen, dus ook de activiteit.
 - **Andere modificaties:** glycosylering (suikers), acetylering, en het afknippen van een stuk keten bij de activatie van verteringsenzymen.
 - **Membraaneiwitten en signalen:** een hormoon bindt een receptor; bij een G-eiwitgekoppelde receptor (GPCR) wordt via een G-eiwit het enzym adenylaatcyclase actief, dat veel cAMP (second messenger) maakt. cAMP activeert proteïnekinase A, dat weer veel doeleiwitten fosforyleert. Omdat elke stap een enzym is, wordt het signaal versterkt (amplificatie).
 
-**Controlevragen**
-
-1. Waarom heeft een kleine hoeveelheid hormoon via een GPCR toch een groot effect?
-2. Welk enzym haalt een fosfaatgroep van een eiwit af?
+> [!VRAAG]
+> 1. Waarom heeft een kleine hoeveelheid hormoon via een GPCR toch een groot effect?
+> 2. Welk enzym haalt een fosfaatgroep van een eiwit af?
 
 ### Bioinformatica: van DNA naar eiwit
 
-**Kern.** Sequenties van genen en eiwitten zoek je op in databanken en vergelijk je met software; ook dat in-silico-werk is onderzoek.
+> [!KERN]
+> Sequenties van genen en eiwitten zoek je op in databanken en vergelijk je met software; ook dat in-silico-werk is onderzoek.
 
 In de les werk je met NCBI, een van de grote databanken (naast bijvoorbeeld UniProt). Je zoekt de sequentie van een eiwit op, vergelijkt die met BLAST met verwante eiwitten en kijkt welke stukken geconserveerd zijn. Zo zie je ook wat het effect kan zijn van een mutatie op het eiwit. Leg vast welke databank, welke zoekterm en welke instellingen je gebruikte, zodat iemand anders je resultaat kan herhalen.
 
-**Controlevraag.** Waarom is een aminozuur dat in alle verwante soorten hetzelfde is, waarschijnlijk belangrijk voor de functie?
+> [!VRAAG] Controlevraag
+> Waarom is een aminozuur dat in alle verwante soorten hetzelfde is, waarschijnlijk belangrijk voor de functie?
 
 ### Collegeslides in steekwoorden
 
@@ -1046,13 +1067,21 @@ Als de 3D structuur niet juist is, dan past het mogelijk niet meer!
 
 ### Transport in een groot lichaam
 
-**Kern.** Diffusie werkt alleen over korte afstanden; een groot dier heeft daarom een bloedsomloop die stoffen snel door het lichaam pompt.
+> [!KERN]
+> Diffusie werkt alleen over korte afstanden; een groot dier heeft daarom een bloedsomloop die stoffen snel door het lichaam pompt.
 
 De tijd die diffusie kost, neemt toe met het kwadraat van de afstand. Over een paar micrometer (van capillair naar cel) gaat het snel, over centimeters zou het uren tot dagen duren. Het hart pompt bloed door de vaten (bulkstroom); pas in de capillairen gaat de uitwisseling met de weefsels weer via diffusie.
 
 ### De dubbele bloedsomloop en het hart
 
-**Kern.** Zoogdieren hebben een kleine bloedsomloop (rechterkamer → longen → linkerboezem) en een grote bloedsomloop (linkerkamer → lichaam → rechterboezem).
+> [!KERN]
+> Zoogdieren hebben een kleine bloedsomloop (rechterkamer → longen → linkerboezem) en een grote bloedsomloop (linkerkamer → lichaam → rechterboezem).
+
+![Schema van de dubbele bloedsomloop: vier hartruimten P, Q, R en S en vier bloedvaten 1 tot en met 4 tussen hart, longen en lichaam.](img/toets/eiwitten-in-de-praktijk/dubbele-circulatie.svg =640x420)
+*P = rechterboezem, R = rechterkamer, Q = linkerboezem, S = linkerkamer; 1 = longslagader, 2 = longader, 3 = aorta, 4 = holle ader. Eigen figuur.*
+
+![Een opengesneden varkenshart in gehandschoende handen: je kijkt in de kamers en ziet de dikke spierwand, de binnenwand met spierbalkjes en witte peesdraden.](img/toets/eiwitten-in-de-praktijk/varkenshart.jpg =380x400)
+*Opengesneden varkenshart met de dikke spierwand. Foto: Theleftorium, CC BY-SA 3.0, Wikimedia Commons.*
 
 Route van het bloed, beginnend in de rechterboezem:
 
@@ -1067,18 +1096,20 @@ Kleppen tussen boezems en kamers (AV-kleppen) en bij de uitgang van de kamers (h
 
 **Hartcyclus.** In de systole trekken de kamers samen en wordt bloed weggepompt; in de diastole ontspant het hart en vult het zich.
 
-**Rekenvoorbeeld.** Hartminuutvolume = hartfrequentie × slagvolume. In rust: 70 × 70 mL = 4,9 L/min. Bij inspanning: 150 × 110 mL = 16,5 L/min.
+> [!VOORBEELD] Rekenvoorbeeld
+> Hartminuutvolume = hartfrequentie × slagvolume. In rust: 70 × 70 mL = {groen:4,9 L/min}. Bij inspanning: 150 × 110 mL = {groen:16,5 L/min}.
 
-**Veelgemaakte fout.** ‘Slagaders vervoeren zuurstofrijk bloed.’ Een slagader voert bloed van het hart af; de longslagader vervoert juist zuurstofarm bloed.
+> [!LET OP] Veelgemaakte fout
+> ‘Slagaders vervoeren zuurstofrijk bloed.’ Een slagader voert bloed van het hart af; de longslagader vervoert juist zuurstofarm bloed.
 
-**Controlevragen**
-
-1. Welke weg legt een rode bloedcel af van de holle ader tot de aorta?
-2. Bereken het slagvolume bij 18 L/min en 160 slagen per minuut.
+> [!VRAAG]
+> 1. Welke weg legt een rode bloedcel af van de holle ader tot de aorta?
+> 2. Bereken het slagvolume bij 18 L/min en 160 slagen per minuut.
 
 ### Het hartritme
 
-**Kern.** Het hart maakt zijn eigen ritme in de SA-knoop; het zenuwstelsel stelt het tempo bij.
+> [!KERN]
+> Het hart maakt zijn eigen ritme in de SA-knoop; het zenuwstelsel stelt het tempo bij.
 
 1. De SA-knoop (pacemaker) in de rechterboezem depolariseert spontaan.
 2. De impuls loopt over de boezems, die samentrekken.
@@ -1087,11 +1118,16 @@ Kleppen tussen boezems en kamers (AV-kleppen) en bij de uitgang van de kamers (h
 
 De sympathicus (noradrenaline, en adrenaline uit het bijniermerg) verhoogt de frequentie en de kracht; de parasympathicus (nervus vagus, acetylcholine) verlaagt de frequentie. Op een ECG zie je deze elektrische activiteit terug.
 
-**Controlevraag.** Wat zou er gebeuren als de AV-knoop de impuls niet vertraagt?
+> [!VRAAG] Controlevraag
+> Wat zou er gebeuren als de AV-knoop de impuls niet vertraagt?
 
 ### Bloedvaten, bloeddruk en stroomsnelheid
 
-**Kern.** De bouw van een vat past bij de druk en de functie. De druk daalt van aorta naar holle aders; de stroomsnelheid is het laagst in de capillairen, omdat hun totale doorsnede het grootst is.
+> [!KERN]
+> De bouw van een vat past bij de druk en de functie. De druk daalt van aorta naar holle aders; de stroomsnelheid is het laagst in de capillairen, omdat hun totale doorsnede het grootst is.
+
+![Twee grafieken langs de vaten van aorta tot holle aders. Boven: lijn X piekt bij de capillairen, lijn Y heeft daar juist een dal. Onder: de bloeddruk schommelt in aorta en slagaders tussen ongeveer 120 en 80 mmHg en daalt daarna tot bijna 0.](img/toets/eiwitten-in-de-praktijk/vaten-druk-snelheid.svg =618x440)
+*X = totale doorsnede van alle vaten samen, Y = stroomsnelheid. In de capillairen is de doorsnede het grootst en de snelheid het laagst. Eigen figuur.*
 
 | Vat | Bouw | Druk | Functie |
 | :-- | :-- | :-- | :-- |
@@ -1104,16 +1140,17 @@ Bloeddruk noteer je als systolisch/diastolisch, bijvoorbeeld 120/80 mmHg. Bij ee
 
 **Uitwisseling in de capillairen.** Aan het begin van een capillair is de bloeddruk hoger dan de osmotische druk van de plasma-eiwitten, dus vocht gaat het weefsel in. Aan het eind is de bloeddruk lager en gaat een deel terug. Het overschot gaat via de lymfevaten terug naar het bloed. Te weinig albumine in het bloed leidt tot oedeem.
 
-**Veelgemaakte fout.** ‘In de capillairen stroomt het bloed snel, want ze zijn smal.’ Het gaat om de totale doorsnede van alle capillairen samen, en die is enorm.
+> [!LET OP] Veelgemaakte fout
+> ‘In de capillairen stroomt het bloed snel, want ze zijn smal.’ Het gaat om de totale doorsnede van alle capillairen samen, en die is enorm.
 
-**Controlevragen**
-
-1. Waarom schommelt de druk in de aorta wel en in de capillairen niet?
-2. Waarom ontstaat oedeem als het albuminegehalte in het bloed daalt?
+> [!VRAAG]
+> 1. Waarom schommelt de druk in de aorta wel en in de capillairen niet?
+> 2. Waarom ontstaat oedeem als het albuminegehalte in het bloed daalt?
 
 ### Bloed
 
-**Kern.** Bloed bestaat uit plasma met opgeloste stoffen en uit cellen: rode bloedcellen, witte bloedcellen en bloedplaatjes.
+> [!KERN]
+> Bloed bestaat uit plasma met opgeloste stoffen en uit cellen: rode bloedcellen, witte bloedcellen en bloedplaatjes.
 
 - Plasma (ongeveer 55%): water, zouten, plasma-eiwitten (albumine, stollingsfactoren, antilichamen), voedingsstoffen, hormonen, afvalstoffen.
 - Rode bloedcellen: vervoer van O₂ (en deels CO₂) met hemoglobine; bij zoogdieren zonder kern.
@@ -1122,7 +1159,8 @@ Bloeddruk noteer je als systolisch/diastolisch, bijvoorbeeld 120/80 mmHg. Bij ee
 
 ### Hormonen en signalering
 
-**Kern.** Cellen communiceren met signaalstoffen over korte afstand (paracrien, autocrien) of lange afstand via het bloed (endocrien). Het type receptor hangt af van de oplosbaarheid van het hormoon.
+> [!KERN]
+> Cellen communiceren met signaalstoffen over korte afstand (paracrien, autocrien) of lange afstand via het bloed (endocrien). Het type receptor hangt af van de oplosbaarheid van het hormoon.
 
 | | Wateroplosbaar hormoon | Vetoplosbaar hormoon |
 | :-- | :-- | :-- |
@@ -1133,7 +1171,8 @@ Bloeddruk noteer je als systolisch/diastolisch, bijvoorbeeld 120/80 mmHg. Bij ee
 
 De fight-or-flightreactie is een voorbeeld: adrenaline laat het hart sneller kloppen, de luchtwegen verwijden en glycogeen in de lever afbreken.
 
-**Controlevraag.** Waarom werkt adrenaline sneller dan cortisol?
+> [!VRAAG] Controlevraag
+> Waarom werkt adrenaline sneller dan cortisol?
 
 ### Collegeslides in steekwoorden
 
@@ -1911,13 +1950,18 @@ De fight-or-flightreactie is een voorbeeld: adrenaline laat het hart sneller klo
 
 ### Osmoregulatie
 
-**Kern.** Het lichaam houdt de osmolariteit van het bloed rond 290–300 mOsm/L. Water verplaatst zich door osmose naar de kant met de hoogste osmolariteit.
+> [!KERN]
+> Het lichaam houdt de osmolariteit van het bloed rond {oranje:290–300 mOsm/L}. Water verplaatst zich door osmose naar de kant met de hoogste osmolariteit.
 
 In een hypertone omgeving verliest een cel water en krimpt; in een hypotone omgeving neemt hij water op en zwelt (en kan een dierlijke cel barsten). Dieren lossen hun stikstofhoudend afval op verschillende manieren op: waterdieren scheiden vaak ammoniak uit, zoogdieren ureum, vogels en reptielen urinezuur (dat weinig water kost).
 
 ### De nier en het nefron
 
-**Kern.** Het nefron filtert het bloed en neemt daarna bijna alles wat nuttig is weer terug. Van ongeveer 180 L voorurine per dag blijft zo’n 1,5 L urine over.
+> [!KERN]
+> Het nefron filtert het bloed en neemt daarna bijna alles wat nuttig is weer terug. Van ongeveer 180 L voorurine per dag blijft zo’n 1,5 L urine over.
+
+![Schema van een nefron in nierschors en niermerg met zes genummerde delen: 1 bij het kapsel rond de glomerulus, 2 bij de kronkelige buis direct daarna, 3 bij het dalende deel van de lis, 4 bij het opstijgende deel, 5 bij de tweede kronkelige buis en 6 bij de verzamelbuis.](img/toets/eiwitten-in-de-praktijk/nefron.svg =574x440)
+*1 = kapsel van Bowman met glomerulus, 2 = proximale tubulus, 3 = dalende en 4 = opstijgende tak van de lis van Henle, 5 = distale tubulus, 6 = verzamelbuis. Eigen figuur.*
 
 | Deel | Wat gebeurt er |
 | :-- | :-- |
@@ -1930,21 +1974,21 @@ In een hypertone omgeving verliest een cel water en krimpt; in een hypotone omge
 
 Doordat de opstijgende tak zout zonder water afgeeft, ontstaat in het niermerg een oplopende zoutgradiënt (tegenstroomprincipe). In de verzamelbuis, die door dat zoute merg loopt, kan daardoor water uit de urine worden onttrokken. Ureum dat uit de verzamelbuis lekt, draagt ook bij aan de hoge osmolariteit diep in het merg. Een dier met een lange lis (zoals een woestijnmuis of kameel) kan zeer geconcentreerde urine maken.
 
-**Rekenvoorbeeld.** Filtratie 125 mL/min × 60 × 24 = 180 L per dag. Urine 1,5 L: (180 − 1,5)/180 = 99,2% van het water wordt teruggeresorbeerd.
+> [!VOORBEELD] Rekenvoorbeeld
+> Filtratie 125 mL/min × 60 × 24 {groen:= 180 L per dag}. Urine 1,5 L: (180 − 1,5)/180 = {groen:99,2%} van het water wordt teruggeresorbeerd.
 
-**Veelgemaakte fouten.**
+> [!LET OP] Veelgemaakte fouten
+> - Denken dat ADH op de lis van Henle werkt; het werkt op de verzamelbuis (en het laatste deel van de distale tubulus).
+> - Glucose in de urine bij diabetes uitleggen als ‘de nier lekt’; de transporters in de proximale tubulus zijn verzadigd.
 
-- Denken dat ADH op de lis van Henle werkt; het werkt op de verzamelbuis (en het laatste deel van de distale tubulus).
-- Glucose in de urine bij diabetes uitleggen als ‘de nier lekt’; de transporters in de proximale tubulus zijn verzadigd.
-
-**Controlevragen**
-
-1. Welk deel van het nefron is ondoorlaatbaar voor water en waarom is dat nodig?
-2. Waarom vind je bij onbehandelde diabetes glucose in de urine?
+> [!VRAAG]
+> 1. Welk deel van het nefron is ondoorlaatbaar voor water en waarom is dat nodig?
+> 2. Waarom vind je bij onbehandelde diabetes glucose in de urine?
 
 ### Hormonale regeling: ADH en RAAS
 
-**Kern.** ADH regelt vooral de osmolariteit, het RAAS vooral het bloedvolume en de bloeddruk. Samen houden ze water en zout in balans.
+> [!KERN]
+> ADH regelt vooral de osmolariteit, het RAAS vooral het bloedvolume en de bloeddruk. Samen houden ze water en zout in balans.
 
 **ADH.** Bij een hoge osmolariteit (zweten, weinig drinken) geeft de hypofyse meer ADH af. ADH laat in de verzamelbuis aquaporines in het membraan inbouwen: meer water terug, minder en geconcentreerde urine, en je krijgt dorst. Alcohol remt ADH, waardoor je meer plast.
 
@@ -1958,11 +2002,19 @@ Doordat de opstijgende tak zout zonder water afgeeft, ontstaat in het niermerg e
 
 Veel bloeddrukverlagers grijpen hier in, zoals ACE-remmers en angiotensine-receptorblokkers.
 
-**Controlevraag.** Een hardloper zweet veel en zijn bloeddruk daalt. Welke twee hormonale systemen worden actief, en wat is het effect op de urine?
+> [!VRAAG] Controlevraag
+> Een hardloper zweet veel en zijn bloeddruk daalt. Welke twee hormonale systemen worden actief, en wat is het effect op de urine?
 
 ### Longen en gaswisseling
 
-**Kern.** In de longblaasjes (alveoli) diffunderen O₂ en CO₂ over een heel dun en heel groot oppervlak tussen lucht en bloed.
+> [!KERN]
+> In de longblaasjes (alveoli) diffunderen O₂ en CO₂ over een heel dun en heel groot oppervlak tussen lucht en bloed.
+
+![Spirogram: bij rustige ademhaling schommelt het longvolume tussen 2,4 en 2,9 liter; na maximale inademing is het 5,8 liter en na maximale uitademing 1,2 liter.](img/toets/eiwitten-in-de-praktijk/spirogram.svg =626x440)
+*Spirogram met rustige ademhaling, een maximale inademing en een maximale uitademing. Eigen figuur.*
+
+![Foto van een persoon die door een mondstuk in een spirometer blaast, met een begeleider ernaast.](img/toets/eiwitten-in-de-praktijk/spirometrie.jpg =461x400)
+*Een spirometrietest. Foto: National Heart, Lung, and Blood Institute (NIH), publiek domein, Wikimedia Commons.*
 
 Lucht gaat via luchtpijp, bronchiën en bronchiolen naar de alveoli. Die hebben geen trilhaartjes, dus vuil dat zo diep komt, moet door macrofagen worden opgeruimd. Zoogdieren ademen met onderdruk: het middenrif trekt samen en zakt, de borstholte wordt groter en lucht stroomt naar binnen. Uitademen in rust is passief.
 
@@ -1972,13 +2024,16 @@ Lucht gaat via luchtpijp, bronchiën en bronchiolen naar de alveoli. Die hebben 
 | Vitale capaciteit | maximale in- min maximale uitademing | ≈ 4–5 L |
 | Restvolume | lucht die na maximaal uitademen achterblijft | ≈ 1–1,5 L |
 
-**Rekenvoorbeeld.** Een spirogram schommelt in rust tussen 2,4 en 2,9 L, de maximale inademing komt tot 5,8 L en de maximale uitademing tot 1,2 L. Teugvolume = 0,5 L; vitale capaciteit = 4,6 L; restvolume = 1,2 L. Bij 12 ademhalingen per minuut is het ademminuutvolume 0,5 × 12 = 6 L/min.
+> [!VOORBEELD] Rekenvoorbeeld
+> Een spirogram schommelt in rust tussen 2,4 en 2,9 L, de maximale inademing komt tot 5,8 L en de maximale uitademing tot 1,2 L. {groen:Teugvolume = 0,5 L}; {groen:vitale capaciteit = 4,6 L}; {groen:restvolume = 1,2 L}. Bij 12 ademhalingen per minuut is het ademminuutvolume 0,5 × 12 = {groen:6 L/min}.
 
-**Controlevraag.** Waarom wordt niet alle ingeademde lucht ververst in de alveoli?
+> [!VRAAG] Controlevraag
+> Waarom wordt niet alle ingeademde lucht ververst in de alveoli?
 
 ### Transport van zuurstof en koolstofdioxide
 
-**Kern.** Hemoglobine vervoert O₂ en laat het makkelijker los waar het nodig is (Bohr-effect). CO₂ gaat vooral als bicarbonaat door het bloed.
+> [!KERN]
+> Hemoglobine vervoert O₂ en laat het makkelijker los waar het nodig is (Bohr-effect). CO₂ gaat vooral als bicarbonaat door het bloed.
 
 - Elk hemoglobinemolecuul (vier subeenheden met elk een heemgroep) bindt tot vier O₂. De binding is coöperatief: als er één O₂ zit, binden de volgende makkelijker.
 - Bohr-effect: bij een lagere pH (meer CO₂, melkzuur) daalt de affiniteit; de curve schuift naar rechts en werkende spieren krijgen extra zuurstof.
@@ -1986,14 +2041,14 @@ Lucht gaat via luchtpijp, bronchiën en bronchiolen naar de alveoli. Die hebben 
 
 ### Regeling van de ademhaling
 
-**Kern.** De ademhaling wordt vooral geregeld op het CO₂-gehalte (de pH) van het bloed, door het ademcentrum in de hersenstam.
+> [!KERN]
+> De ademhaling wordt vooral geregeld op het CO₂-gehalte (de pH) van het bloed, door het ademcentrum in de hersenstam.
 
 Een stijgend CO₂ verlaagt de pH van bloed en hersenvloeistof. Sensoren in het verlengde merg merken dat en het ademcentrum laat sneller en dieper ademen. Sensoren in de aorta en halsslagaders meten ook O₂; een laag zuurstofgehalte wordt pas bij een sterke daling een belangrijke prikkel. Dit is negatieve terugkoppeling (homeostase).
 
-**Controlevragen**
-
-1. Waarom is het Bohr-effect nuttig voor een spier die hard werkt?
-2. Wat is de belangrijkste prikkel om sneller te ademen?
+> [!VRAAG]
+> 1. Waarom is het Bohr-effect nuttig voor een spier die hard werkt?
+> 2. Wat is de belangrijkste prikkel om sneller te ademen?
 
 ### Collegeslides in steekwoorden
 
@@ -3029,7 +3084,8 @@ These sensors exert secondary control over breathing
 
 ### Bouw van het zenuwstelsel
 
-**Kern.** Het centrale zenuwstelsel (hersenen en ruggenmerg) verwerkt informatie; het perifere zenuwstelsel brengt signalen erheen en ervandaan.
+> [!KERN]
+> Het centrale zenuwstelsel (hersenen en ruggenmerg) verwerkt informatie; het perifere zenuwstelsel brengt signalen erheen en ervandaan.
 
 | Deel | Onderdelen | Functie |
 | :-- | :-- | :-- |
@@ -3043,27 +3099,37 @@ These sensors exert secondary control over breathing
 - **Hersenstam:** ademhaling, hartslag, bloeddruk en het doorgeven van signalen.
 - **Ruggenmerg:** geleiding tussen hersenen en lichaam en eenvoudige reflexen.
 
-**Voorbeeld.** Het historische geval van een spoorwegarbeider (Phineas Gage) bij wie een ijzeren staaf door de frontaalkwab ging: hij overleefde, maar zijn persoonlijkheid veranderde. Dat liet zien dat hersenfuncties regionaal gespecialiseerd zijn.
+> [!VOORBEELD]
+> Het historische geval van een spoorwegarbeider (Phineas Gage) bij wie een ijzeren staaf door de frontaalkwab ging: hij overleefde, maar zijn persoonlijkheid veranderde. Dat liet zien dat hersenfuncties regionaal gespecialiseerd zijn.
 
-**Controlevraag.** Welk deel van het zenuwstelsel regelt je hartslag zonder dat je erover nadenkt?
+> [!VRAAG] Controlevraag
+> Welk deel van het zenuwstelsel regelt je hartslag zonder dat je erover nadenkt?
 
 ### Neuronen en gliacellen
 
-**Kern.** Een neuron ontvangt signalen met dendrieten, telt ze op bij de axonheuvel en geeft een actiepotentiaal door via het axon. Gliacellen ondersteunen de neuronen.
+> [!KERN]
+> Een neuron ontvangt signalen met dendrieten, telt ze op bij de axonheuvel en geeft een actiepotentiaal door via het axon. Gliacellen ondersteunen de neuronen.
+
+![Microscoopfoto van een donker gekleurde piramidecel met een driehoekig cellichaam en veel vertakte uitlopers.](img/toets/eiwitten-in-de-praktijk/neuron.jpg =525x400)
+*Een piramidecel met cellichaam en vertakte uitlopers. Foto: MethoxyRoxy, CC BY-SA 2.5, Wikimedia Commons.*
 
 Typen neuronen: sensorische neuronen, schakelneuronen (interneuronen) en motorische neuronen. Gliacellen: astrocyten (ondersteuning, ionbalans, bloed-hersenbarrière), oligodendrocyten (myeline in het CZS), Schwanncellen (myeline in het PZS) en microglia (afweer en opruimen).
 
 ### Rustpotentiaal en actiepotentiaal
 
-**Kern.** In rust is de binnenkant van een neuron ongeveer −70 mV. Bij een actiepotentiaal stroomt eerst Na⁺ naar binnen en daarna K⁺ naar buiten.
+> [!KERN]
+> In rust is de binnenkant van een neuron {oranje:ongeveer −70 mV}. Bij een actiepotentiaal stroomt eerst {blauw:Na⁺ naar binnen} en daarna {paars:K⁺ naar buiten}.
+
+![Grafiek van de membraanpotentiaal tegen de tijd: in rust −70 mV (E), een kleine stijging tot de drempel van −55 mV (A), een snelle stijging tot +40 mV (B), een snelle daling (C), een dip tot −80 mV (D) en terugkeer naar −70 mV.](img/toets/eiwitten-in-de-praktijk/actiepotentiaal.svg =620x440)
+*A = prikkel tot de drempel, B = depolarisatie, C = repolarisatie, D = hyperpolarisatie, E = rust. Eigen figuur.*
 
 **Rustpotentiaal.** De Na⁺/K⁺-pomp pompt 3 Na⁺ naar buiten en 2 K⁺ naar binnen. In rust staan vooral K⁺-lekkanalen open; K⁺ lekt naar buiten en grote negatieve ionen blijven binnen.
 
 **Fasen van de actiepotentiaal**
 
-1. Een prikkel depolariseert de membraan tot de drempel (≈ −55 mV).
-2. Spanningsafhankelijke Na⁺-kanalen openen: Na⁺ stroomt in, tot ≈ +40 mV (depolarisatie).
-3. Na⁺-kanalen inactiveren, K⁺-kanalen openen: K⁺ stroomt uit (repolarisatie).
+1. Een prikkel depolariseert de membraan tot de drempel {oranje:(≈ −55 mV)}.
+2. Spanningsafhankelijke Na⁺-kanalen openen: {blauw:Na⁺ stroomt in}, tot ≈ +40 mV (depolarisatie).
+3. Na⁺-kanalen inactiveren, K⁺-kanalen openen: {paars:K⁺ stroomt uit} (repolarisatie).
 4. De K⁺-kanalen sluiten traag: kort onder −70 mV (undershoot, hyperpolarisatie).
 5. Terug naar de rustpotentiaal.
 
@@ -3075,24 +3141,27 @@ Tijdens de refractaire periode kunnen de Na⁺-kanalen niet meteen opnieuw open;
 | Verloop | dooft uit met de afstand | plant zich zonder verlies voort |
 | Optellen | ja (summatie) | nee; sterkere prikkel = hogere frequentie |
 
-**Voorbeeld.** Lidocaïne blokkeert spanningsafhankelijke Na⁺-kanalen: de snelle depolarisatie blijft uit, er ontstaan geen actiepotentialen en de pijnprikkel bereikt de hersenen niet.
+> [!VOORBEELD]
+> Lidocaïne blokkeert spanningsafhankelijke Na⁺-kanalen: de snelle depolarisatie blijft uit, er ontstaan geen actiepotentialen en de pijnprikkel bereikt de hersenen niet.
 
-**Veelgemaakte fout.** ‘Een sterkere prikkel geeft een hogere piek.’ Nee: de piek is altijd even hoog; de frequentie stijgt.
+> [!LET OP] Veelgemaakte fout
+> ‘Een sterkere prikkel geeft een hogere piek.’ Nee: de piek is altijd even hoog; de frequentie stijgt.
 
-**Controlevragen**
-
-1. Welke kanalen zijn open tijdens de repolarisatie?
-2. Waarom kan een actiepotentiaal niet terug over het axon lopen?
+> [!VRAAG]
+> 1. Welke kanalen zijn open tijdens de repolarisatie?
+> 2. Waarom kan een actiepotentiaal niet terug over het axon lopen?
 
 ### Snelle geleiding: myeline
 
-**Kern.** Myeline isoleert het axon; de actiepotentiaal springt van knoop van Ranvier naar knoop (saltatoire geleiding) en gaat daardoor veel sneller.
+> [!KERN]
+> Myeline isoleert het axon; de actiepotentiaal springt van knoop van Ranvier naar knoop (saltatoire geleiding) en gaat daardoor veel sneller.
 
 Alleen in de knopen van Ranvier zitten Na⁺-kanalen en kan de membraan depolariseren. Een andere evolutionaire oplossing voor snelle geleiding is een dikker axon, zoals de reuzenaxonen van inktvissen. Bij multiple sclerose wordt de myeline in het CZS aangetast en verloopt de geleiding trager of valt uit.
 
 ### De chemische synaps
 
-**Kern.** Bij een synaps wordt het elektrische signaal omgezet in een chemisch signaal (neurotransmitter) en weer terug.
+> [!KERN]
+> Bij een synaps wordt het elektrische signaal omgezet in een chemisch signaal (neurotransmitter) en weer terug.
 
 1. De actiepotentiaal bereikt het axonuiteinde; Ca²⁺-kanalen openen.
 2. Ca²⁺ laat blaasjes met neurotransmitter versmelten met het membraan (exocytose).
@@ -3102,15 +3171,16 @@ Alleen in de knopen van Ranvier zitten Na⁺-kanalen en kan de membraan depolari
 
 **Summatie.** Eén EPSP is meestal te klein. Temporele summatie: dezelfde synaps vuurt snel achter elkaar. Ruimtelijke summatie: verschillende synapsen tegelijk. Een IPSP kan het effect van EPSP’s tenietdoen.
 
-**Rekenvoorbeeld.** Rust −70 mV, drempel −55 mV, EPSP +5 mV, IPSP −10 mV. Drie EPSP’s tegelijk: −55 mV → actiepotentiaal. Drie EPSP’s en één IPSP: −65 mV → geen actiepotentiaal.
+> [!VOORBEELD] Rekenvoorbeeld
+> Rust −70 mV, drempel −55 mV, EPSP +5 mV, IPSP −10 mV. Drie EPSP’s tegelijk: {groen:−55 mV → actiepotentiaal}. Drie EPSP’s en één IPSP: {rood:−65 mV → geen actiepotentiaal}.
 
-**Voorbeeld: antidepressiva.** SSRI’s zoals paroxetine blokkeren de heropname van serotonine; serotonine blijft langer in de spleet en de postsynaptische receptoren worden langer gestimuleerd. Veel psychoactieve stoffen werken zo op de synaps: ze bootsen een neurotransmitter na, blokkeren een receptor of beïnvloeden afgifte, afbraak of heropname.
+> [!VOORBEELD] Voorbeeld: antidepressiva
+> SSRI’s zoals paroxetine blokkeren de heropname van serotonine; serotonine blijft langer in de spleet en de postsynaptische receptoren worden langer gestimuleerd. Veel psychoactieve stoffen werken zo op de synaps: ze bootsen een neurotransmitter na, blokkeren een receptor of beïnvloeden afgifte, afbraak of heropname.
 
-**Controlevragen**
-
-1. Welk ion zorgt dat de blaasjes hun neurotransmitter afgeven?
-2. Wat is het verschil tussen temporele en ruimtelijke summatie?
-3. Wat doet een SSRI precies in de synaps?
+> [!VRAAG]
+> 1. Welk ion zorgt dat de blaasjes hun neurotransmitter afgeven?
+> 2. Wat is het verschil tussen temporele en ruimtelijke summatie?
+> 3. Wat doet een SSRI precies in de synaps?
 
 ### Collegeslides in steekwoorden
 
@@ -3736,7 +3806,8 @@ The summed effect of EPSPs and IPSPs determines whether an axon hillock will rea
 
 ### Eisen aan een afweersysteem en de eerste verdedigingslinie
 
-**Kern.** Het afweersysteem moet lichaamseigen van lichaamsvreemd onderscheiden, snel reageren en ziekteverwekkers opruimen. De eerste linie bestaat uit barrières.
+> [!KERN]
+> Het afweersysteem moet lichaamseigen van lichaamsvreemd onderscheiden, snel reageren en ziekteverwekkers opruimen. De eerste linie bestaat uit barrières.
 
 | Barrière | Voorbeelden |
 | :-- | :-- |
@@ -3746,7 +3817,11 @@ The summed effect of EPSPs and IPSPs determines whether an axon hillock will rea
 
 ### Aangeboren (innate) afweer
 
-**Kern.** De aangeboren afweer reageert snel en niet-specifiek op kenmerken die veel ziekteverwekkers delen, en heeft geen geheugen.
+> [!KERN]
+> De aangeboren afweer reageert snel en niet-specifiek op kenmerken die veel ziekteverwekkers delen, en heeft geen geheugen.
+
+![Microscoopfoto van een bloeduitstrijkje met neutrofielen met een gelobde kern, waarin kleine donkere puntjes liggen.](img/toets/eiwitten-in-de-praktijk/neutrofiel-bacterien.png =623x281)
+*Neutrofielen die bacteriën hebben opgenomen (fagocytose). Foto: Spicy, CC BY-SA 4.0, Wikimedia Commons.*
 
 Fagocyten herkennen bacteriën met Toll-like receptoren (TLR’s), die bijvoorbeeld lipopolysacchariden of flagelline herkennen. Ze nemen de bacterie op (fagocytose) en verteren hem in een lysosoom.
 
@@ -3763,16 +3838,17 @@ Daarnaast zijn er antimicrobiële eiwitten: interferonen (waarschuwen buurcellen
 
 **Ontstekingsreactie.** Mestcellen geven histamine af en macrofagen cytokinen. De bloedvaten verwijden en worden lekker: rood, warm, gezwollen en pijnlijk. Neutrofielen en monocyten komen naar de plek van infectie.
 
-**Veelgemaakte fout.** Denken dat ‘aangeboren’ betekent dat het niet effectief is. De meeste infecties worden door deze afweer al opgeruimd; ook ongewervelden hebben alleen aangeboren afweer.
+> [!LET OP] Veelgemaakte fout
+> Denken dat ‘aangeboren’ betekent dat het niet effectief is. De meeste infecties worden door deze afweer al opgeruimd; ook ongewervelden hebben alleen aangeboren afweer.
 
-**Controlevragen**
-
-1. Noem drie barrières van de eerste linie.
-2. Hoe veroorzaakt histamine de zwelling bij een ontsteking?
+> [!VRAAG]
+> 1. Noem drie barrières van de eerste linie.
+> 2. Hoe veroorzaakt histamine de zwelling bij een ontsteking?
 
 ### Adaptieve afweer: herkenning
 
-**Kern.** B- en T-cellen hebben elk een receptor voor één specifiek antigeen. De enorme diversiteit ontstaat door herschikking van gensegmenten.
+> [!KERN]
+> B- en T-cellen hebben elk een receptor voor één specifiek antigeen. De enorme diversiteit ontstaat door herschikking van gensegmenten.
 
 - **Antigeen:** molecuul dat een specifieke reactie oproept. **Epitoop:** het stukje waaraan de receptor bindt.
 - **Diversiteit:** tijdens de rijping knipt elke B- of T-cel willekeurig één V-, (D-) en J-segment aan elkaar. Bijvoorbeeld 40 V × 25 D × 6 J = 6000 zware ketens en 40 V × 5 J = 200 lichte ketens geeft 1,2 miljoen combinaties; door onnauwkeurig koppelen nog veel meer.
@@ -3780,29 +3856,32 @@ Daarnaast zijn er antimicrobiële eiwitten: interferonen (waarschuwen buurcellen
 
 ### Adaptieve afweer: T-cellen
 
-**Kern.** Cytotoxische T-cellen doden geïnfecteerde cellen die een vreemd peptide op MHC I tonen; T-helpercellen herkennen MHC II op antigeenpresenterende cellen en sturen de rest aan.
+> [!KERN]
+> Cytotoxische T-cellen doden geïnfecteerde cellen die een vreemd peptide op MHC I tonen; T-helpercellen herkennen MHC II op antigeenpresenterende cellen en sturen de rest aan.
 
-| | Cytotoxische T-cel | T-helpercel |
+| | {blauw:Cytotoxische T-cel} | {paars:T-helpercel} |
 | :-- | :-- | :-- |
-| Co-receptor | CD8 | CD4 |
-| Herkent | peptide op MHC I | peptide op MHC II |
+| Co-receptor | {blauw:CD8} | {paars:CD4} |
+| Herkent | peptide op {blauw:MHC I} | peptide op {paars:MHC II} |
 | MHC zit op | vrijwel alle cellen met een kern | antigeenpresenterende cellen (dendritische cel, macrofaag, B-cel) |
 | Actie | perforine en granzymen → apoptose van de doelcel | cytokinen die B-cellen en cytotoxische T-cellen activeren |
 
-**Veelgemaakte fout.** CD4 en CD8 omwisselen. Ezelsbruggetje: 4 × 2 = 8 en 8 × 1 = 8: CD4 hoort bij MHC II, CD8 bij MHC I.
+> [!LET OP] Veelgemaakte fout
+> CD4 en CD8 omwisselen. Ezelsbruggetje: 4 × 2 = 8 en 8 × 1 = 8: CD4 hoort bij MHC II, CD8 bij MHC I.
 
-**Controlevragen**
-
-1. Hoe ‘laat’ een virus-geïnfecteerde cel zien dat hij besmet is?
-2. Waarom ontsnapt een cel zonder MHC I toch niet altijd aan de afweer?
+> [!VRAAG]
+> 1. Hoe ‘laat’ een virus-geïnfecteerde cel zien dat hij besmet is?
+> 2. Waarom ontsnapt een cel zonder MHC I toch niet altijd aan de afweer?
 
 ### Adaptieve afweer: B-cellen en antilichamen
 
-**Kern.** Een B-cel die zijn antigeen bindt en hulp krijgt van een T-helpercel, deelt en wordt plasmacel (maakt antilichamen) of geheugencel.
+> [!KERN]
+> Een B-cel die zijn antigeen bindt en hulp krijgt van een T-helpercel, deelt en wordt plasmacel (maakt antilichamen) of geheugencel.
 
 Antilichamen werken door neutralisatie (virussen en toxines blokkeren), opsonisatie (bacteriën bedekken zodat fagocyten ze beter opnemen), agglutinatie (antigenen aan elkaar koppelen) en complementactivatie. Ze werken vooral tegen ziekteverwekkers buiten de cellen (humorale afweer); T-cellen ruimen de geïnfecteerde cellen op (cellulaire afweer).
 
-**Controlevraag.** Waarom is de T-helpercel nodig voor zowel de humorale als de cellulaire afweer?
+> [!VRAAG] Controlevraag
+> Waarom is de T-helpercel nodig voor zowel de humorale als de cellulaire afweer?
 
 ### Collegeslides in steekwoorden
 
@@ -4398,26 +4477,36 @@ The humoral response is characterized by secretion of antibodies by B cells
 
 ### Rijping en zelftolerantie
 
-**Kern.** B-cellen rijpen in het beenmerg, T-cellen in de thymus. Cellen die sterk op lichaamseigen moleculen reageren, worden daar opgeruimd.
+> [!KERN]
+> B-cellen rijpen in het beenmerg, T-cellen in de thymus. Cellen die sterk op lichaamseigen moleculen reageren, worden daar opgeruimd.
 
 Zo ontstaat zelftolerantie. Gaat dit mis, dan kan een auto-immuunziekte ontstaan (bijvoorbeeld diabetes type 1). Rijpe lymfocyten circuleren door bloed en lymfe en verzamelen zich in lymfeklieren, milt en tonsillen, waar ze antigeen tegenkomen.
 
 ### Klonale selectie en geheugen
 
-**Kern.** Alleen de lymfocyten met de passende receptor worden geactiveerd en vermeerderd (klonale selectie). Er blijven geheugencellen over, waardoor een tweede infectie sneller en sterker wordt bestreden.
+> [!KERN]
+> Alleen de lymfocyten met de passende receptor worden geactiveerd en vermeerderd (klonale selectie). Er blijven geheugencellen over, waardoor een tweede infectie sneller en sterker wordt bestreden.
 
-| | Primaire respons | Secundaire respons |
+![Grafiek van de antilichaamconcentratie op een logaritmische schaal. Na injectie met antigeen A op dag 0 een kleine piek rond dag 14. Na een tweede injectie met A en een eerste met B op dag 28: anti-A stijgt snel tot een veel hogere piek, anti-B geeft alleen een kleine piek rond dag 42.](img/toets/eiwitten-in-de-praktijk/immuunrespons.svg =640x430)
+*De tweede keer antigeen A geeft een snellere en hogere respons; antigeen B is dan nog nieuw. Eigen figuur.*
+
+| | {blauw:Primaire respons} | {paars:Secundaire respons} |
 | :-- | :-- | :-- |
 | Start | na ongeveer een week | binnen enkele dagen |
 | Hoogte | laag | veel hoger (vaak 10–100×) |
-| Klasse | eerst vooral IgM | vooral IgG |
+| Klasse | eerst vooral {blauw:IgM} | vooral {paars:IgG} |
 | Bron | naïeve B-cellen | geheugen-B-cellen |
 
-**Voorbeeld.** Een proefdier krijgt op dag 0 antigeen A en op dag 28 opnieuw A én voor het eerst B. Tegen A volgt een snelle, hoge secundaire respons; tegen B een trage, lage primaire respons. Het geheugen is specifiek.
+> [!VOORBEELD]
+> Een proefdier krijgt op dag 0 antigeen A en op dag 28 opnieuw A én voor het eerst B. Tegen A volgt een {paars:snelle, hoge secundaire respons}; tegen B een {blauw:trage, lage primaire respons}. Het geheugen is specifiek.
 
 ### Antilichamen: bouw en klassen
 
-**Kern.** Een antilichaam bestaat uit twee zware en twee lichte ketens, verbonden met disulfidebruggen. De variabele uiteinden binden het antigeen; het constante deel bepaalt de klasse.
+> [!KERN]
+> Een antilichaam bestaat uit twee zware en twee lichte ketens, verbonden met disulfidebruggen. De variabele uiteinden binden het antigeen; het constante deel bepaalt de klasse.
+
+![Schematisch IgG-antilichaam in Y-vorm: 1 wijst naar het uiteinde van een arm, 2 naar de korte buitenste keten van een arm, 3 naar de lange binnenste keten van een arm, 4 naar de stam en 5 naar de verbindingen tussen de twee lange ketens.](img/toets/eiwitten-in-de-praktijk/antilichaam.svg =536x440)
+*1 = antigeenbindingsplaats, 2 = lichte keten, 3 = zware keten, 4 = constant deel (Fc), 5 = zwavelbruggen. Eigen figuur.*
 
 | Klasse | Kenmerk |
 | :-- | :-- |
@@ -4431,9 +4520,10 @@ Zo ontstaat zelftolerantie. Gaat dit mis, dan kan een auto-immuunziekte ontstaan
 
 ### Actieve en passieve immuniteit
 
-**Kern.** Bij actieve immuniteit maakt je lichaam zelf antilichamen en geheugencellen; bij passieve immuniteit krijg je kant-en-klare antilichamen.
+> [!KERN]
+> Bij actieve immuniteit maakt je lichaam zelf antilichamen en geheugencellen; bij passieve immuniteit krijg je kant-en-klare antilichamen.
 
-| | Actief | Passief |
+| | {blauw:Actief} | {paars:Passief} |
 | :-- | :-- | :-- |
 | Natuurlijk | na een doorgemaakte infectie | IgG via de placenta, IgA via moedermelk |
 | Kunstmatig | vaccinatie | injectie met antilichamen (antiserum) |
@@ -4443,22 +4533,28 @@ Zo ontstaat zelftolerantie. Gaat dit mis, dan kan een auto-immuunziekte ontstaan
 
 ### Afstoting, bloedgroepen en transplantatie
 
-**Kern.** Bij een bloedtransfusie gaat het om antilichamen tegen bloedgroepantigenen op rode bloedcellen; bij een orgaantransplantatie vooral om T-cellen tegen vreemde MHC-moleculen.
+> [!KERN]
+> Bij een bloedtransfusie gaat het om antilichamen tegen bloedgroepantigenen op rode bloedcellen; bij een orgaantransplantatie vooral om T-cellen tegen vreemde MHC-moleculen.
+
+![Foto van een bloedgroepkaart met een rij kleine gelkolommen waarin rode bloedcellen onderin of bovenin liggen.](img/toets/eiwitten-in-de-praktijk/bloedgroep-kaart.jpg =426x400)
+*Een bloedgroepkaart, uitslag bloedgroep O. Foto: SpicyMilkBoy, CC BY-SA 4.0, Wikimedia Commons.*
 
 | Bloedgroep | Antigeen op rode bloedcel | Antilichamen in plasma | Mag rode bloedcellen krijgen van |
 | :-- | :-- | :-- | :-- |
-| A | A | anti-B | A, O |
-| B | B | anti-A | B, O |
-| AB | A en B | geen | A, B, AB, O |
-| O | geen | anti-A en anti-B | O |
+| A | A | {rood:anti-B} | {groen:A, O} |
+| B | B | {rood:anti-A} | {groen:B, O} |
+| AB | A en B | geen | {groen:A, B, AB, O} |
+| O | geen | {rood:anti-A en anti-B} | {groen:O} |
 
 Bij een transplantatie wordt gezocht naar een donor met zoveel mogelijk dezelfde MHC-moleculen (bij de mens HLA). Omdat een perfecte match zelden lukt, krijgt de ontvanger immunosuppressiva.
 
-**Veelgemaakte fout.** Bij een transfusie naar de antilichamen van de donor kijken in plaats van naar de antigenen op de donorcellen en de antilichamen van de ontvanger.
+> [!LET OP] Veelgemaakte fout
+> Bij een transfusie naar de antilichamen van de donor kijken in plaats van naar de antigenen op de donorcellen en de antilichamen van de ontvanger.
 
 ### Wanneer de afweer misgaat: allergie en kanker
 
-**Kern.** Bij een allergie reageert het afweersysteem met IgE op een onschuldig antigeen; bij kanker moet het afweersysteem tumorcellen herkennen die op eigen cellen lijken.
+> [!KERN]
+> Bij een allergie reageert het afweersysteem met IgE op een onschuldig antigeen; bij kanker moet het afweersysteem tumorcellen herkennen die op eigen cellen lijken.
 
 1. Eerste blootstelling: B-cellen maken IgE tegen het allergeen, dat zich op mestcellen zet.
 2. Volgende blootstelling: het allergeen verbindt IgE-moleculen op de mestcel.
@@ -4467,11 +4563,10 @@ Bij een transplantatie wordt gezocht naar een donor met zoveel mogelijk dezelfde
 
 NK-cellen en cytotoxische T-cellen kunnen tumorcellen doden; tumoren ontsnappen soms door minder MHC I te tonen of de afweer te remmen. Nieuwe behandelingen zetten het eigen afweersysteem weer tegen de tumor in.
 
-**Controlevragen**
-
-1. Waarom lijkt de reactie op een nieuw antigeen op dag 28 op een primaire respons?
-2. Van welke donoren mag iemand met bloedgroep B rode bloedcellen krijgen?
-3. Waarom helpt een antihistaminicum tegen hooikoorts?
+> [!VRAAG]
+> 1. Waarom lijkt de reactie op een nieuw antigeen op dag 28 op een primaire respons?
+> 2. Van welke donoren mag iemand met bloedgroep B rode bloedcellen krijgen?
+> 3. Waarom helpt een antihistaminicum tegen hooikoorts?
 
 ### Collegeslides in steekwoorden
 
@@ -4817,7 +4912,8 @@ EpiPen in case of severe allergies: vasoconstriction, bronchiodilatation, less s
 
 ### Waarom een onderzoeksplan?
 
-**Kern.** Het onderzoeksplan is je voorbereiding op een geslaagde uitvoering én je verantwoording naar de opdrachtgever.
+> [!KERN]
+> Het onderzoeksplan is je voorbereiding op een geslaagde uitvoering én je verantwoording naar de opdrachtgever.
 
 Schrijven helpt je om gestructureerd voor te bereiden, vast te leggen wat je deed en zag, en uit te leggen wat het betekent. Zo weet je wat je moet doen, werk je snel en gericht, kan jij of een ander het experiment herhalen en kun je je conclusies onderbouwen tegenover een leidinggevende of opdrachtgever.
 
@@ -4844,7 +4940,11 @@ In LU3 kies je een project: biotechnologie (bijvoorbeeld *E. coli* als eiwitfabr
 
 ### De theoretische achtergrond en de informatietrechter
 
-**Kern.** Een goede theoretische achtergrond (TA) geeft alle informatie die nodig is om het onderzoek te begrijpen, niet meer en niet minder, en loopt van algemeen naar specifiek: de trechter.
+> [!KERN]
+> Een goede theoretische achtergrond (TA) geeft alle informatie die nodig is om het onderzoek te begrijpen, niet meer en niet minder, en loopt van algemeen naar specifiek: de trechter.
+
+![Trechter met vier lagen onder elkaar, A bovenaan (breed) tot D onderaan (smal).](img/toets/eiwitten-in-de-praktijk/informatietrechter.svg =640x413)
+*Van breed en algemeen (A) naar smal en specifiek (D). Eigen figuur.*
 
 Eisen aan een goede TA:
 
@@ -4856,19 +4956,18 @@ Eisen aan een goede TA:
 
 **Structuur.** Hoofdstuk 2 met paragrafen 2.1, 2.2 en zo nodig subparagrafen 2.1.1; geen sub-sub-paragrafen. Binnen een paragraaf werk je met alinea’s.
 
-**Voorbeeld van een trechter (cashewproject).**
+> [!VOORBEELD] Voorbeeld van een trechter (cashewproject)
+> 1. Voedselallergie: wat het is en hoe IgE en mestcellen erbij betrokken zijn.
+> 2. Allergenen in cashewnoten en het allergeen van dit project.
+> 3. Eiwitproductie in *E. coli*.
+> 4. De ELISA waarmee je het eiwit aantoont, tot en met de dataverwerking.
 
-1. Voedselallergie: wat het is en hoe IgE en mestcellen erbij betrokken zijn.
-2. Allergenen in cashewnoten en het allergeen van dit project.
-3. Eiwitproductie in *E. coli*.
-4. De ELISA waarmee je het eiwit aantoont, tot en met de dataverwerking.
+> [!LET OP] Veelgemaakte fouten
+> Te breed beginnen en blijven hangen (geschiedenis van de ontdekking van antilichamen), technieken beschrijven die je niet gebruikt, en stukken letterlijk uit bronnen overnemen.
 
-**Veelgemaakte fouten.** Te breed beginnen en blijven hangen (geschiedenis van de ontdekking van antilichamen), technieken beschrijven die je niet gebruikt, en stukken letterlijk uit bronnen overnemen.
-
-**Controlevragen**
-
-1. Welke onderdelen staan in de inleiding van het onderzoeksplan?
-2. Wat betekent ‘trechteren’ in een theoretische achtergrond?
+> [!VRAAG]
+> 1. Welke onderdelen staan in de inleiding van het onderzoeksplan?
+> 2. Wat betekent ‘trechteren’ in een theoretische achtergrond?
 
 ### Collegeslides in steekwoorden
 
@@ -5072,26 +5171,29 @@ Eisen aan een goede TA:
 
 ### Doelstelling: onderzoek en experiment
 
-**Kern.** De doelstelling van het onderzoek gaat over het geheel; elk experiment heeft een eigen, kleiner doel. Samen moeten de experimentdoelen het onderzoeksdoel dekken.
+> [!KERN]
+> De doelstelling van het onderzoek gaat over het geheel; elk experiment heeft een eigen, kleiner doel. Samen moeten de experimentdoelen het onderzoeksdoel dekken.
 
 Voorbeeld: onderzoeksdoel ‘bepalen onder welke omstandigheden *S. aureus* enterotoxine maakt’; experimentdoel ‘de enterotoxineconcentratie in het medium bepalen met ELISA na 24 uur groei bij 25 en 37 °C’. Een ander voorbeeld van een experimentdoel: ethanol isoleren uit bloedplasma.
 
 ### Een goede hypothese
 
-**Kern.** Een hypothese is een op voorkennis gebaseerde verwachting van de uitkomst. Hij moet aannemelijk, gekoppeld aan het doel, specifiek en meetbaar zijn, en geen open deur.
+> [!KERN]
+> Een hypothese is een op voorkennis gebaseerde verwachting van de uitkomst. Hij moet aannemelijk, gekoppeld aan het doel, specifiek en meetbaar zijn, en geen open deur.
 
 | Hypothese | Oordeel |
 | :-- | :-- |
-| ‘Het experiment gaat lukken.’ | open deur; geen verwachting over de uitkomst |
-| ‘We kunnen het percentage CO-Hb bepalen.’ | dit is een doel, geen verwachting |
-| ‘De ethanolconcentratie ligt tussen x en y promille, omdat …’ | goed: concreet, meetbaar, onderbouwd |
-| ‘Bij 37 °C is na 24 uur meer enterotoxine dan bij 25 °C, omdat de groei sneller is.’ | goed |
+| ‘Het experiment gaat lukken.’ | {rood:open deur}; geen verwachting over de uitkomst |
+| ‘We kunnen het percentage CO-Hb bepalen.’ | dit is een doel, {rood:geen verwachting} |
+| ‘De ethanolconcentratie ligt tussen x en y promille, omdat …’ | {groen:goed}: concreet, meetbaar, onderbouwd |
+| ‘Bij 37 °C is na 24 uur meer enterotoxine dan bij 25 °C, omdat de groei sneller is.’ | {groen:goed} |
 
 Een hypothese moet ook fout kunnen blijken. Een verworpen hypothese is een resultaat, geen mislukt onderzoek.
 
 ### Bronnen zoeken en beoordelen
 
-**Kern.** Zoek betrouwbare, herleidbare bronnen: vakartikelen en vakboeken. Wikipedia is een startpunt, geen bron.
+> [!KERN]
+> Zoek betrouwbare, herleidbare bronnen: vakartikelen en vakboeken. Wikipedia is een startpunt, geen bron.
 
 - Oriënteer je breed (leerboek, Wikipedia; de Engelse versie geeft vaak betere literatuur en de vaktermen).
 - Zoek gericht in Google Scholar of Kaluga.
@@ -5100,11 +5202,12 @@ Een hypothese moet ook fout kunnen blijken. Een verworpen hypothese is een resul
 
 ### Plagiaat, citeren en parafraseren
 
-**Kern.** Alles wat niet van jou is, moet je als zodanig aangeven. Doe je dat niet, dan is het plagiaat, ook als het onbewust gebeurt.
+> [!KERN]
+> Alles wat niet van jou is, moet je als zodanig aangeven. Doe je dat niet, dan is het plagiaat, ook als het onbewust gebeurt.
 
 Uitgangspunt is het auteursrecht: intellectueel werk is automatisch beschermd, en de auteur bepaalt wie het mag kopiëren en verspreiden.
 
-| | Citeren | Parafraseren |
+| | {blauw:Citeren} | {paars:Parafraseren} |
 | :-- | :-- | :-- |
 | Wat | korte tekst letterlijk overnemen | idee van een ander in eigen woorden |
 | Aanhalingstekens | ja | nee |
@@ -5115,15 +5218,15 @@ Uitgangspunt is het auteursrecht: intellectueel werk is automatisch beschermd, e
 
 ### Duurzaamheid: SDG’s en systeemdenken
 
-**Kern.** In de maatschappelijke verantwoording laat je zien hoe je project samenhangt met duurzame ontwikkeling.
+> [!KERN]
+> In de maatschappelijke verantwoording laat je zien hoe je project samenhangt met duurzame ontwikkeling.
 
 De 17 Sustainable Development Goals van de VN (169 subdoelen, ondertekend door 193 lidstaten) lopen tot 2030. Je onderzoekt welke SDG’s je project raakt, bijvoorbeeld via de toepassing (gezondheid, voedselveiligheid) of de productie (materiaal, energie, afval). Er is vaak geen goed of fout, zolang je het onderbouwt. Systeemdenken betekent dat je naar de hele levenscyclus van een product kijkt, van grondstof tot afval; in het lab gaat de grootste impact vaak over ‘spullen’ (wegwerpplastic, koeling, chemisch afval).
 
-**Controlevragen**
-
-1. Waarom is ‘we gaan de concentratie bepalen’ geen hypothese?
-2. Wat moet je doen als je een zin van een website wilt gebruiken?
-3. Noem een SDG die past bij een project over voedselvergiftiging, en leg het verband.
+> [!VRAAG]
+> 1. Waarom is ‘we gaan de concentratie bepalen’ geen hypothese?
+> 2. Wat moet je doen als je een zin van een website wilt gebruiken?
+> 3. Noem een SDG die past bij een project over voedselvergiftiging, en leg het verband.
 
 ### Collegeslides in steekwoorden
 
@@ -5605,36 +5708,47 @@ De 17 Sustainable Development Goals van de VN (169 subdoelen, ondertekend door 1
 
 ### De experimentele opzet
 
-**Kern.** In de experimentele opzet beschrijf je de samenhang van alle experimenten: wat je doet en hoe, in welke volgorde, met welke aantallen en controles, en hoe je analyseert.
+> [!KERN]
+> In de experimentele opzet beschrijf je de samenhang van alle experimenten: wat je doet en hoe, in welke volgorde, met welke aantallen en controles, en hoe je analyseert.
 
 Per experiment beschrijf je doel, methode, controles en analyse, in doorlopende tekst.
 
-**Voorbeeld.** Om te bepalen of *S. aureus* enterotoxine maakt, wordt een kweek gecentrifugeerd en het supernatant in seriële verdunningen met ELISA onderzocht. Als positieve controle gaat een monster met zuiver enterotoxine mee, als negatieve controle niet-beënt kweekmedium. De concentraties worden met een kalibratielijn berekend.
+> [!VOORBEELD]
+> Om te bepalen of *S. aureus* enterotoxine maakt, wordt een kweek gecentrifugeerd en het supernatant in seriële verdunningen met ELISA onderzocht. Als positieve controle gaat een monster met zuiver enterotoxine mee, als negatieve controle niet-beënt kweekmedium. De concentraties worden met een kalibratielijn berekend.
 
-**Veelgemaakte fout.** De protocollen overschrijven in plaats van de samenhang en de keuzes (aantallen, controles) uit te leggen.
+> [!LET OP] Veelgemaakte fout
+> De protocollen overschrijven in plaats van de samenhang en de keuzes (aantallen, controles) uit te leggen.
 
 ### Flowschema
 
-**Kern.** Een flowschema is een visueel overzicht van de stappen van je onderzoek en van welk monster met welke techniek wordt geanalyseerd.
+> [!KERN]
+> Een flowschema is een visueel overzicht van de stappen van je onderzoek en van welk monster met welke techniek wordt geanalyseerd.
 
 Voordelen: je werkt efficiënter, je kunt anderen makkelijk uitleggen wat je doet en knelpunten worden zichtbaar. Gebruik duidelijke termen; plaatjes mogen maar zijn niet verplicht (een tekenprogramma voor biologische schema’s kan helpen).
 
-**Voorbeeld (enterotoxine):** kweek → centrifugeren → supernatant → seriële verdunningen → ELISA met standaardreeks en controles → extinctie meten → concentratie berekenen.
+> [!VOORBEELD] Voorbeeld (enterotoxine)
+> Kweek → centrifugeren → supernatant → seriële verdunningen → ELISA met standaardreeks en controles → extinctie meten → concentratie berekenen.
 
 ### Protocollen en pipetteerschema
 
-**Kern.** Een gegeven protocol is vaak geschreven voor één monster. Dat origineel gaat in de bijlage; in je plan zet je de versie die is aangepast aan jouw aantallen.
+> [!KERN]
+> Een gegeven protocol is vaak geschreven voor één monster. Dat origineel gaat in de bijlage; in je plan zet je de versie die is aangepast aan jouw aantallen.
+
+![Iemand met blauwe handschoenen pipetteert in een veiligheidskabinet met een blauwe multikanaalpipet tegelijk in een rij putjes van een microtiterplaat.](img/toets/eiwitten-in-de-praktijk/multikanaalpipet.jpg =241x400)
+*Met een multikanaalpipet vul je meerdere wells tegelijk. Foto: Siduduziwe Nxumalo, CC BY-SA 4.0, Wikimedia Commons.*
 
 1. Tel het aantal reacties: monsters + standaarden + controles (× 2 bij duplo).
 2. Neem extra: bij kleine aantallen één reactie, bij grote aantallen 10–15%.
 3. Bereken per component hoeveel er in de mastermix gaat.
 4. Maak een pipetteerschema (in Excel kun je het snel aanpassen).
 
-**Rekenvoorbeeld.** 20 monsters, 7 standaarden en 4 controles in duplo = 62 wells. Met 10–15% extra maak je mix voor ongeveer 70 reacties. Bij 100 µL per well met het tweede antilichaam 1 : 5000: 70 × 100 µL = 7,0 mL, waarvan 7000 / 5000 = 1,4 µL antilichaam. Zo’n klein volume pipetteer je beter via een tussenverdunning.
+> [!VOORBEELD] Rekenvoorbeeld
+> 20 monsters, 7 standaarden en 4 controles in duplo = 62 wells. Met 10–15% extra maak je mix voor ongeveer 70 reacties. Bij 100 µL per well met het tweede antilichaam 1 : 5000: 70 × 100 µL {groen:= 7,0 mL}, waarvan 7000 / 5000 {groen:= 1,4 µL antilichaam}. Zo’n klein volume pipetteer je beter via een tussenverdunning.
 
 ### Tijdsplanning en veiligheid
 
-**Kern.** De tijdsplanning zet het flowschema per duo in dagdelen in de tijd. De veiligheidsanalyse beschrijft per chemicalie de risico’s en maatregelen.
+> [!KERN]
+> De tijdsplanning zet het flowschema per duo in dagdelen in de tijd. De veiligheidsanalyse beschrijft per chemicalie de risico’s en maatregelen.
 
 Houd in de planning rekening met wachttijden (incubaties, overnachtkweken) en de beschikbaarheid van apparatuur. In de veiligheidsanalyse (bekend uit Biomoleculen) staan:
 
@@ -5644,10 +5758,9 @@ Houd in de planning rekening met wachttijden (incubaties, overnachtkweken) en de
 - of de stof een CMR-stof is (H340, H350, H360, H361, H362) of een zeer zorgwekkende stof (ZZS);
 - in welke categorie de stof valt; stoffen in de zwaarste categorie (explosief, H200–H205) worden niet besteld.
 
-**Controlevragen**
-
-1. Wat is het verschil tussen de experimentele opzet en een protocol?
-2. Voor hoeveel reacties maak je mastermix bij 12 monsters, 6 standaarden en 3 controles in duplo met 10% extra?
+> [!VRAAG]
+> 1. Wat is het verschil tussen de experimentele opzet en een protocol?
+> 2. Voor hoeveel reacties maak je mastermix bij 12 monsters, 6 standaarden en 3 controles in duplo met 10% extra?
 
 ### Collegeslides in steekwoorden
 
@@ -5889,7 +6002,11 @@ Houd in de planning rekening met wachttijden (incubaties, overnachtkweken) en de
 
 ### ELISA: principe en plaatindeling
 
-**Kern.** Een ELISA toont een antigeen (of antilichaam) aan met een antilichaam dat gekoppeld is aan een enzym; de kleur die het enzym maakt, is een maat voor de hoeveelheid.
+> [!KERN]
+> Een ELISA toont een antigeen (of antilichaam) aan met een antilichaam dat gekoppeld is aan een enzym; de kleur die het enzym maakt, is een maat voor de hoeveelheid.
+
+![Foto van een microtiterplaat met 96 wells: links veel wells in lichtere en donkerdere tinten blauw, rechts kleurloze wells.](img/toets/eiwitten-in-de-praktijk/elisa-plaat.jpg =567x400)
+*Een ELISA-plaat tijdens de kleurreactie. Foto: Kim.kan, CC BY-SA 4.0, Wikimedia Commons.*
 
 Bij een sandwich-ELISA zit een vangantilichaam aan de plaat. Na blokkeren (vrije plekken bezetten) en het monster bindt het antigeen; een tweede antilichaam met HRP bindt het antigeen; HRP zet TMB om in een blauw product, dat na het stoppen met zuur geel wordt en bij 450 nm wordt gemeten. Tussen elke stap wordt gewassen.
 
@@ -5897,23 +6014,29 @@ De plaat deel je logisch in: rijen met de standaardreeks (in duplo), rijen met d
 
 ### Controles: wat ze laten zien
 
-**Kern.** Zonder controles kun je een hoge of lage extinctie niet toeschrijven aan je antigeen.
+> [!KERN]
+> Zonder controles kun je een hoge of lage extinctie niet toeschrijven aan je antigeen.
 
 | Controle | Verwacht | Wat het controleert |
 | :-- | :-- | :-- |
-| Blanco (geen antigeen, geen antilichamen, wel substraat) | laag | achtergrond van plaat, buffer en substraat |
-| Zonder coating, zonder blokstap, met beide antilichamen | hoog | binding van het 2e aan het 1e antilichaam en het maximale signaal |
-| Zonder coating, met blokstap, met beide antilichamen | laag | of de blokstap werkt |
-| Antigeen zonder 1e antilichaam | laag | aspecifieke binding van het 2e antilichaam |
-| Alleen enzym-antilichaam en substraat | hoog | of het enzym (HRP) en het substraat werken |
-| Positieve controle (bekend antigeen) | hoog | of de test het antigeen kan aantonen |
-| Negatieve controle (monster zonder antigeen) | laag | of het monstermateriaal zelf signaal geeft |
+| Blanco (geen antigeen, geen antilichamen, wel substraat) | {groen:laag} | achtergrond van plaat, buffer en substraat |
+| Zonder coating, zonder blokstap, met beide antilichamen | {oranje:hoog} | binding van het 2e aan het 1e antilichaam en het maximale signaal |
+| Zonder coating, met blokstap, met beide antilichamen | {groen:laag} | of de blokstap werkt |
+| Antigeen zonder 1e antilichaam | {groen:laag} | aspecifieke binding van het 2e antilichaam |
+| Alleen enzym-antilichaam en substraat | {oranje:hoog} | of het enzym (HRP) en het substraat werken |
+| Positieve controle (bekend antigeen) | {oranje:hoog} | of de test het antigeen kan aantonen |
+| Negatieve controle (monster zonder antigeen) | {groen:laag} | of het monstermateriaal zelf signaal geeft |
 
-**Voorbeeld.** Is de negatieve controle 0,61 terwijl de blanco 0,05 is, dan is er signaal zonder antigeen (slecht blokkeren of wassen, vervuiling): ook de monsters zijn dan te hoog en niet betrouwbaar.
+> [!VOORBEELD]
+> Is de negatieve controle 0,61 terwijl de blanco 0,05 is, dan is er signaal zonder antigeen (slecht blokkeren of wassen, vervuiling): ook de monsters zijn dan te {oranje:hoog} en niet betrouwbaar.
 
 ### Kalibratielijn en concentratie
 
-**Kern.** Zet de concentratie van de standaarden (x) uit tegen de extinctie (y), gebruik alleen het lineaire deel, en reken met de vergelijking de concentratie van je monster uit. Vergeet de verdunningsfactor niet.
+> [!KERN]
+> Zet de concentratie van de standaarden (x) uit tegen de extinctie (y), gebruik alleen het lineaire deel, en reken met de vergelijking de concentratie van je monster uit. Vergeet de verdunningsfactor niet.
+
+![Grafiek van de extinctie bij 450 nm tegen de concentratie van de standaard. De punten bij 0, 25, 50, 100 en 200 ng/mL liggen op een rechte lijn y = 0,00445x + 0,056 met R² = 0,9993; het punt bij 400 ng/mL (extinctie 1,35) ligt duidelijk onder het verlengde van de lijn.](img/toets/eiwitten-in-de-praktijk/elisa-ijklijn.svg =640x430)
+*Het punt bij 400 ng/mL valt buiten het lineaire gebied en doet niet mee in de lijn. Eigen figuur.*
 
 | Standaard (ng/mL) | 0 | 25 | 50 | 100 | 200 | 400 |
 | :-- | :-: | :-: | :-: | :-: | :-: | :-: |
@@ -5921,25 +6044,30 @@ De plaat deel je logisch in: rijen met de standaardreeks (in duplo), rijen met d
 
 Bij 400 ng/mL buigt de lijn af (verzadiging); door de punten 0–200 gaat de lijn y = 0,00445x + 0,056 met R² = 0,9993.
 
-**Rekenvoorbeeld.** Monster A is 5× verdund en geeft 0,42. x = (0,42 − 0,056)/0,00445 = 81,8 ng/mL in de well; × 5 = 409 ng/mL. Een monster met extinctie 1,25 ligt buiten de standaardreeks: niet extrapoleren, maar verder verdunnen en opnieuw meten.
+> [!VOORBEELD] Rekenvoorbeeld
+> Monster A is 5× verdund en geeft 0,42. x = (0,42 − 0,056)/0,00445 = 81,8 ng/mL in de well; × 5 = {groen:409 ng/mL}. Een monster met extinctie 1,25 ligt buiten de standaardreeks: {rood:niet extrapoleren}, maar verder verdunnen en opnieuw meten.
 
 **Eisen aan de grafiek.** Logische assen met titels en eenheden, alleen het lineaire gebied, vergelijking en R² in de grafiek.
 
 ### R²: hoe goed past de lijn?
 
-**Kern.** R² is het deel van de spreiding in de y-waarden dat door de lijn wordt verklaard: R² = (SST − SSR)/SST = 1 − SSR/SST.
+> [!KERN]
+> R² is het deel van de spreiding in de y-waarden dat door de lijn wordt verklaard: R² = (SST − SSR)/SST = 1 − SSR/SST.
 
 - SST (totale kwadratensom): som van (gemeten y − gemiddelde y)².
 - SSR (residuele kwadratensom): som van (gemeten y − voorspelde y)².
 - Hoe kleiner SSR ten opzichte van SST, hoe beter de lijn past.
 
-**Rekenvoorbeeld uit de les.** Bij een reeks met SST = 0,761 en SSR = 0,027: R² = 1 − 0,027/0,761 = 0,965. De extinctie wordt dus voor 96,5% verklaard door de concentratie.
+> [!VOORBEELD] Rekenvoorbeeld uit de les
+> Bij een reeks met SST = 0,761 en SSR = 0,027: R² = 1 − 0,027/0,761 = {groen:0,965}. De extinctie wordt dus voor 96,5% verklaard door de concentratie.
 
-**Veelgemaakte fout.** Een hoge R² zien als bewijs dat je monsters goed zijn. R² zegt alleen iets over hoe goed de standaarden op de lijn liggen.
+> [!LET OP] Veelgemaakte fout
+> Een hoge R² zien als bewijs dat je monsters goed zijn. R² zegt alleen iets over hoe goed de standaarden op de lijn liggen.
 
 ### Meetniveaus en categorische data
 
-**Kern.** Het meetniveau bepaalt welke berekeningen en toetsen zinvol zijn.
+> [!KERN]
+> Het meetniveau bepaalt welke berekeningen en toetsen zinvol zijn.
 
 | Meetniveau | Kenmerk | Voorbeeld | Wat mag |
 | :-- | :-- | :-- | :-- |
@@ -5952,15 +6080,18 @@ Bij 400 ng/mL buigt de lijn af (verzadiging); door de punten 0–200 gaat de lij
 
 ### SDS-PAGE: eiwitten op grootte scheiden
 
-**Kern.** Met SDS en een reductor worden eiwitten ontvouwen en negatief geladen; in de gel lopen kleine eiwitten verder dan grote.
+> [!KERN]
+> Met SDS en een reductor worden eiwitten ontvouwen en negatief geladen; in de gel lopen kleine eiwitten verder dan grote.
+
+![Schets van een SDS-PAGE-gel. Laan 1: marker met banden van 250, 150, 100, 75, 50, 37, 25, 20 en 15 kDa. Laan 2: hartlysaat met meerdere banden. Laan 3: gezuiverd eiwit met één band net onder de 37 kDa-band van de marker.](img/toets/eiwitten-in-de-praktijk/sds-gel.svg =508x440)
+*Laan 1 = marker, laan 2 = hartlysaat, laan 3 = gezuiverd eiwit van ongeveer 37 kDa. Eigen figuur.*
 
 Met een marker maak je een ijklijn van log(molecuulmassa) tegen de relatieve looptafstand (Rf). Een eiwit uit meerdere subeenheden laat de massa van de losse subeenheden zien: lactaatdehydrogenase (LDH, ongeveer 140 kDa) geeft een band van ongeveer 35 kDa, omdat het een tetrameer is.
 
-**Controlevragen**
-
-1. Waarom neem je het punt van 400 ng/mL niet mee in de lijn?
-2. Bereken de concentratie van een 10× verdund monster met extinctie 0,61.
-3. Welke toets gebruik je bij positief/negatief-uitslagen in twee groepen?
+> [!VRAAG]
+> 1. Waarom neem je het punt van 400 ng/mL niet mee in de lijn?
+> 2. Bereken de concentratie van een 10× verdund monster met extinctie 0,61.
+> 3. Welke toets gebruik je bij positief/negatief-uitslagen in twee groepen?
 
 ### Collegeslides in steekwoorden
 
@@ -6374,7 +6505,8 @@ relatie afstand-molecuulgewicht in een SDS-PAGE gel.
 
 ### Een goede microscoopfoto
 
-**Kern.** Een microscoopfoto moet scherp zijn, de juiste kleuren hebben (witbalans) en vergezeld gaan van de informatie die nodig is om hem te interpreteren.
+> [!KERN]
+> Een microscoopfoto moet scherp zijn, de juiste kleuren hebben (witbalans) en vergezeld gaan van de informatie die nodig is om hem te interpreteren.
 
 Leg altijd vast:
 
@@ -6387,9 +6519,14 @@ Leg altijd vast:
 
 ### Schaalstreep en afmetingen
 
-**Kern.** Een schaalstreep groeit mee met de foto en blijft dus kloppen, ook op een poster; een vergrotingsfactor klopt alleen bij één afdrukformaat.
+> [!KERN]
+> Een schaalstreep groeit mee met de foto en blijft dus kloppen, ook op een poster; een vergrotingsfactor klopt alleen bij één afdrukformaat.
 
-**Rekenvoorbeeld.** Op een afdruk is een schaalstreep van 50 µm 2,0 cm lang; een cel is 5,0 cm. 1 cm ≙ 25 µm, dus de cel is 125 µm. De vergroting van die afdruk is 20 000 µm / 50 µm = 400×.
+![Schets van een gekleurde coupe van hartspier met roze spiercellen en paarse kernen. Rechtsonder een schaalstreep van 50 µm. Eén cel in de derde rij is tussen twee groene strepen gemarkeerd.](img/toets/eiwitten-in-de-praktijk/schaalstreep.svg =640x427)
+*Voorbeeld van een schaalstreep rechtsonder in beeld. Eigen figuur.*
+
+> [!VOORBEELD] Rekenvoorbeeld
+> Op een afdruk is een schaalstreep van 50 µm 2,0 cm lang; een cel is 5,0 cm. 1 cm ≙ 25 µm, {groen:dus de cel is 125 µm}. De vergroting van die afdruk is 20 000 µm / 50 µm = {groen:400×}.
 
 ### Do’s en don’ts voor poster en verslag
 
@@ -6404,15 +6541,18 @@ Een goed voorbeeld uit eerdere jaren: drie seriële coupes van borstkankerweefse
 
 ### Kleuringen herkennen
 
-**Kern.** Bij een HE-kleuring kleurt hematoxyline de kernen blauw-paars en eosine het cytoplasma en bindweefsel roze.
+> [!KERN]
+> Bij een HE-kleuring kleurt hematoxyline de kernen blauw-paars en eosine het cytoplasma en bindweefsel roze.
+
+![Microscoopfoto van roze gekleurde, vertakte hartspiervezels met paarse ovale kernen.](img/toets/eiwitten-in-de-praktijk/hartspier-he.jpg =300x400)
+*Hartspier, HE-kleuring, 400×: kernen paars, spiervezels roze. Foto: Alexander G. Cheroske, CC BY-SA 4.0, Wikimedia Commons.*
 
 Hematoxyline bindt aan zure, basofiele structuren (DNA en RNA); eosine aan basische, acidofiele structuren (eiwitten in cytoplasma, spiervezels, collageen). Bij immunohistochemie maakt een antilichaam één specifiek eiwit zichtbaar, vaak bruin (DAB) met een blauwe tegenkleuring van de kernen.
 
-**Controlevragen**
-
-1. Wat is de totale vergroting bij een 10×-objectief en 10×-oculair?
-2. Waarom is een schaalstreep beter dan alleen een vergroting?
-3. Welke kleur hebben de kernen bij een HE-kleuring, en waarom?
+> [!VRAAG]
+> 1. Wat is de totale vergroting bij een 10×-objectief en 10×-oculair?
+> 2. Waarom is een schaalstreep beter dan alleen een vergroting?
+> 3. Welke kleur hebben de kernen bij een HE-kleuring, en waarom?
 
 ### Collegeslides in steekwoorden
 

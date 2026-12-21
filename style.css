@@ -2134,17 +2134,25 @@ body.focus .fc-work{grid-template-columns:minmax(0,1fr);max-width:860px;margin:0
 .vs-txt img{display:block;max-width:100%;height:auto;border:1px solid var(--line);background:var(--card)}
 .vs-txt mark{background:var(--extra-soft);color:var(--ink);box-shadow:0 0 0 1px var(--extra)}
 /* Schermafbeeldingen: klikken opent de volle grootte (op een telefoon is de tekst anders te klein). */
+/* Toetsfiguren zijn getekend voor een lichte achtergrond; doorzichtige delen blijven zo leesbaar in het donkere thema. */
+.vs-txt img[src^="img/toets/"]{background:#fff}
 .vs-txt .vs-zoom{display:block;margin:.5em 0 .9em;cursor:zoom-in;text-decoration:none}
 .vs-txt .vs-zoom img{border-radius:var(--radius)}
 .vs-txt .vs-zoom:hover img{border-color:var(--accent)}
 .vs-txt li .vs-zoom{margin:.55em 0 .8em}
 .vs-txt li{padding-left:.15em}
 .vs-txt ol>li::marker{font-weight:700;color:var(--accent)}
-/* Kaders: > [!NUT] Waar gebruik je het voor, > [!TIP], > [!LET OP]. Icoon + kleur + titel, dus kleur is
+/* Kaders: > [!KERN], > [!VOORBEELD], > [!NUT] Waar gebruik je het voor, > [!TIP], > [!LET OP], > [!VRAAG]. Icoon + kleur + titel, dus kleur is
    nooit de enige drager. Contrast tekst/achtergrond (WCAG AA): licht ≥ 14:1, titels ≥ 5:1; donker ≥ 11:1, titels ≥ 5,4:1. */
 .vs-call{--c:var(--accent);--c-z:var(--accent-soft);margin:.5em 0 1.3em;padding:12px 16px 4px;background:var(--c-z);border:1px solid color-mix(in srgb,var(--c) 35%,transparent);border-left:4px solid var(--c);border-radius:var(--radius)}
 .vs-call-tip{--c:var(--good);--c-z:var(--good-soft)}
 .vs-call-letop{--c:var(--extra);--c-z:var(--extra-soft)}
+.vs-call-voorbeeld{--c:var(--k-paars);--c-z:var(--k-paars-z)}
+.vs-call-vraag{--c:var(--k-grijs);--c-z:var(--kop)}
+/* Bijschrift: *cursief* direct onder een afbeelding. */
+.vs-txt .vs-zoom+em{display:block;margin-top:-.3em;font-size:.86rem;line-height:1.5;color:var(--muted)}
+/* DNA kraak de code heeft "Veelgemaakte fouten in Les N" als kop; de lijst eronder krijgt de let-op-kleur. */
+.vs-txt [id^="veelgemaakte-fouten-in-les"]+ul{background:var(--extra-soft);border-left:4px solid var(--extra);border-radius:var(--radius);padding:.8em 1em .6em 2.2em}
 .vs-txt .vs-call-t{display:flex;align-items:center;gap:8px;margin:0 0 .45em;font-weight:700;color:var(--c);font-size:.95rem;letter-spacing:.01em}
 .vs-call-ic{flex:none}
 .vs-call>:last-child{margin-bottom:.6em}
