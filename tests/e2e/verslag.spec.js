@@ -48,6 +48,23 @@ test("verslag: toegankelijk en niet breder dan het scherm", async ({ page }) => 
   expect(ernstig.map(v => `${v.id}: ${v.help} (${v.nodes.length}×) ${v.nodes[0]?.target}`)).toEqual([]);
 });
 
+for (const id of ["biomoleculen-labveiligheid", "de-cel", "dna-kraak-de-code", "dna-ontrafeld", "eiwitten-in-de-praktijk", "eiwitten-in-interactie"]) {
+  test(`verslag ${id}: afbeeldingen, kleuren en kaders, toegankelijk en niet te breed`, async ({ page }) => {
+    await kies(page, id);
+    await page.goto("/#/verslag");
+    await expect(page.locator("#vtekst .vs-call-kern").first()).toBeVisible();
+    await expect(page.locator("#vtekst .vs-k-groen").first()).toBeVisible();
+    const plaatje = page.locator(`#vtekst img[src^='img/toets/${id}/']`).first();
+    await plaatje.scrollIntoViewIfNeeded();
+    await expect.poll(() => plaatje.evaluate(i => i.complete && i.naturalWidth)).toBeGreaterThan(0);
+    const breed = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+    expect(breed).toBeLessThanOrEqual(1);
+    const uitslag = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21aa"]).analyze();
+    const ernstig = uitslag.violations.filter(v => ["serious", "critical"].includes(v.impact));
+    expect(ernstig.map(v => `${v.id}: ${v.help} (${v.nodes.length}×) ${v.nodes[0]?.target}`)).toEqual([]);
+  });
+}
+
 test("bioinformatica: eigen theorietab bij DNA kraak de code, met de lezer van het verslag", async ({ page }) => {
   await kies(page, "dna-kraak-de-code");
   await page.locator(".tabs [data-route=bioinformatica]").click();

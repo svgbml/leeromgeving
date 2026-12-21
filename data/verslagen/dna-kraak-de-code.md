@@ -2,9 +2,20 @@
 
 Module DNA toolbox, kraak de code · LU1 · rooster DNA\_208 · Biologie en Medisch Laboratoriumonderzoek, Avans Breda
 
-*Laatst bijgewerkt: 5 december 2026 — alle 13 lessen met slides (1 t/m 9 en 11 t/m 14) plus les 10. Deze ronde verwerkt: de toetsmededeling van 27 november (DNA technologie I kans 1 gaat over les 2 t/m 5), de verplichte ethiekpresentatie in les 10, het gastcollege bio-informatica, de periode-2-versies van de slides van les 4, 5 en 7, de extra constructieopdracht van week 3 bij les 5, en per les een lijstje veelgemaakte fouten.*
+*Laatst bijgewerkt: 21 december 2026 — afbeeldingen, kleuren en kaders toegevoegd; eerder op 5 december 2026 — alle 13 lessen met slides (1 t/m 9 en 11 t/m 14) plus les 10. Deze ronde verwerkt: de toetsmededeling van 27 november (DNA technologie I kans 1 gaat over les 2 t/m 5), de verplichte ethiekpresentatie in les 10, het gastcollege bio-informatica, de periode-2-versies van de slides van les 4, 5 en 7, de extra constructieopdracht van week 3 bij les 5, en per les een lijstje veelgemaakte fouten.*
 
 Dit document groeit mee met de module. Elke week komt de nieuwe les er onderaan bij, met dezelfde opbouw: kernbegrippen, uitgewerkte theorie, rekenvoorbeelden, de voorbereidingsvragen en de bronnen van die les. Het lesoverzicht hieronder houdt bij wat al verwerkt is.
+
+> [!TIP] Zo lees je dit verslag
+> Kleur is nooit de enige aanwijzing; de betekenis staat er altijd ook in tekst bij. Klik op een afbeelding om haar groter te openen.
+>
+> | Kleur | Betekenis |
+> |---|---|
+> | {groen:groen} | uitkomst van een berekening, of wat klopt of goed is |
+> | {rood:rood} | fout, gevaar, of een verandering (mutatie, stopcodon) |
+> | {blauw:blauw} en {paars:paars} | twee dingen die je uit elkaar moet houden, zoals forward en reverse primer |
+> | {oranje:oranje} | grenswaarde, richtwaarde of regel om te onthouden, of een knipplaats |
+> | {grijs:grijs} | kleurloos, neutraal of een tussenstuk |
 
 ## **Lesoverzicht**
 
@@ -48,7 +59,7 @@ De student beheerst gevorderde principes in (populatie)genetica, biotechnologie,
 
 ### **Toetsing**
 
-Twee schriftelijke Remindo-toetsen, in **week 4 en week 7**, met open en gesloten vragen, in het Nederlands. Het gemiddelde van beide toetsen moet **minimaal 5,5** zijn. Voor de eindopdracht moet een VLD behaald worden. Herkansingen voor toetsen en eindopdracht zijn in **week 10**.
+Twee schriftelijke Remindo-toetsen, in **week 4 en week 7**, met open en gesloten vragen, in het Nederlands. Het gemiddelde van beide toetsen moet {oranje:**minimaal 5,5**} zijn. Voor de eindopdracht moet een VLD behaald worden. Herkansingen voor toetsen en eindopdracht zijn in **week 10**.
 
   - **Remindo LU1 toets DNA technologie I** — individueel, beoordeeld met een cijfer
   - **Remindo LU1 toets DNA technologie II** — individueel, beoordeeld met een cijfer
@@ -59,7 +70,7 @@ Twee schriftelijke Remindo-toetsen, in **week 4 en week 7**, met open en geslote
 Dit staat zo in de mededeling van het docententeam van 27 november 2026, en die is leidend boven oudere overzichten.
 
   - **DNA technologie I, kans 1 gaat over de stof van les 2 tot en met les 5.** Les 1 wordt niet apart getoetst; die stof geldt als basiskennis die verondersteld wordt
-  - Je hebt **100 minuten** van het begin tot het eind van de toets. Diezelfde 100 minuten gelden voor de formatieve oefentoets in Remindo
+  - Je hebt {oranje:**100 minuten**} van het begin tot het eind van de toets. Diezelfde 100 minuten gelden voor de formatieve oefentoets in Remindo
   - De oefentoets **kijk je zelf na** en je mag hem **vijf keer** maken. Hij stond open van 29 november 12:00 uur tot 4 december 9:00 uur; de toets zelf was op vrijdagmiddag 4 december
   - Praktische tip van het docententeam: vul elk vakje in, ook met een streepje als je het antwoord niet weet. Lege vakjes geven fouten bij het nakijken, en dan kun je soms geen nieuwe poging meer doen. Laat de oefentoets ook niet open staan terwijl je laptop in stand-by gaat
 
@@ -94,11 +105,12 @@ Deze begrippen worden in Les 1 strak afgebakend en kunnen letterlijk gevraagd wo
 
   - **Ethiek** — de tak van de filosofie die zich bezighoudt met de kritische bezinning op het juiste handelen; ook wel moraalfilosofie
   - **Moraal** — het totaal aan opvattingen over handelingen die door een groep, individu of samenleving als goed of kwaad worden gezien; gevormd door normen en waarden en vaak onderdeel van een levensbeschouwing
-  - **Normen** — manieren van handelen, dus regels, die nageleefd moeten worden
-  - **Waarden** — zaken of ideeën die mensen belangrijk vinden en daarom nastreven
+  - {blauw:**Normen**} — manieren van handelen, dus regels, die nageleefd moeten worden
+  - {paars:**Waarden**} — zaken of ideeën die mensen belangrijk vinden en daarom nastreven
   - **Wetten** — normen die worden afgedwongen door het bestuur van een land
 
-De kernvraag van de les is het onderscheid tussen **mogelijkheid en wenselijkheid**: dat iets technisch kan, betekent niet dat het ook moet. Dat onderscheid is de rode draad door elke ethiekvraag in deze module.
+> [!KERN]
+> De kernvraag van de les is het onderscheid tussen **mogelijkheid en wenselijkheid**: dat iets technisch kan, betekent niet dat het ook moet. Dat onderscheid is de rode draad door elke ethiekvraag in deze module.
 
 ### **DNA-modificatie: drie voorbeelden uit de les**
 
@@ -112,10 +124,11 @@ Dit voorbeeld komt uitgebreid aan bod en is goed toetsbaar, omdat het twee versc
 
 Alfa-motorneuronen geven signalen door van het ruggenmerg naar skeletspieren. Bij SMA is het **SMN1-gen** defect of afwezig, waardoor het **SMN-eiwit** (survival motor neuron) ontbreekt en motorneuronen verloren gaan. Dat geeft problemen met ademhaling, beweging en eten. Let op het onderscheid: SMN1 en SMN2 zijn genen, SMN is het eiwit.
 
-  - **Zolgensma** — gentherapie met een adeno-geassocieerd virus serotype 9 (AAV9) dat een functionele kopie van het SMN-gen meedraagt. Let op: de slides spreken van een adenovirus, maar Zolgensma is een niet-replicerende recombinante AAV9-vector; adenovirus en adeno-geassocieerd virus zijn verschillende virusfamilies
-  - **Spinraza** — een synthetisch antisense-oligonucleotide dat bindt aan SMN2. SMN2 is bij SMA niet aangedaan, maar levert door incorrecte splicing nauwelijks functioneel eiwit. Spinraza herstelt de splicing, waardoor exon 7 wel wordt meegenomen en het SMN2-gen alsnog functioneel SMN-eiwit oplevert dat het ontbrekende SMN1 deels vervangt. SMN2 levert minder eiwit op dan SMN1 en Spinraza moet elke vier maanden geïnjecteerd worden
+  - {blauw:**Zolgensma**} — gentherapie met een adeno-geassocieerd virus serotype 9 (AAV9) dat een functionele kopie van het SMN-gen meedraagt. Let op: de slides spreken van een adenovirus, maar Zolgensma is een niet-replicerende recombinante AAV9-vector; adenovirus en adeno-geassocieerd virus zijn verschillende virusfamilies
+  - {paars:**Spinraza**} — een synthetisch antisense-oligonucleotide dat bindt aan SMN2. SMN2 is bij SMA niet aangedaan, maar levert door incorrecte splicing nauwelijks functioneel eiwit. Spinraza herstelt de splicing, waardoor exon 7 wel wordt meegenomen en het SMN2-gen alsnog functioneel SMN-eiwit oplevert dat het ontbrekende SMN1 deels vervangt. SMN2 levert minder eiwit op dan SMN1 en Spinraza moet elke vier maanden geïnjecteerd worden
 
-Kern van het verschil: Zolgensma **vervangt het ontbrekende gen**, Spinraza **repareert de splicing van een reservegen**.
+> [!KERN] Het verschil
+> Zolgensma {blauw:**vervangt het ontbrekende gen**}, Spinraza {paars:**repareert de splicing van een reservegen**}.
 
 ### **De ethiekpresentatie (Les 10)**
 
@@ -151,7 +164,7 @@ Een presentatie die alleen risico's opsomt, blijft hangen in de mogelijkheidsvra
 
 ### **Veelgemaakte fouten in Les 1**
 
-  - Normen en waarden als synoniemen gebruiken. Een norm is een gedragsregel, een waarde het achterliggende goed
+  - Normen en waarden als synoniemen gebruiken. Een {blauw:norm} is een gedragsregel, een {paars:waarde} het achterliggende goed
   - "Het kan" gebruiken als argument voor "het mag", dus mogelijkheid en wenselijkheid door elkaar halen
   - SMN1, SMN2 en SMN door elkaar gebruiken. De eerste twee zijn genen, de derde is het eiwit
   - Zolgensma een adenovirustherapie noemen. Het is een AAV9-vector, een andere virusfamilie
@@ -174,7 +187,8 @@ Een presentatie die alleen risico's opsomt, blijft hangen in de mogelijkheidsvra
 
 **Bronnen die op de slides worden aangehaald:** Boom Management, Ethiek, wat is dat; CDC over genetisch gemodificeerde muggen; PNAS 116(48):23866 over gentherapie bij SMA; Spierfonds, het verhaal van Mees; The Economist, augustus 2015 en 26 november 2018 over morele dilemma's in de life sciences.
 
-Let op: op de slide over de ethiekpresentatie staat zowel dat er in Les 10 als in Les 14 gepresenteerd wordt. Het officiële lesoverzicht houdt Les 10 aan; controleer dit bij je docent.
+> [!LET OP]
+> Op de slide over de ethiekpresentatie staat zowel dat er in Les 10 als in Les 14 gepresenteerd wordt. Het officiële lesoverzicht houdt Les 10 aan; controleer dit bij je docent.
 
 ## **Les 2 – Plasmiden**
 
@@ -266,7 +280,8 @@ Dit verschil wordt vrijwel zeker getoetst. Beide staan in de OFF-stand inactief;
 
 **Positief induceerbaar.** In de OFF-stand is de promotor inactief omdat het activatoreiwit niet kan binden. Voeg je de inducer toe, dan bindt die aan het activatoreiwit, waardoor het activatoreiwit wel aan de promotor bindt. De promotor gaat aan en transcriptie start.
 
-Ezelsbruggetje: bij negatief haal je een rem weg, bij positief zet je een gaspedaal erop.
+> [!TIP] Ezelsbruggetje
+> Bij negatief haal je een rem weg, bij positief zet je een gaspedaal erop.
 
 #### **Voorbeelden uit de slides**
 
@@ -345,29 +360,31 @@ Er zijn 3 leesramen in de 5' naar 3'-richting. Omdat DNA dubbelstrengs is, zijn 
 
 Om een CDS te vinden:
 
-1.  Zoek vanaf het eerste nucleotide naar een startcodon, ATG, eerst in frame 1, daarna frame 2, daarna frame 3.
-2.  De coderende sequentie eindigt met een stopcodon, TGA, TAA of TAG, in hetzelfde frame.
+1.  Zoek vanaf het eerste nucleotide naar een startcodon, {groen:ATG}, eerst in frame 1, daarna frame 2, daarna frame 3.
+2.  De coderende sequentie eindigt met een stopcodon, {rood:TGA, TAA of TAG}, in hetzelfde frame.
 3.  Houd er rekening mee dat startcodons ook binnen een CDS in frame kunnen voorkomen; daar coderen ze gewoon voor methionine.
 
-**De rekenregel:** tel het aantal nucleotiden voor de ATG en deel door 3. Een heel getal is frame 1, een rest van een derde is frame 2, een rest van twee derde is frame 3.
+> [!KERN] Rekenregel
+> Tel het aantal nucleotiden voor de {groen:ATG} en deel door 3. Een heel getal is frame 1, een rest van een derde is frame 2, een rest van twee derde is frame 3.
 
 #### **Uitgewerkte voorbeelden**
 
 |  |  |  |  |
 | :-: | :-: | :-: | :-: |
-| \*\*Sequentie\*\* | \*\*Nucleotiden voor ATG\*\* | \*\*Berekening\*\* | \*\*Frame\*\* |
-| 5'-ATCT ATG AAAATGGGTGCTAAC-3' | 4 | 4 / 3 = 1 rest 1 | Frame 2 |
-| 5'-CTT ATG AAAATTGGGTGCCGCTAACTGA-3' | 3 | 3 / 3 = 1 | Frame 1 |
-| 5'-GTCAC ATG CCCATTGCCTAATGCTGACTGA-3' | 5 | 5 / 3 = 1 rest 2 | Frame 3 |
-| CDS leptine, Photo51 | 57, CDS start op bp 58 | 57 / 3 = 19 | Frame 1 |
+| \*\*Sequentie\*\* | \*\*Nucleotiden voor {groen:ATG}\*\* | \*\*Berekening\*\* | \*\*Frame\*\* |
+| 5'-ATCT {groen:ATG} AAAATGGGTGCTAAC-3' | 4 | 4 / 3 = 1 rest 1 | {oranje:Frame 2} |
+| 5'-CTT {groen:ATG} AAAATTGGGTGCCGCTAACTGA-3' | 3 | 3 / 3 = 1 | {oranje:Frame 1} |
+| 5'-GTCAC {groen:ATG} CCCATTGCCTAATGCTGACTGA-3' | 5 | 5 / 3 = 1 rest 2 | {oranje:Frame 3} |
+| CDS leptine, Photo51 | 57, CDS start op bp 58 | 57 / 3 = 19 | {oranje:Frame 1} |
 
-Stopcodons om te onthouden: TAA, TAG en TGA.
+Stopcodons om te onthouden: {rood:TAA, TAG en TGA}.
 
-Valkuil: tel het aantal nucleotiden voor de A van ATG, niet de positie van de A zelf. Bij leptine start de CDS op bp 58, dus er liggen 57 nucleotiden voor: 57 gedeeld door 3 is 19, een heel getal, dus frame 1.
+> [!LET OP] Valkuil
+> Tel het aantal nucleotiden voor de A van {groen:ATG}, niet de positie van de A zelf. Bij leptine start de CDS op bp 58, dus er liggen 57 nucleotiden voor: 57 gedeeld door 3 is 19, een heel getal, dus frame 1.
 
 #### **Prokaryote nuance**
 
-In prokaryoten kan een coderende sequentie starten met ATG, GTG of TTG. In de praktijk zoek je eerst ORF's op, regio's begrensd door twee in-frame stoptripletten en lang genoeg om voor een eiwit te coderen, doorgaans meer dan 150 basen, en kies je daarbinnen het meest linkse in-frame startcodon, dat de langste voorspelde CDS oplevert. Een herkenbare RBS stroomopwaarts van de CDS, meestal minder dan 10 nucleotiden voor de start, bevestigt die CDS. Zit er juist een RBS binnen de CDS, dan kan dat op een andere start wijzen. Uiteindelijk geeft het terugvinden van vergelijkbare sequenties in geannoteerde databases de doorslag.
+In prokaryoten kan een coderende sequentie starten met {groen:ATG}, GTG of TTG. In de praktijk zoek je eerst ORF's op, regio's begrensd door twee in-frame stoptripletten en lang genoeg om voor een eiwit te coderen, doorgaans meer dan 150 basen, en kies je daarbinnen het meest linkse in-frame startcodon, dat de langste voorspelde CDS oplevert. Een herkenbare RBS stroomopwaarts van de CDS, meestal minder dan 10 nucleotiden voor de start, bevestigt die CDS. Zit er juist een RBS binnen de CDS, dan kan dat op een andere start wijzen. Uiteindelijk geeft het terugvinden van vergelijkbare sequenties in geannoteerde databases de doorslag.
 
 ### **RNA-isolatie en cDNA**
 
@@ -400,6 +417,9 @@ Deze tabel is zeer toetsbaar: je kunt per stof gevraagd worden wat hij doet.
 
 Plasmiden en inserts moeten op meerdere momenten in de kloneringsprocedure gecontroleerd worden met restrictiedigesties en Sanger-sequencing. Pas als een plasmide klopt, kweek je het op in gastheercellen.
 
+![Agarosegel onder UV-licht met meerdere banen DNA-banden naast een marker.](img/toets/dna-kraak-de-code/agarosegel.jpg =533x400)
+*Een agarosegel onder UV-licht met DNA-banden naast een marker. Foto: Mnolf, CC BY-SA 3.0, Wikimedia Commons.*
+
 #### **De drie banden van een ongeknipt plasmide**
 
 Dit is de klassieke instinker. Een ongeknipt, undigested, plasmide geeft 3 banden, omdat het in drie conformaties voorkomt:
@@ -421,8 +441,8 @@ Een plasmide is circulair. Bij n knipplaatsen krijg je n fragmenten. Het fragmen
 | \*\*Behandeling\*\* | \*\*Aantal banden\*\* | \*\*Groottes\*\* |
 | Ongeknipt | 3 | lineair, supercoiled, nicked |
 | NdeI | 1 | 5446 bp, lineair |
-| PstI | 2 | (5446 − 2328) + 943 = 4061 bp en 2328 − 943 = 1385 bp |
-| NdeI en PstI | 3 | (5446 − 2328) + 484 = 3602 bp, 943 − 484 = 459 bp, 2328 − 943 = 1385 bp |
+| PstI | 2 | (5446 − 2328) + 943 = {groen:4061 bp} en 2328 − 943 = {groen:1385 bp} |
+| NdeI en PstI | 3 | (5446 − 2328) + 484 = {groen:3602 bp}, 943 − 484 = {groen:459 bp}, 2328 − 943 = {groen:1385 bp} |
 
 #### **Voorbeeld 2: pUC19, 2686 bp, BamHI op 662, ScaI op 1590**
 
@@ -432,7 +452,7 @@ Een plasmide is circulair. Bij n knipplaatsen krijg je n fragmenten. Het fragmen
 | Ongeknipt | 3 | lineair, supercoiled, nicked |
 | BamHI | 1 | 2686 bp, lineair |
 | ScaI | 1 | 2686 bp, lineair |
-| BamHI en ScaI | 2 | (2686 − 1590) + 662 = 1758 bp en 1590 − 662 = 928 bp |
+| BamHI en ScaI | 2 | (2686 − 1590) + 662 = {groen:1758 bp} en 1590 − 662 = {groen:928 bp} |
 
 #### **Photo51-oefening met pBluescript KS(-)**
 
@@ -460,7 +480,11 @@ Chromosomaal, genomisch, DNA geeft één hoge band wanneer het ongeknipt is en e
 | Conjugatie | Overdracht van een donorbacterie naar een recipiëntbacterie via direct contact |
 | Transfectie | Vreemd DNA wordt bewust in een eukaryote cel gebracht via niet-virale methoden |
 
-Ezelsbruggetje: transformatie en conjugatie gaan over bacteriën, transfectie over eukaryoten zonder virus, transductie met virus.
+> [!TIP] Ezelsbruggetje
+> Transformatie en conjugatie gaan over bacteriën, transfectie over eukaryoten zonder virus, transductie met virus.
+
+![Petrischaal met losse witte kolonies E. coli op agar.](img/toets/dna-kraak-de-code/ecoli-kolonies.jpg =533x400)
+*Losse kolonies E. coli op een agarplaat. Foto: Gaurav, CC BY 4.0, Wikimedia Commons.*
 
 #### **De twee transformatietechnieken**
 
@@ -485,7 +509,8 @@ Waarom die twee stoffen: CaCl₂ zorgt voor kleine gaatjes in het membraan die h
 
 De meeste kloneringsvectoren kun je transformeren naar DH5-alfa, maar afhankelijk van wat je nodig hebt kies je een andere stam. De eigenschappen van een E. coli-stam bepalen waarvoor hij bruikbaar is. Je kunt niet zomaar elke E. coli-stam gebruiken om alles te kloneren.
 
-Voorbeeld: de stam DE3 bevat in zijn genoom het T7-systeem, zodat toevoegen van IPTG leidt tot productie van T7-RNA-polymerase en expressie van een insert achter een T7-promotor. De practicumstam JM109 is geen DE3-stam en heeft geen RBS.
+> [!VOORBEELD]
+> De stam DE3 bevat in zijn genoom het T7-systeem, zodat toevoegen van IPTG leidt tot productie van T7-RNA-polymerase en expressie van een insert achter een T7-promotor. De practicumstam JM109 is geen DE3-stam en heeft geen RBS.
 
 ### **Troubleshooting: de cellen brengen het gen niet tot expressie**
 
@@ -595,6 +620,9 @@ Deze vergelijking is voorbereidingsvraag VB3.1 en wordt vrijwel zeker getoetst.
 
 Dit is VB3.2. Je kunt per component gevraagd worden wat hij doet.
 
+![Thermocycler met geopend deksel en een 96-wells blok.](img/toets/dna-kraak-de-code/thermocycler.jpg =227x400)
+*Een thermocycler wisselt de temperaturen van de PCR automatisch. Foto: GFJ, CC BY-SA 4.0, Wikimedia Commons.*
+
   - FW-primer — bindt specifiek aan het doel-DNA op de template-streng; startpunt voor DNA-synthese
   - RV-primer — bindt specifiek aan het doel-DNA op de coderende streng; startpunt voor DNA-synthese
   - MgCl₂, oftewel Mg²⁺ — cofactor voor Taq-polymerase en neutraliseert de DNA-backbone
@@ -620,19 +648,21 @@ In de moleculaire biologie wordt een sequentie altijd in 5' naar 3'-richting opg
 3.  Zet de primersequenties erbij: de FW-primer bindt aan de zojuist toegevoegde complementaire streng en lees je in 5' naar 3'; de RV-primer bindt aan de streng die je ziet, maar in reverse complement en ook in 5' naar 3'
 4.  Schrijf beide primers uit in 5' naar 3'-volgorde
 
-Uitgewerkt voorbeeld. Template 5'-AGCTCTGGACCTCGGCAGTTAGCTAATCTGGACCATCT-3' (38-mer). Met een primerlengte van 10 bp wordt de forward-primer 5'-AGCTCTGGAC-3' en de reverse-primer 5'-AGATGGTCCA-3'. Let op de valkuil: de laatste tien basen zijn TGGACCATCT; alleen het complement nemen geeft ACCTGGTAGA, maar je moet ook omkeren. Het reverse complement is AGATGGTCCA
+> [!VOORBEELD] Uitgewerkt voorbeeld
+> Template 5'-AGCTCTGGACCTCGGCAGTTAGCTAATCTGGACCATCT-3' (38-mer). Met een primerlengte van 10 bp wordt de forward-primer 5'-{blauw:AGCTCTGGAC-3'} en de reverse-primer 5'-{paars:AGATGGTCCA-3'}. Let op de valkuil: de laatste tien basen zijn TGGACCATCT; alleen het complement nemen geeft {rood:ACCTGGTAGA}, maar je moet ook omkeren. Het reverse complement is AGATGGTCCA
 
-Tweede voorbeeld (VB3.4). Begint de sequentie met gtacgtagac… en eindigt op …gacgatcgactcgta, dan is FW 5'-gtacgtagac-3' en RV 5'-tacgagtcga-3': je neemt de laatste tien basen en schrijft die reverse complement.
+> [!VOORBEELD] Tweede voorbeeld (VB3.4)
+> Begint de sequentie met gtacgtagac… en eindigt op …gacgatcgactcgta, dan is FW 5'-{blauw:gtacgtagac-3'} en RV 5'-{paars:tacgagtcga-3'}: je neemt de laatste tien basen en schrijft die reverse complement.
 
 ### **De eisen aan een goede primer**
 
 Dit is de kerntabel van de les; leer hem uit je hoofd.
 
-  - Lengte — 18 tot 22 bp, maximaal 30 bp
-  - Verschil in annealingtemperatuur tussen FW en RV — maximaal 5 °C. Ta ligt bij voorkeur tussen 52 en 58 °C en mag tussen 45 en 65 °C liggen
-  - GC-clamp — vermijd meer dan 3 G's of C's in de laatste 5 basen aan het 3'-uiteinde
+  - Lengte — {oranje:18 tot 22 bp}, maximaal 30 bp
+  - Verschil in annealingtemperatuur tussen FW en RV — {oranje:maximaal 5 °C}. Ta ligt bij voorkeur tussen {oranje:52 en 58 °C} en mag tussen 45 en 65 °C liggen
+  - GC-clamp — vermijd {oranje:meer dan 3 G's of C's} in de laatste 5 basen aan het 3'-uiteinde
   - T aan het 3'-uiteinde — vermijden, want gevoeliger voor mismatching
-  - Totaal GC-gehalte — ongeveer 50%, met een minimum van 35% en een maximum van 65%
+  - Totaal GC-gehalte — {oranje:ongeveer 50%}, met een minimum van 35% en een maximum van 65%
   - Maximale ΔG aan het 3'-uiteinde — tussen −5 en −8 of −9 kcal/mol. Bij voorkeur een hogere, dus minder negatieve, ΔG aan het 3'-uiteinde dan aan het 5'-uiteinde
   - Repeats en runs — vermijd repeats zoals ATATAT en runs zoals GGGGG
   - Hairpin (palindroom) — 3'-uiteinde ΔG van −2 kcal/mol, intern ΔG van −3 kcal/mol
@@ -647,7 +677,8 @@ De Tm is de temperatuur waarbij 50% van de primers aan de template gebonden is e
 
 Die temperatuur gebruiken voor amplificatie is niet efficiënt, dus neem je een lagere annealingtemperatuur. Standaard begin je 5 °C lager. De annealingtemperatuur moet zo gekozen zijn dat de primers met hoge efficiëntie binden op de plek waarvoor ze ontworpen zijn, maar niet op andere plekken.
 
-Vuistregel: Tm = 2 × (aantal A + T) + 4 × (aantal G + C), en Ta = Tm − 5 °C.
+> [!KERN] Vuistregel
+> Tm = {oranje:2 × (aantal A + T) + 4 × (aantal G + C)}, en {oranje:Ta = Tm − 5 °C}.
 
 In de praktijk valt de Tm vaak lager uit dan berekend. Een hogere zoutconcentratie in de PCR-buffer verhoogt de Tm. De zoutgecorrigeerde formule is: Tm = 81,5 + 16,6 × log\[Na⁺\] + 0,41 × (%GC) − 675 / primerlengte.
 
@@ -666,11 +697,14 @@ G's of C's in de laatste 5 basen van de primer, dus aan het 3'-uiteinde, heten s
 
 Een GC-clamp bevordert een sterkere binding van het 3'-uiteinde aan het doel, doordat G en C onderling drie waterstofbruggen vormen in plaats van de twee tussen A en T.
 
-Maar: meer dan 3 G's of C's bevordert juist de vorming van primer-dimeren. Vandaar de bovengrens in de ontwerptabel.
+Maar: {oranje:meer dan 3 G's of C's} bevordert juist de vorming van primer-dimeren. Vandaar de bovengrens in de ontwerptabel.
 
 ### **Gibbs vrije energie (ΔG)**
 
 ΔG is een maat voor de spontaniteit van een reactie. De stabiliteit van primerbinding wordt uitgedrukt in de ΔG-waarde: de energie die nodig is om de structuur te verbreken.
+
+![Twee panelen met elk een lijn van de ΔG per pentameer van 5' naar 3'; links loopt de lijn van sterk negatief naar minder negatief, rechts omgekeerd.](img/toets/dna-kraak-de-code/l23-dg-interne-stabiliteit.svg =640x310)
+*Primer X heeft een stabiel 5'-uiteinde en een instabiel 3'-uiteinde: gunstig. Bij primer Y is het omgekeerd, met risico op false priming. Eigen figuur.*
 
   - Een grote negatieve ΔG betekent een stabiele binding: de producten hebben minder vrije energie en zijn stabieler, dus er is een hogere temperatuur nodig om de binding te verbreken
   - Bij binding van vrije primers aan de template komt energie vrij (ΔG); om die binding te verbreken is diezelfde energie nodig
@@ -686,7 +720,8 @@ Je berekent ΔG voor alle pentameren in een primer en zet die uit in een grafiek
   - Slecht functionerende primers hebben een stabiel 3'-uiteinde: de basenparingen bij en op het 3'-uiteinde met niet-doelsequenties zijn stabiel genoeg om synthese te starten. Dat geeft false priming en een hoog risico op primer-dimeervorming
   - Goed functionerende primers hebben een enigszins stabiel 5'-uiteinde en een instabiel 3'-uiteinde: basenparingen met niet-doelsequenties zijn dan niet stabiel genoeg om synthese te starten
 
-Kortom: een hogere, dus minder negatieve, ΔG op het 3'-uiteinde ten opzichte van het 5'-uiteinde is het beste. Stabiel betekent sterk negatief, dus een stabiel 5'-uiteinde heeft de laagste ΔG en een instabiel 3'-uiteinde de hoogste. Sommige slides en websites draaien dit om; de regel van Rychlik, die in deze les als bron wordt genoemd, is stabiel 5' en instabiel 3'
+> [!KERN] Kortom
+> Een hogere, dus minder negatieve, ΔG op het 3'-uiteinde ten opzichte van het 5'-uiteinde is het beste. Stabiel betekent sterk negatief, dus een stabiel 5'-uiteinde heeft de laagste ΔG en een instabiel 3'-uiteinde de hoogste. Sommige slides en websites draaien dit om; de regel van Rychlik, die in deze les als bron wordt genoemd, is stabiel 5' en instabiel 3'
 
 ### **Secundaire structuren**
 
@@ -709,13 +744,13 @@ De PCR-opbrengst daalt bij aanwezigheid van 3'-duplexen (hairpins).
 
 Je vult de ontbrekende concentraties en volumes in met C₁ × V₁ = C₂ × V₂, bij een eindvolume van 25 µl per reactie.
 
-  - 10× PCR-buffer, 2,5 µl — eindconcentratie: 10 × 2,5 / 25 = 1×
-  - 10 mM dNTPs, eindconcentratie 0,4 mM — volume: 0,4 × 25 / 10 = 1 µl
-  - FW 5 µM, 1 µl — eindconcentratie: 5 × 1 / 25 = 0,2 µM = 200.000 pM
+  - 10× PCR-buffer, 2,5 µl — eindconcentratie: 10 × 2,5 {groen:/ 25 = 1×}
+  - 10 mM dNTPs, eindconcentratie 0,4 mM — volume: {groen:0,4 × 25 / 10 = 1 µl}
+  - FW 5 µM, 1 µl — eindconcentratie: 5 × 1 / 25 = {groen:0,2 µM = 200.000 pM}
   - RV 5 µM, 1 µl — eindconcentratie eveneens 200.000 pM
-  - MgCl₂, 2 µl, eindconcentratie 2 mM — stockconcentratie: 2 × 25 / 2 = 25 mM = 25.000.000 nM
+  - MgCl₂, 2 µl, eindconcentratie 2 mM — stockconcentratie: 2 × 25 / 2 = {groen:25 mM = 25.000.000 nM}
   - Taq DNA-polymerase \[1 U/µl\], 1 µl — aantal units = V × c = 1 U
-  - H₂O (MQ) — aanvullen tot 25 µl: 25 − (2,5 + 1 + 1 + 1 + 2 + 2,5 + 1) = 14 µl
+  - H₂O (MQ) — aanvullen tot 25 µl: 25 − (2,5 + 1 + 1 + 1 + 2 + 2,5 + 1) {groen:= 14 µl}
 
 De vier reacties zijn: 1 met cDNA, 2 met RNA (controle op DNA-contaminatie), 3 de positieve controle met humaan genomisch DNA van 50 ng/µl, en 4 de negatieve controle met MQ.
 
@@ -723,7 +758,11 @@ De vier reacties zijn: 1 met cDNA, 2 met RNA (controle op DNA-contaminatie), 3 d
 
 Zie je een bandje in de negative template control (NTC), dan zijn dat waarschijnlijk primer-dimeren: de primers kunnen niet aan de template binden, want die is er niet, en binden dan aan elkaar wanneer ze voldoende complementair zijn.
 
-Let op de grootte: primer-dimeren lopen laag op de gel, rond twee keer de primerlengte. Zie je een band ter grootte van je amplicon, dan is er eerder sprake van contaminatie.
+![Schets van een agarosegel met ladder, twee stalen, een negatieve en een positieve controle; banden op 620 en 340 bp.](img/toets/dna-kraak-de-code/gel-pcr-controles.svg =616x440)
+*De negatieve controle heeft een band van 340 bp. Primer-dimeren lopen rond 40 bp, dus dit wijst op contaminatie; de stalen kun je niet rapporteren. Eigen figuur.*
+
+> [!LET OP]
+> Let op de grootte: primer-dimeren lopen laag op de gel, rond twee keer de primerlengte. Zie je een band ter grootte van je amplicon, dan is er eerder sprake van contaminatie.
 
 ### **Veelgemaakte fouten in Les 3**
 
@@ -773,7 +812,8 @@ Voor translatie:
   - Startcodon — codeert voor het eerste aminozuur van het peptide, altijd methionine
   - Stopcodon — waar de eiwitsynthese stopt
 
-Belangrijk inzicht: de elementen die nodig zijn voor translatie liggen bínnen de elementen die nodig zijn voor transcriptie. Op het mRNA zie je achtereenvolgens 5'-UTR, startcodon, CDS, stopcodon en 3'-UTR. Diezelfde elementen heb je nodig wanneer je een gen door klonering tot expressie wilt brengen.
+> [!KERN] Belangrijk
+> De elementen die nodig zijn voor translatie liggen bínnen de elementen die nodig zijn voor transcriptie. Op het mRNA zie je achtereenvolgens 5'-UTR, startcodon, CDS, stopcodon en 3'-UTR. Diezelfde elementen heb je nodig wanneer je een gen door klonering tot expressie wilt brengen.
 
 ### **Tags en reporters**
 
@@ -852,11 +892,11 @@ Restrictie-enzymen zijn endonucleasen: bacteriële enzymen die DNA hydrolyseren 
 
 #### **Blunt en sticky ends**
 
-  - Blunt (bot) — HaeIII knipt GGCC midden door: 5'-GG CC-3' tegenover 3'-CC GG-5'
-  - Sticky met 5'-overhang — BamHI knipt GGATCC: 5'-G GATCC-3' tegenover 3'-CCTAG G-5'
-  - Sticky met 3'-overhang — PstI knipt CTGCAG: 5'-CTGCA G-3' tegenover 3'-G ACGTC-5'
+  - {grijs:Blunt (bot)} — HaeIII knipt GGCC midden door: 5'-GG CC-3' tegenover 3'-CC GG-5'
+  - {blauw:Sticky met 5'-overhang} — BamHI knipt GGATCC: 5'-G GATCC-3' tegenover 3'-CCTAG G-5'
+  - {paars:Sticky met 3'-overhang} — PstI knipt CTGCAG: 5'-CTGCA G-3' tegenover 3'-G ACGTC-5'
 
-Hoe check je of het 5' of 3' is: kijk waar de knip zit ten opzichte van de 5'- en 3'-uiteinden. Ligt de overhang aan het 5'-eind van de bovenste streng, dan is het een 5'-overhang; ligt hij aan het 3'-eind, dan een 3'-overhang. Voorbeeld uit VB4.2: SalI (GTCGAC) geeft een 5'-overhang van 4 nucleotiden, namelijk 5'-TCGA.
+Hoe check je of het 5' of 3' is: kijk waar de knip zit ten opzichte van de 5'- en 3'-uiteinden. Ligt de overhang aan het 5'-eind van de bovenste streng, dan is het een 5'-overhang; ligt hij aan het 3'-eind, dan een 3'-overhang. Voorbeeld uit VB4.2: SalI (GTCGAC) geeft een {blauw:5'-overhang van 4 nucleotiden}, namelijk 5'-TCGA.
 
 #### **Hoeveel fragmenten verwacht je?**
 
@@ -899,7 +939,8 @@ Minimale eis voor ligatie: óf een gefosforyleerde vector met een niet-gefosfory
 
 Zo'n primer bestaat uit drie delen: je doelsequentie, een spacer van als vuistregel 6 nucleotiden, en de herkenningssequentie van het restrictie-enzym.
 
-Let op bij het berekenen van de Tm: neem de spacer en de restrictiesite níét mee, want die binden in de eerste PCR-cycli nog niet aan je doel. De spacer is nodig omdat nabijheid van het uiteinde van een DNA-molecuul de digestie beïnvloedt; zorg wel dat de toegevoegde basen niet palindroom zijn en geen primer-dimeren vormen.
+> [!LET OP]
+> Let op bij het berekenen van de Tm: neem de spacer en de restrictiesite níét mee, want die binden in de eerste PCR-cycli nog niet aan je doel. De spacer is nodig omdat nabijheid van het uiteinde van een DNA-molecuul de digestie beïnvloedt; zorg wel dat de toegevoegde basen niet palindroom zijn en geen primer-dimeren vormen.
 
 #### **Oriëntatie en zelfligatie**
 
@@ -919,11 +960,15 @@ Het Klenow-fragment is een aangepaste versie van DNA-polymerase I uit E. coli wa
 
 ### **Blauw-wit screening**
 
-In aanwezigheid van IPTG wordt het lacZ-gen geïnduceerd, wat functioneel bèta-galactosidase oplevert. Dat zet X-Gal om, waardoor de kolonie blauw kleurt wanneer er géén insert geligeerd is. Zit de insert er wel in, dan is lacZ onderbroken en worden de kolonies wit.
+In aanwezigheid van IPTG wordt het lacZ-gen geïnduceerd, wat functioneel bèta-galactosidase oplevert. Dat zet X-Gal om, waardoor de kolonie {blauw:blauw kleurt} wanneer er géén insert geligeerd is. Zit de insert er wel in, dan is lacZ onderbroken en {grijs:worden de kolonies wit}.
+
+![Agarplaat met blauwe en witte bacteriekolonies na blauw-witscreening met X-gal.](img/toets/dna-kraak-de-code/blauw-wit-screening.jpg =400x400)
+*Blauw = lacZ is intact (geen insert), wit = lacZ is onderbroken (waarschijnlijk een insert). Foto: Stefan Walkowski, CC BY-SA 4.0, Wikimedia Commons.*
 
 De uitkomsten van de klassenoefening met pBluescript KS(-): op een plaat met IPTG, X-Gal en ampicilline geeft geknipt plasmide met geknipte PCR-insert blauwe én witte kolonies. Gedefosforyleerd plasmide geeft minder kolonies, eveneens blauw en wit. Niet-geknipt plasmide met PCR-fragment geeft alleen blauw, want er kan niets inligeren. Op platen zonder IPTG en X-Gal zijn alle kolonies wit, want zonder inductie en substraat is er geen kleuring.
 
-Let op: geen enkele reactie is 100% efficiënt, dus er blijft altijd een kleine hoeveelheid ongeknipt of zelfgeligeerd plasmide over.
+> [!LET OP]
+> Geen enkele reactie is 100% efficiënt, dus er blijft altijd een kleine hoeveelheid ongeknipt of zelfgeligeerd plasmide over.
 
 ### **Voorbereidingsvragen VB4.1 tot en met VB4.4**
 
@@ -990,7 +1035,8 @@ TOPO TA cloning berust op het vermogen van de complementaire basenparen adenine 
   - De meeste high-fidelity polymerasen, die je gebruikt om foutloze inserts te maken, voegen die A níét toe; ze leveren blunt ends
   - Je voegt de A alsnog toe met een mengsel van Taq-polymerase, dATPs en Taq-buffer
 
-Let op een fout in de periode-2-slides: daar staat dat de vector een **5'-T-overhang** heeft. Dat kan niet kloppen met een 3'-A aan de insert, want dan liggen de A en de T niet tegenover elkaar. De T-overhang van de TOPO-vector zit aan het **3'-uiteinde**. Dezelfde slides noemen bovendien dat topoisomerase I de uiteinden na het knippen weer religeert; dat is precies de ligase-functie die de techniek bruikbaar maakt.
+> [!LET OP]
+> Let op een fout in de periode-2-slides: daar staat dat de vector een **5'-T-overhang** heeft. Dat kan niet kloppen met een 3'-A aan de insert, want dan liggen de A en de T niet tegenover elkaar. De T-overhang van de TOPO-vector zit aan het **3'-uiteinde**. Dezelfde slides noemen bovendien dat topoisomerase I de uiteinden na het knippen weer religeert; dat is precies de ligase-functie die de techniek bruikbaar maakt.
 
 #### **Fidelity van DNA-polymerasen**
 
@@ -1041,7 +1087,8 @@ Gateway is een systeem om een insert snel in een groot aantal verschillende vect
 
 Het is een in-vitroversie van de recombinatie die plaatsvindt wanneer de lambda-faag een bacterie infecteert en zichzelf in het gastheergenoom invoegt. Het berust op recombinatie tussen attachment sites van de faag en de bacterie, attP en attB.
 
-Belangrijk: attB en attP lijken sterk op elkaar maar zijn niet identiek, en ze zijn níét complementair. De recombinatie berust niet op Watson-Crick-basenparing maar op eiwit-gemedieerde plaatsspecifieke recombinatie. De recombinase-enzymen binden aan motieven binnen attB en attP, lijnen de sites uit en katalyseren een strenguitwisseling.
+> [!KERN] Belangrijk
+> AttB en attP lijken sterk op elkaar maar zijn niet identiek, en ze zijn níét complementair. De recombinatie berust niet op Watson-Crick-basenparing maar op eiwit-gemedieerde plaatsspecifieke recombinatie. De recombinase-enzymen binden aan motieven binnen attB en attP, lijnen de sites uit en katalyseren een strenguitwisseling.
 
 #### **De BP-reactie**
 
@@ -1088,6 +1135,9 @@ Alle technieken vragen een nucleotidesequentie die aan je doel bindt. Daarboveno
 
 Doel: een leptine-fusie met EBFP2 tot expressie brengen in Addgene-plasmide 14891, isoleren via de HIS-tag, en die tag er daarna afknippen. Deze casus combineert alles uit Les 4 en 5 en is een typisch toetsvoorbeeld.
 
+![Lineair schema van RBS, His6 met ATG, TEV, leptine-CDS zonder ATG en zonder stopcodon, EBFP2 met stopcodon en terminator, met één doorlopend leesraam.](img/toets/dna-kraak-de-code/fusie-leesraam.svg =640x268)
+*De fusie heeft één startcodon (vóór de His-tag) en één stopcodon (achter EBFP2). Eigen figuur.*
+
 1.  Bepaal de plaatsing. Je wilt na het afknippen van de HIS-tag het leptine-EBFP2-fusie-eiwit overhouden, dus de TEV-site moet tussen de HIS-tag en EBFP2 liggen. Volgorde: \[promotor\]; \[RBS\]; \[HIS-tag met startcodon\]; \[TEV\]; \[CDS zonder stopcodon\]; \[EBFP2\]; \[terminator\]
 2.  Kies CDS of gen. Het is een translationele fusie, dus gebruik je de CDS om regulatie via introns of UTR's te vermijden
 3.  Zoek restrictiesites bij de TEV-site. In de buurt liggen XhoI, MsiI, BstLI, BamHI en Bsp139I; controleer welke tussen TEV en EBFP2 vallen
@@ -1095,11 +1145,11 @@ Doel: een leptine-fusie met EBFP2 tot expressie brengen in Addgene-plasmide 1489
 5.  Kies het enzym: XhoI heeft de makkelijkste site om mee te werken
 6.  Ontwerp de primers met de XhoI-site erin
 
-Het leesraam is hier de valkuil. EBFP2 begint op 4504 bp in frame 1 en het startcodon op 4399 bp ligt eveneens in frame 1. Plak je de XhoI-site direct aan het leptine-startcodon, dan krijg je een frameshift. Door één extra nucleotide tussen de restrictiesite en het startcodon te zetten herstel je het frame.
+Het leesraam is hier de valkuil. EBFP2 begint op 4504 bp in frame 1 en het startcodon op 4399 bp ligt eveneens in frame 1. Plak je de XhoI-site direct aan het leptine-startcodon, dan krijg je een {rood:frameshift}. Door één extra nucleotide tussen de restrictiesite en het startcodon te zetten herstel je het frame.
 
 Aan de andere kant moet het stopcodon van leptine weg, anders stopt de translatie voordat EBFP2 bereikt wordt. De elegantste oplossing is de laatste base van het laatste leptine-codon te verwijderen; die wordt in het leesraam vervangen door de eerste base van de XhoI-site.
 
-De resulterende primers zijn: FW 5'-AATTGA CTCGAG A ATGCATTGGGGAACCCTGT-3' en RV 5'-AATTGA CTCGAG CACCCAGGGCTGAGGTCC-3', met AATTGA als spacer en CTCGAG als XhoI-site. Het eindproduct is één fusie-eiwit, van het startcodon vlak vóór de HIS-tag tot het einde van EBFP2: His-tag::T7-tag::TEV-site::leptine::EBFP2.
+De resulterende primers zijn: FW 5'-{grijs:AATTGA} {oranje:CTCGAG} A {blauw:ATGCATTGGGGAACCCTGT-3'} en RV 5'-{grijs:AATTGA} {oranje:CTCGAG} {paars:CACCCAGGGCTGAGGTCC-3'}, met {grijs:AATTGA} als spacer en {oranje:CTCGAG} als XhoI-site. Het eindproduct is één fusie-eiwit, van het startcodon vlak vóór de HIS-tag tot het einde van EBFP2: His-tag::T7-tag::TEV-site::leptine::EBFP2.
 
 ### **Controleren of de insert goed zit**
 
@@ -1110,12 +1160,15 @@ Dit is VB5.1. Twee manieren:
 
 Insert-specifieke primers controleren de oriëntatie niet. Backbone-specifieke primers controleren de oriëntatie evenmin en zijn lastig te amplificeren bij een grote insert. Alleen oriëntatie-specifieke primers controleren wél de oriëntatie en leveren geen vals-positieve PCR-producten op.
 
+![Schematische gel met een ladder en twee lanen: laan 1 met banden van 3965 en 467 bp, laan 2 met banden van 4282 en 150 bp.](img/toets/dna-kraak-de-code/gel-orientatie-hindiii.svg =616x440)
+*HindIII-digestie: laan 1 is de forward-oriëntatie (3965 en 467 bp), laan 2 de reverse-oriëntatie (4282 en 150 bp). Eigen figuur.*
+
 #### **Restrictie-analyse na TA-cloning (VB5.2)**
 
 TA-cloning is niet-directioneel, dus de insert kan er op twee manieren in. HindIII knipt één keer in het plasmide en één keer in de insert, waardoor je de oriëntatie kunt onderscheiden:
 
-  - Forward-oriëntatie — fragmenten van 3965 bp en 467 bp
-  - Reverse-oriëntatie — fragmenten van 4282 bp en 150 bp
+  - Forward-oriëntatie — fragmenten van {blauw:3965 bp en 467 bp}
+  - Reverse-oriëntatie — fragmenten van {paars:4282 bp en 150 bp}
 
 #### **In-Fusion-analyse (VB5.3)**
 
@@ -1135,6 +1188,9 @@ In de Cas9-FOXO-oefening blijkt na de LR-reactie dat Cas9 en FOXO níét gefusee
 
 Bij les 5 staat sinds eind november een extra opdracht met drie sequentiebestanden: de vector pBAD-EBFP2 (Addgene 14891), het leptine-insert en een slideset met de uitwerking. Het is dezelfde casus als hierboven, maar nu helemaal uitgeschreven als kloneerprotocol. Daarmee is het de beste oefening voor een toetsvraag over leesramen.
 
+![Plasmidekaart met araBAD-promotor, His6-tag, TEV-site, leptine-CDS, EBFP2, ampR en ori.](img/toets/dna-kraak-de-code/plasmide-leptine-ebfp2.svg =520x440)
+*Plasmidekaart van het eindproduct. Eigen figuur.*
+
 **De opdracht.** Breng menselijk leptine in E. coli tot expressie als leptine-EBFP2-fusie-eiwit met een N-terminale His-tag en een TEV-knipplaats, dus His6::TEV::leptine::EBFP2.
 
 **Wat de vector meebrengt:**
@@ -1151,9 +1207,10 @@ Bij les 5 staat sinds eind november een extra opdracht met drie sequentiebestand
 
 **Het leesraam rond de XhoI-site.** In de vector leest het ORF daar AG GGC / TCG AGC, dus de aminozuren G-S-S. Het leptine-ORF zonder ATG begint met GAC CAG ACA, dus D-Q-T. Plak je die achter elkaar, dan krijg je G-S-S-D-Q-T en loopt het frame door. Aan de achterkant leest leptine zonder stopcodon GAC CTC AGC CCT GGG TGC (D-L-S-P-G-C) en vervolgt de vector met TCG AGC ATG (S-S-M).
 
-**De primers uit deze opdracht:** FW 5'-AGGGCTCGAGCGACCAGACACTGGCAGTC-3' en RV 5'-CATGCTCGAGCACCCAGGGCTGAGGTC-3'. De vier nucleotiden vóór de XhoI-site zijn de spacer, die het restrictie-enzym ruimte geeft om te binden. **Alleen het deel dat aan de template bindt telt mee in de Tm-berekening**, dus niet de spacer en niet de site.
+**De primers uit deze opdracht:** FW 5'-{blauw:AGGGCTCGAGCGACCAGACACTGGCAGTC-3'} en RV 5'-{paars:CATGCTCGAGCACCCAGGGCTGAGGTC-3'}. De vier nucleotiden vóór de XhoI-site zijn de spacer, die het restrictie-enzym ruimte geeft om te binden. **Alleen het deel dat aan de template bindt telt mee in de Tm-berekening**, dus niet de spacer en niet de site.
 
-Let op het verschil met de uitwerking in de les zelf: daar staat tussen de XhoI-site en het eerste leptine-codon nog een extra nucleotide (FW 5'-AATTGA CTCGAG A ATG…), omdat daar met een iets andere aansluiting en een langere spacer wordt gewerkt. Welke variant je ook volgt, de controle is dezelfde: tel na of het aantal nucleotiden tussen het ATG vóór de His-tag en het eerste insertcodon een veelvoud van drie is, en controleer dat er tot het stopcodon van EBFP2 geen stopcodon in frame staat.
+> [!LET OP]
+> Let op het verschil met de uitwerking in de les zelf: daar staat tussen de XhoI-site en het eerste leptine-codon nog een extra nucleotide (FW 5'-{grijs:AATTGA} {oranje:CTCGAG} A ATG…), omdat daar met een iets andere aansluiting en een langere spacer wordt gewerkt. Welke variant je ook volgt, de controle is dezelfde: tel na of het aantal nucleotiden tussen het ATG vóór de His-tag en het eerste insertcodon een veelvoud van drie is, en controleer dat er tot het stopcodon van EBFP2 geen stopcodon in frame staat.
 
 **De klonering in stappen:**
 
@@ -1254,6 +1311,12 @@ Belangrijk verschil met PCR: Sanger-sequencing geeft géén exponentiële toenam
 
 Elk fluorochroom zendt bij excitatie door de laser licht uit met een andere golflengte. Daardoor worden alle vier de kleuren, en dus alle vier de basen, gedetecteerd en onderscheiden in één capillaire injectie.
 
+![Sanger-chromatogram met gekleurde pieken per base](img/toets/dna-kraak-de-code/sanger-chromatogram.png =640x148)
+*Elke base geeft een piek in een eigen kleur. Afbeelding: Loris, publiek domein, Wikimedia Commons.*
+
+![Lijndiagram van de Q-waarde tegen de positie in de read; de curve stijgt steil, blijft hoog en zakt aan het eind weg. Drie gebieden zijn gemarkeerd met A, B en C.](img/toets/dna-kraak-de-code/l67-readkwaliteit.svg =640x320)
+*Q-waarde langs een read: A = rommelig begin, B = betrouwbaar deel, C = wegzakkende kwaliteit aan het eind. Eigen figuur.*
+
 De emissiespectra van de fluorochromen kunnen elkaar deels overlappen; de sequencingsoftware corrigeert dat.
 
 #### **Vier analysestappen**
@@ -1267,11 +1330,12 @@ De emissiespectra van de fluorochromen kunnen elkaar deels overlappen; de sequen
 
 Dit is de klassieke toetsvraag en de meest gemaakte fout.
 
-Je leest een Sanger-sequentiegel van onder naar boven. Het eerste dideoxynucleotide dat tijdens de reactie wordt ingebouwd zit namelijk direct aan de primer; dat is dus het kleinste fragment, het migreert het snelst door de gel of het capillair en eindigt onderaan.
+Je leest een Sanger-sequentiegel {oranje:van onder naar boven}. Het eerste dideoxynucleotide dat tijdens de reactie wordt ingebouwd zit namelijk direct aan de primer; dat is dus het kleinste fragment, het migreert het snelst door de gel of het capillair en eindigt onderaan.
 
 Van onderaf lezen geeft je de nieuw gesynthetiseerde streng in 5' naar 3'-richting. De sequentie van het template, dus de streng die gelezen is, is daarvan het reverse complement.
 
-Voorbeeld uit de les: de afgelezen sequentie is 5'-ataaaaaactcagaacggcttcgta-3'. Het template dat gesequencet werd, is dan 5'-tacgaagccgttctgagttttttat-3'.
+> [!VOORBEELD] Voorbeeld uit de les
+> De afgelezen sequentie is 5'-{blauw:ataaaaaactcagaacggcttcgta-3'}. Het template dat gesequencet werd, is dan 5'-{paars:tacgaagccgttctgagttttttat-3'}.
 
 ### **Voorbereidingsvragen VB6.1 en VB6.2**
 
@@ -1333,11 +1397,15 @@ Achtergrond, niet uit de opdracht zelf. Southern blotting is de klassieke method
 5.  Hybridiseren met een gelabelde, enkelstrengs probe die complementair is aan de gezochte sequentie
 6.  Wassen en detecteren: elk fragment dat de probe bindt geeft één hybridisatiesignaal (band)
 
-Wat een band je vertelt: de aanwezigheid van de sequentie, en via de loophoogte de grootte van het restrictiefragment waarin die sequentie zit. Dat laatste is de sleutel tot deze hele opdracht.
+> [!KERN]
+> Wat een band je vertelt: de aanwezigheid van de sequentie, en via de loophoogte de grootte van het restrictiefragment waarin die sequentie zit. Dat laatste is de sleutel tot deze hele opdracht.
 
 ### **De casus: Bt-rijst**
 
 De opdracht gebruikt figuren uit Cheng, Sardana, Kaplan en Altosaar (1998), PNAS 95: 2767–2772: Agrobacterium-transformed rice plants expressing synthetic cryIA(b) and cryIA(c) genes are highly toxic to striped stem borer and yellow stem borer.
+
+![Rijpe rijstpluimen in een rijstveld.](img/toets/dna-kraak-de-code/rijstplanten.jpg =533x400)
+*Rijpe rijstpluimen. Foto: IRRI Images (International Rice Research Institute), CC BY 2.0, Wikimedia Commons.*
 
 Rijstplanten zijn getransformeerd met Ti-plasmiden die cry1A(b) of cry1A(c) als insert hebben, zodat de plant zijn eigen insecticide aanmaakt. Op het plasmide pKHG4-cryA zitten drie elementen die je moet kennen:
 
@@ -1351,16 +1419,20 @@ Een deel van het plasmide integreert in het rijstgenoom. Per geïntegreerd pKHG-
 
 Dit is het begrip waar alles in deze les op rust. Het GUS-hybridisatiesignaal is het BamHI-fragment dat met de GUS-probe reageert. De grootte van dat fragment wordt bepaald door de afstand tussen twee dingen:
 
-  - de interne BamHI-site in het transformerende DNA, bij GUS — die ligt altijd op dezelfde plek
-  - de eerstvolgende BamHI-site in het chromosomale DNA van de plant — en die ligt per integratieplaats elders
+  - {blauw:de interne BamHI-site in het transformerende DNA}, bij GUS — die ligt altijd op dezelfde plek
+  - {paars:de eerstvolgende BamHI-site in het chromosomale DNA} van de plant — en die ligt per integratieplaats elders
 
-Één van die twee grenzen ligt dus vast en de andere niet. Daarom is de bandgrootte een directe uitlezing van waar in het genoom het DNA terecht is gekomen.
+> [!KERN] Vast en variabel
+> Één van die twee grenzen ligt dus vast en de andere niet. Daarom is de bandgrootte een directe uitlezing van waar in het genoom het DNA terecht is gekomen.
 
 ### **Deel A — Integratieplaats en aantal integraties**
 
 #### **Vraag: wat zeggen de hybridisatiesignalen in Figuur 2 over de plaats van integratie?**
 
 De grootte van de hybridisatiesignalen is verschillend per plasmide en per rijstplant. Daarom zijn de plasmidegedeelten op verschillende plaatsen geïntegreerd.
+
+![Southern blot met acht lanen; laan 1 zonder band, lanen 2 tot 5 met een of meer banden op verschillende hoogtes, lanen 6 tot 8 met elk een band op dezelfde hoogte.](img/toets/dna-kraak-de-code/southern-blot-gus.svg =640x384)
+*Laan 1 is de niet-getransformeerde controle: geen band. In laan 2 tot en met 5 staat elke band voor een integratie. In laan 6 tot en met 8 zit de band steeds op dezelfde hoogte: dat past bij een plasmide dat niet is geïntegreerd. Eigen figuur.*
 
 Waarom dat zo is: in planten verloopt integratie van T-DNA grotendeels via non-homologous end joining, dus zonder sequentiespecifieke doelplaats. Integratie op steeds dezelfde plek is daardoor niet te verwachten.
 
@@ -1372,11 +1444,15 @@ Bij de rijstplanten zijn meerdere hybridisatiesignalen te zien, die ook onderlin
 
 Breng het DNA uit de transformanten ongeknipt op gel, óf knip het met een restrictie-enzym dat niet in het plasmide knipt. Een autonoom replicerend plasmide geeft dan in alle transformanten hetzelfde hybridisatiesignaal, ter grootte van het plasmide zelf.
 
-Let op: de opdracht noemt het plasmide 8,6 kb groot, maar het antwoord noemt een signaal van 6,8 kb. Dat is een verwisseling in de opgave. De logica is wat telt: één band, in alle transformanten dezelfde, ter grootte van het hele plasmide. Geïntegreerd DNA geeft juist banden van ongelijke grootte, en vaak meer dan één.
+> [!LET OP]
+> De opdracht noemt het plasmide 8,6 kb groot, maar het antwoord noemt een signaal van 6,8 kb. Dat is een verwisseling in de opgave. De logica is wat telt: één band, in alle transformanten dezelfde, ter grootte van het hele plasmide. Geïntegreerd DNA geeft juist banden van ongelijke grootte, en vaak meer dan één.
 
 ### **Deel B — Is de expressiecassette nog intact?**
 
-Bij integratie van een Ti-plasmide vindt recombinatie (crossing-over) plaats met het chromosomale DNA. Gebeurt die crossing-over bínnen de expressiecassette promotor::cryA-ORF::terminator, dan wordt de cassette in tweeën gesplitst en is hij niet meer functioneel. Voor een biotechnoloog is het dus van belang te weten of de cassettes na integratie nog heel zijn.
+Bij integratie van een Ti-plasmide vindt recombinatie (crossing-over) plaats met het chromosomale DNA. Gebeurt die crossing-over bínnen de expressiecassette promotor::cryA-ORF::terminator, dan wordt de cassette in tweeën gesplitst en is hij {rood:niet meer functioneel}. Voor een biotechnoloog is het dus van belang te weten of de cassettes na integratie nog heel zijn.
+
+![Schematische restrictiekaart van een geïntegreerd T-DNA met promotor, cryA-ORF, terminator, hph en GUS, met HindIII-sites op 0,0 en 4,1 kb en een BamHI-site op 6,5 kb.](img/toets/dna-kraak-de-code/l67-restrictiekaart-tdna.svg =640x291)
+*HindIII knipt aan weerszijden van de cassette. Is die intact, dan is het fragment 4,1 kb. Eigen figuur.*
 
 #### **Vraag: welk enzym en welke probe gebruik je daarvoor?**
 
@@ -1384,7 +1460,10 @@ Knip met HindIII en gebruik een Cry1A(b)-probe. Is er één hybridisatiesignaal 
 
 Waarom dit werkt: HindIII snijdt aan beide zijden van de cassette, dus beide grenzen van het fragment liggen in het transformerende DNA en niet in het plantengenoom. De verwachte bandgrootte is daarmee vast en bekend. Een afwijkende grootte betekent dat één van die twee HindIII-sites verloren is gegaan, en dus dat de cassette gebroken is. Dit is het spiegelbeeld van de GUS/BamHI-opzet in Deel A: daar wilde je juist dat de tweede grens in het genoom lag, zodat de band iets zei over de plaats.
 
-Verwachte groottes in de blot van Figuur 3: 4,1 kb in laantjes 1 tot en met 13, 2,9 kb en 2,6 kb in de latere laantjes. De laantjesnummering in de legenda van de opgave loopt niet overal gelijk; ga uit van de drie verwachte groottes, niet van de exacte laantjesnummers.
+Verwachte groottes in de blot van Figuur 3: {groen:4,1 kb} in laantjes 1 tot en met 13, {rood:2,9 kb en 2,6 kb} in de latere laantjes. De laantjesnummering in de legenda van de opgave loopt niet overal gelijk; ga uit van de drie verwachte groottes, niet van de exacte laantjesnummers.
+
+![Southern blot met zes lanen na HindIII-digestie; vier lanen met een band bij 4,1 kb, een laan met twee lagere banden en een laan zonder signaal.](img/toets/dna-kraak-de-code/l67-blot-hindiii-cassette.svg =640x363)
+*Laan 1, 2 en 5: alleen de intacte cassette van 4,1 kb. Laan 3: intact én een los stuk van 2,2 kb. Laan 4: alleen kortere fragmenten, dus geen intacte cassette. Laan 6 is de niet-getransformeerde controle. Eigen figuur.*
 
 #### **Vraag: waar komen de extra, afwijkende signalen in laantjes 8 tot en met 11 vandaan?**
 
@@ -1394,13 +1473,14 @@ Dat zijn waarschijnlijk expressiecassettes waarbij de crossing-over in de casset
 
 Vijf vragen, en welke je met een Southern blot kunt beantwoorden:
 
-1.  Is het plasmide geïntegreerd of gedraagt het zich autonoom replicerend? — Ja, met Southern blotting. Een autonoom plasmide geeft één band ter grootte van het plasmide; geïntegreerd DNA geeft banden van andere en onderling verschillende groottes, en vaak meerdere.
-2.  Zit het DNA bij verschillende transformanten op dezelfde plaats in het genoom? — Ja, met Southern blotting. Verschillende bandgroottes betekenen verschillende integratieplaatsen.
-3.  Zijn de expressiecassettes intact geïntegreerd? — Ja, met Southern blotting, via de HindIII-opzet van Deel B.
-4.  Hoeveel kopieën van het transformerende DNA zijn er per celkern? — Hier is Southern blotting niet de aangewezen methode; dit los je op met real-time PCR.
-5.  Is er een verband tussen het aantal intacte cassettes en de expressie van de toxinegenen? — Niet met Southern blotting alleen. Expressie meet je met real-time PCR, Western blotting of ELISA, ondersteund door een Southern blot analyse.
+1.  Is het plasmide geïntegreerd of gedraagt het zich autonoom replicerend? — {groen:Ja}, met Southern blotting. Een autonoom plasmide geeft één band ter grootte van het plasmide; geïntegreerd DNA geeft banden van andere en onderling verschillende groottes, en vaak meerdere.
+2.  Zit het DNA bij verschillende transformanten op dezelfde plaats in het genoom? — {groen:Ja}, met Southern blotting. Verschillende bandgroottes betekenen verschillende integratieplaatsen.
+3.  Zijn de expressiecassettes intact geïntegreerd? — {groen:Ja}, met Southern blotting, via de HindIII-opzet van Deel B.
+4.  Hoeveel kopieën van het transformerende DNA zijn er per celkern? — {rood:Hier is Southern blotting niet de aangewezen methode}; dit los je op met real-time PCR.
+5.  Is er een verband tussen het aantal intacte cassettes en de expressie van de toxinegenen? — {rood:Niet met Southern blotting alleen}. Expressie meet je met real-time PCR, Western blotting of ELISA, ondersteund door een Southern blot analyse.
 
-De rode draad: een Southern blot zegt iets over DNA — aanwezigheid, fragmentgrootte, structuur, aantal integratieplaatsen. Zodra de vraag over hoeveelheid of over expressie gaat, heb je een andere techniek nodig.
+> [!KERN] De rode draad
+> Een Southern blot zegt iets over DNA — aanwezigheid, fragmentgrootte, structuur, aantal integratieplaatsen. Zodra de vraag over hoeveelheid of over expressie gaat, heb je een andere techniek nodig.
 
 ### **Deel D — Ethiek: nadelen van deze toepassing**
 
@@ -1472,6 +1552,9 @@ De basis van real-time PCR: waarom eindpunt-PCR niet kwantitatief is, hoe je flu
 
 Een typisch eindpunt-PCR-experiment: PCR-mix klaarmaken, amplificeren in een thermal cycler, product op gel analyseren, vaststellen of er een amplicon van de juiste grootte aanwezig is. Is dat er, dan was het doel-DNA in het monster aanwezig.
 
+![Eén S-vormige amplificatiecurve (ΔRn tegen cyclus) met een stippellijn als threshold en vier omkaderde gebieden A tot en met D: A in de vlakke beginfase, B waar de curve de threshold kruist, C in het steile tot afvlakkende deel, D in het plateau](img/toets/dna-kraak-de-code/l89-amplificatieplot-fasen.svg =640x373)
+*A = basislijn, B = begin van de exponentiële fase (hier meet je), C = lineaire fase, D = plateau. Eigen figuur.*
+
 Wat de hoeveelheid detecteerbaar amplicon bepaalt:
 
   - Het aantal cycli in de reactie
@@ -1509,6 +1592,10 @@ Nadelen:
   - Vraagt aanzienlijke technische expertise; kleine fouten worden makkelijk gedetecteerd
   - De experimentopzet is uitgebreider, met validatie van de PCR-efficiëntie
   - Dataverwerking vraagt specifieke software
+
+
+![Real-time PCR-apparaat met uitgeschoven lade voor een 96-wells plaat](img/toets/dna-kraak-de-code/qpcr-apparaat.jpg =533x400)
+*Een real-time PCR-apparaat met de lade voor een 96-wells plaat. Foto: Ca.garcia.s, CC BY-SA 4.0, Wikimedia Commons.*
 
 ### **MIQE: de terminologie die je moet gebruiken**
 
@@ -1581,6 +1668,9 @@ Omdat SYBR Green alles bindt wat dubbelstrengs is, moet je achteraf controleren 
 
 Één amplicon geeft een vloeiende curve. Twee amplicons geven een knik in de curve.
 
+![Smeltpiekdiagram (-dF/dT tegen temperatuur) met een hoge piek bij 84 °C en een kleinere piek bij 74 °C](img/toets/dna-kraak-de-code/smeltpiek.svg =640x363)
+*De piek bij 84 °C is het amplicon. De kleinere piek bij 74 °C wijst op een korter product, zoals primerdimeren; controleer of hij ook in de NTC zit. Eigen figuur.*
+
 #### **Van smeltcurve naar smeltpiek**
 
 Een knik in de smeltcurve is moeilijk te zien en te interpreteren. Daarom wordt de curve omgezet in een grafiek van het verschil in fluorescentie over kleine naast elkaar liggende temperatuurintervallen: tussen 51 en 52 graden, tussen 52 en 53, en zo verder. Valt een smelttemperatuur in een interval, dan zie je daar een grote verandering, die als piek verschijnt. Meerdere producten geven dus meerdere pieken.
@@ -1628,7 +1718,8 @@ Een type hybridisatieprobe. Kenmerken volgens de slides:
   - 15 tot 30 nucleotiden zijn complementair aan het target
   - Ze worden niet afgebroken tijdens de PCR, geven een laag achtergrondsignaal en zijn zeer specifiek
 
-Let op: de slides schrijven dat de complementaire uiteinden de loop vormen en dat de hairpin het targetcomplementaire deel bevat. Dat is omgekeerd. De complementaire 5 tot 6 nucleotiden aan de uiteinden vormen de stam, en de loop daartussen is het deel van 15 tot 30 nucleotiden dat complementair is aan het target. Zo werkt het mechanisme ook: zolang de stam dicht is zitten reporter en quencher naast elkaar, en pas als de loop aan het target bindt gaat de hairpin open en komen ze van elkaar af.
+> [!LET OP]
+> De slides schrijven dat de complementaire uiteinden de loop vormen en dat de hairpin het targetcomplementaire deel bevat. Dat is omgekeerd. De complementaire 5 tot 6 nucleotiden aan de uiteinden vormen de stam, en de loop daartussen is het deel van 15 tot 30 nucleotiden dat complementair is aan het target. Zo werkt het mechanisme ook: zolang de stam dicht is zitten reporter en quencher naast elkaar, en pas als de loop aan het target bindt gaat de hairpin open en komen ze van elkaar af.
 
 #### **Scorpion probes**
 
@@ -1650,6 +1741,9 @@ Het voordeel: de probe zit fysiek vast aan het product dat gedetecteerd moet wor
 
 De Cq-waarde is omgekeerd proportioneel aan de hoeveelheid doel-DNA in het monster. Hoe hoger de Cq, hoe mínder template als input is gebruikt.
 
+![Vier amplificatiecurves (stalen A tot en met D) met een horizontale drempellijn; A kruist de drempel het eerst, D het laatst](img/toets/dna-kraak-de-code/amplificatiecurves.svg =640x373)
+*Staal A kruist de drempel het eerst: laagste Cq, dus de meeste template. Staal D heeft de minste. Eigen figuur.*
+
 ### **Dynamic range en efficiëntie**
 
   - Dynamic range: de laagste en hoogste concentratie die in het lineaire bereik van een verdunningsreeks liggen
@@ -1661,7 +1755,7 @@ De slope, de richtingscoëfficiënt van de lijn door de verdunningsreeks, is de 
 
 #### **Aantal moleculen na de PCR**
 
-Bij perfecte, 100 procent efficiënte amplificatie verdubbelt het product elke cyclus: Nt = N0 maal 2 tot de macht cycli. Start je met 10 kopieën, dan heb je na 37 cycli 10 maal 2^37, dus ongeveer 1,37 maal 10^12 kopieën.
+Bij perfecte, 100 procent efficiënte amplificatie verdubbelt het product elke cyclus: Nt = N0 maal 2 tot de macht cycli. Start je met 10 kopieën, dan heb je na 37 cycli 10 maal 2^37, dus ongeveer {groen:1,37 maal 10^12 kopieën}.
 
 Maar de efficiëntie is zelden 100 procent. Dan gebruik je Nt = N0 maal (1 + E) tot de macht cycli, met E de efficiëntie als fractie:
 
@@ -1672,8 +1766,8 @@ Maar de efficiëntie is zelden 100 procent. Dan gebruik je Nt = N0 maal (1 + E) 
 
 Twee gevallen, beide startend met 100 kopieën en 30 cycli:
 
-  - E = 0,9: Nt = 100 maal 1,9^30 = 2,3 maal 10^10
-  - E = 0,8: Nt = 100 maal 1,8^30 = 4,6 maal 10^9
+  - E = 0,9: Nt = 100 maal 1,9^30 = {groen:2,3 maal 10^10}
+  - E = 0,8: Nt = 100 maal 1,8^30 = {groen:4,6 maal 10^9}
 
 Tien procent hogere efficiëntie levert na 30 cycli ongeveer 5 keer meer product op. Een lagere efficiëntie betekent dus minder moleculen na de reactie, en daarvoor moet je corrigeren. De efficiëntie wordt bepaald door de primerset: elke primerset heeft zijn eigen PCR-efficiëntie.
 
@@ -1682,21 +1776,23 @@ Tien procent hogere efficiëntie levert na 30 cycli ongeveer 5 keer meer product
 De formule is E = 10 tot de macht (-1 gedeeld door slope). Voorbeeld uit de slides, met slope -3,703:
 
   - 10^(-1/-3,703) = 10^0,270 = 1,862
-  - De efficiëntie van de primer is dan 1,862 min 1 = 86,2 procent
+  - De efficiëntie van de primer is dan 1,862 min 1 = {groen:86,2 procent}
 
-Let goed op de notatie. In de formule Nt = N0 maal (1+E)^cycli is E de efficiëntie als fractie, dus 0,862. Maar 10^(-1/slope) levert de amplificatiefactor (1+E), dus 1,862. De slides noemen beide E. Reken dus altijd eerst uit of je de factor of de fractie in handen hebt; vandaar ook de aftrekking van 1 om op het percentage te komen.
+> [!LET OP]
+> Let goed op de notatie. In de formule Nt = N0 maal (1+E)^cycli is E de efficiëntie als fractie, dus 0,862. Maar 10^(-1/slope) levert de amplificatiefactor (1+E), dus 1,862. De slides noemen beide E. Reken dus altijd eerst uit of je de factor of de fractie in handen hebt; vandaar ook de aftrekking van 1 om op het percentage te komen.
 
-Bij 100 procent efficiëntie is de amplificatiefactor 2 en is de slope -1 gedeeld door log(2) = -3,32. Een slope van ongeveer -3,3 is dus optimaal.
+Bij 100 procent efficiëntie is de amplificatiefactor 2 en is de slope -1 gedeeld door log(2) = -3,32. Een slope van {oranje:ongeveer -3,3} is dus optimaal.
 
 #### **Uitgewerkte opgave: PCR-efficiëntie en Cq**
 
 Gegeven een verdunningsreeks met slope -3,364 en een snijpunt met de y-as van 42,90, dat het detectielimiet is bij een N0 van 1. Benodigde formules: E = 10^(-1/slope), en Cq (y) = slope (a) maal log(concentratie (x)) plus intercept (b).
 
-Efficiëntie: E = 10^(-1/-3,364) = 10^0,297 = 1,982, dus 98 procent.
+Efficiëntie: E = 10^(-1/-3,364) = 10^0,297 = 1,982, {groen:dus 98 procent}.
 
-Cq bij Nt = 10^9: de x-as is logaritmisch, dus je kunt y = ax + b gebruiken. Cq = -3,364 maal log(10^9) plus 42,90 = -3,364 maal 9 plus 42,90 = -30,276 plus 42,90 = 12,62.
+Cq bij Nt = 10^9: de x-as is logaritmisch, dus je kunt y = ax + b gebruiken. Cq = -3,364 maal log(10^9) plus 42,90 = -3,364 maal 9 plus 42,90 = -30,276 {groen:plus 42,90 = 12,62}.
 
-Let op: de docentenversie noemt hier 12,90 als uitkomst. Dat volgt niet uit de gegeven getallen. Met slope -3,364 en intercept 42,90 is het antwoord 12,62. Wil je op 12,90 uitkomen, dan moet het intercept 43,18 zijn. Reken bij deze vraag dus zelf na en schrijf de tussenstap -3,364 maal 9 = -30,276 op; dan is je antwoord verdedigbaar wat er ook in het antwoordmodel staat.
+> [!LET OP]
+> De docentenversie {rood:noemt hier 12,90} als uitkomst. Dat volgt niet uit de gegeven getallen. Met slope -3,364 en intercept 42,90 is het antwoord 12,62. Wil je op 12,90 uitkomen, dan moet het intercept 43,18 zijn. Reken bij deze vraag dus zelf na en schrijf de tussenstap -3,364 maal 9 = -30,276 op; dan is je antwoord verdedigbaar wat er ook in het antwoordmodel staat.
 
 ### **Waarom PCR niet puur exponentieel is**
 
@@ -1728,7 +1824,8 @@ High Resolution Melting. Zelfs de verandering van één A-T-paar naar een G-C-pa
 
 Het voorbeeld uit een diagnostisch laboratorium betreft G20210A protrombine en G1691A factor V Leiden, waarbij homozygoot wildtype, heterozygoot en homozygoot mutant van elkaar te onderscheiden zijn.
 
-Belangrijk: de slide met de uitleg over HRM-curve-analyse is in de docentenversie gemarkeerd als EXTRA, geen onderdeel van de toets. De twee voorafgaande HRM-slides dragen die markering niet. Vraag na of het hele HRM-blok buiten de toets valt of alleen die ene slide.
+> [!KERN] Belangrijk
+> De slide met de uitleg over HRM-curve-analyse is in de docentenversie gemarkeerd als EXTRA, geen onderdeel van de toets. De twee voorafgaande HRM-slides dragen die markering niet. Vraag na of het hele HRM-blok buiten de toets valt of alleen die ene slide.
 
 ### **Voorbereidingsvragen VB8.1 en VB8.2**
 
@@ -1806,21 +1903,22 @@ Dit is VB9.1 en een kernvraag van de les. Om van eerstegeneratie- naar tweedegen
 3.  Methoden om binnenkomende nucleotiden aan de keten toe te voegen, met gelabelde of ongelabelde dNTPs afhankelijk van de methode, plus detectiemethoden om die inbouw te meten
 4.  Immobilisatie van oligo's en het invangen van fragmenten, op een glasplaatje of flowcell, of op basis van emulsie-PCR
 
-Waarom dit nodig was: Sanger leest één fragment per capillair, maximaal 96 tegelijk. Wil je een heel genoom lezen, dan moet je parallel kunnen werken, en dan moeten de fragmenten vastzitten op een vaste plaats zodat je per positie kunt uitlezen welke base er is ingebouwd.
+> [!KERN] Waarom dit nodig was
+> Sanger leest één fragment per capillair, maximaal 96 tegelijk. Wil je een heel genoom lezen, dan moet je parallel kunnen werken, en dan moeten de fragmenten vastzitten op een vaste plaats zodat je per positie kunt uitlezen welke base er is ingebouwd.
 
 ### **De indeling: tweede en derde generatie**
 
 Samen heten tweede en derde generatie next generation sequencing.
 
-  - Tweede generatie werkt met Sequencing By Synthesis (SBS)
-  - Derde generatie werkt met Single Molecule Sequencing (SMS)
+  - {blauw:Tweede generatie} werkt met Sequencing By Synthesis (SBS)
+  - {paars:Derde generatie} werkt met Single Molecule Sequencing (SMS)
 
 De vier platforms uit de les, met hun principe en detectiewijze:
 
-  - Illumina — SBS — detectie met fluorescente kleurstof
-  - Ion Torrent — SBS — detectie van ionen (protonen) via een halfgeleider
-  - PacBio — SMS — detectie met fluorescente kleurstof
-  - Oxford Nanopore — SMS — detectie via elektrische geleidbaarheid
+  - Illumina — {blauw:SBS} — detectie met fluorescente kleurstof
+  - Ion Torrent — {blauw:SBS} — detectie van ionen (protonen) via een halfgeleider
+  - PacBio — {paars:SMS} — detectie met fluorescente kleurstof
+  - Oxford Nanopore — {paars:SMS} — detectie via elektrische geleidbaarheid
 
 ### **Library preparation**
 
@@ -1842,7 +1940,7 @@ Een adapter is een kort, synthetisch, dubbelstrengs DNA- of RNA-molecuul met een
   - Een bindplaats leveren voor PCR-amplificatie
   - De barcode introduceren
 
-De barcode is een unieke sequentie per monster, die multiplexen mogelijk maakt. Daardoor kun je meerdere monsters in één run stoppen en achteraf de reads weer per monster uitsorteren.
+De barcode is een {oranje:unieke sequentie per monster}, die multiplexen mogelijk maakt. Daardoor kun je meerdere monsters in één run stoppen en achteraf de reads weer per monster uitsorteren.
 
 ### **Klonale amplificatie in tweedegeneratie-NGS**
 
@@ -1853,14 +1951,17 @@ Tweedegeneratiemethoden hebben klonale amplificatie nodig, omdat één molecuul 
 
 Welke methoden nog in gebruik zijn en welke niet:
 
-  - Doorontwikkeld: sequencing by synthesis (Illumina) en proton sequencing (Ion Torrent, Thermo Fisher Scientific)
-  - Gestopt: pyrosequencing (Roche 454) en sequencing by ligation (SOLiD)
+  - {groen:Doorontwikkeld}: sequencing by synthesis (Illumina) en proton sequencing (Ion Torrent, Thermo Fisher Scientific)
+  - {rood:Gestopt}: pyrosequencing (Roche 454) en sequencing by ligation (SOLiD)
 
 ### **Illumina**
 
 #### **Opzet**
 
 De flowcell is een platte glasplaat met adaptersequenties die complementair zijn aan de adapters op de te sequencen DNA-fragmenten. Die fragmenten hybridiseren aan de flowcell-adapters en worden via bridge amplification geamplificeerd tot clusters van dezelfde sequentie op de glasplaat, om genoeg signaal te genereren.
+
+![Illumina MiSeq-sequencer op een labtafel](img/toets/dna-kraak-de-code/ngs-sequencer.jpg =533x400)
+*Een Illumina MiSeq. Foto: Konrad Förstner, CC0, Wikimedia Commons.*
 
 #### **De chemie**
 
@@ -1894,7 +1995,8 @@ Per sequencingronde wordt een oplossing met één nucleotide aan de well toegevo
   - Is er geen inbouw, dan wordt geen spanningsverandering gedetecteerd
   - Worden twee van dezelfde basen ingebouwd, dan wordt een verdubbeling van de spanning gedetecteerd
 
-Dat laatste punt is de zwakte van het principe: de lengte van een homopolymeer, dus een rij identieke basen, moet uit de hoogte van het signaal worden afgeleid. Bij lange rijen wordt dat onbetrouwbaar.
+> [!LET OP] Homopolymeren
+> Dat laatste punt is de zwakte van het principe: de lengte van een homopolymeer, dus een rij identieke basen, moet uit de hoogte van het signaal worden afgeleid. Bij lange rijen wordt dat onbetrouwbaar.
 
 ### **PacBio**
 
@@ -1942,13 +2044,14 @@ Twee eigenschappen die Nanopore apart zetten: deze technologie kan ook RNA direc
 
 De vijf verschillen die je moet kennen:
 
-  - Fragmentatie tijdens library prep: tweede generatie heeft fragmentatie nodig, derde generatie niet
-  - Read length: tweede generatie short reads, derde generatie long reads
-  - Afhankelijkheid van klonale PCR-amplificatie: tweede generatie ja, derde generatie nee, want native sequencing
-  - Throughput: tweede generatie de hoogste, derde generatie hoog
-  - Read quality: tweede generatie een lage error rate, derde generatie een hogere error rate
+  - Fragmentatie tijdens library prep: {blauw:tweede generatie heeft fragmentatie nodig}, {paars:derde generatie niet}
+  - Read length: {blauw:tweede generatie short reads}, {paars:derde generatie long reads}
+  - Afhankelijkheid van klonale PCR-amplificatie: {blauw:tweede generatie ja}, {paars:derde generatie nee}, want native sequencing
+  - Throughput: {blauw:tweede generatie de hoogste}, {paars:derde generatie hoog}
+  - Read quality: {blauw:tweede generatie een lage error rate}, {paars:derde generatie een hogere error rate}
 
-Native sequencing betekent: geen klonale amplificatie nodig, je kunt het molecuul sequencen zoals het is.
+> [!KERN] Native sequencing
+> Geen klonale amplificatie nodig, je kunt het molecuul sequencen zoals het is.
 
 ### **De vier platforms vergeleken**
 
@@ -1984,11 +2087,15 @@ Nadelen:
 
 De Q-score geeft de kans op een base-call-fout, en elke 10 punten is een factor 10:
 
-  - Q10 = 1 fout per 10 bp
-  - Q20 = 1 fout per 100 bp
-  - Q30 = 1 fout per 1.000 bp
+  - Q10 = {rood:1 fout per 10 bp}
+  - Q20 = {oranje:1 fout per 100 bp}
+  - Q30 = {groen:1 fout per 1.000 bp}
 
-Dus Q50 zou 1 fout per 100.000 bp zijn. Dat verklaart waarom de Nanopore-regel zo belangrijk is: de piekwaarde Q50 klinkt indrukwekkend, maar de mééste reads liggen op Q10 tot Q20, en dat is 1 fout per 10 tot 100 basen. Een piekwaarde is geen gemiddelde.
+> [!LET OP] Een piekwaarde is geen gemiddelde
+> Dus Q50 zou 1 fout per 100.000 bp zijn. Dat verklaart waarom de Nanopore-regel zo belangrijk is: de piekwaarde Q50 klinkt indrukwekkend, maar de mééste reads liggen op Q10 tot Q20, en dat is 1 fout per 10 tot 100 basen. Een piekwaarde is geen gemiddelde.
+
+![Lijngrafiek van de gemiddelde Q-score per positie in een read van 150 bp: rond Q34 tot ongeveer positie 105, daarna dalend tot ongeveer Q17 bij positie 150. Stippellijnen bij Q30 en Q20, en omkaderde gebieden A (begin), B (midden) en C (eind)](img/toets/dna-kraak-de-code/l89-kwaliteit-per-positie.svg =640x373)
+*Q-score per positie in een read van 150 bp: aan het eind (C) zakt de kwaliteit onder Q30 en daarna onder Q20. Daarom worden reads aan het uiteinde getrimd. Eigen figuur.*
 
 ### **Toepassingen**
 
@@ -2029,12 +2136,13 @@ WGS is te gebruiken om onder meer te onderzoeken hoe individuen variëren over h
 
 De novo assembly, letterlijk nieuw samenstellen, is een benadering om een genoom samen te stellen of om een genome build te verbeteren vanuit een al bestaand genoom. Het is een meerstapsproces, met onder meer:
 
-1.  Overlappende reads als een puzzel aan elkaar leggen, wat contigs oplevert
-2.  Contigs samenvoegen tot grotere stukken, scaffolds genaamd
+1.  Overlappende reads als een puzzel aan elkaar leggen, wat {oranje:contigs} oplevert
+2.  Contigs samenvoegen tot grotere stukken, {oranje:scaffolds} genaamd
 
 Scaffolds hebben echter meestal nog gaten waar de sequentie onduidelijk is, waardoor de assembly incompleet blijft. Om die gaten te vullen gebruik je een hybrid assembly, waarbij reads van zowel tweede- als derdegeneratie-NGS worden gebruikt. Daarmee neemt de nauwkeurigheid van de assembly toe.
 
-De logica achter hybrid assembly: lange reads van de derde generatie overbruggen repeats en gaten waar korte reads niet uitkomen, en de nauwkeurige korte reads van de tweede generatie corrigeren de hogere error rate van die lange reads. De twee zwaktes heffen elkaar op.
+> [!KERN] De logica achter hybrid assembly
+> Lange reads van de derde generatie overbruggen repeats en gaten waar korte reads niet uitkomen, en de nauwkeurige korte reads van de tweede generatie corrigeren de hogere error rate van die lange reads. De twee zwaktes heffen elkaar op.
 
 #### **Bio-informatica**
 
@@ -2046,8 +2154,8 @@ VB9.1 — welke aanpassingen waren nodig om van eerste naar tweede generatie te 
 
 VB9.2, eerste deel — wat is het essentiële verschil in fragmentlengte en readkwaliteit tussen tweede en derde generatie?
 
-  - Tweede generatie sequencet korte fragmenten, 150 tot 600 bp, met een lage error rate
-  - Derde generatie kan veel langere fragmenten sequencen, 1.500 tot 4.000.000 bp, met een hoge error rate
+  - {blauw:Tweede generatie} sequencet korte fragmenten, 150 tot 600 bp, met een lage error rate
+  - {paars:Derde generatie} kan veel langere fragmenten sequencen, 1.500 tot 4.000.000 bp, met een hoge error rate
 
 VB9.2, tweede deel — noem een toepassing van de derde generatie en leg uit waarom je die niet met de tweede zou doen. Omdat de readlengte van de derde generatie veel langer is, is het makkelijker om splice-producten van bijvoorbeeld alternative splicing te ontdekken, ook al is de readkwaliteit door de hogere error rate lager. Ook de novo assembly van een nieuw ontdekt genoom is makkelijker met derdegeneratietechnologie. Om de lagere kwaliteit te compenseren en de assembly of de ontdekking van splice-producten te verbeteren is het vaak beter om reads van beide generaties te gebruiken: de hybrid assembly.
 
@@ -2130,21 +2238,23 @@ Bij deze les hoort een aparte presentatie over ethiek en wetenschappelijke integ
   - Wat doe je als er in een lab met data gerommeld wordt?
   - Wat doe je als iemand jouw data voor zijn of haar eigen belang gebruikt?
 
-De laatste twee zijn geen retorische vragen. Een werkbare lijn:
-
-  - **Selectief rapporteren is het probleem, niet het weglaten zelf.** Een meting uitsluiten mag, maar alleen op een criterium dat je vooraf hebt vastgelegd, bijvoorbeeld een mislukte controle. Je rapporteert dan het criterium én het aantal uitgesloten metingen
-  - **Bewaar de ruwe data.** Wat niet navolgbaar is, kan niemand verdedigen, ook jij niet
-  - **Spreek het eerst zelf aan**, en meld het bij je docent of begeleider als het niet wordt opgelost
-  - **Bij hergebruik van andermans data** geldt dezelfde regel als bij bronnen: vermelden wie het heeft gemaakt. Zonder vermelding is het geen samenwerking meer
+> [!VOORBEELD] Een werkbare lijn bij problemen met data
+> De laatste twee zijn geen retorische vragen. Een werkbare lijn:
+>
+>   - **Selectief rapporteren is het probleem, niet het weglaten zelf.** Een meting uitsluiten mag, maar alleen op een criterium dat je vooraf hebt vastgelegd, bijvoorbeeld een mislukte controle. Je rapporteert dan het criterium én het aantal uitgesloten metingen
+>   - **Bewaar de ruwe data.** Wat niet navolgbaar is, kan niemand verdedigen, ook jij niet
+>   - **Spreek het eerst zelf aan**, en meld het bij je docent of begeleider als het niet wordt opgelost
+>   - **Bij hergebruik van andermans data** geldt dezelfde regel als bij bronnen: vermelden wie het heeft gemaakt. Zonder vermelding is het geen samenwerking meer
 
 ### **Hoe je de twee vragen scheidt in je eigen onderwerp**
 
 Bij elk van de acht onderwerpen kun je twee soorten bezwaren onderscheiden, en dat onderscheid maakt een presentatie sterk:
 
-  - **Een bezwaar tegen de techniek zelf.** Dat verdwijnt niet als de techniek beter wordt; het vraagt een principiële afweging. Voorbeeld bij pre-implantatiediagnostiek: er worden embryo's geselecteerd en niet-gekozen embryo's gaan verloren
-  - **Een bezwaar tegen de gevolgen van brede toepassing.** Dat hangt af van hoe en waarvoor je de techniek inzet; het vraagt regulering en toezicht. Voorbeeld: een glijdende schaal naar selectie op niet-medische kenmerken, of maatschappelijke druk op ouders om te testen
+  - {blauw:**Een bezwaar tegen de techniek zelf.**} Dat verdwijnt niet als de techniek beter wordt; het vraagt een principiële afweging. Voorbeeld bij pre-implantatiediagnostiek: er worden embryo's geselecteerd en niet-gekozen embryo's gaan verloren
+  - {paars:**Een bezwaar tegen de gevolgen van brede toepassing.**} Dat hangt af van hoe en waarvoor je de techniek inzet; het vraagt regulering en toezicht. Voorbeeld: een glijdende schaal naar selectie op niet-medische kenmerken, of maatschappelijke druk op ouders om te testen
 
-Wie die twee door elkaar haalt, praat langs de ander heen: de een wil een principe bespreken, de ander een regel.
+> [!KERN]
+> Wie die twee door elkaar haalt, praat langs de ander heen: de een wil een principe bespreken, de ander een regel.
 
 ### **Veelgemaakte fouten in Les 10**
 
@@ -2201,7 +2311,8 @@ De drie primaire databases vormen samen de International Nucleotide Sequence Dat
   - EMBL's European Bioinformatics Institute (EMBL-EBI) — Europa
   - National Center for Biotechnology Information (NCBI) — Noord-Amerika
 
-Let op de aard van dit vakgebied: door de enorme toename van datasets, soms meer dan 1.000 genoomsequenties met bijbehorende informatie per jaar, worden databases en tools zoals Ensembl (EMBL-EBI) en RefSeq (NCBI) voortdurend gewijzigd en bijgewerkt. Wat je vandaag opzoekt kan er volgend jaar anders uitzien.
+> [!LET OP]
+> Let op de aard van dit vakgebied: door de enorme toename van datasets, soms meer dan 1.000 genoomsequenties met bijbehorende informatie per jaar, worden databases en tools zoals Ensembl (EMBL-EBI) en RefSeq (NCBI) voortdurend gewijzigd en bijgewerkt. Wat je vandaag opzoekt kan er volgend jaar anders uitzien.
 
 ### **Leerdoelen van deze les**
 
@@ -2215,7 +2326,7 @@ Let op de aard van dit vakgebied: door de enorme toename van datasets, soms meer
   - Weten hoe je een primer of primerset in een gensequentie localiseert
   - Weten hoe je de grootte van je verwachte PCR-product berekent
 
-De laatste vier leerdoelen zijn praktisch: je moet in een opgehaalde sequentie de primers kunnen terugvinden en daaruit de amplicongrootte berekenen. Dat doe je door de positie van de forward-primer en van de reverse-primer in de sequentie te zoeken; de productlengte is dan de afstand van het begin van de forward-primer tot en met het eind van de reverse-primerbindplaats, dus eindpositie min beginpositie plus één.
+De laatste vier leerdoelen zijn praktisch: je moet in een opgehaalde sequentie de primers kunnen terugvinden en daaruit de amplicongrootte berekenen. Dat doe je door de positie van de forward-primer en van de reverse-primer in de sequentie te zoeken; de productlengte is dan de afstand van het begin van de forward-primer tot en met het eind van de reverse-primerbindplaats, dus {groen:eindpositie min beginpositie plus één}.
 
 ### **Het centrale dogma en biologische data**
 
@@ -2236,15 +2347,17 @@ Het National Center for Biotechnology Information is in 1988 opgericht als onder
   - Softwaretools voor sequentieanalyse ontwikkelen
   - Biomedische informatie verspreiden
 
-Kernpunt over hoe NCBI gevuld wordt: de data in NCBI wordt door gebruikers aangeleverd, en slechts een deel ervan is gecureerd. De route is GenBank, dan biocuratie, dan RefSeq.
+> [!KERN] Hoe NCBI gevuld wordt
+> De data in NCBI wordt door gebruikers aangeleverd, en slechts een deel ervan is gecureerd. De route is {blauw:GenBank}, dan biocuratie, dan {paars:RefSeq}.
 
 ### **GenBank tegenover RefSeq**
 
-Dit is het belangrijkste onderscheid van de les. Het verschil zit in drie dingen: redundantie, curatie en eigendom van de data.
+> [!KERN]
+> Dit is het belangrijkste onderscheid van de les. Het verschil zit in drie dingen: redundantie, curatie en eigendom van de data.
 
 #### **GenBank**
 
-  - Iedereen mag data aanleveren
+  - {blauw:Iedereen mag data aanleveren}
   - Bevat talloze sequenties voor veel verschillende organismen; voor hetzelfde gen kunnen honderden of duizenden sequenties bestaan
   - De records blijven eigendom van de oorspronkelijke aanleveraars, en worden dus alleen door de aanleveraars bijgewerkt
   - Alle inzendingen ondergaan verplichte automatische validaties plus een handmatige controle door NCBI-medewerkers
@@ -2258,7 +2371,7 @@ Dit is het belangrijkste onderscheid van de les. Het verschil zit in drie dingen
   - Een collectie die een fundament vormt voor medische, functionele en diversiteitsstudies
   - De sequenties worden gegenereerd door een combinatie van computatie, handmatige curatie en input uit het INSDC
   - Wordt continu bijgewerkt door NCBI zelf
-  - Niet-redundant: één gecureerde referentiesequentie in plaats van honderden inzendingen
+  - {paars:Niet-redundant}: één gecureerde referentiesequentie in plaats van honderden inzendingen
   - Biedt gecureerde, betrouwbare sequentiedata over modelorganismen zoals mens, muis en rat
   - Wetenschappers vertrouwen RefSeq als de beste huidige standaard om exacte coderende genregio's te identificeren
   - Een stabiele referentie voor genoomannotatie, genidentificatie en -karakterisering, en expressieanalyse
@@ -2278,7 +2391,7 @@ De omvang: de RefSeq-dataset bevat 28.000 benoemde soorten met geannoteerde geno
 
 Het humane APOE-gen, apolipoproteïne E, geeft de instructies voor het ApoE-proteïne, dat een sleutelrol speelt in het transport en metabolisme van lipiden en vooral van cholesterol in het lichaam.
 
-Zoek je APOE in GenBank, dan krijg je veel APOE-sequenties. Zoek je in RefSeq, dan krijg je één gecureerde pagina. Op die RefSeq-pagina klik je op de blauwe code naast MANE Select om bij de sequentiedata, exon- en introndata te komen.
+Zoek je APOE in {blauw:GenBank}, dan krijg je veel APOE-sequenties. Zoek je in {paars:RefSeq}, dan krijg je één gecureerde pagina. Op die RefSeq-pagina klik je op de blauwe code naast MANE Select om bij de sequentiedata, exon- en introndata te komen.
 
 ### **Ensembl**
 
@@ -2329,7 +2442,8 @@ Om die kloof te overbruggen is MANE opgezet, Matched Annotation from NCBI and EM
   - Identiek in RefSeq en in de Ensembl/GENCODE-annotatiesets, zodat communicatie en data-uitwisseling in de wetenschappelijke gemeenschap beter verlopen
   - Een hoogwaardige annotatiesubset, gesteund door expertcuratoren en de gecombineerde rekenkracht van NCBI en EMBL-EBI
 
-Praktisch bij het vergelijken van de twee databases: de curatiestatussen heten in NCBI en Ensembl verschillend, behalve MANE Select. Ook het aantal transcripten kan verschillen, en de namen van de transcripten kunnen verschillen. MANE Select is dus het enige label dat je in beide databases hetzelfde terugvindt, en daarom je ankerpunt.
+> [!KERN] MANE Select als ankerpunt
+> Praktisch bij het vergelijken van de twee databases: de curatiestatussen heten in NCBI en Ensembl verschillend, behalve MANE Select. Ook het aantal transcripten kan verschillen, en de namen van de transcripten kunnen verschillen. MANE Select is dus het enige label dat je in beide databases hetzelfde terugvindt, en daarom je ankerpunt.
 
 ### **Hoe data in bio-informatica aan elkaar hangt**
 
@@ -2360,8 +2474,8 @@ Te bereiken via blast.ncbi.nlm.nih.gov, of door te googelen op NCBI blast.
 
 #### **De twee hoofdvarianten**
 
-  - Nucleotide BLAST (BLASTn): vergelijkt een nucleotide-query met sequenties in de GenBank-nucleotidedatabase
-  - Protein BLAST (BLASTp): vergelijkt een proteïne-query met sequenties in de GenBank-proteïnedatabase
+  - {blauw:Nucleotide BLAST (BLASTn)}: vergelijkt een nucleotide-query met sequenties in de GenBank-nucleotidedatabase
+  - {paars:Protein BLAST (BLASTp)}: vergelijkt een proteïne-query met sequenties in de GenBank-proteïnedatabase
 
 In deze les gebruik je alleen BLASTn, en alleen om twee DNA-sequenties met elkaar te vergelijken. In Les 12 leer je zoeken tegen alle referentiesequenties, en komt BLASTp met de bijbehorende theorie aan bod.
 
@@ -2417,6 +2531,9 @@ De reden is de redundantie van de genetische code: meer dan één codon codeert 
 ### **Sequence alignment**
 
 Een sequence alignment is een arrangement van twee of meer sequenties dat hun overeenkomst zichtbaar maakt. De sequenties worden opgevuld met gaps, weergegeven als streepjes, zodat homologe posities op één lijn komen en vergeleken kunnen worden.
+
+![Alignment van twee regels. Query: ATGCCTGA--TCAGGTACCATG. Sbjct: ATGCATGATTTCAGGTA-CATG. Tussen de regels staan verticale streepjes bij identieke basen.](img/toets/dna-kraak-de-code/l1112-alignment-gaps.svg =640x213)
+*Een streepje is een gelijke base, een lege plek een mismatch en '-' een gap. Eigen figuur.*
 
 In een BLAST-alignment zie je twee soorten verschillen: een mismatch, waar twee verschillende basen tegenover elkaar staan, en een gap, waar in één van de twee sequenties een streepje staat.
 
@@ -2494,7 +2611,8 @@ De praktische vraag waarmee de les opent: je blast en krijgt een rij hits die er
 
 Definitie: de E-value is het aantal sequenties dat je puur op basis van toeval zou verwachten te vinden met hetzelfde niveau van overeenkomst met je query, of hoger. Dat vertelt je dus of de gevonden sequentie waarschijnlijk homoloog is met je query.
 
-De regel: hoe lager de E-value, hoe significanter de alignment-score van die match. Je wil een E-value die heel laag is, dicht bij nul.
+> [!KERN] Vuistregel
+> {oranje:hoe lager de E-value}, hoe significanter de alignment-score van die match. Je wil een E-value die heel laag is, dicht bij nul.
 
 #### **De statistiek erachter, stap voor stap**
 
@@ -2503,7 +2621,7 @@ Begin klein. Hoe vaak vind je op grond van toeval de combinatie GTAC in een gen 
 1.  De kans op een G op een willekeurige positie is 1/4, want er zijn vier mogelijkheden: A, T, C of G
 2.  De kans op de combinatie GTAC in een stuk van vier nucleotiden is dus 1/4 maal 1/4 maal 1/4 maal 1/4, dus (1/4)^4 = 1/256
 3.  Het aantal posities waar GTAC kan beginnen in een gen van 4096 bp is 4096 min 3; bij lange sequenties kun je die min 3 verwaarlozen
-4.  De verwachting is dan 1/256 maal 4096 = 16
+4.  De verwachting is dan {groen:1/256 maal 4096 = 16}
 
 Dus louter door toeval verwacht je GTAC zestien keer in elke sequentie van 4096 nucleotiden. Komt BLAST tijdens het zoeken met één van die GTAC's terug, dan is de E-value van dat resultaat 16, als de database alleen uit die ene sequentie van 4096 nucleotiden bestaat.
 
@@ -2512,12 +2630,12 @@ Dus louter door toeval verwacht je GTAC zestien keer in elke sequentie van 4096 
 Hoe vaak vind je een specifieke primer van 16 nucleotiden in een gen van 4096 bp?
 
   - De kans op die specifieke samenstelling in een willekeurig stuk van 16 nucleotiden is 1/4^16 = 2,32 maal 10^-10
-  - De kans om dat in een sequentie van 4096 nucleotiden te vinden is (1/4^16) maal 4096 = 9,54 maal 10^-7
+  - De kans om dat in een sequentie van 4096 nucleotiden te vinden is (1/4^16) maal 4096 = {groen:9,54 maal 10^-7}
 
 Hieruit volgt de kernrelatie die je moet kennen:
 
-  - Langere query plus kleinere database geeft een lagere E-value
-  - Kortere query plus grotere database geeft een hogere E-value
+  - Langere query plus kleinere database {blauw:geeft een lagere E-value}
+  - Kortere query plus grotere database {paars:geeft een hogere E-value}
 
 Met een langere query zakt de E-value dus snel. Met een grotere database, miljarden sequenties, gaat hij weer omhoog. Maar is je sequentie van redelijke lengte, dan verwacht je ook in een grote database geen toevallige match.
 
@@ -2531,7 +2649,8 @@ De les stelt de vraag: hoe bereken je de kans voor een primer als GTCTCTYYTAATGT
 
 De methode: een gewone positie heeft kans 1/4, een degenerate positie met twee mogelijke basen heeft kans 2/4, dus 1/2. Deze primer is 26 nucleotiden lang en heeft drie degenerate posities: twee keer Y en één keer K. De kans is dus (1/4)^23 maal (1/2)^3 = 1,78 maal 10^-15, wat gelijk is aan 2^-49.
 
-Let op een fout in de slide: K wordt daar aangeduid als purine. Dat is niet juist. K staat voor keto en betekent G of T, en T is een pyrimidine. De code voor purine, dus A of G, is R. De aanduiding Y = C of T (pyrimidine) is wel correct.
+> [!LET OP]
+> Let op een fout in de slide: K wordt daar aangeduid als purine. Dat is niet juist. K staat voor keto en betekent G of T, en T is een pyrimidine. De code voor purine, dus A of G, is R. De aanduiding Y = C of T (pyrimidine) is wel correct.
 
 ### **Van Raw Score naar bit-score naar E-value**
 
@@ -2586,10 +2705,11 @@ En over de verhouding tussen de simpele en de echte statistiek: in een perfecte 
 
 Bij BLASTP worden een paar extra parameters gebruikt om de kwaliteit van de alignment te beoordelen: Identities en Positives.
 
-Let op, de slides verwisselen deze twee. In de slide staat Identities omschreven als vergelijkbare posities en Positives als identieke karakters. Dat is omgekeerd. Correct is:
-
-  - Identities: de posities waar de karakters identiek zijn
-  - Positives: de posities waar de karakters niet identiek zijn maar de substitutie wel positief scoort in de matrix, dus chemisch vergelijkbare aminozuren
+> [!LET OP]
+> Let op, de slides verwisselen deze twee. In de slide staat Identities omschreven als vergelijkbare posities en Positives als identieke karakters. Dat is omgekeerd. Correct is:
+>
+>   - Identities: de posities waar de karakters identiek zijn
+>   - Positives: de posities waar de karakters niet identiek zijn maar de substitutie wel positief scoort in de matrix, dus chemisch vergelijkbare aminozuren
 
 Dat Positives altijd groter of gelijk is aan Identities volgt direct uit die definities, en dat is ook wat je in een BLASTP-output ziet.
 
@@ -2599,7 +2719,8 @@ Verschillende aminozuren hebben verschillende eigenschappen, meer dan verschille
 
 De biologische logica: aminozuren variëren in hun fysisch-chemische eigenschappen, en er zijn groepen die op elkaar lijken. Één aminozuur vervangen door een heel vergelijkbaar aminozuur, bijvoorbeeld leucine door isoleucine, beïnvloedt de structuur en functie van het proteïne niet erg. Zulke vervangingen gebeuren dus veel vaker tijdens divergentie, en krijgen daarom geen grote penalty.
 
-Let op een tegenstrijdigheid in de slides. Op één slide staat: het verwisselen van aminozuren met dezelfde eigenschappen is EXPENSIVE, dus minder waarschijnlijk binnen korte evolutionaire tijd. Dat spreekt alle omringende slides tegen. De juiste richting is: aminozuren met dezelfde eigenschappen verwisselen is goedkoop en gebeurt juist vaak; een aminozuur vervangen door één met heel ándere eigenschappen is duur en krijgt een grote penalty. Houd die richting aan.
+> [!LET OP]
+> Let op een tegenstrijdigheid in de slides. Op één slide staat: het verwisselen van aminozuren met dezelfde eigenschappen is EXPENSIVE, dus minder waarschijnlijk binnen korte evolutionaire tijd. Dat spreekt alle omringende slides tegen. De juiste richting is: aminozuren met dezelfde eigenschappen verwisselen is goedkoop en gebeurt juist vaak; een aminozuur vervangen door één met heel ándere eigenschappen is duur en krijgt een grote penalty. Houd die richting aan.
 
 De bijbehorende regel die wél klopt: sequenties met aminozuren met vergelijkbare eigenschappen staan evolutionair dichter bij elkaar. Een scoringsmatrix bevat daarom waarden die proportioneel zijn aan de kans dat het ene aminozuur door het andere wordt vervangen, voor alle mogelijke veranderingen.
 
@@ -2619,13 +2740,17 @@ PAM en BLOSUM doen in feite hetzelfde, maar op een iets andere manier. Op basis 
   - BLOSUM62 of PAM120: midrange, rond 62 procent identiteit
   - BLOSUM45 of PAM250: voor ver verwante proteïnen
 
-Let op de tegengestelde richting van de twee nummeringen, want dat is een klassieke verwarring: bij BLOSUM betekent een hóger nummer sterker verwant, bij PAM betekent een lager nummer sterker verwant. BLOSUM62 is de standaardkeuze van BLASTP.
+> [!LET OP]
+> Let op de tegengestelde richting van de twee nummeringen, want dat is een klassieke verwarring: bij BLOSUM betekent een hóger nummer sterker verwant, bij PAM betekent een lager nummer sterker verwant. BLOSUM62 is de standaardkeuze van BLASTP.
 
 ### **De BLAST-output lezen**
 
 #### **Graphic summary**
 
 Die toont een grafiek van de volledige lengte van je query, met de high-scoring pairs (HSPs) van je databasematches daartegen uitgelijnd.
+
+![Schets van een graphic summary. Bovenaan de query van 500 nt. Hit 1: rode balk over de hele lengte. Hit 2: rode balk tot ongeveer nt 480. Hit 3: twee paarse balken, rond nt 1 tot 156 en nt 313 tot 500, verbonden door een dunne lijn. Hit 4: groene balk rond nt 209 tot 333. Hit 5: korte zwarte balk rond nt 375 tot 437. Legenda: zwart onder 40, blauw 40 tot 50, groen 50 tot 80, paars 80 tot 200, rood 200 of hoger.](img/toets/dna-kraak-de-code/l1112-graphic-summary.svg =640x320)
+*Graphic summary: hit 1 past over de hele query met een hoge score, hit 3 bestaat uit twee losse stukken, hit 5 is kort en heeft een lage score. Eigen figuur.*
 
 Een High-scoring Segment Pair (HSP) is een lokale alignment zonder gaps die één van de hoogste alignment-scores in een gegeven zoekopdracht haalt.
 
@@ -2645,6 +2770,9 @@ Een handige controle: is de query cover 100 procent, dan zijn max score en total
 ### **Local tegenover global alignment**
 
 BLAST staat voor Basic Local Alignment Search Tool, en dat woord local is wezenlijk.
+
+![Twee panelen. In beide een lange grijze balk met daaronder de korte sequentie in oranje stukken. Paneel 1: de korte sequentie is in acht kleine stukjes over de hele lengte verdeeld, met veel kleine gaps. Paneel 2: de korte sequentie ligt in twee stukken onder het begin en het eind van de lange sequentie, met één grote gap ertussen.](img/toets/dna-kraak-de-code/l1112-local-global.svg =640x299)
+*Paneel 1 = global: de korte sequentie is over de hele lengte uitgesmeerd. Paneel 2 = local: de gelijke stukken liggen goed uitgelijnd met één grote gap ertussen. Eigen figuur.*
 
   - Local alignment zoekt kleinere segmenten in sequenties die goed aligneren. Dat is nuttig om snel sequenties of delen daarvan te vinden die bij een query passen
   - Global alignment probeert zoveel mogelijk van de sequentie zo goed mogelijk te matchen. Dat is nodig voor gedetailleerde sequentievergelijking en -analyse
@@ -2778,11 +2906,13 @@ Er zijn verschillende manieren om dezelfde verwantschappen in een boom weer te g
   - Polyfyletisch: een groep die de meest recente gemeenschappelijke voorouder van die organismen níet omvat
   - Parafyletisch: een groep die wel de meest recente gemeenschappelijke voorouder van al haar leden omvat, maar niet alle nakomelingen van die voorouder
 
-De drie termen onderscheiden zich dus langs twee vragen. Zit de gemeenschappelijke voorouder erin? Nee: polyfyletisch. Ja, en zitten alle nakomelingen erin? Ja: monofyletisch. Nee: parafyletisch.
+> [!KERN] Twee vragen, drie termen
+> De drie termen onderscheiden zich dus langs twee vragen. Zit de gemeenschappelijke voorouder erin? Nee: {rood:polyfyletisch}. Ja, en zitten alle nakomelingen erin? Ja: {groen:monofyletisch}. Nee: {oranje:parafyletisch}.
 
 Het collapsen of prunen van clades is gebruikelijke praktijk om een fylogenie makkelijker interpreteerbaar te maken; de les toont een complete boom met uitgestorven soorten tegenover een gecollapste boom zonder.
 
-Let op de spelling in de slides: daar staat Monopheletic, Parapheletic en Polypheletic. De correcte spelling is monofyletisch, parafyletisch en polyfyletisch, in het Engels monophyletic, paraphyletic en polyphyletic.
+> [!LET OP]
+> Let op de spelling in de slides: daar staat Monopheletic, Parapheletic en Polypheletic. De correcte spelling is monofyletisch, parafyletisch en polyfyletisch, in het Engels monophyletic, paraphyletic en polyphyletic.
 
 ### **Sister group, outgroup en de root**
 
@@ -2802,7 +2932,11 @@ In de slides staat op dit punt een typefout: er staat dat de outgroup niet witho
 2.  Bomen geven evolutionaire verwantschappen weer, niet evolutionaire voortgang. De tips of terminale taxa zijn niet altijd de meest geavanceerde
 3.  Rotatie van takken verandert de weergegeven evolutionaire verwantschappen niet
 
-Die tweede regel is de klassieke misvatting: de soort die het meest rechts in de boom staat is niet verder geëvolueerd dan de rest. Alle tips zijn even oud, want ze zijn allemaal nu.
+> [!LET OP] Klassieke misvatting
+> De soort die het meest rechts in de boom staat is niet verder geëvolueerd dan de rest. Alle tips zijn even oud, want ze zijn allemaal nu.
+
+![Drie rechthoekige bomen met de taxa A tot en met E; E is steeds de outgroup](img/toets/dna-kraak-de-code/l1314-drie-bomen.svg =640x240)
+*Boom 1 en 2 zijn dezelfde boom, alleen om de knopen gedraaid. Boom 3 is een andere boom: daar is A het nauwst verwant aan C. Eigen figuur.*
 
 #### **Topologie**
 
@@ -2813,6 +2947,9 @@ Dat is de praktische consequentie van regel 3: twee bomen die er heel anders uit
 ### **Bootstrapping**
 
 Bootstrap-waarden ondersteunen de topologie. Ze geven aan hoeveel van de data de topologie ondersteunt, dus hoe zeker we kunnen zijn dat een clade correct is.
+
+![Gewortelde boom van zes Legionella-isolaten met bootstrapwaarden 100, 97, 88 en 42 bij de knopen](img/toets/dna-kraak-de-code/l1314-boom-bootstrap.svg =640x360)
+*De knoop met 42 is zwak onderbouwd; de knopen met 88, 97 en 100 zijn sterk. Eigen figuur.*
 
   - Het is een evaluatie van de betrouwbaarheid van de boom
   - De waarden liggen tussen 1 en 100, als percentage
@@ -2830,14 +2967,15 @@ Bootstrapping is steekproeven nemen met teruglegging. Met replacement betekent h
 4.  Maak van die nieuwe dataset een boom
 5.  Herhaal het resamplen en bomen maken, duizenden keren
 
-Waarom met teruglegging? Zou je zonder teruglegging werken, dan eindig je met precies dezelfde data, alleen in een andere volgorde. Dan zou elke replicaat dezelfde boom geven en meet je niets.
+> [!KERN] Waarom met teruglegging?
+> Zou je zonder teruglegging werken, dan eindig je met precies dezelfde data, alleen in een andere volgorde. Dan zou elke replicaat dezelfde boom geven en meet je niets.
 
 #### **De uitkomst lezen**
 
 De bootstrap-waarde bij een node is het percentage van de resampled datasets dat een boom met die groepering oplevert. Twee voorbeelden uit de les:
 
-  - Bootstrap = 50 betekent dat 50 procent van de resampled datasets een boom oplevert waarin Species 2 en Species 3 samen clusteren
-  - Bootstrap = 100 betekent dat 100 procent van de resampled datasets die clustering oplevert
+  - Bootstrap = {oranje:50} betekent dat 50 procent van de resampled datasets een boom oplevert waarin Species 2 en Species 3 samen clusteren
+  - Bootstrap = {groen:100} betekent dat 100 procent van de resampled datasets die clustering oplevert
 
 Het voorbeeld uit de literatuur op de slides: Efron et al., PNAS 1996, waarin 200 bootstrap-replicaties werden gedaan op 11 soorten.
 
@@ -2851,7 +2989,7 @@ Dit is het toepassingsvoorbeeld van de les, en meteen de forensisch-epidemiologi
   - In 2016 gaf de VN een rol toe in de introductie van cholera door VN-vredestroepen uit Nepal
   - Een fylogenie van V. cholerae-DNA-sequenties uit Haïti en elders toonde dat de monsters uit Haïti en Nepal een meest recente gemeenschappelijke voorouder delen
 
-De fylogenetische details uit Hendriksen et al., 2011, mBio, Figuur 1: één maximum parsimony-boom, gereconstrueerd uit 752 SNPs uit 34 volledige genoomsequenties. Daarvan waren 184 SNPs parsimony-informatief, en zes daarvan homoplastisch, wat een consistency index van 0,97 oplevert, uitgezonderd de niet-informatieve karakters.
+De fylogenetische details uit Hendriksen et al., 2011, mBio, Figuur 1: één maximum parsimony-boom, gereconstrueerd uit 752 SNPs uit 34 volledige genoomsequenties. Daarvan waren 184 SNPs parsimony-informatief, en zes daarvan homoplastisch, wat een consistency index van {groen:0,97} oplevert, uitgezonderd de niet-informatieve karakters.
 
 Wat die cijfers betekenen. Parsimony-informatief betekent dat een SNP daadwerkelijk onderscheid maakt tussen mogelijke boomtopologieën; de overige SNPs zijn constant of uniek voor één isolaat en dragen niets bij. Homoplasie is dezelfde verandering die onafhankelijk op twee plaatsen in de boom ontstaat, en die verstoort het signaal. Een consistency index van 0,97 is dus hoog: bijna alle informatieve karakters passen in één boom, en de conclusie over de verwantschap tussen Haïti en Nepal staat daarmee stevig.
 
@@ -2859,15 +2997,18 @@ Wat die cijfers betekenen. Parsimony-informatief betekent dat een SNP daadwerkel
 
 Elk gen evolueert op zijn eigen manier. Homologen zijn genen die een gemeenschappelijke voorouder delen. Er zijn twee vormen:
 
-  - Ortholoog: de gemeenschappelijke voorouder splitste in twee lineages door speciatie
-  - Paraloog: de gemeenschappelijke voorouder splitste in twee lineages door genduplicatie
+  - {blauw:Ortholoog}: de gemeenschappelijke voorouder splitste in twee lineages door speciatie
+  - {paars:Paraloog}: de gemeenschappelijke voorouder splitste in twee lineages door genduplicatie
 
 Hoe je dat in een boom leest:
 
   - Delen genen van verschillende soorten een meest recente gemeenschappelijke voorouder, dan zijn het orthologen
   - Delen genen binnen één soort een meest recente gemeenschappelijke voorouder, dan zijn het paralogen
 
-Dus je kijkt bij de relevante node: staat er een speciatie-gebeurtenis, dan orthologen; staat er een duplicatie binnen dezelfde soort, dan paralogen.
+Dus je kijkt bij de relevante node: staat er een speciatie-gebeurtenis, dan {blauw:orthologen}; staat er een duplicatie binnen dezelfde soort, dan {paars:paralogen}.
+
+![Genboom: een voorouderlijk gen splitst bij knooppunt P in twee takken. De bovenste tak splitst bij knooppunt Q in mens gen-A en muis gen-A, de onderste tak bij knooppunt R in mens gen-B en muis gen-B.](img/toets/dna-kraak-de-code/l1112-genboom-duplicatie.svg =640x341)
+*P is een genduplicatie, Q en R zijn soortsplitsingen. Mens gen-A en muis gen-A zijn ortholoog; gen-A en gen-B zijn paraloog. Eigen figuur.*
 
 #### **De geboorte van genfamilies**
 
@@ -2900,7 +3041,8 @@ De pijplijn volgens Kapli et al., 2020, Nature Reviews Genetics, Figuur 1:
 4.  De MSA filteren om regio's met onbetrouwbare alignment te verwijderen
 5.  De orthologen concateneren tot een supermatrix, en die analyseren om de soortfylogenie af te leiden. Voor verschillende partities van de MSA mogen daarbij verschillende modellen worden gebruikt, of onafhankelijk geschatte substitutieparameters onder hetzelfde algemene model
 
-Let op: de slide vat deze stappen samen als vier punten en labelt stap c als alignment- en site-filtering en stap d als phylogeny inference. De figuurlegenda die eronder staat geeft vijf stappen, waarbij c de eerste boom is, d de filtering en e de supermatrix. Houd de vijf stappen van de legenda aan; die zijn volledig.
+> [!LET OP]
+> De slide vat deze stappen samen als vier punten en labelt stap c als alignment- en site-filtering en stap d als phylogeny inference. De figuurlegenda die eronder staat geeft vijf stappen, waarbij c de eerste boom is, d de filtering en e de supermatrix. Houd de vijf stappen van de legenda aan; die zijn volledig.
 
 De logica van die eerste boom in stap 3 is het aardigste deel van deze pijplijn: je maakt een boom niet alleen als eindresultaat, maar ook als controle-instrument op je eigen dataset. Een sequentie die er niet thuishoort verraadt zichzelf door een abnormaal lange tak.
 
@@ -2975,14 +3117,15 @@ HGVS-nomenclatuur, SNPs en varianten, en de voorspelling van functionele proteï
   - Het effect van een SNP of variant op een functioneel proteïnedomein en op de proteïnefunctie kennen
   - Functionele proteïnedomeinen voorspellen uit aminozuursequenties
 
-Let op: het laatste leerdoel, het voorspellen van functionele domeinen met tools, komt in de slides niet aan de orde. Dat zit in hoofdstuk 4 van het digitale boek, samen met de casus. De slides dekken de SNP-theorie en de nomenclatuur.
+> [!LET OP]
+> Het laatste leerdoel, het voorspellen van functionele domeinen met tools, komt in de slides niet aan de orde. Dat zit in hoofdstuk 4 van het digitale boek, samen met de casus. De slides dekken de SNP-theorie en de nomenclatuur.
 
 ### **Mutaties: twee indelingen**
 
 Mutaties ontstaan door fouten tijdens de DNA-replicatie, replication-dependent, of onafhankelijk van de replicatie, replication-independent. De tweede indeling is naar het celtype waarin ze optreden:
 
-  - Somatische mutaties, in elk celtype behalve gameten of stamcellen: niet erfelijk, en spelen géén grote rol in de evolutie
-  - Germ-line-mutaties, in de gameten: erfelijk, en belangrijk in de evolutie
+  - {blauw:Somatische mutaties}, in elk celtype behalve gameten of stamcellen: niet erfelijk, en spelen géén grote rol in de evolutie
+  - {paars:Germ-line-mutaties}, in de gameten: erfelijk, en belangrijk in de evolutie
 
 De koppeling tussen die twee is de kern: evolutie werkt alleen op wat doorgegeven wordt, dus alleen germ-line-mutaties tellen evolutionair, hoe ingrijpend een somatische mutatie voor het individu ook kan zijn.
 
@@ -2994,16 +3137,17 @@ Een SNP, Single Nucleotide Polymorphism, is een variatie in één nucleotide op 
   - Gemiddeld één per 1.000 nucleotiden
   - Dat betekent ruwweg 10 miljoen SNPs in het humane genoom
 
-De definitie heeft echter een drempel. We noemen een variant geen SNP tenzij die erfelijk is én in een populatie aanwezig is met een frequentie van meer dan 1 procent. De slides schrijven dat elders als een frequentie van 0,01, wat hetzelfde getal is.
+De definitie heeft echter een drempel. We noemen een variant geen SNP tenzij die erfelijk is én in een populatie aanwezig is met een frequentie van {oranje:meer dan 1 procent}. De slides schrijven dat elders als een frequentie van 0,01, wat hetzelfde getal is.
 
-Dat is dus het onderscheid tussen een SNP en een variant in het algemeen: elke SNP is een variant, maar niet elke variant is een SNP. Een zeldzame pathogene substitutie in één familie is een variant, geen SNP.
+> [!KERN] SNP of variant?
+> Dat is dus het onderscheid tussen een SNP en een variant in het algemeen: elke SNP is een variant, maar niet elke variant is een SNP. Een zeldzame pathogene substitutie in één familie is een variant, geen SNP.
 
 #### **Transitie en transversie**
 
 SNPs ontstaan door substitutie van één basenpaar. Daarbij geldt het onderscheid:
 
-  - Transitie: purine naar purine (A en G) of pyrimidine naar pyrimidine (C en T)
-  - Transversie: purine naar pyrimidine of omgekeerd
+  - {blauw:Transitie}: purine naar purine (A en G) of pyrimidine naar pyrimidine (C en T)
+  - {paars:Transversie}: purine naar pyrimidine of omgekeerd
 
 Het voorbeeld in de slides is een transversie, waarbij een thymine in de plaats komt van een guanine. G naar T is inderdaad purine naar pyrimidine, dus een transversie.
 
@@ -3011,9 +3155,9 @@ Het voorbeeld in de slides is een transversie, waarbij een thymine in de plaats 
 
 De minor allele frequency (MAF) is het aandeel van het tweede meest voorkomende allel, het minor allel, in een gegeven populatie. De drie klassen:
 
-  - Common variant: meer dan 5 procent
-  - Low frequency: 1 tot 5 procent
-  - Rare variant: minder dan 1 procent
+  - Common variant: {oranje:meer dan 5 procent}
+  - Low frequency: {oranje:1 tot 5 procent}
+  - Rare variant: {oranje:minder dan 1 procent}
 
 Varianten kunnen geassocieerd zijn met genetische ziekten. Genome Wide Association Studies (GWAS) proberen het verband tussen varianten en ziektefenotypen te vinden.
 
@@ -3023,7 +3167,8 @@ De slides leggen uit waarom het aantal bemonsterde chromosomen bepaalt welke SNP
 
 De logica: om de kans te overwinnen dat je een zeldzame SNP überhaupt tegenkomt, moet je van meer mensen bemonsteren. Hoe zeldzamer de variant, hoe groter de steekproef die je nodig hebt.
 
-Let op de slotregel van die slide. Daar staat dat het niet onmogelijk is om het hele spectrum van gangbare en zeldzame SNPs met zulke grootschalige random-benaderingen te ontdekken. Dat is het omgekeerde van wat het hele betoog erboven aantoont; er is vermoedelijk een ontkenning weggevallen. De conclusie die bij het argument hoort is dat je met dit soort steekproeven het volledige spectrum juist níet dekt.
+> [!LET OP]
+> Let op de slotregel van die slide. Daar staat dat het niet onmogelijk is om het hele spectrum van gangbare en zeldzame SNPs met zulke grootschalige random-benaderingen te ontdekken. Dat is het omgekeerde van wat het hele betoog erboven aantoont; er is vermoedelijk een ontkenning weggevallen. De conclusie die bij het argument hoort is dat je met dit soort steekproeven het volledige spectrum juist níet dekt.
 
 ### **Hoe genetische analyse is opgezet**
 
@@ -3076,17 +3221,21 @@ Hoe je intronposities aangeeft bij een coderende referentie:
   - OX176218.1:c.701+76A\>G betekent: op de 76e positie van het intron dat ná coderende positie 701 begint, heeft de referentie een A en onze variant een G
   - OX176218.1:c.702-55T\>C betekent: op de 55e positie vóór het einde van het intron dat eindigt vóór coderende positie 702, heeft de referentie een T en onze variant een C
 
-De regel erachter: is de referentie coderend DNA, dan worden alleen de exonposities geteld. Zit de variant in de eerste helft van het intron, dan tel je vooruit met een plus vanaf de laatste exonpositie ervoor; zit hij in de tweede helft, dan tel je terug met een min vanaf de eerste exonpositie erna.
+> [!KERN] Intronposities tellen
+> Is de referentie coderend DNA, dan worden alleen de exonposities geteld. Zit de variant in de eerste helft van het intron, dan tel je vooruit met een plus vanaf de laatste exonpositie ervoor; zit hij in de tweede helft, dan tel je terug met een min vanaf de eerste exonpositie erna.
 
 Belangrijk verschil: is de referentie genomisch (g.), dan worden de intronposities wél meegeteld, en geef je intronposities dus net zo aan als exonposities. De plus- en min-notatie is specifiek voor een coderende referentie.
 
 Het voorbeeld in de slides heeft drie exonen op de coderende posities 1 tot 370, 371 tot 701 en 702 tot 867, met twee intronen ertussen.
 
+![Drie coderende exonen: exon 1 c.1–c.412, exon 2 c.413–c.688, exon 3 c.689–c.1050, met twee intronen ertussen](img/toets/dna-kraak-de-code/l1314-exonstructuur.svg =640x170)
+*Zelfde principe met andere getallen: drie coderende exonen van een fictief gen. De c.-nummering loopt over de intronen heen door, van c.412 naar c.413 en van c.688 naar c.689. Eigen figuur.*
+
 ### **De HGVS-opgaven uitgewerkt**
 
 #### **Insertie en frameshift**
 
-Wat is het belangrijkste verschil tussen c.51\_52insTATTTT en c.51\_52insTATAC? De tweede veroorzaakt een frameshift. TATTTT is zes nucleotiden, een veelvoud van drie, dus in frame. TATAC is vijf nucleotiden, geen veelvoud van drie, dus het leesraam verschuift.
+Wat is het belangrijkste verschil tussen c.51\_52insTATTTT en c.51\_52insTATAC? De tweede veroorzaakt een frameshift. TATTTT is zes nucleotiden, een veelvoud van drie, dus {groen:in frame}. TATAC is vijf nucleotiden, geen veelvoud van drie, dus {rood:het leesraam verschuift}.
 
 Waarom moet je volgens HGVS de ingevoegde sequentie wél noemen, maar bij een deletie niet, zodat c.51del is toegestaan? Omdat je weet welke posities in de referentiesequentie gedeleteerd zijn, maar niet kunt weten welke extra nucleotiden jouw variant heeft die de referentie niet heeft. De referentie bevat de informatie van de deletie al; die van de insertie niet.
 
@@ -3096,7 +3245,7 @@ Wat is het verschil tussen c.51\_52insTATTTT en c.51-52insTATTTT? De eerste is e
 
 Stel dat de sequencing in het lab de eerste nucleotide van een coderende sequentie niet heeft kunnen vastleggen; welke coördinaat gebruik je dan? Je begint te tellen bij het begin van je referentiesequentie. De nummering hangt aan de referentie, niet aan wat jij hebt kunnen meten.
 
-Wat is het verschil tussen p.(Val26Tyr) en p.Val26Tyr? De ronde haakjes betekenen voorspeld; zonder haakjes is het experimenteel vastgesteld. Je gebruikt dus haakjes als je het eiwitgevolg uit de DNA-variant hebt afgeleid en niet op eiwitniveau hebt gemeten.
+Wat is het verschil tussen p.(Val26Tyr) en p.Val26Tyr? De ronde haakjes betekenen {blauw:voorspeld}; zonder haakjes is het {paars:experimenteel vastgesteld}. Je gebruikt dus haakjes als je het eiwitgevolg uit de DNA-variant hebt afgeleid en niet op eiwitniveau hebt gemeten.
 
 Wat betekent p.(Cys28\_Lys29insTrp)? Er is een tryptofaan ingevoegd tussen de aminozuren 28 en 29, en dat gevolg is voorspeld.
 
@@ -3110,17 +3259,18 @@ Wat betekent GJB2:c.76A\>C? Een substitutie in het GJB2-gen, op coderende positi
 
 Hier komt de 3'-regel in het spel: als een variant op meerdere manieren beschreven kan worden, kies je altijd de meest 3' gelegen mogelijkheid.
 
-MetTrpSerSerSerHisAsp verandert in MetTrpSerSerHisAsp. Er verdwijnt één serine uit een reeks van drie, op de posities 3, 4 en 5. Door de 3'-regel noteer je de laatste: p.Ser5del. De slides schrijven hier p.5del, zonder het aminozuur; de volledige notatie noemt het aminozuur mee.
+MetTrpSerSerSerHisAsp verandert in MetTrpSerSerHisAsp. Er verdwijnt één serine uit een reeks van drie, op de posities 3, 4 en 5. Door de 3'-regel noteer je de laatste: {groen:p.Ser5del}. De slides schrijven hier p.5del, zonder het aminozuur; de volledige notatie noemt het aminozuur mee.
 
-ATGTGGTCCAGTTCCCACGAT verandert in ATGTGGTCCTCCCACGAT. Er verdwijnen drie nucleotiden. Nagerekend is er maar één mogelijkheid die past, namelijk het verwijderen van AGT op de posities 10 tot en met 12. Dus c.10\_12del.
+ATGTGGTCCAGTTCCCACGAT verandert in ATGTGGTCCTCCCACGAT. Er verdwijnen drie nucleotiden. Nagerekend is er maar één mogelijkheid die past, namelijk het verwijderen van AGT op de posities 10 tot en met 12. Dus {groen:c.10\_12del}.
 
-TGGGGCAT verandert in TGGGCAT. Er verdwijnt één G uit een reeks van vier, dus de posities 2, 3, 4 en 5 passen allemaal. De 3'-regel kiest de laatste: c.5del. Dit is ook de opgave die in de slides als -TGGGGCAT- naar -TGGG\_CAT- staat, met het label 3'-regel.
+TGGGGCAT verandert in TGGGCAT. Er verdwijnt één G uit een reeks van vier, dus de posities 2, 3, 4 en 5 passen allemaal. De 3'-regel kiest de laatste: {groen:c.5del}. Dit is ook de opgave die in de slides als -TGGGGCAT- naar -TGGG\_CAT- staat, met het label 3'-regel.
 
-ATGCCCA verandert in ATGCCCCA. Er komt één C bij in een reeks van drie C's. De slides geven als antwoord c.6\_7insC. Dat is niet HGVS-conform.
+ATGCCCA verandert in ATGCCCCA. Er komt één C bij in een reeks van drie C's. De slides geven als antwoord {rood:c.6\_7insC}. Dat is niet HGVS-conform.
 
-Waarom niet: volgens HGVS is een insertie die een kopie is van de direct voorafgaande sequentie geen insertie maar een duplicatie. De toegevoegde C staat direct achter een bestaande C, dus het is een duplicatie. Met de 3'-regel wordt dat c.6dup. Gebruik die notatie; vermeld eventueel dat het antwoordmodel c.6\_7insC geeft.
+Waarom niet: volgens HGVS is een insertie die een kopie is van de direct voorafgaande sequentie geen insertie maar een duplicatie. De toegevoegde C staat direct achter een bestaande C, dus het is een duplicatie. Met de 3'-regel wordt dat {groen:c.6dup}. Gebruik die notatie; vermeld eventueel dat het antwoordmodel c.6\_7insC geeft.
 
-De bredere regel om te onthouden: bij een enkelvoudige toevoeging in een homopolymere reeks is het altijd een dup, nooit een ins. Een ins gebruik je alleen als de ingevoegde sequentie géén kopie is van wat er direct voor staat.
+> [!KERN] dup of ins?
+> Bij een enkelvoudige toevoeging in een homopolymere reeks is het altijd een dup, nooit een ins. Een ins gebruik je alleen als de ingevoegde sequentie géén kopie is van wat er direct voor staat.
 
 #### **Varianten op RNA-niveau**
 
@@ -3129,16 +3279,20 @@ De slides geven ook een RNA-voorbeeld op LRG\_199t1, met de referentie AGAUGAAAG
   - Varianten op twee allelen: r.\[76a\>u\];\[79u\>c\], met twee aparte sets blokhaken
   - Varianten op één allel: alles binnen één set blokhaken
 
-Let op dat de slide bij het ene-allel-geval een komma gebruikt waar bij DNA een puntkomma staat. HGVS gebruikt binnen één allel een puntkomma. Houd de puntkomma aan.
+> [!LET OP]
+> Let op dat de slide bij het ene-allel-geval een komma gebruikt waar bij DNA een puntkomma staat. HGVS gebruikt binnen één allel een puntkomma. Houd de puntkomma aan.
 
 ### **Van DNA-mutatie naar verandering in proteïnefunctie**
 
 De twee voorbeelden uit de slides laten precies het verschil tussen een stille en een missense-mutatie zien:
 
-  - ACA TTT GGA wordt ACA TTC GGA. Dat is Thr Phe Gly in beide gevallen: de derde positie van het Phe-codon verandert, maar door de redundantie van de genetische code blijft het aminozuur gelijk. Een stille, synonieme mutatie
-  - TGT GGT ATA wordt TGT GTT ATA. Dat is Cys Gly Ile tegenover Cys Val Ile: glycine wordt valine. Een missense-mutatie
+  - ACA TT{blauw:T} GGA wordt ACA TT{rood:C} GGA. Dat is Thr Phe Gly in beide gevallen: de derde positie van het Phe-codon verandert, maar door de redundantie van de genetische code blijft het aminozuur gelijk. Een stille, synonieme mutatie
+  - TGT G{blauw:G}T ATA wordt TGT G{rood:T}T ATA. Dat is Cys Gly Ile tegenover Cys Val Ile: glycine wordt valine. Een missense-mutatie
 
 Dit is dezelfde redundantie van de genetische code die in Les 11 verklaarde waarom DNA-sequenties sneller divergeren dan aminozuursequenties. Hier zie je het gevolg op het niveau van één mutatie.
+
+![Domeinkaart van een eiwit van 640 aminozuren met signaalpeptide 1–24, kinasedomein 96–352, coiled-coil 401–455 en bindingsdomein 512–598](img/toets/dna-kraak-de-code/l1314-domeinkaart.svg =640x200)
+*Domeinkaart van een fictief eiwit: het domein waarin een mutatie valt, zegt iets over het mogelijke effect. Eigen figuur.*
 
 ### **Casus: Junctional Epidermolysis Bullosa**
 
@@ -3162,7 +3316,8 @@ Die -1-positie is de acceptor splice site, in de slides splice receptor site gen
   - \-1 is weer de -1-positie van het intron, dus de acceptor splice site
   - G\>A is dezelfde substitutie
 
-Belangrijk: IVS is géén officiële HGVS-nomenclatuur, vanwege verwarring in de annotatie en problemen bij softwareontwikkeling. Je komt het tegen in oudere literatuur en moet het kunnen lezen, maar je schrijft zelf c.1977-1G\>A.
+> [!KERN] Belangrijk
+> IVS is géén officiële HGVS-nomenclatuur, vanwege verwarring in de annotatie en problemen bij softwareontwikkeling. Je komt het tegen in oudere literatuur en moet het kunnen lezen, maar je schrijft zelf c.1977-1G\>A.
 
 ### **Fouten en aandachtspunten in de slides**
 
