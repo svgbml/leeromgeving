@@ -2,7 +2,7 @@
 // #45 Map: via de File System Access API schrijf je naar een bestand in een map die je kiest
 //      (bijv. in OneDrive of Google Drive). Werkt in Chrome en Edge op de computer.
 // #46 GitHub Gist: met een eigen token (scope "gist") in een privé-gist. Werkt overal.
-// Samenvoegen: per module wint de nieuwste voortgang; zie samenvoegen() in domain/progress.js.
+// Samenvoegen: per kaart wint de laatste herhaling; zie samenvoegen() in domain/progress.js.
 import { SLEUTEL } from "./config.js";
 import { momentopname, toepassen, bijWijziging } from "./store.js";
 import { samenvoegen } from "../domain/progress.js";
@@ -51,11 +51,11 @@ export async function syncMap({ vraag = false } = {}) {
   const fh = await h.getFileHandle(BESTAND, { create: true });
   const tekst = await (await fh.getFile()).text();
   const extern = tekst ? JSON.parse(tekst) : null;
-  const { resultaat, gewijzigd } = samenvoegen(momentopname(), extern);
-  if (gewijzigd.length) toepassen(resultaat);
+  const { resultaat, gewijzigd, algemeen } = samenvoegen(momentopname(), extern);
+  if (gewijzigd.length || algemeen) toepassen(resultaat);
   const w = await fh.createWritable(); await w.write(JSON.stringify(resultaat)); await w.close();
   schrijf({ ...lees(), mapTijd: Date.now() });
-  return { ok: true, gewijzigd };
+  return { ok: true, gewijzigd, algemeen };
 }
 
 // ---------- GitHub Gist (#46) ----------
@@ -73,14 +73,14 @@ export async function syncGist() {
     const f = g.files?.[BESTAND];
     if (f) extern = JSON.parse(f.truncated ? await (await fetch(f.raw_url)).text() : f.content);
   }
-  const { resultaat, gewijzigd } = samenvoegen(momentopname(), extern);
-  if (gewijzigd.length) toepassen(resultaat);
+  const { resultaat, gewijzigd, algemeen } = samenvoegen(momentopname(), extern);
+  if (gewijzigd.length || algemeen) toepassen(resultaat);
   const body = JSON.stringify({ description: "Leeromgeving BML – voortgang", public: false, files: { [BESTAND]: { content: JSON.stringify(resultaat) } } });
   const r = await fetch(s.gistId ? `${API}/${s.gistId}` : API, { method: s.gistId ? "PATCH" : "POST", headers: { ...kop, "Content-Type": "application/json" }, body });
   if (!r.ok) return { ok: false, reden: `GitHub antwoordde ${r.status}` };
   const g = await r.json();
   schrijf({ ...lees(), gistId: g.id, gistTijd: Date.now() });
-  return { ok: true, gewijzigd };
+  return { ok: true, gewijzigd, algemeen };
 }
 
 // Automatisch: bij het opstarten ophalen, na wijzigingen (gebundeld) wegschrijven.
@@ -91,12 +91,12 @@ export function startAutoSync(bijImport) {
     const st = lees(), uit = [];
     if (st.map) uit.push(await syncMap().catch(e => ({ ok: false, reden: e.message })));
     if (st.gistToken) uit.push(await syncGist().catch(e => ({ ok: false, reden: e.message })));
-    if (uit.some(r => r.ok && r.gewijzigd?.length)) bijImport?.();
+    if (uit.some(r => r.ok && (r.gewijzigd?.length || r.algemeen))) bijImport?.(uit.some(r => r.gewijzigd?.length));
     return uit;
   };
   if (s.map || s.gistToken) run();
   bijWijziging(w => {
-    if (w.soort !== "prog" && w.soort !== "dagboek") return;
+    if (!["prog", "dagboek", "toetsdata"].includes(w.soort)) return;
     const st = lees(); if (!st.map && !st.gistToken) return;
     clearTimeout(wachtrij); wachtrij = setTimeout(run, st.gistToken ? 30000 : 4000);
   });

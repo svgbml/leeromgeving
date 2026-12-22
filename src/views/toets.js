@@ -89,7 +89,7 @@ export default {
   async mount({ main, params, signal }) {
     await laadExtra();
     wortel = signal;
-    signal.addEventListener("abort", () => { pauzeer(); stopTimer(); });
+    signal.addEventListener("abort", () => { pauzeer(); actief = null; stopTimer(); });
     const q0 = app.quiz;
     if (q0) await herstelBeelden(q0);
     if (signal.aborted) return;
@@ -126,9 +126,12 @@ async function herstelBeelden(q) {
   }
   zetBeelden(q.items);
 }
+// De toets op het scherm, met zijn eigen module: bij een modulewissel is app.quiz al die van de andere
+// module voordat dit scherm wordt opgeruimd, en dan zou de verkeerde toets worden gepauzeerd.
+let actief = null;
 function pauzeer() {
-  const q = app.quiz;
-  if (q && !q.klaar && q.tStart) { q.verstreken = (q.verstreken || 0) + (Date.now() - q.tStart) / 1000; q.tStart = 0; opslaan(); }
+  const q = actief?.q;
+  if (q && !q.klaar && q.tStart) { q.verstreken = (q.verstreken || 0) + (Date.now() - q.tStart) / 1000; q.tStart = 0; bewaarToets(actief.mod, zonderBeelden(q)); }
 }
 const resterend = q => q.limit ? Math.max(0, Math.round(q.limit - (q.verstreken || 0) - (q.tStart ? (Date.now() - q.tStart) / 1000 : 0))) : null;
 const mmss = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
@@ -422,8 +425,10 @@ function instelBox(q) {
 function vraagScherm(main, signal) {
   signal = nieuwScherm();
   const q = app.quiz;
+  actief = { q, mod: app.mod.id };
   q.tStart = Date.now();
-  if (q.limit && resterend(q) <= 0) return einde(main, signal, true);
+  const tijdOp = q.limit && resterend(q) <= 0;
+  if (tijdOp && !q.examen) return einde(main, signal, true);
   const blokken = groepeerPerCasus(q.items);
 
   main.innerHTML = `<div class="tt">
@@ -832,6 +837,8 @@ function vraagScherm(main, signal) {
     if (r % 10 === 0) { pauzeer(); q.tStart = Date.now(); }
     if (r <= 0) { if (q.examen) inleveren(); else einde(main, signal, true); }
   }, 1000);
+  // Een examen waarvan de tijd om is, wordt nog nagekeken; anders tellen gegeven antwoorden als 0.
+  if (tijdOp) return inleveren();
   tekenVraag();
 }
 

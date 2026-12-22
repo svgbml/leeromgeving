@@ -81,7 +81,9 @@ function teveel_(blad) {
 
 function kort_(waarde, max) {
   var s = waarde === undefined || waarde === null ? '' : String(waarde);
-  return s.length > max ? s.slice(0, max) + '…' : s;
+  s = s.length > max ? s.slice(0, max) + '…' : s;
+  // Iedereen kan insturen: een apostrof ervoor laat Sheets "=…" als tekst opslaan en niet als formule.
+  return /^\s*[=+\-@]/.test(s) ? "'" + s : s;
 }
 
 function uit_(obj) {

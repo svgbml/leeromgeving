@@ -43,6 +43,9 @@ export function normaliseProg(raw) {
   for (const veld of ["sterren", "fouten"]) if (isObj(raw[veld])) for (const [id, v] of Object.entries(raw[veld])) if (v) p[veld][id] = v;
   if (isObj(raw.notities)) for (const [id, v] of Object.entries(raw.notities)) if (typeof v === "string" && v.trim()) p.notities[id] = v.slice(0, 2000);
   p.t = num(raw.t);
+  if (num(raw.gewist)) p.gewist = raw.gewist;
+  // Wanneer een beoordeling is teruggedraaid; nodig bij het samenvoegen (zie zonderTerug).
+  if (isObj(raw.terug)) p.terug = Object.fromEntries(Object.entries(raw.terug).filter(([, v]) => num(v)));
   return p;
 }
 
@@ -55,15 +58,54 @@ export function leesExport(obj, moduleId) {
 
 // ---------- synchronisatie (#45, #46) ----------
 // Een momentopname van alles: per module de voortgang, plus het globale dagboek, mijlpalen,
-// toetsdata en instellingen. Samenvoegen: per module wint de nieuwste (t), het dagboek per dag het hoogste.
+// toetsdata en instellingen. Samenvoegen: per kaart wint de laatste herhaling (zie voegProgSamen), het dagboek per dag het hoogste.
 export const SYNC_VERSIE = 1;
 
+// Volgorde van sleutels telt niet mee: anders lijkt een gelijke stand gewijzigd en tekent het scherm opnieuw.
+const vorm = x => JSON.stringify(x, (_, v) => isObj(v) ? Object.fromEntries(Object.entries(v).sort(([a], [b]) => a < b ? -1 : 1)) : v);
+
+// Wat er na "Wis voortgang" (tijdstip `wis`) nog van een kant over is die dat wissen niet kende.
+function naWissen(p, wis) {
+  if (!wis || num(p.gewist) >= wis) return p;
+  if (p.t <= wis) return { ...emptyProg(), t: p.t };
+  return { ...p, cards: Object.fromEntries(Object.entries(p.cards).filter(([, c]) => num(c.last) > wis)),
+    history: p.history.filter(h => new Date(h.date) > wis) };
+}
+
+// Een beoordeling die op de andere kant is teruggedraaid, mag van deze kant niet terugkomen.
+const zonderTerug = (p, ander) => ({ ...p, cards: Object.fromEntries(Object.entries(p.cards)
+  .filter(([k, c]) => !(num(ander.terug?.[k]) > Math.max(num(p.terug?.[k]), num(c.last))))) });
+
+// Twee standen van dezelfde module. Kaarten: per kaart de laatste herhaling. Tellers per vraag: de
+// hoogste. Toetsen: allemaal. De rest (sterren, notities, foutenboek …) heeft geen tijdstip per
+// stuk en komt van de kant die het laatst wijzigde; samennemen zou iets wat je wiste terugzetten.
+export function voegProgSamen(ruwA, ruwB) {
+  let a = normaliseProg(ruwA), b = normaliseProg(ruwB);
+  const gewist = Math.max(num(a.gewist), num(b.gewist));
+  a = naWissen(a, gewist); b = naWissen(b, gewist);
+  const terug = { ...a.terug };
+  for (const [k, v] of Object.entries(b.terug || {})) terug[k] = Math.max(num(terug[k]), v);
+  [a, b] = [zonderTerug(a, b), zonderTerug(b, a)];
+  const nieuwste = b.t > a.t ? b : a, wint = (x, y, f) => f(y) > f(x) || (f(y) === f(x) && nieuwste === b);
+  const per = (veld, f) => {
+    const uit = { ...a[veld] };
+    for (const [k, v] of Object.entries(b[veld])) if (!(k in uit) || wint(uit[k], v, f)) uit[k] = v;
+    return uit;
+  };
+  return normaliseProg({ ...nieuwste, ...(gewist ? { gewist } : {}), ...(Object.keys(terug).length ? { terug } : {}), t: Math.max(a.t, b.t),
+    cards: per("cards", c => num(c.last)), quiz: per("quiz", q => q.ok + q.no), types: per("types", t => t.n),
+    history: [...new Map([...a.history, ...b.history].map(h => [h.date, h])).values()].sort((x, y) => new Date(x.date) - new Date(y.date)),
+    newDay: a.newDay.day === b.newDay.day ? (b.newDay.n > a.newDay.n ? b : a).newDay : (b.newDay.day > a.newDay.day ? b : a).newDay });
+}
+
+// `gewijzigd`: modules waar lokaal iets bij komt. `algemeen`: er is een toetsdatum, dagboekdag of mijlpaal bij.
 export function samenvoegen(lokaal, extern) {
-  if (!isObj(extern) || extern.versie !== SYNC_VERSIE || !isObj(extern.modules)) return { resultaat: lokaal, gewijzigd: [] };
+  if (!isObj(extern) || extern.versie !== SYNC_VERSIE || !isObj(extern.modules)) return { resultaat: lokaal, gewijzigd: [], algemeen: false };
   const uit = { ...lokaal, modules: { ...lokaal.modules } }, gewijzigd = [];
   for (const [id, prog] of Object.entries(extern.modules)) {
-    const mijn = lokaal.modules[id];
-    if (!mijn || num(prog?.t) > num(mijn.t)) { uit.modules[id] = normaliseProg(prog); gewijzigd.push(id); }
+    const mijn = lokaal.modules[id], samen = mijn ? voegProgSamen(mijn, prog) : normaliseProg(prog);
+    uit.modules[id] = samen;
+    if (!mijn || vorm({ ...samen, t: 0 }) !== vorm({ ...normaliseProg(mijn), t: 0 })) gewijzigd.push(id);
   }
   const dagboek = { ...(lokaal.dagboek || {}) };
   for (const [dag, v] of Object.entries(extern.dagboek || {})) {
@@ -79,7 +121,8 @@ export function samenvoegen(lokaal, extern) {
   if (tl || te) { uit.toetsdata = { ...((te > tl ? extern : lokaal).toetsdata || {}) }; uit.toetsdataT = Math.max(tl, te); }
   else uit.toetsdata = num(extern.t) > num(lokaal.t) ? { ...(lokaal.toetsdata || {}), ...(extern.toetsdata || {}) } : { ...(extern.toetsdata || {}), ...(lokaal.toetsdata || {}) };
   uit.t = Math.max(num(lokaal.t), num(extern.t));
-  return { resultaat: uit, gewijzigd };
+  const algemeen = ["dagboek", "mijlpalen", "toetsdata"].some(k => vorm(uit[k]) !== vorm(lokaal[k] || {}));
+  return { resultaat: uit, gewijzigd, algemeen };
 }
 
 // Voortgang van een opgeheven module in een andere module schuiven (zie

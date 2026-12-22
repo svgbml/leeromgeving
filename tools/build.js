@@ -7,7 +7,7 @@
 // Gebruik: node tools/build.js
 import { readFileSync, writeFileSync, mkdirSync, rmSync, cpSync, readdirSync, statSync, existsSync } from "node:fs";
 import { createHash } from "node:crypto";
-import { join, dirname } from "node:path";
+import { join, dirname, posix } from "node:path";
 import { modules, metOverrides } from "./lib.js";
 import { toetsbaar, rangschikAfleiders } from "../src/domain/quiz.js";
 import { STANDAARD_VLEUGEL, vleugelBestand } from "../src/domain/vleugels.js";
@@ -75,8 +75,15 @@ for (const m of modules()) {
 schrijf("data/index.json", JSON.stringify(index));
 
 // index.html met bijgewerkte modulepreload-lijst (#77): alles wat het eerste scherm nodig heeft.
-const voorladen = [...bestanden("src/core", [".js"]), ...bestanden("src/domain", [".js"]), ...bestanden("src/ui", [".js"]), "src/views/vandaag.js"]
-  .filter(p => !/sync|pwa|sneltoetsen|swipe|mindmap/.test(p));
+// alleen wat app.js en Vandaag zelf (statisch) importeren; schermen die later laden halen hun eigen code op.
+const voorladen = [];
+const volg = pad => {
+  if (voorladen.includes(pad)) return;
+  voorladen.push(pad);
+  for (const [, naar] of readFileSync(pad, "utf8").matchAll(/^(?:import|export)\s[^;]*?from\s+"(\.[^"]+)"/gm)) volg(posix.join(posix.dirname(pad), naar));
+};
+volg("app.js"); volg("src/views/vandaag.js");
+voorladen.shift(); // app.js staat zelf al in index.html, met versienummer
 let html = readFileSync("index.html", "utf8");
 html = html.replace(/<!-- modulepreload:start -->[\s\S]*?<!-- modulepreload:eind -->/,
   `<!-- modulepreload:start -->\n${voorladen.map(p => `<link rel="modulepreload" href="${p}">`).join("\n")}\n<!-- modulepreload:eind -->`);

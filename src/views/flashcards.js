@@ -5,7 +5,7 @@
 import { esc, rich, plain, shuffle, besteGelijkenis, gelijkenis } from "../domain/text.js";
 import { grade as srsGrade, preview, ivText, isLeech, localDay } from "../domain/srs.js";
 import { mask, createQuizGenerator } from "../domain/quiz.js";
-import { sleutels, basisId, soortVan, clozeNr, clozes, slideVolgorde } from "../domain/kaarten.js";
+import { sessieSleutels, richCloze, basisId, soortVan, clozeNr, clozes, slideVolgorde } from "../domain/kaarten.js";
 import { STD_LIMIET } from "../domain/stats.js";
 import { app, prog, bewaar, instellingen, noteerDag, fetchData, weightOf, gekozenModule } from "../core/store.js";
 import { $, $$, acties, say } from "../core/dom.js";
@@ -48,20 +48,11 @@ function bouwSessie(f) {
     (!topics.length || topics.includes(b.onderwerp)) && (!les.length || les.includes(b.les)) && (!f.ster || p.sterren[b.id]) &&
     (f.modus !== "moeilijk" || isLeech(p.cards[b.id])));
   const opties = { richting: inst.richting, cloze: inst.cloze, kaarttype: app.data.kaarttype };
-  const due = [], nieuw = [];
   if (p.newDay.day !== localDay()) p.newDay = { day: localDay(), n: 0 };
   const ruimte = f.modus === "les" ? Infinity : f.modus === "moeilijk" ? 0 : Math.max(0, (p.limiet ?? STD_LIMIET) - p.newDay.n);
   const volgorde = inst.volgorde === "slides" ? slideVolgorde(kaarten) : shuffle(kaarten);
-  for (const b of volgorde) {
-    for (const k of sleutels(b, opties)) {
-      const c = p.cards[k];
-      if (c) { if (c.due <= now || f.modus === "moeilijk") due.push(k); continue; }
-      // Omgekeerde en invulkaarten komen pas als de gewone kaart al eens gezien is (broers niet op dezelfde dag).
-      if (k !== b.id && !p.cards[b.id]) continue;
-      if (nieuw.length < ruimte) nieuw.push(k);
-    }
-  }
-  return Object.assign(f, { queue: [...shuffle(due), ...nieuw].map(key => ({ key, mod: app.mod.id })), done: 0, shown: false, undo: [], cram: f.modus === "moeilijk" });
+  const { due, nieuw } = sessieSleutels(volgorde, p.cards, opties, { now, ruimte, alles: f.modus === "moeilijk" });
+  return Object.assign(f, { queue: [...shuffle(due), ...nieuw].map(key => ({ key, mod: app.mod.id })), done: 0, shown: false, undo: [], cram: f.modus === "moeilijk", dag: localDay() });
 }
 
 async function bouwAlle(f) {
@@ -70,7 +61,7 @@ async function bouwAlle(f) {
     const c = await modCtx(m.id), p = prog(m.id), ids = new Set(c.gen.toetsbareKaarten.map(b => b.id));
     for (const [k, s] of Object.entries(p.cards)) if (ids.has(basisId(k)) && s.due <= now) items.push({ key: k, mod: m.id });
   }
-  return Object.assign(f, { queue: shuffle(items), done: 0, shown: false, undo: [], cram: false });
+  return Object.assign(f, { queue: shuffle(items), done: 0, shown: false, undo: [], cram: false, dag: localDay() });
 }
 
 export default {
@@ -83,7 +74,9 @@ export default {
     const f0 = { topic: lijst(params.t), les: lijst(params.les), ster: !!params.ster, modus: params.modus || "" };
     const gelijk = (a, b) => Array.isArray(a) || Array.isArray(b) ? lijst(a).join(SEP) === lijst(b).join(SEP) : a === b;
     const zelfde = app.flash && ["topic", "les", "ster", "modus"].every(k => gelijk(app.flash[k], f0[k])) && (f0.modus !== "alle" || app.flash.modus === "alle");
-    if (!zelfde) app.flash = f0.modus === "alle" ? await bouwAlle(f0) : bouwSessie(f0);
+    // Een afgeronde sessie, een sessie van gisteren of een restje "nog een keer" oefenen niet hergebruiken.
+    const bruikbaar = zelfde && app.flash.queue?.length && app.flash.dag === localDay() && app.flash.cram === (f0.modus === "moeilijk");
+    if (!bruikbaar) app.flash = f0.modus === "alle" ? await bouwAlle(f0) : bouwSessie(f0);
     const f = app.flash;
     const p0 = prog();
     const isVraag = app.data.kaarttype === "vraag", woord = isVraag ? "vragen" : "kaarten";
@@ -239,10 +232,10 @@ export default {
       const voor = soort === "omgekeerd"
         ? `<p class="fc-label">Welk begrip hoort hierbij?</p><div class="fc-atext tekst0">${rich(mask(b))}</div>`
         : soort === "cloze"
-          ? `<p class="fc-label">${isV ? rich(b.begrip) : `${esc(plain(b.begrip))} — vul in`}</p><div class="fc-atext tekst0">${rich(cz.vraag)}</div>`
+          ? `<p class="fc-label">${isV ? rich(b.begrip) : `${esc(plain(b.begrip))} — vul in`}</p><div class="fc-atext tekst0">${richCloze(cz.vraag)}</div>`
           : `<h2 class="fc-qtext" id="fc-q">${rich(b.begrip)}</h2>`;
       const achter = soort === "cloze"
-        ? `<p class="fc-label">${isV ? rich(b.begrip) : esc(plain(b.begrip))}</p><div class="fc-atext tekst0">${rich(cz.vol)}</div>`
+        ? `<p class="fc-label">${isV ? rich(b.begrip) : esc(plain(b.begrip))}</p><div class="fc-atext tekst0">${richCloze(cz.vol)}</div>`
         : `<h2 class="fc-qtext${soort === "omgekeerd" ? " fc-qklein" : ""}">${rich(b.begrip)}</h2><hr class="fc-sep" aria-hidden="true"><div class="fc-atext tekst0">${rich(b.uitleg)}</div>`;
       const tags = `<div class="fc-tagrow">${b.les ? `<span class="fc-tag">${esc(lesKort(b.les))}</span>` : ""}<span class="fc-tag">${esc(b.onderwerp)}</span>
         ${f.modus === "alle" ? `<span class="fc-tag">${esc(app.mod.titel)}</span>` : ""}
@@ -340,6 +333,7 @@ export default {
       const p = prog(u.item.mod);
       if (!u.cram) {
         if (u.oud) p.cards[u.item.key] = u.oud; else delete p.cards[u.item.key];
+        (p.terug ||= {})[u.item.key] = Date.now();
         p.newDay = u.newDay; bewaar(u.item.mod);
         noteerDag({ n: -1, nieuw: u.oud ? 0 : -1 });
       }

@@ -102,7 +102,7 @@ function vulModulekeuze() {
     if (!b) return;
     kiezer.open = false;
     kiezer.querySelector("summary").focus();
-    if (b.dataset.module !== app.mod.id) { await kiesModule(b.dataset.module); toonRunMeta(); toon(true); }
+    if (b.dataset.module !== app.mod.id) { await kiesModule(b.dataset.module).catch(() => {}); toonRunMeta(); toon(true); }
   });
   // Escape sluit de lijst; klikken ernaast ook.
   kiezer.addEventListener("keydown", e => { if (e.key === "Escape" && kiezer.open) { kiezer.open = false; kiezer.querySelector("summary").focus(); } });
@@ -197,9 +197,14 @@ async function init() {
   // Gedeelde tekst (#62, share target): ?q=… opent de begrippenlijst met die zoekterm.
   const gedeeld = new URLSearchParams(location.search).get("q");
   if (gedeeld) { history.replaceState(null, "", location.pathname + `#/begrippen?q=${encodeURIComponent(gedeeld.slice(0, 80))}`); }
-  bijWijziging(w => { if (w.soort === "dagboek" || w.soort === "prog") controleerMijlpalen(); });
+  bijWijziging(w => { if (w.soort === "dagboek" || w.soort === "prog") controleerMijlpalen();
+    if (w.soort === "modulefout") toast("Deze module kon niet laden. Controleer je verbinding; je blijft in de vorige module."); });
   await start();
-  startAutoSync(() => { toast("Voortgang van een ander apparaat bijgewerkt."); app.flash = null; toon(true); });
+  startAutoSync(kaarten => {
+    // Alleen een toetsdatum of dagboekdag erbij: een lopend scherm (toets, flashcards) niet opnieuw tekenen.
+    if (!kaarten && app.route !== "vandaag") return;
+    toast("Voortgang van een ander apparaat bijgewerkt."); app.flash = null; toon(true);
+  });
   // Service worker alleen in de gebouwde site (met data/index.json), niet tijdens ontwikkelen.
   if (app.index) registreerSW();
   // Installeerknop in de voet (#58).

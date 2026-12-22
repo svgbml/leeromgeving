@@ -108,7 +108,7 @@ export function nakijken(it) {
       const goed = a.filter((k, i) => k === i).length;
       return goed === it.stappen.length ? it.punten : goed >= Math.ceil(it.stappen.length / 2) ? 1 : 0;
     }
-    case "rekenen": return goedGerekend(it.invoer, it.antwoordGetal, it.marge) ? it.punten : 0;
+    case "rekenen": return goedGerekend(it.invoer, it.antwoordGetal, it.marge, it.eenheid) ? it.punten : 0;
     case "aanwijs": return it.answer === it.doel ? it.punten : 0;
     default: return null;
   }
