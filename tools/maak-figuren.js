@@ -3,7 +3,8 @@
 // tekening (200 × 140), een titel en een korte uitleg. De celonderdelen komen uit src/ui/tekenset.js,
 // dezelfde tekeningen als in de celverkenner; labspullen en moleculen staan hieronder.
 // In een verslag: ![alt](img/figuren/<naam>.svg =BxH) en op de regel eronder *bijschrift*.
-import { mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, readdirSync, writeFileSync } from "node:fs";
+import { maak } from "./figuren/stijl.js";
 import { KL, vlak, lijn, bol, kern, mito, golgi, ribosoom, blaasje, ruwER, membraan, dna, pijl } from "../src/ui/tekenset.js";
 
 const g = (x, y, s, rot, i) => `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})">${i}</g>`;
@@ -118,6 +119,14 @@ function figuur({ panelen, stap }, kolommen) {
 }
 
 mkdirSync("img/figuren", { recursive: true });
+// De nieuwe stijl: bestanden in tools/figuren/, namen als <bestand>-<figuur>.svg. Eén bestand: node tools/maak-figuren.js dna-les02
+for (const b of readdirSync("tools/figuren").filter(b => b.endsWith(".js") && b !== "stijl.js" && b.startsWith(process.argv[2] || ""))) {
+  for (const [naam, f] of Object.entries((await import(`./figuren/${b}`)).default)) {
+    const { breed, smal } = maak(f), n = `${b.slice(0, -3)}-${naam}`;
+    writeFileSync(`img/figuren/${n}.svg`, breed.svg); writeFileSync(`img/figuren/${n}-smal.svg`, smal.svg);
+    console.log(`![](img/figuren/${n}.svg =${breed.b}x${breed.h})`);
+  }
+}
 for (const [naam, f] of Object.entries(FIGUREN)) {
   const breed = figuur(f, Math.min(5, f.panelen.length)), smal = figuur(f, 2);
   writeFileSync(`img/figuren/${naam}.svg`, breed.svg); writeFileSync(`img/figuren/${naam}-smal.svg`, smal.svg);

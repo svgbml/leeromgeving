@@ -194,28 +194,34 @@ Een presentatie die alleen risico's opsomt, blijft hangen in de mogelijkheidsvra
 
 ### **Waar de les over gaat**
 
-Les 2 behandelt de features in een plasmide en het transformeren van plasmiden. Daarnaast komen ORF en CDS aan bod en hoe je een leesraam vindt, omdat je dat in Les 4 nodig hebt voor translationele fusies met tags en reporters.
+Stel: je wilt dat een bacterie het eiwit leptine voor je maakt. Dan moet het leptinegen die bacterie in, en daar heb je een vervoermiddel voor nodig. Dat vervoermiddel is een **plasmide**. Deze les gaat over de vragen die je dan achter elkaar moet beantwoorden:
 
-De rode draad: je wilt een gen, bijvoorbeeld leptine, tot expressie brengen. Daarvoor moet je weten welk plasmide je kiest, welke onderdelen dat plasmide moet bevatten, welk stuk DNA je inbouwt, hoe je het plasmide in een cel krijgt en hoe je controleert dat het klopt.
+1.  **Wat is een plasmide** en welke stappen zet je van gen tot eiwit?
+2.  **Welke onderdelen** moet het plasmide hebben? Denk aan ori, MCS, selectiemarker, promotor, terminator, RBS en IRES.
+3.  **Welk type plasmide** past bij je doel: kloneren of tot expressie brengen, in één gastheer of in twee?
+4.  **Welk stuk DNA** bouw je in? Hier komen ORF, CDS en leesramen aan bod, en hoe je via RNA en cDNA aan je insert komt.
+5.  **Hoe krijg je het plasmide de cel in**, en welke E. coli-stam kies je?
+6.  **Hoe controleer je** dat het klopt?
 
-De zes onderwerpen van de les:
-
-1.  Plasmide 101 — wat een plasmide is en wat de kloneringsprocedure is
-2.  Insert kiezen — ORF versus CDS, leesramen, RNA-isolatie en cDNA
-3.  Plasmidefeatures — ori, MCS, selectiemarker, promotor, terminator, RBS en IRES
-4.  Plasmidetypes — narrow host, broad host, shuttle; kloneer- versus expressieplasmide
-5.  Propagatie en transformatie — chemisch en elektroporatie, keuze van de E. coli-stam
-6.  Verificatie — restrictie-analyse op agarosegel
+> [!NUT] Waar je dit later voor gebruikt
+> Het leesraam komt terug in Les 4. Daar plak je een tag of reporter aan je eiwit, en dat werkt alleen als beide stukken in hetzelfde leesraam liggen.
 
 ### **Plasmide 101 en de kloneringsprocedure**
 
-Een plasmide, ook wel vector, is het DNA-molecuul dat je gebruikt om je DNA-of-interest te dragen en tot expressie te brengen in een organisme. Er bestaan veel verschillende plasmiden en je kunt ze aanpassen als dat nodig is. Plasmiden delen een aantal gemeenschappelijke features, maar dragen daarnaast vaak unieke features.
+Een **plasmide** is een klein, rond stuk DNA dat los van het chromosoom in een cel ligt en zichzelf laat kopiëren. Bouw je er je eigen DNA in om het een cel in te brengen, dan noem je het plasmide een **vector**.
 
-Er is geen standaardantwoord op de vraag welk plasmide en welke kloneringstechnologie je kiest. Dat hangt af van je onderzoeksvraag en experimentele opzet, en van snelheid, kosten, moeilijkheidsgraad, efficiëntie en het aantal inserts.
+Er bestaan heel veel plasmiden, en je kunt ze aanpassen. Een aantal onderdelen hebben ze bijna allemaal gemeen. Andere onderdelen zitten er alleen in voor een bepaald doel.
+
+Welk plasmide en welke kloneringstechniek je kiest, hangt af van je onderzoeksvraag en experimentele opzet, en van snelheid, kosten, moeilijkheidsgraad, efficiëntie en het aantal inserts.
 
 #### **De stappen van een kloneringsprocedure**
 
 Dit is het antwoord op voorbereidingsvraag VB2.2 en tegelijk het skelet van de hele module.
+
+![Zes stappen van klonering: RNA naar cDNA, PCR van de insert, knippen, plakken met ligase, in de bacterie brengen en controleren op gel en met sequencing.](img/figuren/dna-les02-kloneringsroute.svg =984x652)
+*De route van klonering in zes stappen. Eigen figuur.*
+
+In de praktijk komen er een paar keuzes en controles bij. De volledige lijst telt elf stappen:
 
 1.  **Plasmide bestuderen** — welk plasmide wil ik gebruiken en wat kan ik ermee?
 2.  **Insert bepalen** — afhankelijk van wat er tot expressie moet komen: hoe lang moet het zijn en welke features moeten aan- of afwezig zijn?
@@ -229,11 +235,20 @@ Dit is het antwoord op voorbereidingsvraag VB2.2 en tegelijk het skelet van de h
 10. Moet het naar een andere vector, dan opnieuw digestie, ligatie en transformatie naar de final destination vector
 11. **Transfectie of transformatie** naar de juiste cellen
 
-Op de toets vraagt men om één volgorde met een korte toelichting per stap. De kern is: plasmide kiezen, insert kiezen, insert maken via RNA naar cDNA naar PCR, knippen, plakken, in de bacterie, controleren, naar de eindcel.
+> [!KERN] De route in één zin
+> Plasmide kiezen → insert kiezen → insert maken (RNA → cDNA → PCR) → knippen → plakken → in de bacterie → controleren → naar de eindcel.
+
+> [!TIP] Waarom moet je na PCR sequencen?
+> Een polymerase maakt soms een fout. Op een gel zie je alleen of de insert de juiste **lengte** heeft. Een verkeerde base zie je pas in de **sequentie**.
 
 ### **Plasmidefeatures en hun functie**
 
-Dit is de kerntabel van de les en tegelijk het antwoord op VB2.1.
+![Plasmidekaart van een expressieplasmide met ori, promotor, RBS, insert, terminator en resistentiegen, met bij elk onderdeel de functie.](img/figuren/dna-les02-plasmide-onderdelen.svg =960x440)
+*De vaste onderdelen van een expressieplasmide voor een bacterie. Eigen figuur.*
+
+Volg op de kaart eerst de boog van promotor tot terminator. Dat is de **transcriptie-eenheid**: het stuk dat RNA wordt. De ori en het resistentiegen staan daar los van en houden het plasmide in de cel.
+
+De tabel geeft per onderdeel de functie. Dit is de kerntabel van de les en het antwoord op VB2.1.
 
 |  |  |
 | :-: | :-: |
@@ -245,22 +260,38 @@ Dit is de kerntabel van de les en tegelijk het antwoord op VB2.1.
 | Antibioticaresistentiegen (AbR) | Selectie van bacteriën of gastheercellen die het plasmide bevatten, prokaryoot of eukaryoot |
 | Selectiemarker | Selectie van cellen met het plasmide. Hoeft geen antibioticum te zijn |
 | Insert (gene of interest) | Het gen dat je tot expressie wilt brengen in de gastheercel |
-| START- en STOPcodon | START: ribosoom begint translatie. STOP: ribosoom stopt translatie |
+| START- en STOPcodon | START: hier begint het ribosoom met translatie. STOP: hier stopt het |
 | RBS of Shine-Dalgarno | Bindingsplaats voor ribosomen om translatie te starten in een prokaryoot |
 | IRES (Internal Ribosome Entry Site) | Bindingsplaats voor ribosomen om translatie te starten in een eukaryoot |
 | Reporter of tag | Gefuseerd aan de insert, nodig voor visualisatie of pull-down assays |
 
-De functie van RBS en IRES wordt verder uitgewerkt in Les 4.
+> [!LET OP] Promotor en RBS zijn niet hetzelfde
+> Aan de **promotor** bindt RNA-polymerase, op het DNA. Die start de **transcriptie**. Aan de **RBS** bindt het ribosoom, op het mRNA. Die start de **translatie**. Zonder promotor krijg je geen mRNA. Zonder RBS krijg je in een bacterie wel mRNA, maar nauwelijks eiwit.
+
+De meeste eukaryote mRNA's hebben geen RBS en ook geen IRES nodig: daar bindt het ribosoom aan de cap en schuift het door naar het startcodon. Een IRES laat het ribosoom midden op het mRNA beginnen. Meer hierover staat in Les 4.
 
 #### **Waarom een selectiemarker onmisbaar is**
 
-De meeste bacteriën nemen tijdens transformatie geen plasmide op. Je moet dus kunnen selecteren op de bacteriën die het wel deden: je voegt antibioticum toe aan het medium. Bacteriën met plasmide groeien en delen, bacteriën zonder plasmide niet. Zonder selectiemarker groeit alles door elkaar heen op je plaat.
+De meeste bacteriën nemen tijdens transformatie geen plasmide op. Je moet de weinige die het wel deden dus kunnen terugvinden. Daarvoor doe je een antibioticum in het medium: alleen cellen met het resistentiegen op het plasmide groeien door.
 
-Antibiotica werken op verschillende manieren. Ze doden bacteriën direct, bactericide, of ze remmen groei en celdeling, bacteriostatisch. Sommige van die antibiotica werken op vergelijkbare wijze in andere celtypen en zijn daardoor ook buiten bacteriën als selectiemarker te gebruiken.
+![Drie stappen: na transformatie heeft een van de vier bacteriën een plasmide, op antibioticum overleeft alleen die cel, en daaruit groeien losse kolonies.](img/figuren/dna-les02-selectie.svg =984x328)
+*Selectie met een antibioticum. Eigen figuur.*
+
+Zonder selectiemarker groeit alles door elkaar heen en vind je jouw bacterie niet terug.
+
+> [!LET OP] Wat een kolonie wel en niet bewijst
+> Een kolonie bewijst dat de cel een plasmide met het **resistentiegen** heeft. Ze bewijst niet dat je insert erin zit, en ook niet dat je eiwit gemaakt wordt. Een leeg, weer dichtgeplakt plasmide geeft net zo goed een kolonie. Daarom volgt altijd nog een controle.
+
+Antibiotica werken op twee manieren:
+
+  - **bactericide**: het middel doodt de bacterie
+  - **bacteriostatisch**: het middel remt groei en celdeling, maar doodt niet direct
+
+Sommige middelen werken ook in andere celtypen. Die kun je dan ook buiten bacteriën als selectiemarker gebruiken.
 
 ### **Promotors**
 
-Een promotor zit in een plasmide vlak voor de multiple cloning site. Drie dingen moet je weten.
+De promotor is de plek waar RNA-polymerase begint. In een plasmide zit hij vlak voor de multiple cloning site, zodat alles wat je daar inbouwt achter de promotor ligt. Onthoud drie dingen:
 
 1.  **De promotor moet bij het organisme passen.** Een bacteriële promotor werkt niet in een eukaryote cel.
 2.  **Promotorsterkte bepaalt de transcriptie-initiatiesnelheid.** Een sterke promotor levert meer mRNA op.
@@ -269,16 +300,25 @@ Een promotor zit in een plasmide vlak voor de multiple cloning site. Drie dingen
 |  |  |  |
 | :-: | :-: | :-: |
 | \*\*Type\*\* | \*\*Voordeel\*\* | \*\*Nadeel\*\* |
-| Constitutief | Expressie van het gen-of-interest in alle weefsels, ongeacht omgevings- of ontwikkelingsfactoren | Eiwitten kunnen toxisch zijn voor het organisme. Sommige promotors verliezen hun activiteit na verloop van tijd, zoals CMV-promotorsilencing door methylering. In hogere organismen treden compenserende aanpassingsmechanismen op |
-| Induceerbaar | Minder bij- en off-target-effecten. Expressieniveau is kwantitatief, promotor-afhankelijk, en in de tijd te regelen | Lekkage, leakiness, van de promotor |
+| Constitutief: altijd aan | Expressie in alle weefsels, ongeacht omgeving of ontwikkeling | Het eiwit kan giftig zijn voor het organisme. Sommige promotors raken na verloop van tijd uitgeschakeld, zoals de CMV-promotor door methylering. Hogere organismen kunnen zich aanpassen en zo het effect compenseren |
+| Induceerbaar: aan te zetten | Minder bijwerkingen en off-target-effecten. Je regelt zelf wanneer en hoe sterk het gen aanstaat | De promotor kan lekken (leakiness): ook zonder inducer ontstaat dan wat eiwit |
+
+> [!VOORBEELD] Een giftig eiwit maken
+> Je wilt een eiwit maken dat slecht is voor E. coli. Met een constitutieve promotor groeien de cellen vanaf het begin slecht. Met een induceerbare promotor laat je ze eerst rustig doorgroeien. Pas als er genoeg cellen zijn, voeg je de inducer toe.
 
 #### **Positief versus negatief induceerbaar**
 
-Dit verschil wordt vrijwel zeker getoetst. Beide staan in de OFF-stand inactief; het verschil zit in welk eiwit erbij betrokken is.
+Bij allebei staat het gen zonder inducer uit, en zet de inducer het aan. Het verschil zit in het eiwit dat de promotor regelt: een **repressor** die in de weg zit, of een **activator** die nog ontbreekt.
 
-**Negatief induceerbaar.** In de OFF-stand is de promotor inactief omdat er een repressoreiwit op gebonden zit. Voeg je de inducer toe, dan bindt die aan het repressoreiwit, waardoor de repressor van de promotor afgaat. De promotor gaat aan en transcriptie start.
+![Vier panelen: bij negatieve inductie blokkeert een repressor het gen tot de inducer hem losmaakt, bij positieve inductie helpt een activator pas met inducer.](img/figuren/dna-les02-inductie.svg =642x630)
+*Negatieve inductie boven, positieve inductie onder. Links zonder inducer, rechts met. Eigen figuur.*
 
-**Positief induceerbaar.** In de OFF-stand is de promotor inactief omdat het activatoreiwit niet kan binden. Voeg je de inducer toe, dan bindt die aan het activatoreiwit, waardoor het activatoreiwit wel aan de promotor bindt. De promotor gaat aan en transcriptie start.
+| Stap | Negatief induceerbaar | Positief induceerbaar |
+| :- | :- | :- |
+| Zonder inducer | De repressor zit op de promotor en blokkeert de transcriptie | De activator kan niet aan de promotor binden, dus er gebeurt niets |
+| Inducer erbij | Bindt aan de **repressor** | Bindt aan de **activator** |
+| Gevolg | De repressor laat los | De activator bindt nu wel |
+| Uitkomst | {groen:transcriptie start} | {groen:transcriptie start} |
 
 > [!TIP] Ezelsbruggetje
 > Bij negatief haal je een rem weg, bij positief zet je een gaspedaal erop.
@@ -289,16 +329,36 @@ Dit verschil wordt vrijwel zeker getoetst. Beide staan in de OFF-stand inactief;
 | :-: | :-: | :-: |
 | \*\*Systeem\*\* | \*\*Type\*\* | \*\*Werking\*\* |
 | Lac-operon, prokaryoot | Negatief induceerbaar | De lac-repressor blokkeert transcriptie. Lactose of IPTG veroorzaakt een conformatieverandering in de repressor, die van lacO afgaat. Veel gebruikt voor bacteriële eiwitzuivering |
-| Arabinose-operon, prokaryoot | Negatief induceerbaar | Regulatoreiwit AraC bindt aan de O- en I1-sites en blokkeert transcriptie. Bij toevoeging van arabinose bindt AraC aan I1 en I2 en start transcriptie |
+| Arabinose-operon, prokaryoot | Op de slide bij negatief induceerbaar; AraC doet allebei | Zonder arabinose bindt AraC aan de O- en I1-sites en blokkeert het de transcriptie. Met arabinose bindt AraC aan I1 en I2 en helpt het de transcriptie juist op gang |
 | Tet-On, eukaryoot, zoogdiercel | Positief induceerbaar | Doxycycline-induceerbaar systeem, afgeleid van het bacteriële Tet-operon en aangepast voor eukaryote cellen |
 
-Een toepassing die later terugkomt: de E. coli-stam DE3 bevat in zijn genoom een systeem waarbij toevoegen van IPTG, een lactose-analoog, zorgt voor productie van T7-RNA-polymerase. Dat polymerase transcribeert genen die achter een T7-promotor in het plasmide zijn geplaatst. Dus IPTG erbij betekent dat de insert tot expressie komt. In het practicum gebruik je JM109: dat is geen DE3-stam en heeft geen RBS.
+> [!LET OP] AraC is rem én gaspedaal
+> De slides zetten het arabinose-operon bij de negatief induceerbare systemen, omdat AraC zonder arabinose blokkeert. Met arabinose werkt hetzelfde eiwit als activator. Beschrijf in een antwoord dus het mechanisme, dan zit je altijd goed.
+
+#### **Toepassing: IPTG en het T7-systeem**
+
+Bij veel expressieplasmiden staat het gen achter een T7-promotor. Het polymerase van E. coli zelf herkent die niet. De stam moet het juiste polymerase dus eerst maken, en dat doet een DE3-stam pas als jij IPTG toevoegt. IPTG lijkt op lactose.
+
+![Drie stappen: IPTG maakt de lac-repressor los, de cel maakt T7-RNA-polymerase, en dat leest het gen achter de T7-promotor op het plasmide af.](img/figuren/dna-les02-t7-systeem.svg =984x328)
+*IPTG zet eerst het polymerase aan, en dat polymerase zet jouw gen aan. Eigen figuur.*
+
+> [!LET OP] In het practicum
+> Daar gebruik je de stam JM109. Dat is **geen** DE3-stam, en er zit ook geen RBS voor de insert. IPTG levert daar dus geen eiwit op via het T7-systeem.
+
+> [!VRAAG] Denk even na
+> Iemand zet een plasmide met een T7-promotor in DH5-alfa en voegt IPTG toe. Er komt geen eiwit. Wat gaat er mis?
+>
+> [ANTWOORD]
+> DH5-alfa is geen DE3-stam en heeft dus geen gen voor T7-RNA-polymerase. IPTG kan dat gen dan ook niet aanzetten. Zonder dat polymerase leest niets de T7-promotor af.
 
 ### **Plasmidetypes**
 
 #### **Narrow host, broad host en shuttle**
 
-Het onderscheid draait om één vraag: van wiens replicatiemachinerie is de ori afhankelijk?
+Een plasmide moet zich in de gastheer laten kopiëren. Daarvoor bindt een **Rep-eiwit** aan de ori. Het verschil tussen de drie types zit in één vraag: **wie levert dat Rep-eiwit?**
+
+![Drie panelen: narrow host werkt alleen met Rep van de gastheer, broad host maakt zelf Rep en werkt in veel bacteriën, een shuttle-vector heeft twee ori’s.](img/figuren/dna-les02-gastheerbereik.svg =960x328)
+*Waar een plasmide zich kan laten kopiëren. Eigen figuur.*
 
 |  |  |  |
 | :-: | :-: | :-: |
@@ -307,11 +367,14 @@ Het onderscheid draait om één vraag: van wiens replicatiemachinerie is de ori 
 | Broad host range | Plasmide draagt zijn eigen Rep-gen, dus de ori is niet afhankelijk van de gastheer | Grotendeels gastheeronafhankelijk; gebruikt wel enkele enzymen van de gastheer |
 | Shuttle vector | Twee ori's, ori1 en ori2, elk herkend door een Rep-eiwit van een andere gastheer, Rep1 en Rep2 | Hetzelfde plasmide repliceert in twee verschillende gastheren, bijvoorbeeld bacterie en gist, of bacterie en mens |
 
-Waarom een shuttle-vector? Je kweekt je plasmide op in E. coli, snel, goedkoop en makkelijk te controleren, en brengt hetzelfde plasmide daarna tot expressie in de eindgastheer. Daarvoor moet het plasmide een ori voor beide gastheren bevatten, plus een selectiemarker die in beide werkt.
+> [!NUT] Waarom je een shuttle-vector gebruikt
+> Je bouwt en vermeerdert het plasmide in E. coli, want dat gaat snel, is goedkoop en is makkelijk te controleren. Daarna breng je hetzelfde plasmide naar de eindgastheer, bijvoorbeeld gist. Het plasmide heeft dan een ori voor elke gastheer nodig, en in elke gastheer een marker waarop je kunt selecteren.
 
 Afkortingen die op de slides staan: AbR is het antibioticaresistentiegen, MCS de multiple cloning site, Ori de origin of replication en Rep de replicatiemachinerie van de gastheer.
 
 #### **Kloneer- versus expressieplasmide**
+
+Een kloneerplasmide is een kopieermachine voor DNA. Een expressieplasmide is een fabriek voor eiwit en heeft daarom meer onderdelen nodig.
 
 |  |  |  |
 | :-: | :-: | :-: |
@@ -323,7 +386,7 @@ Afkortingen die op de slides staan: AbR is het antibioticaresistentiegen, MCS de
 | Vaak aanwezig | — | Tags zoals Myc, HA en Flag, en reporters zoals GFP en GUS, voor zuivering en detectie |
 | Beperking | Werkt vaak alleen in bacteriën door de beperkte features | — |
 
-Expressieplasmiden voor eukaryoten hebben vergelijkbare elementen, met IRES in plaats van RBS.
+Expressieplasmiden voor eukaryoten hebben vergelijkbare elementen. De slides noemen daar IRES waar een prokaryoot plasmide een RBS heeft.
 
 #### **Overige plasmidetypes**
 
@@ -336,7 +399,7 @@ Expressieplasmiden voor eukaryoten hebben vergelijkbare elementen, met IRES in p
 
 #### **Welk stuk DNA bouw je in?**
 
-Afhankelijk van je experimentele opzet bouw je het hele gen in, de RNA-coderende sequentie, of alleen de CDS, de eiwitcoderende regio. Een eiwitcoderende regio begint met een STARTcodon en eindigt met een STOPcodon. UTR staat voor untranslated region.
+Dat hangt af van je proef. Je kunt het hele gen inbouwen, dus alles wat RNA wordt, of alleen de **CDS**: het deel dat eiwit wordt. De CDS begint met een startcodon en eindigt met een stopcodon. De stukken mRNA ervoor en erachter heten **UTR** (untranslated region). Die worden wel afgeschreven, maar niet vertaald.
 
 Wil je hoge expressie van een functioneel eiwit, dan heb je minimaal nodig:
 
@@ -344,7 +407,10 @@ Wil je hoge expressie van een functioneel eiwit, dan heb je minimaal nodig:
   - een geschikte vector met de juiste elementen
   - de insert in frame met een tag of reporter, als je hem getagd wilt hebben; dit wordt uitgewerkt in Les 4
 
-Om die CDS te krijgen isoleer je RNA, synthetiseer je cDNA en gebruik je dat cDNA om te kloneren. Reverse transcriptase is daarbij het RNA-afhankelijke DNA-polymerase dat vanaf een primer cDNA maakt van RNA.
+Om die CDS te krijgen isoleer je RNA, maak je er cDNA van en kloneer je dat. **Reverse transcriptase** maakt de vertaalslag: dit enzym leest RNA af en bouwt vanaf een primer DNA.
+
+> [!KERN] Waarom via mRNA, en niet gewoon uit het genoom?
+> Eukaryote genen bevatten **introns**. Een bacterie kan die niet verwijderen. In rijp mRNA zijn de introns er al uit, dus cDNA bevat alleen het stuk dat de bacterie kan vertalen.
 
 #### **ORF versus CDS**
 
@@ -352,11 +418,20 @@ Om die CDS te krijgen isoleer je RNA, synthetiseer je cDNA en gebruik je dat cDN
 
 **CDS, coding DNA sequence.** Het deel van de sequentie dat daadwerkelijk voor een eiwit codeert.
 
-**Alle CDS zijn ORF's, maar niet alle ORF's zijn CDS.**
+> [!KERN] Het verschil
+> Alle CDS zijn ORF's, maar niet alle ORF's zijn CDS. Een ORF is een **voorspelling** op papier. Bij een CDS maakt de cel er echt eiwit van.
+
+> [!VOORBEELD] Een ORF die geen CDS is
+> Typ een willekeurige sequentie in een programma en je vindt bijna altijd wel een stukje dat met ATG begint en verderop in hetzelfde leesraam stopt. Is er geen promotor in de buurt en maakt geen cel er eiwit van, dan blijft het bij een ORF.
 
 #### **Leesramen bepalen**
 
-Er zijn 3 leesramen in de 5' naar 3'-richting. Omdat DNA dubbelstrengs is, zijn er ook 3 leesramen op de andere streng: in totaal 6 leesramen, 3 per streng.
+Het ribosoom leest in groepjes van drie. Waar je begint met tellen, bepaalt dus welke codons je krijgt. Vanaf base 1, 2 of 3 krijg je drie verschillende leesramen. Vanaf base 4 zit je weer in het eerste.
+
+![De sequentie ATCTATGAAAATGGGTGCTAAC drie keer in drietallen verdeeld; alleen in frame 2 valt ATG precies in een codon.](img/figuren/dna-les02-leesramen.svg =960x300)
+*Dezelfde streng in drie leesramen. Alleen in frame 2 is de eerste ATG een codon. Eigen figuur.*
+
+DNA is dubbelstrengs, dus op de andere streng liggen er nog eens drie. In totaal zijn er **zes leesramen**.
 
 Om een CDS te vinden:
 
@@ -382,25 +457,60 @@ Stopcodons om te onthouden: {rood:TAA, TAG en TGA}.
 > [!LET OP] Valkuil
 > Tel het aantal nucleotiden voor de A van {groen:ATG}, niet de positie van de A zelf. Bij leptine start de CDS op bp 58, dus er liggen 57 nucleotiden voor: 57 gedeeld door 3 is 19, een heel getal, dus frame 1.
 
+> [!VRAAG] Zelf doen
+> Op welk leesraam ligt de ORF in 5'-CCGATAATGGCTTGA-3'?
+>
+> [ANTWOORD]
+> Voor de {groen:ATG} staat CCGATA, dus 6 nucleotiden. 6 / 3 = 2, een heel getal: frame 1. Controle in drietallen: CCG ATA {groen:ATG} GCT {rood:TGA}. Start en stop liggen in hetzelfde leesraam.
+
 #### **Prokaryote nuance**
 
-In prokaryoten kan een coderende sequentie starten met {groen:ATG}, GTG of TTG. In de praktijk zoek je eerst ORF's op, regio's begrensd door twee in-frame stoptripletten en lang genoeg om voor een eiwit te coderen, doorgaans meer dan 150 basen, en kies je daarbinnen het meest linkse in-frame startcodon, dat de langste voorspelde CDS oplevert. Een herkenbare RBS stroomopwaarts van de CDS, meestal minder dan 10 nucleotiden voor de start, bevestigt die CDS. Zit er juist een RBS binnen de CDS, dan kan dat op een andere start wijzen. Uiteindelijk geeft het terugvinden van vergelijkbare sequenties in geannoteerde databases de doorslag.
+In prokaryoten kan een coderende sequentie starten met {groen:ATG}, GTG of TTG. Zo zoek je hem in de praktijk:
+
+1.  Zoek een open stuk tussen twee stopcodons in hetzelfde leesraam dat lang genoeg is voor een eiwit, meestal meer dan 150 basen.
+2.  Kies daarbinnen het meest linkse startcodon in frame. Dat geeft de langste voorspelde CDS.
+3.  Kijk of er een RBS vlak voor ligt, meestal minder dan 10 nucleotiden voor de start. Dat steunt je keuze. Ligt er juist een RBS **binnen** je CDS, dan begint het eiwit misschien pas daar.
+4.  Zoek vergelijkbare sequenties in een geannoteerde database. Dat geeft de doorslag.
 
 ### **RNA-isolatie en cDNA**
 
-Om een CDS te kunnen kloneren heb je mRNA nodig, dus moet je RNA isoleren zonder dat DNA meekomt. Dat gebeurt met organische extractie, met TRIzol-achtige reagentia.
+Voor je CDS heb je mRNA nodig, zonder DNA erbij. Dat krijg je met een organische extractie, bijvoorbeeld met TRIzol.
+
+![Drie stappen van RNA-isolatie: cellen lyseren, na chloroform drie lagen met RNA in de waterfase bovenin, en RNA neerslaan tot een pellet.](img/figuren/dna-les02-trizol.svg =984x328)
+*RNA-isolatie met zuur fenol. Eigen figuur.*
 
 #### **Het principe: pH 4,5**
 
-Bij deze lage pH worden de fosfaatgroepen van DNA geneutraliseerd door H⁺ en wordt DNA ongeladen. Ongeladen DNA gaat naar de organische fase. RNA blijft in de waterfase, omdat de pKa van zijn groepen hoger is dan die van DNA; DNA is zuurder. Zo scheid je het ene molecuul van het andere zonder het te vernietigen.
+Alles draait om lading. Geladen moleculen blijven in water, ongeladen moleculen gaan naar de organische fase.
 
-TRIzol is een reagens op basis van zuur, guanidinium en fenol. De lage, zure pH scheidt RNA van DNA en eiwit; bij een hoge pH zouden RNA en DNA samen geïsoleerd worden. Na toevoegen van een faseseparatiereagens, chloroform, BCP of BAN, ontstaan drie lagen: een bovenste heldere waterfase met vooral RNA, en een interfase plus onderste organische fase met DNA, eiwitten en lipiden. Het RNA uit de waterfase sla je daarna neer met alcohol, wast het met ethanol, droogt het aan de lucht en lost het op in buffer.
+| | DNA bij pH 4,5 | RNA bij pH 4,5 |
+| :- | :- | :- |
+| Fosfaatgroepen | geneutraliseerd door H⁺ | blijven geladen |
+| Lading | {grijs:ongeladen} | {rood:negatief} |
+| Waar te vinden | interfase en organische fase | {blauw:waterfase, bovenin} |
 
-De roze kleur van fenol verraadt de zure aard van het reagens.
+Zo haal je DNA en RNA uit elkaar zonder een van de twee kapot te maken.
+
+TRIzol bestaat uit zuur, guanidinium en fenol. De roze kleur komt van een kleurstof in het reagens; op de slides is roze het teken dat je met de zure variant werkt. Na de lysis voeg je een stof toe die de fasen scheidt: chloroform, BCP of BAN. Na centrifugeren zie je drie lagen:
+
+1.  **Boven**: de heldere waterfase met vooral RNA. Deze pipetteer je over.
+2.  **Midden**: de interfase, een wit laagje met DNA en eiwit.
+3.  **Onder**: de organische fase met DNA, eiwitten en vetten.
+
+Daarna sla je het RNA neer met alcohol, was je het met ethanol, laat je het aan de lucht drogen en los je het op in buffer.
+
+> [!LET OP] Blijf van de interfase af
+> Zuig liever een beetje waterfase te weinig op dan een beetje interfase te veel. Komt er interfase mee, dan zit er weer DNA in je RNA.
+
+> [!VRAAG] Wat als de pH te hoog is?
+> Je pakt per ongeluk fenol met een neutrale pH. Wat zit er dan in je waterfase?
+>
+> [ANTWOORD]
+> RNA en DNA samen. Bij neutrale pH houdt ook het DNA zijn negatieve lading, en dus blijft het in het water.
 
 #### **Functie van elk chemicalie**
 
-Deze tabel is zeer toetsbaar: je kunt per stof gevraagd worden wat hij doet.
+Leer deze tabel per stof: wat doet hij, en in welke stap heb je hem nodig?
 
 |  |  |
 | :-: | :-: |
@@ -409,7 +519,7 @@ Deze tabel is zeer toetsbaar: je kunt per stof gevraagd worden wat hij doet.
 | Guanidinethiocyanaat | Denatureert eiwit door aan de polaire delen van het eiwit te binden |
 | Chloroform | Fasescheiding; lost apolair eiwit, vet en celdebris op |
 | Isoamylalcohol | Stabiliseert een heldere interfase tussen de organische en de waterfase |
-| Isopropanol of ethanol met natriumacetaat | Verwijdert de waterlaag rond de fosfaatgroep van het geneutraliseerde RNA, door de aanwezigheid van Na⁺ |
+| Isopropanol of ethanol met natriumacetaat | Na⁺ neutraliseert de fosfaatgroepen van het RNA en de alcohol haalt de waterlaag eromheen weg. Daardoor slaat het RNA neer |
 | DNase | Knipt DNA weg |
 | Proteinase K | Hydrolyseert peptidebindingen tot kleinere peptidefragmenten en inactiveert zo RNases |
 
@@ -422,19 +532,29 @@ Plasmiden en inserts moeten op meerdere momenten in de kloneringsprocedure gecon
 
 #### **De drie banden van een ongeknipt plasmide**
 
-Dit is de klassieke instinker. Een ongeknipt, undigested, plasmide geeft 3 banden, omdat het in drie conformaties voorkomt:
+Laad je een plasmide zonder het te knippen, dan zie je meestal **drie banden**. Het gaat om hetzelfde DNA met dezelfde lengte, maar in drie vormen. De vorm bepaalt hoe makkelijk het door de gel komt.
 
-  - supercoiled — compact, loopt het snelst
-  - nicked, open circulair — één streng gebroken, loopt het langzaamst
-  - lineair
+![Drie vormen van een plasmide met hun plek op de gel: nicked bovenaan, lineair in het midden en supercoiled onderaan.](img/figuren/dna-les02-drie-vormen.svg =960x328)
+*Drie vormen, drie banden. Eigen figuur.*
 
-Zodra je met één enzym één keer knipt, krijg je één lineaire band ter grootte van het hele plasmide.
+> [!LET OP] Drie banden is geen vervuiling
+> Drie banden bij ongeknipt plasmide is normaal. En lees de grootte alleen af bij **lineair** DNA: de marker bestaat uit lineaire stukken. Supercoiled plasmide lijkt daardoor kleiner dan het is.
+
+Knip je één keer, dan wordt elk plasmide lineair en zie je één band ter grootte van het hele plasmide.
 
 #### **De rekenregel**
 
-Een plasmide is circulair. Bij n knipplaatsen krijg je n fragmenten. Het fragment dat over het nulpunt heen loopt is gelijk aan de plasmidegrootte min de hoogste site, plus de laagste site. Alle andere fragmenten zijn het verschil tussen twee opeenvolgende sites.
+> [!KERN] Fragmenten van een rond plasmide
+> Bij **n** knipplaatsen krijg je **n** fragmenten.
+>
+> - Gewoon fragment = volgende site − vorige site
+> - Fragment over het nulpunt = (plasmidegrootte − hoogste site) + laagste site
+> - Controle: alle fragmenten samen zijn de plasmidegrootte
 
 #### **Voorbeeld 1: pcDNA3, 5446 bp, NdeI op 484, PstI op 943 en 2328**
+
+![Kaart van pcDNA3 met NdeI op 484 en PstI op 943 en 2328, met ernaast de gel: een band met NdeI, twee met PstI en drie met beide enzymen.](img/figuren/dna-les02-restrictie-pcdna3.svg =960x390)
+*Van knipplaatsen op de kaart naar banden op de gel. Eigen figuur.*
 
 |  |  |  |
 | :-: | :-: | :-: |
@@ -472,6 +592,9 @@ Chromosomaal, genomisch, DNA geeft één hoge band wanneer het ongeknipt is en e
 
 #### **Nomenclatuur: vier termen die door elkaar gehaald worden**
 
+![Vier manieren om DNA in een cel te krijgen: transformatie, conjugatie tussen bacteriën, transductie met een virus en transfectie van een eukaryote cel.](img/figuren/dna-les02-dna-in-de-cel.svg =642x610)
+*Vier routes de cel in. Eigen figuur.*
+
 |  |  |
 | :-: | :-: |
 | \*\*Term\*\* | \*\*Definitie\*\* |
@@ -481,14 +604,19 @@ Chromosomaal, genomisch, DNA geeft één hoge band wanneer het ongeknipt is en e
 | Transfectie | Vreemd DNA wordt bewust in een eukaryote cel gebracht via niet-virale methoden |
 
 > [!TIP] Ezelsbruggetje
-> Transformatie en conjugatie gaan over bacteriën, transfectie over eukaryoten zonder virus, transductie met virus.
+> Trans**duc**tie: het virus is de chauffeur (Latijn *ducere*, leiden). **Conjug**atie: twee bacteriën verbinden zich. Trans**fec**tie: eukaryote cel, geen virus.
 
 ![Petrischaal met losse witte kolonies E. coli op agar.](img/toets/dna-kraak-de-code/ecoli-kolonies.jpg =533x400)
 *Losse kolonies E. coli op een agarplaat. Foto: Gaurav, CC BY 4.0, Wikimedia Commons.*
 
 #### **De twee transformatietechnieken**
 
-**Chemische transformatie.** CaCl₂ neutraliseert de ladingen in het membraan en op het DNA. Een hitteschok genereert in aanwezigheid van CaCl₂ poriën in het bacteriële membraan. Calcium bindt aan het membraan en verandert de permeabiliteit; daarnaast ontstaat een statische aantrekkingskracht binnen het DNA-molecuul, waardoor het DNA tot een compacte bal vouwt en makkelijker naar binnen gaat.
+DNA is negatief geladen en de buitenkant van een bacterie ook. Die twee stoten elkaar af, en het membraan zit bovendien dicht. Beide technieken lossen dat op.
+
+![Links schermen calciumionen de lading af en opent een hitteschok poriën; rechts opent een elektrisch veld tussen twee elektroden de poriën.](img/figuren/dna-les02-porien.svg =642x308)
+*Twee manieren om het membraan even open te krijgen. Eigen figuur.*
+
+**Chemische transformatie.** CaCl₂ neutraliseert de ladingen in het membraan en op het DNA. Een hitteschok genereert in aanwezigheid van CaCl₂ poriën in het bacteriële membraan. Calcium bindt aan het membraan en verandert de doorlaatbaarheid. Ook vouwt het DNA zich op tot een compacte bal, die makkelijker naar binnen gaat.
 
 **Elektroporatie.** Een elektrisch veld genereert poriën in het bacteriële membraan. Het veld verhoogt de membraanpotentiaal, waardoor het membraan tijdelijk doorlaatbaar wordt voor geladen moleculen zoals DNA.
 
@@ -503,24 +631,35 @@ Chromosomaal, genomisch, DNA geeft één hoge band wanneer het ongeknipt is en e
 | 4 | Pellet twee keer wassen in koud water, de tweede keer in kleiner volume | Pellet resuspenderen in ijskoud 0,1 M CaCl₂ en 20 minuten op ijs laten staan |
 | 5 | Twee keer resuspenderen in 10% glycerol, de tweede keer in kleiner volume | Resuspenderen in CaCl₂-oplossing met 0,1 M CaCl₂ en 15% glycerol |
 
-Waarom die twee stoffen: CaCl₂ zorgt voor kleine gaatjes in het membraan die het DNA nodig heeft om de cel in te komen. Glycerol stabiliseert de bevroren bacteriën, voorkomt schade aan het celmembraan en houdt de cellen in leven.
+> [!KERN] Waarom die twee stoffen?
+> - **CaCl₂** maakt het membraan doorlaatbaar, zodat DNA naar binnen kan.
+> - **Glycerol** beschermt de cellen bij het invriezen: het voorkomt schade aan het membraan.
+
+> [!LET OP] Elektrocompetent = zoutvrij
+> Je wast deze cellen met koud water en glycerol om alle zouten kwijt te raken. Zit er nog zout in, dan geleidt het monster te goed en slaat de stroom over. Je hoort dan een knal en de cellen zijn dood.
 
 #### **Keuze van de E. coli-stam**
 
-De meeste kloneringsvectoren kun je transformeren naar DH5-alfa, maar afhankelijk van wat je nodig hebt kies je een andere stam. De eigenschappen van een E. coli-stam bepalen waarvoor hij bruikbaar is. Je kunt niet zomaar elke E. coli-stam gebruiken om alles te kloneren.
+Niet elke stam is overal goed voor. De eigenschappen van de stam bepalen wat je ermee kunt.
 
-> [!VOORBEELD]
-> De stam DE3 bevat in zijn genoom het T7-systeem, zodat toevoegen van IPTG leidt tot productie van T7-RNA-polymerase en expressie van een insert achter een T7-promotor. De practicumstam JM109 is geen DE3-stam en heeft geen RBS.
+| Doel | Stam | Waarom |
+| :- | :- | :- |
+| Plasmide vermeerderen | DH5-alfa | Geschikt voor de meeste kloneringsvectoren |
+| Eiwit maken achter een T7-promotor | een DE3-stam | Heeft het gen voor T7-RNA-polymerase, aan te zetten met IPTG |
+| Het practicum | JM109 | Geen DE3-stam, dus niet voor T7-expressie |
 
 ### **Troubleshooting: de cellen brengen het gen niet tot expressie**
 
-De slides noemen drie hoofdoorzaken, en dit type vraag komt terug op de toets.
+Je hebt kolonies, maar geen eiwit. Loop dan deze drie oorzaken langs, in de volgorde van DNA naar eiwit.
 
 1.  **Geen promotor voor elk gen.** Alle genen in het plasmide moeten door een promotor aangedreven worden. Geen promotor betekent geen eiwitexpressie.
 2.  **Insert niet in frame.** Wil je een getagd of gefuseerd eiwit maken, dan moet je insert in frame liggen met het fusie-eiwit of de tag. Out-of-frame inserts leveren geen functioneel fusie-eiwit op.
-3.  **Verkeerde gastheer.** Je moet het plasmide in een competente gastheer tot expressie brengen. Misschien mist die gastheer iets wat ook tot expressie moet komen, zoals T7-polymerase bij een T7-promotor, of een ontbrekende RBS.
+3.  **Verkeerde gastheer.** Je moet het plasmide in een competente gastheer tot expressie brengen. Misschien mist die gastheer iets, zoals T7-polymerase bij een T7-promotor.
 
-Er zijn meer mogelijke oorzaken; dit zijn de drie die in de les genoemd worden.
+Er zijn meer oorzaken mogelijk, zoals een ontbrekende RBS of een fout in de insert. Dit zijn de drie uit de les.
+
+> [!TIP] Zo zoek je de fout
+> Meet eerst of er **mRNA** is. Geen mRNA? Kijk naar de promotor en de gastheer. Wel mRNA maar geen eiwit? Kijk naar de RBS, het startcodon en het leesraam.
 
 ### **Voorbereidingsvragen VB2.1 tot en met VB2.4**
 
@@ -530,7 +669,7 @@ Vier die volstaan: ori voor replicatie in de gastheer, selectiemarker of antibio
 
 **VB2.2 — Noem zes noodzakelijke stappen van genklonering in de juiste volgorde, met korte beschrijving.**
 
-Zie de elf stappen hierboven. Een antwoord van zes stappen: plasmide kiezen, insert bepalen, RNA-isolatie en cDNA-synthese, PCR van de insert, digestie, ligatie. Daarna volgen transformatie en controle.
+Zie de elf stappen hierboven. Een antwoord van zes stappen: plasmide en insert kiezen, insert maken via RNA, cDNA en PCR, digestie, ligatie, transformatie, en controle met digestie en sequencing.
 
 **VB2.3 — Een stagiair vraagt wat het verschil is tussen transformatie, conjugatie, transductie en transfectie.**
 
@@ -580,9 +719,24 @@ Beantwoord deze eerst zonder de slides erbij. Wat je niet in eigen woorden kunt 
 13. Waarom heeft een expressieplasmide een RBS nodig en een kloneerplasmide niet per se?
 14. Welke vier elementen moet een plasmide minimaal hebben om bruikbaar te zijn voor klonering?
 
-**Antwoord bij vraag 2:** voor de ATG staat GGAC, dus 4 nucleotiden. 4 gedeeld door 3 is 1 rest 1, dus frame 2.
-
-**Antwoord bij vraag 7:** drie knipplaatsen geven 3 fragmenten: 1800 − 300 = 1500 bp, 3000 − 1800 = 1200 bp, en (4200 − 3000) + 300 = 1500 bp. Twee fragmenten van 1500 bp lopen samen op één bandpositie, dus je ziet 2 banden op de gel: 1500 bp met dubbele intensiteit, en 1200 bp.
+> [!VRAAG] Kijk je antwoorden na
+> Klap dit pas open als je alle vragen hebt geprobeerd.
+>
+> [ANTWOORD]
+> 1. Een ORF loopt van start- tot stopcodon en kan in theorie eiwit geven. Een CDS geeft echt eiwit. Voorbeeld: een toevallige ORF in een stuk DNA zonder promotor.
+> 2. Voor de ATG staat GGAC, dus 4 nucleotiden. 4 / 3 = 1 rest 1, dus frame 2.
+> 3. Negatief: de inducer haalt een repressor weg, zoals IPTG bij het lac-operon. Positief: met de inducer kan een activator binden, zoals doxycycline bij Tet-On.
+> 4. Om te bouwen in E. coli en daarna in een andere gastheer te werken. Nodig: een ori voor elke gastheer en in elke gastheer een bruikbare selectiemarker.
+> 5. Narrow: de ori heeft het Rep-eiwit van de gastheer nodig. Broad: het plasmide draagt zijn eigen Rep-gen.
+> 6. Drie banden is normaal: supercoiled, lineair en nicked.
+> 7. Drie fragmenten: 1800 − 300 = 1500 bp, 3000 − 1800 = 1200 bp en (4200 − 3000) + 300 = 1500 bp. De twee van 1500 bp lopen samen. Je ziet dus 2 banden: 1500 bp, extra fel, en 1200 bp.
+> 8. Bij lage pH verliest DNA zijn lading en verlaat het de waterfase. Bij hogere pH blijft DNA bij het RNA.
+> 9. Guanidinethiocyanaat denatureert eiwit, ook RNases. Isoamylalcohol houdt de interfase helder en stabiel.
+> 10. Transductie gaat met een virus, transfectie zonder virus en in een eukaryote cel.
+> 11. CaCl₂ maakt het membraan doorlaatbaar, glycerol beschermt de cellen bij het invriezen.
+> 12. JM109 heeft geen T7-RNA-polymerase, de insert ligt niet in frame, of er ontbreekt een promotor of RBS.
+> 13. Een expressieplasmide moet eiwit opleveren, en daarvoor moet het ribosoom kunnen binden. Een kloneerplasmide hoeft alleen gekopieerd te worden.
+> 14. Ori, selectiemarker, MCS en promotor (zie VB2.1).
 
 ### **Bronnen bij Les 2**
 

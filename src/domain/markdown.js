@@ -129,7 +129,10 @@ export function markdown(bron) {
       const kader = soort && KADERS[soort[1].trim()];
       if (kader) {
         const titel = soort[2].trim() ? inline(soort[2].trim()) : kader.titel;
-        uit.push(`<div class="vs-call vs-call-${kader.cls}" role="note"><p class="vs-call-t">${kader.icoon}<span>${titel}</span></p>${markdown(blok.slice(1).join("\n")).html}</div>`);
+        // Een regel [ANTWOORD] in het kader klapt alles eronder dicht, zodat je eerst zelf kunt nadenken.
+        const knip = blok.findIndex(r => r.trim() === "[ANTWOORD]"), tot = knip < 0 ? blok.length : knip;
+        const antwoord = knip < 0 ? "" : `<details class="vs-antwoord"><summary>Laat het antwoord zien</summary>${markdown(blok.slice(knip + 1).join("\n")).html}</details>`;
+        uit.push(`<div class="vs-call vs-call-${kader.cls}" role="note"><p class="vs-call-t">${kader.icoon}<span>${titel}</span></p>${markdown(blok.slice(1, tot).join("\n")).html}${antwoord}</div>`);
       } else uit.push(`<blockquote>${markdown(blok.join("\n")).html}</blockquote>`);
       continue;
     }
