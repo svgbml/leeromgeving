@@ -123,3 +123,8 @@ test("stappenplan: afbeelding als vervolgregel, lege regel ertussen, de lijst lo
   // Zonder volgend item eindigt de lijst gewoon bij de lege regel.
   assert.match(markdown("1.  Stap.\n    vervolg\n\nAlinea.").html, /<\/ol>\n<p>Alinea\.<\/p>/);
 });
+
+test("[ANTWOORD] in een kader klapt de rest dicht", () => {
+  const { html } = markdown("> [!VRAAG] Zelf doen\n> Hoeveel is 1 + 1?\n>\n> [ANTWOORD]\n> Twee.");
+  assert.match(html, /Hoeveel is 1 \+ 1\?<\/p><details class="vs-antwoord"><summary>[^<]+<\/summary><p>Twee\.<\/p><\/details><\/div>/);
+});

@@ -64,7 +64,7 @@ test("elk verslag gebruikt afbeeldingen, kleuren en kaders", () => {
 
 test("afbeeldingen in verslagen bestaan en hebben een alt-tekst en een bijschrift", () => {
   for (const pad of opgemaakt) {
-    const regels = readFileSync(pad, "utf8").split("\n");
+    const regels = readFileSync(pad, "utf8").split(/\r?\n/);
     regels.forEach((r, i) => {
       const m = /^!\[(.*)\]\((\S+?)(?:\s+=\d+x\d+)?\)$/.exec(r.trim());
       if (!m) return;
