@@ -732,6 +732,9 @@ Een scheidingstechniek gebaseerd op specifieke én omkeerbare biospecifieke inte
 > [!KERN]
 > SDS-PAGE scheidt gedenatureerde eiwitketens op lengte. Je gebruikt het om zuiverheid te controleren en het molecuulgewicht te schatten.
 
+![De vier stappen van SDS-PAGE: denatureren, negatief laden, lopen door de gel en aflezen naast een marker](img/figuren/sds-page.svg =934x279)
+*Door SDS telt alleen de lengte van de keten. Eigen figuur.*
+
 ![Uitsnede van een polyacrylamidegel met drie lanen; in alle lanen een sterke blauwe band en daaronder enkele zwakkere banden.](img/toets/eiwitten-in-interactie/coomassie-gel.jpg =184x400)
 *Eiwitbanden, gekleurd met Coomassie. Foto: GrahamColm, CC BY-SA 3.0, Wikimedia Commons.*
 

@@ -26,6 +26,7 @@ registreer("voortgang", () => import("./src/views/voortgang.js").then(m => m.def
 registreer("instellingen", () => import("./src/views/instellingen.js").then(m => m.default));
 registreer("verslag", () => import("./src/views/verslag.js").then(m => m.default));
 registreer("videos", () => import("./src/views/videos.js").then(m => m.default));
+registreer("cel", () => import("./src/views/cel.js").then(m => m.default));
 registreer("plasmide", () => import("./src/views/plasmide.js").then(m => m.default));
 registreer("bioinformatica", () => import("./src/views/verslag.js").then(m => m.bioinformatica));
 // Lab, project en PPO. Sinds B4 heeft elke route uit VLEUGELS hier een scherm; binnenkort.js is
@@ -51,10 +52,10 @@ const INGERICHT = {
 };
 for (const route of vleugelRoutes()) registreer(route, INGERICHT[route] || (() => import("./src/views/binnenkort.js").then(m => m.default)));
 
-const TITELS = { vandaag: "Vandaag", flashcards: "Flashcards", toets: "Oefentoets", voortgang: "Voortgang", instellingen: "Instellingen", verslag: "Verslag", videos: "Video's", plasmide: "Plasmidebouwer", bioinformatica: "Bioinformatica" };
+const TITELS = { vandaag: "Vandaag", flashcards: "Flashcards", toets: "Oefentoets", voortgang: "Voortgang", instellingen: "Instellingen", verslag: "Verslag", videos: "Video's", plasmide: "Plasmidebouwer", cel: "Celverkenner", bioinformatica: "Bioinformatica" };
 
 // Schermen die maar bij één module horen; de tab verschijnt alleen als die module gekozen is.
-const PER_MODULE = { plasmide: new Set(["dna-kraak-de-code"]), bioinformatica: new Set(["dna-kraak-de-code"]) };
+const PER_MODULE = { cel: new Set(["de-cel"]), plasmide: new Set(["dna-kraak-de-code"]), bioinformatica: new Set(["dna-kraak-de-code"]) };
 
 // Paginatitel: theorie houdt zijn bestaande vorm; PPO is modulevrij, dus zonder modulenaam.
 function titelVoor(route, vleugel, lijst) {

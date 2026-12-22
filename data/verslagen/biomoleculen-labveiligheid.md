@@ -6485,6 +6485,9 @@ Begin met de spectrofotometer: dat kost geen monster en splitst DNA en eiwit met
 > [!KERN]
 > Elk macromolecuul is opgebouwd uit bouwstenen die via een kenmerkende binding (condensatie) aan elkaar zitten.
 
+![De vier groepen biomoleculen: koolhydraten, lipiden, eiwitten en nucleïnezuren, elk met een eenvoudige tekening](img/figuren/biomoleculen.svg =934x279)
+*De bindingen tussen de bouwstenen zijn rood, behalve bij DNA. Eigen figuur.*
+
 | Biomolecuul | Bouwsteen | Binding | Functies |
 |---|---|---|---|
 | Koolhydraten | monosachariden (glucose, fructose) | glycosidische binding | energie (zetmeel, glycogeen), structuur (cellulose) |

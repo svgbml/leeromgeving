@@ -145,6 +145,9 @@ In een eukaryote cel zit het DNA in de kern, opgewonden rond histonen en verdeel
 > [!KERN]
 > De informatie stroomt van DNA naar RNA (transcriptie) en van RNA naar eiwit (translatie). Replicatie kopieert het DNA voor de volgende celgeneratie.
 
+![Replicatie, transcriptie, translatie en het gevouwen eiwit als vier tekeningen](img/figuren/dogma.svg =934x279)
+*Van DNA via RNA naar eiwit. Eigen figuur.*
+
 **Uitleg.** Bijna elke les sluit aan op dit schema. Les 3 gaat over de kopieerstap (replicatie), les 4 bootst die kopieerstap na in een buisje (PCR), les 6 en 7 gaan over het maken van RNA en hoe de cel dat regelt, les 8 over het vertalen naar eiwit. Les 10 tot en met 12 gebruiken die kennis om variatie tussen mensen te meten en overerving te verklaren.
 
 | Proces | Matrijs | Product | Enzym |
@@ -469,6 +472,9 @@ De polymerasekettingreactie (PCR) vermenigvuldigt een gekozen stuk DNA miljarden
 
 > [!KERN]
 > Een standaard-PCR bestaat uit 25 tot 40 cycli van drie temperatuurstappen. Een thermocycler wisselt die temperaturen automatisch.
+
+![De drie temperatuurstappen van een PCR-cyclus en de verdubbeling per cyclus](img/figuren/pcr.svg =934x279)
+*Eén PCR-cyclus en wat er gebeurt als je hem herhaalt. Eigen figuur.*
 
 ![Een thermocycler voor PCR met een geopend blok voor buisjes.](img/toets/dna-ontrafeld/thermocycler.jpg =300x400)
 *Een thermocycler. Foto: Juan Carlos Fonseca Mata, CC BY-SA 4.0, Wikimedia Commons.*

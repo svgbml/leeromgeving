@@ -8,11 +8,11 @@ import { readFileSync } from "node:fs";
 const TOETSBANK = readFileSync("tests/fixtures/toetsbank.json", "utf8");
 
 // De plasmidebouwer hoort bij één module; die moet dus gekozen zijn voordat het scherm bestaat.
-const PLASMIDE_MODULE = "dna-kraak-de-code";
+const PER_MODULE = { plasmide: "dna-kraak-de-code", cel: "de-cel" };
 async function ga(page, route) {
-  if (route === "plasmide") {
+  if (PER_MODULE[route]) {
     await page.goto("/#/vandaag");
-    { await page.locator("#modulekiezer summary").click(); await page.locator(`#module [data-module="${PLASMIDE_MODULE}"]`).click(); }
+    { await page.locator("#modulekiezer summary").click(); await page.locator(`#module [data-module="${PER_MODULE[route]}"]`).click(); }
   }
   await page.goto(`/#/${route}`);
 }
@@ -212,7 +212,7 @@ test("plasmidebouwer: controleert de constructie en hoort bij één module", asy
 
 test("telefoon: geen horizontaal scrollen", async ({ page }) => {
   await page.goto("/#/vandaag");
-  for (const r of ["vandaag", "begrippen", "flashcards", "toets", "plasmide", "videos", "verslag", "voortgang", "instellingen"]) {
+  for (const r of ["vandaag", "begrippen", "flashcards", "toets", "plasmide", "cel", "videos", "verslag", "voortgang", "instellingen"]) {
     await ga(page, r);
     // De plasmidebouwer met de langste constructie erin: die moet binnen zijn eigen schuifbalk blijven.
     if (r === "plasmide") {
@@ -227,7 +227,7 @@ test("telefoon: geen horizontaal scrollen", async ({ page }) => {
 });
 
 // Toegankelijkheid (#81): geen ernstige of kritieke overtredingen van WCAG 2.1 AA.
-for (const r of ["vandaag", "begrippen", "flashcards", "toets", "plasmide", "videos", "verslag", "voortgang", "instellingen"]) {
+for (const r of ["vandaag", "begrippen", "flashcards", "toets", "plasmide", "cel", "videos", "verslag", "voortgang", "instellingen"]) {
   test(`toegankelijkheid: ${r}`, async ({ page }) => {
     await ga(page, r);
     await page.waitForTimeout(500);
