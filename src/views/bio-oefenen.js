@@ -95,7 +95,7 @@ export default {
     };
     $("#bi-r-form", main).addEventListener("submit", e => {
       e.preventDefault();
-      const goed = goedGerekend($("#bi-r-in", main).value, rek.antwoord, rek.marge);
+      const goed = goedGerekend($("#bi-r-in", main).value, rek.antwoord, rek.marge, rek.eenheid);
       if (!rek.klaar) { stand.rekenen[1]++; if (goed) stand.rekenen[0]++; rek.klaar = true; }
       $("#bi-r-uit", main).innerHTML = `<p class="${goed ? "bi-goed" : "bi-fout"}"><b>${goed ? "Goed." : "Niet goed."}</b> Het antwoord is ${esc(fmt(rek.antwoord, 3))} ${esc(rek.eenheid || "")}.</p><p>${esc(rek.uitwerking)}</p>`;
       $("#bi-r-stand", main).textContent = telling("rekenen");

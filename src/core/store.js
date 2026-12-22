@@ -5,7 +5,7 @@
 // - Moduledata: eerst de kleine index (#63), de volledige kaarten pas als je de module opent.
 import { SLEUTEL, STANDAARD } from "./config.js";
 import { haalJson } from "./kluis.js";
-import { normaliseProg, SYNC_VERSIE, verhuisProg } from "../domain/progress.js";
+import { emptyProg, normaliseProg, SYNC_VERSIE, verhuisProg, voegProgSamen } from "../domain/progress.js";
 import { noteer } from "../domain/planner.js";
 import { createQuizGenerator } from "../domain/quiz.js";
 import { VLEUGELS, STANDAARD_VLEUGEL, vleugelBestand } from "../domain/vleugels.js";
@@ -75,8 +75,18 @@ export function flush() {
   vies.clear();
   if (globaalVies) { schrijf(SLEUTEL.dagboek, dagboek()); globaalVies = false; }
 }
-export function vervangProg(id, nieuw) { progs.set(id, normaliseProg(nieuw)); bewaar(id); flush(); }
-export function wisProg(id) { progs.delete(id); wis(SLEUTEL.prog(id)); }
+// Het wistijdstip blijft staan: anders gooit de volgende synchronisatie de geïmporteerde kaarten weg.
+export function vervangProg(id, nieuw) { progs.set(id, normaliseProg({ ...nieuw, gewist: prog(id).gewist })); bewaar(id); flush(); }
+// Leeg met een tijdstip in plaats van weg: zo weet de synchronisatie dat een oudere stand niet terug mag.
+export function wisProg(id) { progs.set(id, { ...emptyProg(), gewist: Date.now() }); bewaar(id); flush(); }
+// Een ander tabblad schreef voortgang weg: overnemen, anders zet dit tabblad later zijn oude stand terug.
+addEventListener("storage", e => {
+  if (e.key === SLEUTEL.dagboek && !globaalVies) { boek = null; return; }
+  const id = app.modules.find(m => SLEUTEL.prog(m.id) === e.key)?.id;
+  if (!id) return;
+  const ander = lees(e.key, null);
+  progs.set(id, vies.has(id) ? voegProgSamen(progs.get(id), ander) : normaliseProg(ander));
+});
 addEventListener("pagehide", flush);
 addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") flush(); });
 
@@ -158,7 +168,13 @@ export function kiesModule(id) {
   return (app.laden = laadModuleData(mod));
 }
 async function laadModuleData(mod) {
-  const data = await fetchData(mod);
+  let data;
+  try { data = await fetchData(mod); }
+  catch (e) {
+    // De vorige module is nog geladen: daarop terugvallen, anders blijft elk scherm op de mislukte wachten.
+    if (gevraagd === mod && app.data) { gevraagd = app.mod; app.laden = Promise.resolve(app.mod); meld({ soort: "modulefout", id: mod.id }); }
+    throw e;
+  }
   if (gevraagd !== mod) return app.laden;
   app.mod = mod; app.data = data;
   app.gen = createQuizGenerator({ data, weightOf: x => weightOf(x) });

@@ -8241,7 +8241,7 @@ Doel: Identificeren van tumorweefsel en gezond weefsel met behulp van histologie
 
 - Wat moet je doen voordat je een standaardprotocol mag aanpassen?
 
-> **Aanvulling.** Bij 200 ul medium wordt 10 ul reagens toegevoegd ipv 20 ul. Minder reagens nodig, dus meer assays met één kit. (WST-1 reagens kost rond de €30/ml) Je kunt dit alleen aanpassen in je protocollen als je vooraf heb uitgetest of de resultaten betrouwbaar blijven.
+> **Aanvulling.** Bij 200 µl medium wordt 10 µl reagens toegevoegd ipv 20 µl. Minder reagens nodig, dus meer assays met één kit. (WST-1 reagens kost rond de €30/ml) Je kunt dit alleen aanpassen in je protocollen als je vooraf heb uitgetest of de resultaten betrouwbaar blijven.
 
 *Bron: Oncologie.pptx, slide 52.*
 

@@ -1,6 +1,6 @@
 // Kaartvarianten voor de flashcards (#2 omgekeerd, #4 cloze), volgorde (#10),
 // verwante kaarten (#11) en begriplinks (#12). Pure functies.
-import { plain, woorden } from "./text.js";
+import { plain, rich, woorden } from "./text.js";
 import { toetsbaar } from "./quiz.js";
 
 // ---------- sleutels ----------
@@ -37,6 +37,10 @@ export function clozes(b) {
   }));
 }
 
+// rich() laat geen tags met attributen door; alleen de twee die clozes() zelf zet komen hier terug.
+export const richCloze = s => rich(s).replace(/&lt;span class=&quot;gat&quot;&gt;(.*?)&lt;\/span&gt;/g, '<span class="gat">$1</span>')
+  .replace(/&lt;(\/?)mark&gt;/g, "<$1mark>");
+
 // Alle flashcard-sleutels van een kaart, afhankelijk van de instellingen.
 export function sleutels(b, { richting = "voor", cloze = true, kaarttype = "begrip" } = {}) {
   const uit = [];
@@ -45,6 +49,23 @@ export function sleutels(b, { richting = "voor", cloze = true, kaarttype = "begr
   if (omkeerbaar && (richting === "achter" || richting === "beide")) uit.push(`${b.id}~r`);
   if (cloze) for (const c of clozes(b)) uit.push(`${b.id}~c${c.nr}`);
   return uit;
+}
+
+// Welke sleutels in een sessie horen: wat klaarstaat, en nieuwe kaarten zolang er ruimte is.
+// De eerste sleutel van een kaart gaat voor; omgekeerde en invulkaarten komen pas als die al eens
+// gezien is (broers niet op dezelfde dag). Bij richting "achter" is die eerste de omgekeerde kaart.
+export function sessieSleutels(kaarten, cards, opties, { now, ruimte, alles = false }) {
+  const due = [], nieuw = [];
+  for (const b of kaarten) {
+    const ks = sleutels(b, opties), gezien = cards[b.id] || cards[ks[0]];
+    for (const k of ks) {
+      const c = cards[k];
+      if (c) { if (c.due <= now || alles) due.push(k); continue; }
+      if (k !== ks[0] && !gezien) continue;
+      if (nieuw.length < ruimte) nieuw.push(k);
+    }
+  }
+  return { due, nieuw };
 }
 
 // ---------- volgorde (#10) ----------

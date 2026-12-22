@@ -158,19 +158,29 @@ export const SJABLONEN = [
 export const sjablonenVoor = moduleId => SJABLONEN.filter(s => s.modules.includes(moduleId));
 export const bioSjablonen = () => SJABLONEN.filter(s => s.bio);
 
-// "1,5", "1.5", "1,5e3", "1,5 × 10^3" en "1 500" worden allemaal begrepen.
+// "1,5", "1.5", "1,5e3", "1,5 × 10^3", "3,8 · 10⁻³", "10^6", "64.000.000" en "1 500" worden allemaal begrepen.
+const SUPER = "⁰¹²³⁴⁵⁶⁷⁸⁹";
 export function leesGetal(s) {
-  let t = String(s ?? "").trim().replace(/\s+/g, "").replace(/×10\^/i, "e").replace(/x10\^/i, "e").replace(/\*10\^/, "e");
-  if (/,\d/.test(t) && /\.\d{3}/.test(t)) t = t.replace(/\./g, "");
+  let t = String(s ?? "").replace(/\s+/g, "").replace(/[−–]/g, "-")
+    .replace(/10(⁻?)([⁰¹²³⁴⁵⁶⁷⁸⁹]+)/, (_, min, m) => `10^${min && "-"}${[...m].map(c => SUPER.indexOf(c)).join("")}`)
+    .replace(/[×x*·]10\^/i, "e").replace(/^([-+]?)10\^/, "$11e");
+  if (/,\d/.test(t) && /\.\d{3}/.test(t) || /^[-+]?\d{1,3}(\.\d{3}){2,}$/.test(t)) t = t.replace(/\./g, "");
   t = t.replace(",", ".");
   const x = Number(t);
   return t && Number.isFinite(x) ? x : NaN;
 }
-export const goedGerekend = (invoer, antwoord, marge) => {
-  const x = leesGetal(invoer);
-  if (!Number.isFinite(x)) return false;
+const vormEenheid = s => String(s ?? "").replace(/\s+/g, "").replace(/[μµ]/g, "u").toLowerCase();
+// De eenheid staat al naast het veld; typ je hem toch, dan telt hij alleen als het de gevraagde is.
+const zonderEenheid = (s, eenheid) => {
+  const t = String(s ?? "").replace(/\s+/g, ""), e = vormEenheid(eenheid);
+  return e && vormEenheid(t).endsWith(e) ? t.slice(0, t.length - e.length) : t;
+};
+export const goedGerekend = (invoer, antwoord, marge, eenheid = "") => {
+  const t = zonderEenheid(invoer, eenheid);
+  // "240.000" kan 240 of 240000 zijn: goed als een van beide klopt.
+  const lezingen = [leesGetal(t), ...(/^[-+−]?\d{1,3}\.\d{3}$/.test(t) ? [leesGetal(t.replace(".", ""))] : [])].filter(Number.isFinite);
   // Relatieve marge; een vaste ondergrens zou bij heel kleine antwoorden (kansen van 10^-12)
   // elk klein getal goed rekenen. Bij marge 0 alleen afrondingsruis toestaan.
   const tol = Math.abs(antwoord) * marge || Math.abs(antwoord) * 1e-9 || 1e-9;
-  return Math.abs(x - antwoord) <= tol;
+  return lezingen.some(x => Math.abs(x - antwoord) <= tol);
 };

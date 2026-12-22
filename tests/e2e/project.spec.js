@@ -197,6 +197,8 @@ test("Doel en hypothese worden per project bewaard", async ({ page }) => {
 
   // Een ander project krijgt een leeg vel; je tekst wordt niet overschreven.
   await page.goto("/#/project/verhaal");
+  // Het doelscherm heeft dezelfde knop: eerst wachten tot het verhaal er staat.
+  await expect(page.getByRole("heading", { level: 1, name: "Verhaal" })).toBeVisible();
   await page.getByRole("button", { name: "Ander project" }).click();
   await page.getByRole("button", { name: "Forensisch" }).click();
   await page.goto("/#/project/doel");

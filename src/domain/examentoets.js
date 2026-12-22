@@ -59,9 +59,10 @@ function modelVan(v) {
 }
 
 // Punten eerlijk verdelen over de rijen van een matrixvraag: de rest gaat naar de eerste rijen.
+// Elke rij is een eigen meerkeuzevraag en dus minstens 1 punt waard, anders telt een fout als "Goed. 0 van 0".
 export function verdeelPunten(totaal, n) {
   const heel = Math.floor(totaal / n), rest = Math.round(totaal - heel * n);
-  return Array.from({ length: n }, (_, i) => heel + (i < rest ? 1 : 0));
+  return Array.from({ length: n }, (_, i) => Math.max(1, heel + (i < rest ? 1 : 0)));
 }
 
 function basis(v, bron, extra) {

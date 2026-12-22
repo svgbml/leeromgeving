@@ -17,7 +17,7 @@ export function moduleSummary(alleKaarten, prog, now = Date.now(), dag = localDa
   const ids = new Set(kaarten.map(b => b.id));
   let gezien = 0, beheerst = 0, moeilijk = 0;
   for (const b of kaarten) {
-    const c = prog.cards[b.id];
+    const c = prog.cards[b.id] || prog.cards[`${b.id}~r`]; // ~r: wie alleen "uitleg → begrip" leert
     if (!c) continue;
     gezien++;
     if (isKnown(c)) beheerst++;
