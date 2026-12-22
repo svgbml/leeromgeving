@@ -68,6 +68,9 @@ for (const m of modules()) {
   // De eigen oefenvragen van deze module (de oefentoets put daaruit; zie src/domain/examentoets.js).
   const tb = m.bestand.replace(".json", ".toetsbank.json");
   if (existsSync(tb)) schrijf(tb, JSON.stringify(JSON.parse(readFileSync(tb, "utf8"))));
+  // De toetswijzer (formuleblad, regels, aanpak per toets; zie src/ui/toetswijzer.js).
+  const tw = m.bestand.replace(".json", ".toetswijzer.json");
+  if (existsSync(tw)) schrijf(tw, JSON.stringify(JSON.parse(readFileSync(tw, "utf8"))));
 }
 schrijf("data/index.json", JSON.stringify(index));
 

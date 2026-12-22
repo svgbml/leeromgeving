@@ -14,7 +14,7 @@ import { esc, rich, plain, kort, cijferMetNorm, gokScore, cijferTekst, seeded } 
 import { MIX_STD, TYPEN, TYPENAAM, LETTERS, nakijken, kernHints } from "../domain/quiz.js";
 import { fmt } from "../domain/rekenen.js";
 import { nuHerhalen } from "../domain/srs.js";
-import { app, prog, bewaar, instellingen, noteerDag, bewaarToets, weightOf, laadDeadlines, laadToetsbank } from "../core/store.js";
+import { app, prog, bewaar, instellingen, noteerDag, bewaarToets, weightOf, laadDeadlines, laadToetsbank, laadToetswijzer } from "../core/store.js";
 import { $, $$, acties, say, toast } from "../core/dom.js";
 import { link, zetParams } from "../core/router.js";
 import { telOp, confetti } from "../ui/motion.js";
@@ -23,6 +23,7 @@ import { SEP, lijst, leesKeuze } from "../ui/keuzeveld.js";
 import { bouwToets, bankVoorraad, bankLessen, bankOnderwerpen, bankVragen, heeftBank } from "../domain/examentoets.js";
 import { haalJson, laadManifest, open as kluisOpen } from "../core/kluis.js";
 import { slotKaart, slotActies } from "../ui/slot.js";
+import { toetswijzerHtml } from "../ui/toetswijzer.js";
 import { groepeerPerCasus, blokVan, nummers, afbeeldingenVan, toetsSnelkeuzes } from "../domain/toets-casus.js";
 
 const isVraag = () => app.data.kaarttype === "vraag";
@@ -268,6 +269,7 @@ async function startScherm(main, signal, params) {
           ${slides ? `<p class="tt-uitleg">${slides.vragen.length} oefenvragen met foto's uit de slides doen mee als eigen oefenvragen.</p>` : ""}
           <p class="tt-uitleg tt-uitleg-v">Open vragen kijk je zelf na met het puntenmodel. Een matrixvraag staat als losse meerkeuzevragen, één per rij: zo wordt hij op de echte toets ook nagekeken.</p>`}
     </section>` : ""}
+    <div id="tt-wijzer"></div>
   </div>`;
 
   const leesMix = () => Object.fromEntries(TYPEN.map(k => [k, +$(`#mix-${k}`, main).value]));
@@ -324,6 +326,12 @@ async function startScherm(main, signal, params) {
       </dl>`;
   }
   werkBij();
+
+  // Toetswijzer (formuleblad, regels, aanpak) onder de instellingen; zonder bestand blijft het vak leeg.
+  Promise.all([laadToetswijzer(app.mod).catch(() => null), laadDeadlines(app.mod).catch(() => null)]).then(([w, d]) => {
+    const vak = $("#tt-wijzer", main);
+    if (!signal.aborted && vak) vak.innerHTML = toetswijzerHtml(w, d);
+  });
 
   // Snelkeuzes per officiële toets komen uit de deadlines van de module; zonder bestand blijven ze weg.
   laadDeadlines(app.mod).then(d => {

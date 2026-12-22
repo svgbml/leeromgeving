@@ -1,0 +1,206 @@
+{
+ "id": "de-cel",
+ "_wat": "Toetswijzer: wat je per toets mag gebruiken, wat erin zit en hoe je de rekenvragen aanpakt. Getoond op het startscherm van de oefentoets.",
+ "_bron": "Brightspace, cursus BML-B De cel 2026-27 P2: de aankondigingen van 9 november t/m 18 december 2026 en de bestanden 'Instructie & formuleblad Toets Statistiek, chemisch rekenen en evenwichten.xlsx' en 'Oefenvragen voor toets Statistiek, chemisch rekenen en evenwichten.docx' (map Datavaardigheden). Opgehaald op 22-12-2026.",
+ "_betrouwbaarheid": "Regels en datums staan zoals de docenten ze aankondigden. De uitleg, voorbeelden en valkuilen zijn eigen tekst; de oefenvragen en tabellen van de opleiding staan hier niet letterlijk in (openbare repo). Waar het formuleblad een fout bevat, staat dat erbij. Brightspace en Remindo blijven leidend.",
+ "toetsen": [
+  {
+   "id": "statistiek-rekenen-evenwichten",
+   "titel": "Statistiek, chemisch rekenen en evenwichten",
+   "deadline_toets": "Digitale deeltoets Datavaardigheden",
+   "kort": "Digitale deeltoets van LU2 in Remindo, 150 minuten, met Excel en het formuleblad van de opleiding. Ook de rekenstof en statistiek van Biomoleculen (1.1) kan terugkomen.",
+   "blokken": [
+    {
+     "kop": "Wat je tijdens de toets krijgt en mag",
+     "punten": [
+      "De toets duurt <b>150 minuten</b> in totaal.",
+      "Je rekent <b>alles in Excel</b>. Andere programma's zijn niet toegestaan, ook geen rekenmachine-app.",
+      "Je krijgt het Excel-bestand <b>Instructie &amp; formuleblad</b>. Daarin staan vier tabbladen: <i>Instructie</i>, <i>Tabellen</i>, <i>Formuleblad</i> en <i>Excel Functies</i>.",
+      "Je zet je uitwerking in Remindo: niet alleen het eindantwoord, ook de <b>deelantwoorden</b>. Neem ook de belangrijkste gegevens uit de vraag over. Zonder tussenstappen kan de docent geen deelpunten geven.",
+      "Het formuleblad staat al op Brightspace (map Datavaardigheden). Oefen ermee, zodat je tijdens de toets niet hoeft te zoeken."
+     ]
+    },
+    {
+     "kop": "Excel vooraf goed zetten",
+     "tekst": "Het tabblad <i>Instructie</i> legt drie instellingen uit. Probeer ze thuis een keer, dan kost het je tijdens de toets geen tijd.",
+     "punten": [
+      "<b>Taal</b>: Bestand › Opties › Taal (File › Options › Language). Zet je taal bovenaan en start Excel opnieuw. De taal bepaalt of functies <i>GEMIDDELDE</i> of <i>AVERAGE</i> heten.",
+      "<b>Scheidingstekens</b>: Bestand › Opties › Geavanceerd. Zet 'Scheidingstekens van systeem gebruiken' uit en kies zelf komma of punt. In een Nederlandse Excel scheid je argumenten met <b>;</b> en schrijf je decimalen met een <b>komma</b>.",
+      "<b>Gegevensanalyse</b>: Bestand › Opties › Invoegtoepassingen › Analysis ToolPak › Start, vink aan en kies OK. Je vindt hem daarna onder Gegevens › Gegevensanalyse (beschrijvende statistiek, histogram)."
+     ]
+    },
+    {
+     "kop": "Wat er getoetst wordt",
+     "punten": [
+      "<b>Chemisch rekenen</b>: massa% (m/m) met dichtheid, % (m/v), verdunnen en verdunningsreeksen, stock en werkoplossing, PCR-mix, molbalans met ondermaat, kalibratielijnen (ook met de abc-formule), DNA-massa met het getal van Avogadro.",
+      "<b>pH van sterke zuren en basen</b>: mengen, overmaat bepalen, pH en pOH.",
+      "<b>Evenwichten</b>: K<sub>a</sub>, K<sub>b</sub> en K<sub>c</sub> opstellen en berekenen, reactiequotiënt Q, pH van een zwak zuur of een zwakke base.",
+      "<b>Buffers</b>: Henderson-Hasselbalch, een buffer bereiden, zuur of base toevoegen, buffercapaciteit.",
+      "<b>Bacteriegroei</b>: generatietijd, specifieke groeisnelheid μ uit een grafiek van ln(N) tegen de tijd, Monod.",
+      "<b>Statistiek</b>: beschrijvende statistiek, meetniveau, normale verdeling en z-scores, betrouwbaarheidsinterval, chi-kwadraattoets (onafhankelijkheid en goodness-of-fit).",
+      "De Remindo-voorbeeldvragen gaan over de stof van module 1.2: chi-kwadraat, evenwichten en de casus bacteriegroei. Daarnaast telt de stof van Biomoleculen (1.1) mee."
+     ]
+    },
+    {
+     "kop": "Vaste aanpak voor elke rekenvraag",
+     "tekst": "De oefenvragen van de opleiding knippen elke opgave op in deelvragen. Op de echte toets staan die tussenstappen <b>niet</b>. Je moet ze dus zelf bedenken. Gebruik daarvoor steeds dezelfde vijf stappen:",
+     "genummerd": [
+      "<b>Gegeven, gevraagd, eenheden.</b> Schrijf alles op. Reken consequent: óf L en mol, óf mL en mmol. mL × mol/L = mmol scheelt je veel omrekenwerk.",
+      "<b>Naar mol.</b> n = m / M of n = c × V.",
+      "<b>Is er een reactie?</b> Maak de vergelijking kloppend. Deel elke beginhoeveelheid door zijn coëfficiënt: de kleinste uitkomst is de stof in <b>ondermaat</b>. Zet alles in een schema voor – reactie – na.",
+      "<b>Terug naar wat gevraagd is.</b> m = n × M, c = n / V, V = n / c, aantal deeltjes = n × N<sub>A</sub>.",
+      "<b>Controle.</b> Klopt de eenheid? Is de grootte logisch (een verdunning is lager dan de stock)? Rekende je met het eindvolume? Rond pas bij het eindantwoord af: pH op 2 decimalen, de rest op 3 significante cijfers, tenzij de vraag iets anders zegt."
+     ]
+    },
+    {
+     "kop": "Herken het soort vraag",
+     "tabel": {
+      "kolommen": ["Je ziet in de vraag", "Aanpak"],
+      "rijen": [
+       ["een stock en een eindoplossing", "c<sub>1</sub> × V<sub>1</sub> = c<sub>2</sub> × V<sub>2</sub>, met dezelfde eenheden links en rechts"],
+       ["% (m/m) en een dichtheid", "Neem 1,000 L oplossing. Massa = dichtheid × 1000 mL. Massa stof = massafractie × massa. Deel door M: dat is de molariteit."],
+       ["% (m/v) of % (w/v)", "Gram opgeloste stof per 100 mL oplossing. 2,5% (m/v) in 200 mL = 2,5 × 2 = 5,0 g."],
+       ["twee stoffen die met elkaar reageren", "mmol van beide → delen door de coëfficiënt → ondermaat → schema voor/reactie/na"],
+       ["Ba(OH)<sub>2</sub> of H<sub>2</sub>SO<sub>4</sub>", "Twee OH<sup>−</sup> of twee H<sup>+</sup> per deeltje: vermenigvuldig met 2."],
+       ["een PCR-mix of reactiemix", "Gewenste hoeveelheid (ng, U) ÷ stockconcentratie, of c<sub>1</sub>V<sub>1</sub> = c<sub>2</sub>V<sub>2</sub>. Water vult aan tot het eindvolume."],
+       ["een kalibratielijn E = ax + b", "Vul de gemeten extinctie in voor E en los op naar x. Vermenigvuldig daarna met de verdunningsfactor."],
+       ["een kwadratische kalibratielijn", "Breng alles naar één kant (= 0) en gebruik de abc-formule. Houd alleen de wortel die in het kalibratiebereik ligt."],
+       ["een zwak zuur of zwakke base", "S-Δ-E-schema (start, verandering, evenwicht) en K<sub>a</sub> of K<sub>b</sub> invullen"],
+       ["een zuur en zijn geconjugeerde base samen", "Buffer: Henderson-Hasselbalch. Wordt er sterk zuur of sterke base bij gedaan? Eerst neutraliseren, daarna de pH."],
+       ["ln(N) uitgezet tegen de tijd", "De helling is μ. Generatietijd g = ln 2 / μ."],
+       ["een kruistabel met aantallen", "Chi-kwadraattoets op onafhankelijkheid"],
+       ["waargenomen aantallen tegenover een verwachte verdeling", "Chi-kwadraattoets goodness-of-fit, df = aantal groepen − 1"]
+      ]
+     }
+    },
+    {
+     "kop": "Formules op het formuleblad, met uitleg",
+     "tekst": "Dit zijn de formules die je tijdens de toets krijgt. Je hoeft ze niet uit je hoofd te kennen, wel te weten wanneer je welke gebruikt.",
+     "formules": [
+      { "naam": "Gemiddelde", "formule": "x̄ = Σx<sub>i</sub> / n", "uitleg": "Tel alle waarden op en deel door het aantal.", "let_op": "In Excel: GEMIDDELDE. μ is het gemiddelde van een populatie, x̄ van een steekproef." },
+      { "naam": "Standaarddeviatie", "formule": "populatie: σ = √( Σ(x<sub>i</sub> − μ)<sup>2</sup> / n )<br>steekproef: s = √( Σ(x<sub>i</sub> − x̄)<sup>2</sup> / (n − 1) )", "uitleg": "De gemiddelde afstand van de metingen tot het gemiddelde.", "let_op": "Je meet bijna altijd een steekproef: deel door n − 1 en gebruik STDEV.S. STDEV.P alleen als je echt alle elementen van de populatie hebt gemeten." },
+      { "naam": "Variantie", "formule": "σ<sup>2</sup> of s<sup>2</sup>", "uitleg": "Het kwadraat van de standaarddeviatie. De eenheid wordt ook gekwadrateerd, bijvoorbeeld (mmol/L)<sup>2</sup>.", "let_op": "VAR.S voor een steekproef, VAR.P voor een populatie." },
+      { "naam": "Variatiecoëfficiënt (CV)", "formule": "CV = s / x̄ × 100%", "uitleg": "De spreiding als percentage van het gemiddelde. Zo vergelijk je de spreiding van metingen met verschillende eenheden of grootte.", "let_op": "Excel heeft geen CV-functie: =STDEV.S(...)/GEMIDDELDE(...)*100." },
+      { "naam": "Z-score", "formule": "z = (x − μ) / σ", "uitleg": "Hoeveel standaarddeviaties een waarde van het gemiddelde af ligt. Met de z-score zoek je een kans op in tabel 1 t/m 3, of met NORM.S.VERD.", "let_op": "Een kans tussen twee waarden is P(z<sub>2</sub>) − P(z<sub>1</sub>): de linker kans van de hoge grens min de linker kans van de lage grens." },
+      { "naam": "Betrouwbaarheidsinterval, z-model", "formule": "μ = x̄ ± z<sub>α</sub> × σ / √n", "uitleg": "Het gebied waarin het echte populatiegemiddelde met bijvoorbeeld 95% zekerheid ligt, als σ bekend is.", "let_op": "Bij 95% tweezijdig is z = 1,96." },
+      { "naam": "Betrouwbaarheidsinterval, t-model", "formule": "μ = x̄ ± t<sub>α; n−1</sub> × s / √n", "uitleg": "Hetzelfde, maar met s uit je steekproef. Dat is de gewone situatie in het lab.", "let_op": "Zoek t op in tabel 4 bij df = n − 1, of gebruik =T.INV.2T(0,05; n−1)." },
+      { "naam": "Chi-kwadraat", "formule": "χ<sup>2</sup> = Σ (O − E)<sup>2</sup> / E", "uitleg": "O is wat je waarnam, E wat je verwacht als H<sub>0</sub> klopt. Hoe groter χ<sup>2</sup>, hoe groter de afwijking van H<sub>0</sub>.", "let_op": "Het formuleblad schrijft x<sup>2</sup>; bedoeld is de Griekse letter χ (chi)." },
+      { "naam": "Verwachte waarde in een kruistabel", "formule": "E<sub>ij</sub> = rijtotaal × kolomtotaal / n", "uitleg": "Het aantal dat je in een cel verwacht als de twee variabelen niets met elkaar te maken hebben.", "let_op": "Bij goodness-of-fit is E = n × verwachte kans per groep." },
+      { "naam": "Vrijheidsgraden chi-kwadraat", "formule": "df = (r − 1)(c − 1)", "uitleg": "r = aantal rijen, c = aantal kolommen van de kruistabel, zonder de totalen.", "let_op": "Goodness-of-fit: df = aantal groepen − 1." },
+      { "naam": "Henderson-Hasselbalch", "formule": "pH = pK<sub>a</sub> + log( [A<sup>−</sup>] / [HA] )", "uitleg": "De pH van een buffer uit de verhouding tussen geconjugeerde base en zuur.", "let_op": "In de verhouding vallen de volumes weg: je mag ook mmol / mmol invullen. Werkt alleen zolang er nog zuur én base over is." },
+      { "naam": "Evenwichtsconstante", "formule": "K<sub>c</sub> = [C]<sup>c</sup>[D]<sup>d</sup> / ([A]<sup>a</sup>[B]<sup>b</sup>)", "uitleg": "Producten boven, beginstoffen onder, elk tot de macht van zijn coëfficiënt.", "let_op": "Water als oplosmiddel en vaste stoffen komen er niet in. Q heeft dezelfde vorm met de concentraties op dat moment: Q &lt; K → reactie loopt naar rechts." },
+      { "naam": "Zuur- en baseconstante", "formule": "K<sub>a</sub> × K<sub>b</sub> = K<sub>w</sub> = 1,0 × 10<sup>−14</sup><br>pK<sub>a</sub> + pK<sub>b</sub> = 14,00", "uitleg": "Voor een zuur en zijn geconjugeerde base bij 25 °C.", "let_op": "Fout op het formuleblad: daar staat pK<sub>a</sub> ∙ pK<sub>b</sub> = 14,00. Dat moet een <b>plus</b> zijn. Je vermenigvuldigt de K's, maar telt de pK's op." },
+      { "naam": "abc-formule", "formule": "x = (−b ± √(b<sup>2</sup> − 4ac)) / 2a", "uitleg": "Voor ax<sup>2</sup> + bx + c = 0. Nodig bij een kwadratische kalibratielijn en bij een evenwicht waar je x niet mag verwaarlozen.", "let_op": "Zet eerst alles aan één kant, zodat er = 0 staat. Kies de wortel die chemisch kan (positief, binnen het bereik)." },
+      { "naam": "Monod-vergelijking", "formule": "μ = μ<sub>max</sub> × S / (K<sub>S</sub> + S)", "uitleg": "De groeisnelheid hangt af van de substraatconcentratie S. Bij S = K<sub>S</sub> groeit de bacterie op halve snelheid.", "let_op": "μ in uur<sup>−1</sup>, S en K<sub>S</sub> in g/L." },
+      { "naam": "Bacteriële groei", "formule": "N = N<sub>0</sub> × 2<sup>t / g</sup>", "uitleg": "Na elke generatietijd g verdubbelt het aantal bacteriën.", "let_op": "t en g in dezelfde tijdseenheid. Vier keer zoveel = twee generaties." },
+      { "naam": "Specifieke groeisnelheid", "formule": "μ = ln 2 / g", "uitleg": "Het verband tussen groeisnelheid en generatietijd.", "let_op": "Omgekeerd: g = ln 2 / μ. In Excel: =LN(2)/μ." }
+     ]
+    },
+    {
+     "kop": "Niet op het formuleblad, wel nodig",
+     "tekst": "Deze verbanden komen terug in de oefenvragen, maar staan niet op het formuleblad. Die moet je dus zelf kennen.",
+     "formules": [
+      { "naam": "Mol", "formule": "n = m / M &nbsp;&nbsp; n = c × V &nbsp;&nbsp; aantal = n × N<sub>A</sub>", "uitleg": "N<sub>A</sub> = 6,022 × 10<sup>23</sup> mol<sup>−1</sup>.", "let_op": "mL × mol/L = mmol; mmol × g/mol = mg." },
+      { "naam": "Verdunnen", "formule": "c<sub>1</sub> × V<sub>1</sub> = c<sub>2</sub> × V<sub>2</sub>", "uitleg": "De hoeveelheid stof verandert niet, alleen het volume.", "let_op": "Seriële verdunning: vermenigvuldig de verdunningsfactoren. 10 → 100 mL en daarna 25 → 200 mL is 10 × 8 = 80 keer." },
+      { "naam": "pH en pOH", "formule": "pH = −log[H<sub>3</sub>O<sup>+</sup>] &nbsp;&nbsp; pOH = −log[OH<sup>−</sup>] &nbsp;&nbsp; pH + pOH = 14,00", "uitleg": "Terug: [H<sub>3</sub>O<sup>+</sup>] = 10<sup>−pH</sup>.", "let_op": "In Excel: =-LOG(0,0300) en =10^-2,84." },
+      { "naam": "Zwak zuur, korte route", "formule": "[H<sub>3</sub>O<sup>+</sup>] ≈ √(K<sub>a</sub> × c<sub>0</sub>)", "uitleg": "Mag als minder dan 5% van het zuur splitst (x / c<sub>0</sub> &lt; 5%). Voor een zwakke base: [OH<sup>−</sup>] ≈ √(K<sub>b</sub> × c<sub>0</sub>).", "let_op": "Controleer de 5% en schrijf die controle op. Is hij groter, gebruik dan de abc-formule." },
+      { "naam": "Groeisnelheid uit een grafiek", "formule": "ln N = ln N<sub>0</sub> + μ × t", "uitleg": "Zet je ln(N) uit tegen t, dan is de helling μ. Neem twee punten ver uit elkaar: μ = Δln N / Δt.", "let_op": "Groeifactor in tijd t: N / N<sub>0</sub> = e<sup>μt</sup>. In Excel: =EXP(μ*t)." },
+      { "naam": "Lineaire kalibratielijn", "formule": "E = a × x + b &nbsp;→&nbsp; x = (E − b) / a", "uitleg": "a is de helling, b het snijpunt met de y-as.", "let_op": "Excel: =HELLING(E-waarden; x-waarden) en =SNIJPUNT(E-waarden; x-waarden). Een uitkomst buiten het bereik van de standaarden mag je niet gebruiken." }
+     ]
+    },
+    {
+     "kop": "Chi-kwadraattoets in vijf stappen",
+     "genummerd": [
+      "<b>Hypothesen.</b> H<sub>0</sub>: er is geen verband (of: de verdeling klopt met de verwachting). H<sub>A</sub>: er is wel een verband (of: minstens één groep wijkt af).",
+      "<b>Verwachte aantallen.</b> Kruistabel: rijtotaal × kolomtotaal / n. Goodness-of-fit: n × kans. Elke E moet minstens 5 zijn.",
+      "<b>Toetsingsgrootheid.</b> Bereken per cel (O − E)<sup>2</sup> / E en tel alles op.",
+      "<b>Vrijheidsgraden en p-waarde.</b> df = (r − 1)(c − 1) of groepen − 1. p met =CHIKW.VERD.RECHTS(χ²; df), of vergelijk met de kritieke waarde uit tabel 7 (kolom 0,05).",
+      "<b>Conclusie in woorden.</b> p &lt; 0,05 of χ<sup>2</sup> &gt; χ<sup>2</sup><sub>krit</sub>: verwerp H<sub>0</sub>. Anders: H<sub>0</sub> niet verwerpen. Zeg wat dat voor de vraag betekent. Een verband bewijst geen oorzaak, en 'niet verwerpen' bewijst niet dat H<sub>0</sub> waar is."
+     ],
+     "voorbeeld": "<b>Eigen voorbeeld.</b> Een kweek op twee media: medium P geeft 30 keer groei en 20 keer niet, medium Q 18 keer groei en 32 keer niet (n = 100). Kolomtotaal groei = 48, dus E = 50 × 48 / 100 = 24 voor groei en 26 voor geen groei, in beide rijen. χ<sup>2</sup> = 36/24 + 36/26 + 36/24 + 36/26 = 5,77. df = 1. χ<sup>2</sup><sub>krit</sub> = 3,84, p = 0,016. Verwerp H<sub>0</sub>: het medium hangt samen met wel of geen groei."
+    },
+    {
+     "kop": "Excel-functies die je nodig hebt",
+     "tekst": "Het tabblad <i>Excel Functies</i> geeft de Nederlandse namen. Werk je in een Engelse Excel, gebruik dan de rechterkolom.",
+     "functies": [
+      ["GEMIDDELDE", "AVERAGE", "gemiddelde"],
+      ["MEDIAAN", "MEDIAN", "mediaan"],
+      ["MODUS.ENKELV", "MODE.SNGL", "modus (de waarde die het vaakst voorkomt)"],
+      ["MIN / MAX / AANTAL", "MIN / MAX / COUNT", "kleinste, grootste, aantal getallen"],
+      ["STDEV.S / STDEV.P", "STDEV.S / STDEV.P", "standaarddeviatie steekproef / populatie"],
+      ["VAR.S / VAR.P", "VAR.S / VAR.P", "variantie steekproef / populatie"],
+      ["NORMALISEREN(x; μ; σ)", "STANDARDIZE(x, μ, σ)", "z-score van een x-waarde"],
+      ["NORM.VERD.N(x; μ; σ; WAAR)", "NORM.DIST(x, μ, σ, TRUE)", "kans dat X kleiner is dan x"],
+      ["NORM.S.VERD(z; WAAR)", "NORM.S.DIST(z, TRUE)", "kans dat Z kleiner is dan z"],
+      ["NORM.INV.N(kans; μ; σ)", "NORM.INV(p, μ, σ)", "x-waarde bij een linker kans"],
+      ["NORM.S.INV(kans)", "NORM.S.INV(p)", "z-waarde bij een linker kans"],
+      ["T.VERD.2T(t; df)", "T.DIST.2T(t, df)", "tweezijdige kans bij een t-waarde"],
+      ["T.INV.2T(p; df)", "T.INV.2T(p, df)", "t-waarde, tweezijdig: p = 0,05 voor 95%. Eenzijdig 95%: vul 0,10 in."],
+      ["CHIKW.TEST(waargenomen; verwacht)", "CHISQ.TEST(observed, expected)", "geeft direct de p-waarde van een chi-kwadraattoets"],
+      ["CHIKW.VERD.RECHTS(χ²; df)", "CHISQ.DIST.RT(χ², df)", "p-waarde bij een berekende χ²"],
+      ["CHIKW.INV.RECHTS(0,05; df)", "CHISQ.INV.RT(0.05, df)", "kritieke χ² bij α = 0,05"],
+      ["LOG / LN / EXP", "LOG / LN / EXP", "log met grondtal 10, natuurlijke log, e-macht"],
+      ["WORTEL / ^", "SQRT / ^", "wortel en macht, bijvoorbeeld =10^-4,76"],
+      ["HELLING / SNIJPUNT", "SLOPE / INTERCEPT", "a en b van een kalibratielijn"]
+     ]
+    },
+    {
+     "kop": "Tabellen op het formuleblad",
+     "tekst": "Het tabblad <i>Tabellen</i> heeft elf bijlagetabellen. Je hebt er vooral 1 t/m 4 en 7 nodig; met de Excel-functies hierboven kan het ook zonder.",
+     "tabel": {
+      "kolommen": ["Tabel", "Wat erin staat", "Gebruik"],
+      "rijen": [
+       ["1 en 2", "cumulatieve kans links van z (z van −3,49 tot 0 en van 0 tot 3,49)", "P(Z &lt; z)"],
+       ["3", "kans rechts van z", "P(Z &gt; z)"],
+       ["4", "kritieke t-waarden, tweezijdig, per df", "betrouwbaarheidsinterval met s"],
+       ["5 en 6", "kritieke F-waarden, twee- en eenzijdig", "spreiding van twee reeksen vergelijken"],
+       ["7", "kritieke χ²-waarden per df en α", "chi-kwadraattoets"],
+       ["8 t/m 11", "Kolmogorov-Smirnov, Dixon Q, Grubbs, Wilcoxon", "normaliteit, uitschieters, niet-parametrisch toetsen"]
+      ]
+     }
+    },
+    {
+     "kop": "Valkuilen uit de oefenvragen",
+     "punten": [
+      "Rekenen met het <b>beginvolume</b> in plaats van het totale volume na mengen.",
+      "Vergeten dat Ba(OH)<sub>2</sub> twee OH<sup>−</sup> geeft.",
+      "De ondermaat kiezen op de kleinste hoeveelheid in mmol, in plaats van op mmol ÷ coëfficiënt.",
+      "Bij een buffer met toegevoegd sterk zuur direct Henderson-Hasselbalch invullen. Eerst neutraliseren!",
+      "Henderson-Hasselbalch blijven gebruiken als het zuur of de base op is. Dan is de buffercapaciteit overschreden en reken je met de overmaat sterk zuur of sterke base.",
+      "STDEV.P gebruiken bij een steekproef.",
+      "Tussenantwoorden afronden en daarmee verder rekenen. Laat Excel met de volle waarde rekenen en rond alleen af wat je opschrijft.",
+      "In de uitwerking van oefenvraag D2a staat P(Z≤1) − P(Z≤1). Bedoeld is P(Z≤1) − P(Z≤−1) = 68,27%."
+     ]
+    },
+    {
+     "kop": "Oefenen",
+     "punten": [
+      "<b>Remindo, voorbeeldvragen</b> (sinds 18 december): over chi-kwadraat, evenwichten en de casus bacteriegroei. Zo vaak als je wilt, tot en met <b>14 januari 2027</b>.",
+      "<b>Oefenvragen-document</b> (Brightspace, map Datavaardigheden): 28 opgaven met deelvragen en uitwerkingen. Maak ze eerst zonder de uitwerking te bekijken. Er is geen cesuur; het is geen voorspelling van de echte toets.",
+      "<b>Sowiso</b>: extra rekenoefening.",
+      "<b>Histogram maken</b>: de instructie staat in de handout Statistiek in Excel van Biomoleculen (1.1), pagina 25.",
+      "Spreid het oefenen over meerdere dagen. Een uitwerking kunnen volgen is iets anders dan de opgave zelf kunnen maken."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "micro-celbiologie",
+   "titel": "Microbiologie en celbiologie in de praktijk",
+   "deadline_toets": "Digitale deeltoets Theorie en Praktijk Micro- en Celbiologie",
+   "kort": "Digitale deeltoets van LU2 in Remindo op 6 januari 2027.",
+   "blokken": [
+    {
+     "kop": "Oefentoets in Remindo",
+     "punten": [
+      "Te maken tot en met <b>5 januari 2027</b>, de dag voor de toets. Je mag hem vaker maken.",
+      "Hij laat zien wat voor soort vragen je krijgt. De verdeling over de onderwerpen is <b>niet</b> gelijk aan die van de echte toets. Leer dus alle onderwerpen, niet alleen wat in de oefentoets vaak terugkomt.",
+      "De open vragen kijk je zelf na. Daarna zie je je cijfer.",
+      "Voor sommige vragen heb je het <b>determinatieschema</b> van microbiologie nodig. De link staat in de inleidende tekst van de toets. Oefen met dat schema: welke test komt na welke uitslag?",
+      "Begin op tijd, dan heb je nog dagen om zwakke onderwerpen bij te werken."
+     ]
+    }
+   ]
+  }
+ ]
+}
