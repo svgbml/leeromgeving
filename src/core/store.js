@@ -290,6 +290,14 @@ export function laadToetsbank(mod) {
   return onthoud(vleugelCache, pad, pad);
 }
 
+// De toetswijzer van een module, uit <module>.toetswijzer.json (zie src/ui/toetswijzer.js).
+// Een module zonder bestand heeft (nog) geen toetswijzer; dat geeft null, geen fout.
+export function laadToetswijzer(mod) {
+  const pad = (mod?.bestand || "").replace(".json", ".toetswijzer.json");
+  if (!pad) return Promise.resolve(null);
+  return onthoud(vleugelCache, pad, pad);
+}
+
 // ---------- PPO: de eisen en het bewijs dat je eraan hangt (B4) ----------
 // PPO is modulevrij, dus dit scherm heeft de projectdata van álle modules nodig om te weten
 // welk werk er is. laadVleugelData cachet per bestand, dus dit kost één ronde fetches.
