@@ -14,6 +14,7 @@ export const VLEUGELS = {
       { id: "toets", t: "Oefentoets", kort: "Toets" },
       // Hoort maar bij één module; app.js (PER_MODULE) verbergt de tab bij de andere.
       { id: "plasmide", t: "Plasmide", kort: "Bouwen", modules: ["dna-kraak-de-code"] },
+      { id: "cel", t: "Cel", modules: ["de-cel"] },
       { id: "videos", t: "Video's", kort: "Video" },
       { id: "verslag", t: "Verslag" },
       { id: "bioinformatica", t: "Bioinformatica", kort: "Bio-info", modules: ["dna-kraak-de-code"] },

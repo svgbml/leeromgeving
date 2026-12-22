@@ -200,6 +200,9 @@ Beoordeel altijd **losliggende kolonies**, bijvoorbeeld aan het eind van een rei
 > [!KERN]
 > De Gramkleuring deelt bacteriën in op basis van hun celwand: Gram-positieven houden kristalviolet vast en {paars:kleuren paars}, Gram-negatieven verliezen het bij het ontkleuren en kleuren met de tegenkleuring {rood:rood-roze}. Je beoordeelt kleur, vorm en ligging met het 100×-objectief en immersie-olie.
 
+![De vier stappen van de Gramkleuring met de kleur van Gram-positieve kokken en Gram-negatieve staven na elke stap](img/figuren/gramkleuring.svg =934x297)
+*Het verschil ontstaat pas bij stap 3, het ontkleuren. Eigen figuur.*
+
 ![Microscopisch beeld van een Gramkleuring: paarse bolletjes in trosjes](img/toets/de-cel/gram-s-aureus.jpg =600x400)
 *Grampositieve kokken in trosjes: paars. Foto: Dr Graham Beards, CC BY-SA 4.0, Wikimedia Commons.*
 
@@ -1645,6 +1648,9 @@ Of een ribosoom vrij of gebonden is, ligt dus niet aan het ribosoom maar aan het
 > [!KERN]
 > Kernmembraan, ER, Golgi-apparaat, lysosomen, vacuolen en plasmamembraan vormen samen één systeem dat via blaasjes (vesikels) met elkaar verbonden is. Het maakt, bewerkt, sorteert en verstuurt eiwitten en lipiden.
 
+![De route van een eiwit dat de cel uit gaat: van kern via ruw ER, transportblaasje en Golgi-apparaat naar buiten](img/figuren/secretieroute.svg =1164x279)
+*De route van een uitgescheiden eiwit in vijf stappen. Eigen figuur.*
+
 | Onderdeel | Functie |
 | :-- | :-- |
 | Ruw ER (met ribosomen) | Aanmaak van secretie- en membraaneiwitten; eerste glycosylering; verpakken in transportblaasjes |
@@ -1802,6 +1808,9 @@ Celbiologie 2 (Campbell H8) gaat over het plasmamembraan: hoe het gebouwd is (he
 > [!KERN]
 > Kleine apolaire moleculen gaan vanzelf door de lipidelaag; ionen en polaire moleculen hebben een transporteiwit nodig. Passief transport kost geen energie en gaat altijd met de concentratiegradiënt mee.
 
+![Vier manieren om een membraan te passeren: diffusie, gefaciliteerde diffusie, actief transport en endocytose](img/figuren/membraantransport.svg =934x316)
+*Alleen actief transport en endocytose kosten energie. Eigen figuur.*
+
 | Stof | Door de lipidelaag? |
 | :-- | :-- |
 | O₂, CO₂, N₂, kleine apolaire moleculen | Ja, snel |
@@ -1953,6 +1962,9 @@ Celdeling heeft drie functies: ongeslachtelijke voortplanting (eencelligen), gro
 
 > [!KERN]
 > Bij mitose worden de gekopieerde chromosomen eerlijk over twee kernen verdeeld, zodat beide dochtercellen genetisch identiek zijn aan de moedercel. Cytokinese deelt daarna het cytoplasma.
+
+![Vijf cellen naast elkaar: profase, prometafase, metafase, anafase en telofase met cytokinese](img/figuren/mitose.svg =1164x297)
+*De stadia van de mitose, met twee paar chromosomen. Eigen figuur.*
 
 ![Vier schematische cellen P, Q, R en S in verschillende stadia van de mitose](img/toets/de-cel/mitose-stadia.svg =640x208)
 *Q = profase, P = metafase, S = anafase, R = telofase met cytokinese. Eigen figuur.*
@@ -2245,6 +2257,9 @@ C4 is meer dan zestig keer onafhankelijk ontstaan ([Sage 2012](https://pubmed.nc
 
 > [!KERN]
 > Bij aerobe celademhaling wordt glucose stap voor stap geoxideerd tot CO₂, waarbij de vrijgekomen energie wordt vastgelegd in ATP: C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O + energie (ATP + warmte).
+
+![De vier stappen van de celademhaling: glycolyse, pyruvaatoxidatie, citroenzuurcyclus en oxidatieve fosforylering](img/figuren/celademhaling.svg =934x316)
+*Van glucose naar ATP. De laatste stap levert het meeste op. Eigen figuur.*
 
 | Stap | Plaats | Opbrengst per glucose |
 | :-- | :-- | :-- |

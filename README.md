@@ -58,6 +58,9 @@ Onderwerpen als "Opzet" of "Toetsing" vallen in de app ook zonder markering af.
   een figuur; meerdere lessen en onderwerpen tegelijk selecteren; examensimulatie met navigatie en markeren;
   toets hervatten na herladen; foutenboek; zelfde vragen opnieuw; gedeelde toets via een link; hulp bij het
   nakijken van open vragen; normering met cesuur en gokcorrectie.
+- **Celverkenner** (alleen bij "De cel"): een dierlijke cel, plantencel en bacterie met aanklikbare structuren,
+  zoomtekeningen, zes missies en een vergelijking van de drie cellen.
+- **Eigen figuren in de verslagen**: getekend met `node tools/maak-figuren.js`, met een aparte versie voor de telefoon.
 - **Plasmidebouwer** (alleen bij "DNA kraak de code"): zelf een plasmide in elkaar zetten uit ORI, marker, MCS,
   promotors, terminator/polyA, RBS, Kozak, IRES, start- en stopcodon, gen, reporters en tags. Zeven opdrachten
   (van een minimaal kloneerplasmide tot een shuttle vector); de app controleert de volgorde en de gastheer en legt

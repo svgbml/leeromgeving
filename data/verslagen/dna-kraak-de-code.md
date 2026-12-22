@@ -921,6 +921,9 @@ Star activity is wanneer een restrictie-enzym onder bepaalde, niet-standaard rea
 
 Deze les behandelt restrictie-enzym-klonering, sticky of blunt. In Les 5 volgen TOPO TA cloning, Gibson assembly, In-Fusion en Gateway cloning.
 
+![Klonering in vier stappen: knippen, ligeren, transformeren en selecteren](img/figuren/klonering.svg =934x297)
+*Klassieke klonering in vier stappen. Eigen figuur.*
+
 #### **Sticky-end versus blunt-end**
 
 Sticky-end cloning. Voordelen: directionele klonering en hoge kloneringsefficiëntie, dus minder insert nodig. Nadelen: je primers moeten ontworpen worden met de gewenste restrictiesites, en je gen van interesse mag die restrictiesequentie zelf niet bevatten.

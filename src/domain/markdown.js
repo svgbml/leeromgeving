@@ -25,6 +25,8 @@ const LOKAAL = /^img\/[a-z0-9_-]+(?:\/[a-z0-9_-]+)*\.(?:png|jpe?g|webp|svg)$/;
 const afbeelding = (alt, src, b, h) => {
   const maat = b && h ? ` width="${b}" height="${h}"` : "";
   if (src.startsWith("data:")) return `<img src="${src}" alt="${esc(alt)}">`;
+  // Eigen figuren hebben een tweede bestand voor smalle schermen, met de panelen in twee kolommen.
+  if (src.startsWith("img/figuren/")) return `<a class="vs-zoom" href="${src}" target="_blank" rel="noopener"><picture><source media="(max-width:600px)" srcset="${src.replace(/\.svg$/, "-smal.svg")}"><img src="${src}" alt="${esc(alt)}"${maat} loading="lazy" decoding="async"></picture></a>`;
   // Klikken opent de volle grootte: op een telefoon is een schermafbeelding anders te klein om te lezen.
   return `<a class="vs-zoom" href="${src}" target="_blank" rel="noopener"><img src="${src}" alt="${esc(alt)}"${maat} loading="lazy" decoding="async"></a>`;
 };

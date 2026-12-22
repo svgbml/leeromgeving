@@ -120,3 +120,176 @@ Vandaag laadt **alle zes** voor de samenvatting. Een toets van 40 vragen bouwen 
 80. **End-to-end-tests** (M): Playwright klikt door dashboard, flashcards en toets in CI.
 81. **Toegankelijkheidscontrole in CI** (S): axe-core op elke pagina.
 82. **Voorbeeldmodule voor bijdragers** (S): kleine nep-module + uitleg, zodat medestudenten eigen modules kunnen aanleveren.
+
+---
+
+## Nieuwe ideeën 83–194 (december 2026)
+
+**[gekozen]** = staat op de bouwlijst. Eigen figuren tekent Claude zelf (`tools/maak-figuren.js`); een tekenstudio (186) komt daarom als laatste.
+
+Ook gekozen, zonder nummer: toetsvragen op een herhaalschema, "Hoe zeker ben je?", toetswijzers voor de andere vijf modules, labtimers, labrekenhulp, afvinkbare protocolstappen, zwakke-plekkensessie, twee begrippen vergelijken en deadlines in de agenda (.ics).
+
+### Flashcards
+
+83. Read cards aloud, with English terms pronounced properly (S)
+84. Image cards: cover a label in a figure and name it (M) **[gekozen]**
+85. Listen mode: question, pause, answer, for on the bike (M) **[gekozen]**
+86. Bury a card until tomorrow (S) **[gekozen]**
+87. Suspend cards you never want to see again (S) **[gekozen]**
+88. Explain a term in your own words, then compare with the card (S) **[gekozen]**
+89. Quick round: 10 cards in 2 minutes (S) **[gekozen]**
+90. Import your own CSV or Anki deck (M) **[gekozen]**
+91. Your own tags on cards, such as "tentamen" (S) **[gekozen]**
+92. See when each card comes back, and why (S) **[gekozen]**
+
+### Oefentoets
+
+93. Pre-test before a lesson, to see what you already know (M) **[gekozen]**
+94. Mixed toets across several modules (M) **[gekozen]**
+95. Hints in steps, each costing part of the points (M) **[gekozen]**
+96. Explain why each wrong option is wrong (L) **[gekozen]**
+97. "Find the mistake" in a protocol or calculation (M) **[gekozen]**
+98. Fill in a table or diagram as a question type (M) **[gekozen]**
+99. Read values from a graph or standard curve (M) **[gekozen]**
+100. Time per question afterwards: where were you slow? (S) **[gekozen]**
+101. Compare two attempts at the same toets (S) **[gekozen]**
+102. Print a toets with a separate answer sheet (S) **[gekozen]**
+103. Calculation drills, one type at a time (S) **[gekozen]**
+104. Mark a question as "bad question" from the result page (S) **[gekozen]**
+
+### Lab
+
+105. Lab journal per session, exported as a document (M)
+106. Photos in the journal, stored only on your device (M)
+107. Standard curve tool: enter values, get the line, R² and unknowns (M)
+108. Statistics helper: mean, SD, t-test and which test fits (M)
+109. Error bars and simple graphs from your own data (M)
+110. 96-well plate planner (M)
+111. Gel planner: lanes, ladder and expected bands (M)
+112. Growth curve tool: doubling time from OD values (S)
+113. Buffer calculator with pH and pKa (S)
+114. Unit converter: M, mg/mL, %, ×, bp to Da (S)
+115. Centrifuge converter: rpm to g (S)
+116. Colony count to CFU/mL, with dilution series (S)
+117. "What went wrong?" guide per technique (M)
+118. Packing list for tomorrow's lab session (S)
+119. Night-before quiz on the protocol (M)
+120. Large-text mode for reading at the bench (S)
+
+### Bio-informatica and DNA
+
+121. Primer checker: Tm, GC%, hairpins and dimers (M)
+122. Virtual PCR: paste a sequence and primers, get the product (M)
+123. Virtual restriction digest with a drawn gel (M)
+124. Practise reading Sanger peaks (M)
+125. Codon table with a translation game (S)
+126. Practise reading BLAST results (M)
+127. Pedigree practice: work out how a trait is inherited (M)
+128. CRISPR guide finder for a short sequence (M)
+
+### Learning visually
+
+129. Step-through animations for PCR, Western blot and ELISA (L) **[gekozen]**
+130. Clickable cell with links to the right cards (M) **[gebouwd: celverkenner]**
+131. Metabolic pathways you fill in yourself (L) **[gekozen]**
+132. Interactive enzyme kinetics: move Km and Vmax (M) **[gekozen]**
+133. Amino acid trainer: structure, letter and property (M) **[gekozen]**
+134. Technique picker: which method answers this question? (M) **[gekozen]**
+135. One-page summary sheet per lesson, printable (M) **[gekozen]**
+
+### Planning and motivation
+
+136. Study plan across all modules, with free days (M) **[gekozen]**
+137. "I only have 10 minutes" button on Vandaag (S) **[gekozen]**
+138. Catch-up plan after a missed week (S) **[gekozen]**
+139. Streak freeze for holidays (S) **[gekozen]**
+140. Mastery map: all topics coloured by how well you know them (M) **[gekozen]**
+141. Exam-week mode: only the coming toetsen (S)
+142. Year overview of what you studied (S)
+
+### Project and PPO
+
+143. Self-score against the rubric, with progress over time (M)
+144. STARR template for reflections (S)
+145. Report checker: missing captions, units, references (M)
+146. APA reference from a DOI (M)
+147. Who does what: task list per project group, shared as a file (M)
+
+### App and upkeep
+
+148. Search everything at once: cards, protocols, videos and verslagen (M) **[gekozen]**
+149. "Recently viewed" list (S) **[gekozen]**
+150. Tour for first-time users (S) **[gekozen]**
+151. "What's new" after an update (S) **[gekozen]**
+152. Automatic check for dead links and videos (S) **[gekozen]**
+
+### A special page per module, like the plasmid builder
+
+**De cel**
+
+153. Membrane simulator: change salt and sugar, watch water, ions and pumps move (M) **[gekozen]**
+154. Mitosis and meiosis player: drag chromosomes, step through the phases, see the DNA amount change (M) **[gekozen]**
+155. Bacteria identifier: do virtual tests (Gram, katalase, oxidase, MacConkey) until you know the species (M) **[gekozen]**
+156. Virtual Gram stain: skip a step and see what goes wrong (S) **[gekozen]**
+157. Photosynthesis and respiration machine: follow electrons and count ATP (L) **[gekozen]**
+158. Virtual microscope: choose a lens, focus and recognise the cell (M) **[gekozen]**
+
+**Biomoleculen en labveiligheid**
+
+159. Molecule builder: link sugars, amino acids or fatty acids, and watch water split off (L) **[gekozen]**
+160. Virtual lab safety room: find the 15 mistakes (M) **[gekozen]**
+161. GHS trainer: pictograms, H-phrases and what to wear (S)
+162. pH lab: titrate acid and base with a live curve (M) **[gekozen]**
+
+**Eiwitten in de praktijk**
+
+163. Protein folder: hydrophobic and charged amino acids fold as you change pH and heat (L) **[gekozen]**
+164. Purification lab: pick columns in the right order and watch purity and yield (L) **[gekozen]**
+165. Virtual SDS-PAGE: load samples, run the gel, estimate the mass (M) **[gekozen]**
+
+**DNA ontrafeld**
+
+166. PCR machine: set temperatures and cycles, see what the gel shows (M) **[gekozen]**
+167. From gene to protein: change one base and see the effect (M) **[gekozen]**
+168. Punnett and cross simulator with hundreds of offspring (M) **[gekozen]**
+
+**Eiwitten in interactie**
+
+169. Antibody explorer: parts, classes and binding (M) **[gekozen]**
+170. ELISA builder: choose direct, indirect or sandwich, and see why a mistake gives no signal (M) **[gekozen]**
+171. Binding lab: change Kd and concentration, watch the curve (M) **[gekozen]**
+
+**DNA kraak de code**
+
+172. Cloning simulator: cut, ligate, transform and pick the right colony (L) **[gekozen]**
+173. CRISPR lab: place a guide, cut, and choose the repair (M) **[gekozen]**
+174. Sequencing race: Sanger, Illumina and Nanopore side by side (M) **[gekozen]**
+
+### Verslagen
+
+175. Side column on wide screens with terms, notes and mini-graphics (M) **[gekozen]**
+176. Click a part of a graphic to read about it (M) **[gekozen]**
+177. Graphics that build up step by step as you scroll (M) **[gekozen]**
+178. Short questions between paragraphs, with instant feedback (M) **[gekozen]**
+179. Highlight text in colours and add your own notes (M) **[gekozen]**
+180. Three reading levels: short, normal and in depth (L) **[gekozen]**
+181. Hover over a term to see its flashcard (S) **[gekozen]**
+182. "Make a flashcard from this sentence" (S) **[gekozen]**
+183. Reading progress per lesson, and "continue where you stopped" (S) **[gekozen]**
+184. Poster view: a whole lesson on one page of graphics (L) **[gekozen]**
+185. Compare tables you fill in before the answer appears (M) **[gekozen]**
+
+### Making your own graphics
+
+186. Graphics studio: drag cells, proteins, DNA and tubes onto a canvas and add arrows (L) **[gekozen]**
+187. Icon library in one style, usable in every verslag (M) **[gekozen]**
+188. Protocol to picture: turn protocol steps into a flow diagram (M) **[gekozen]**
+189. Download a graphic as PNG or SVG for your own report (S)
+190. Label quiz made automatically from every graphic (M) **[gekozen]**
+
+### Games and scenarios
+
+191. Lab detective: a failed experiment, clues, and you find the cause (M) **[gekozen]**
+192. Patient case: choose tests and make the diagnosis (L) **[gekozen]**
+193. Escape room per module with puzzles from the lessons (L)
+194. Shrink trip: travel through the cell as a protein, from ribosoom to membrane (M)

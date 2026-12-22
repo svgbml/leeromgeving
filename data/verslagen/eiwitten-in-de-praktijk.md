@@ -112,6 +112,9 @@ Negen aminozuren zijn essentieel: die kan het lichaam niet zelf maken en moeten 
 > [!KERN]
 > De volgorde van aminozuren (primair) bepaalt de lokale vouwing (secundair), de 3D-vorm (tertiair) en de samenwerking van ketens (quaternair).
 
+![De vier structuurniveaus van een eiwit: primair, secundair, tertiair en quaternair](img/figuren/eiwitstructuur.svg =934x279)
+*Van losse keten naar werkend eiwit. Eigen figuur.*
+
 ![Microscoopfoto van een bloeduitstrijkje met ronde rode bloedcellen en enkele langgerekte, sikkelvormige cellen.](img/toets/eiwitten-in-de-praktijk/sikkelcellen.jpg =533x400)
 *Sikkelcelanemie: één ander aminozuur verandert de vorm van de rode bloedcel. Foto: Keith Chambers, CC BY-SA 3.0, Wikimedia Commons.*
 
@@ -6335,6 +6338,9 @@ De stappen die de rest ophouden, vormen het {oranje:kritieke pad}: hier de overn
 > [!KERN]
 > Een ELISA toont een antigeen (of antilichaam) aan met een antilichaam dat gekoppeld is aan een enzym; de kleur die het enzym maakt, is een maat voor de hoeveelheid.
 
+![De vier stappen van een sandwich-ELISA in één well: vangen, monster, detectie en kleur meten](img/figuren/sandwich-elisa.svg =934x297)
+*Hoe meer antigeen, hoe meer HRP er blijft zitten en hoe sterker de kleur. Eigen figuur.*
+
 ![Foto van een microtiterplaat met 96 wells: links veel wells in lichtere en donkerdere tinten blauw, rechts kleurloze wells.](img/toets/eiwitten-in-de-praktijk/elisa-plaat.jpg =567x400)
 *Een ELISA-plaat tijdens de kleurreactie. Foto: Kim.kan, CC BY-SA 4.0, Wikimedia Commons.*
 
@@ -6448,6 +6454,9 @@ De voorspellende waarde hangt af van hoe vaak de ziekte voorkomt. Test je met de
 
 > [!KERN]
 > Met SDS en een reductor worden eiwitten ontvouwen en negatief geladen; in de gel lopen kleine eiwitten verder dan grote.
+
+![De vier stappen van SDS-PAGE: denatureren, negatief laden, lopen door de gel en aflezen naast een marker](img/figuren/sds-page.svg =934x279)
+*Door SDS telt alleen de lengte van de keten. Eigen figuur.*
 
 ![Schets van een SDS-PAGE-gel. Laan 1: marker met banden van 250, 150, 100, 75, 50, 37, 25, 20 en 15 kDa. Laan 2: hartlysaat met meerdere banden. Laan 3: gezuiverd eiwit met één band net onder de 37 kDa-band van de marker.](img/toets/eiwitten-in-de-praktijk/sds-gel.svg =508x440)
 *Laan 1 = marker, laan 2 = hartlysaat, laan 3 = gezuiverd eiwit van ongeveer 37 kDa. Eigen figuur.*
