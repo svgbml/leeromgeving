@@ -4,7 +4,7 @@
 // de repo (zie tools/versleutel.js). Dit is het schermpje dat om het wachtwoord vraagt. Eén keer
 // per apparaat: daarna onthoudt de kluis de sleutel tot je bij Instellingen vergrendelt.
 import { esc } from "../domain/text.js";
-import { ontgrendel } from "../core/kluis.js";
+import { ontgrendel, GEEN_KLUIS } from "../core/kluis.js";
 import { $, acties, say } from "../core/dom.js";
 
 export const slotKaart = wat => `<div class="card slot">
@@ -41,13 +41,15 @@ export function slotActies(root, { signal, klaar }) {
     if (!wachtwoord) { melden("Vul eerst het wachtwoord in."); veld?.focus(); return; }
     if (el) el.disabled = true;
     melden("Bezig met openen…");
-    let gelukt = false;
+    let gelukt = false, bereikbaar = true;
     try { gelukt = await ontgrendel(wachtwoord); }
-    catch { gelukt = false; }
+    catch (e) { gelukt = false; bereikbaar = e?.message !== GEEN_KLUIS; }
     if (signal?.aborted) return;
     if (el) el.disabled = false;
     if (gelukt) { say("Geopend"); klaar(); return; }
-    melden("Dat wachtwoord klopt niet.");
+    melden(bereikbaar
+      ? "Dat wachtwoord klopt niet."
+      : "De kluis is niet bereikbaar. Ben je offline en heb je hem nog niet eerder geopend? Probeer het met internet opnieuw.");
     if (veld) { veld.value = ""; veld.focus(); }
   };
 

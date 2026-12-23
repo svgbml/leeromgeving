@@ -76,9 +76,13 @@ const past = (key, manifest) => ontsleutel(key, manifest.controle).then(t => t =
 
 // Het wachtwoord omzetten naar een sleutel en meteen controleren of hij klopt: de controlezin in
 // het manifest is met dezelfde sleutel versleuteld. Fout wachtwoord geeft false, geen uitzondering.
+// Geen manifest betekent: offline en nog nooit geopend. Dat is iets anders dan een fout
+// wachtwoord, en het slot hoort het ook anders te zeggen.
+export const GEEN_KLUIS = "kluis niet bereikbaar";
+
 export async function ontgrendel(wachtwoord, manifest) {
   const m = manifest || await laadManifest();
-  if (!m) return false;
+  if (!m) throw new Error(GEEN_KLUIS);
   const basis = await crypto.subtle.importKey(
     "raw", new TextEncoder().encode(wachtwoord), "PBKDF2", false, ["deriveKey"]);
   const key = await crypto.subtle.deriveKey(

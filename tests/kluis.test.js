@@ -68,3 +68,10 @@ test("het gemaakte wachtwoord is sterk genoeg voor openbare ruis", () => {
   // En twee keer vragen geeft niet twee keer hetzelfde.
   assert.notEqual(nieuwWachtwoord(), w);
 });
+
+// Zonder manifest (offline, en de kluis nog niet eerder geopend) is er niets om tegen te proberen.
+// Dat is geen fout wachtwoord: het slot hoorde dat vroeger wél te zeggen.
+test("geen manifest geeft een eigen fout, niet 'wachtwoord klopt niet'", async () => {
+  const { ontgrendel, GEEN_KLUIS } = await import("../src/core/kluis.js");
+  await assert.rejects(() => ontgrendel("wat-dan-ook"), e => e.message === GEEN_KLUIS);
+});
