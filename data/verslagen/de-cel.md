@@ -1180,6 +1180,9 @@ Een vereenvoudigd begin van zo'n schema:
 
 ### Katalase- en oxidasetest
 
+![Links een kolonie met waterstofperoxide erop die bruist, rechts een oxidasestrookje dat paars kleurt.](img/figuren/cel-les02-katalase-oxidase.svg =642x348)
+*Twee snelle tests die je al bij de plaat uitvoert. Eigen figuur.*
+
 > [!KERN]
 > Beide zijn snelle tests op één enzym. De katalasetest onderscheidt vooral stafylokokken van streptokokken; de oxidasetest onderscheidt Enterobacterales (negatief) van onder andere *Pseudomonas* (positief).
 
@@ -1236,6 +1239,22 @@ Rood: mens/dier en gezondheid. Wit: industrie en milieu. Groen: landbouw en voed
 *Bron: Biochemie_Microbiologie 2 (2627) - student.pptx, slide 7, 47.*
 
 ### Typen bacteriën
+
+Bacteriën worden ingedeeld naar de omstandigheden waarin ze het beste groeien: temperatuur, pH, zout en zuurstof. Die laatste zie je het mooist terug in een buis met halfvaste voedingsbodem.
+
+![Vijf reageerbuizen met groei op verschillende diepten: obligaat aeroob bovenin, obligaat anaeroob onderin, facultatief anaeroob overal maar het meest bovenin, micro-aerofiel in een bandje onder het oppervlak, en aerotolerant anaeroob gelijkmatig verdeeld.](img/figuren/cel-les02-zuurstofklassen.svg =960x220)
+*Waar de bacterie groeit, zegt wat hij met zuurstof doet. Eigen figuur.*
+
+| Klasse | Gebruikt zuurstof? | Verdraagt zuurstof? |
+| :- | :- | :- |
+| Obligaat aeroob | Ja, altijd nodig | — |
+| Facultatief anaeroob | Ja, als die er is | Ja |
+| Micro-aerofiel | Ja, maar weinig | Alleen in lage concentratie |
+| Aerotolerant anaeroob | Nee | Ja |
+| Obligaat anaeroob | Nee | {rood:Nee, gaat eraan dood} |
+
+> [!TIP] Twee losse vragen
+> "Gebruikt hij zuurstof?" en "kan hij ertegen?" zijn niet hetzelfde. Een aerotolerante anaeroob gebruikt geen zuurstof maar overleeft het prima; dat is precies het verschil met een obligaat anaeroob.
 
 #### Psychrofiel
 
@@ -1378,6 +1397,18 @@ Veel bacteriën gebruiken niet (alleen) koolhydraten: sommigen gebruiken CO2 als
 *Bron: Biochemie_Microbiologie 2 (2627) - student.pptx, slide 26, 28.*
 
 ### Trofie
+
+De namen voor trofie lijken lang en ingewikkeld, maar ze zijn gewoon in elkaar geschoven: drie vragen, drie woorddelen, steeds in dezelfde volgorde.
+
+![De drie bouwstenen van een trofienaam: energie (foto- of chemo-), elektronen (litho- of organo-) en koolstof (auto- of hetero-), met drie voorbeelden die eruit volgen.](img/figuren/cel-les02-trofie-naamgeving.svg =960x320)
+*Energie, elektronen, koolstof: in die volgorde bouw je de naam op. Eigen figuur.*
+
+> [!KERN] Drie vragen, in volgorde
+> 1. Waar komt de energie vandaan? Licht = {oranje:foto-}, een chemische reactie = {oranje:chemo-}.
+> 2. Waar komen de elektronen vandaan? Een anorganische stof = {blauw:litho-}, een organische stof = {blauw:organo-}.
+> 3. Waar komt de koolstof vandaan? CO₂ = {paars:auto-}, een organische stof = {paars:hetero-}.
+>
+> Plak ze aan elkaar en zet er -troof achter. Een deel mag wegvallen als het al duidelijk is: fotoautotroof in plaats van fotolithoautotroof.
 
 #### Fototroof
 
@@ -2202,6 +2233,12 @@ Het O₂ dat vrijkomt is afkomstig uit **water**, niet uit CO₂ (aangetoond met
 
 ### Pigmenten en de lichtreacties
 
+![Het thylakoïdmembraan met fotosysteem II, de elektronentransportketen, fotosysteem I en ATP-synthase. Water wordt gesplitst in het lumen, protonen worden het lumen in gepompt en stromen via ATP-synthase terug naar het stroma.](img/figuren/cel-les06-lichtreacties.svg =960x290)
+*De lineaire elektronenstroom, van water linksonder tot NADPH rechtsboven. Eigen figuur.*
+
+> [!TIP] Volg het elektron
+> Begin bij het water: dat levert het elektron dat fotosysteem II kwijtraakt. Licht tilt het omhoog, de keten laat het weer zakken en pompt daarmee protonen het lumen in, en licht tilt het in fotosysteem I nog eens op tot het op NADP⁺ past. De protonen die terugstromen leveren de ATP.
+
 > [!KERN]
 > Chlorofyl a, chlorofyl b en carotenoïden vangen licht. In twee fotosystemen wordt een elektron aangeslagen en via een elektronentransportketen doorgegeven, waarbij NADPH en (via een protonengradiënt) ATP ontstaan.
 
@@ -2237,6 +2274,9 @@ Het O₂ dat vrijkomt is afkomstig uit **water**, niet uit CO₂ (aangetoond met
 > Wat drijft ATP-synthase aan in het thylakoïdexperiment, als er geen licht is?
 
 ### De Calvincyclus
+
+![Drie stappen: fixatie waarbij rubisco CO₂ aan RuBP plakt, reductie waarbij ATP en NADPH 3-PGA tot G3P maken, en regeneratie waarbij vijf G3P weer drie RuBP worden.](img/figuren/cel-les06-calvincyclus.svg =984x328)
+*De drie fasen. Na stap 3 begint de cyclus weer bij stap 1; alleen de G3P die eruit stapt is winst. Eigen figuur.*
 
 > [!KERN]
 > De Calvincyclus legt CO₂ vast en reduceert het met ATP en NADPH tot de suiker G3P (glyceraldehyde-3-fosfaat). Het enzym is rubisco.
@@ -2365,6 +2405,9 @@ Celbiologie 5 is de laatste theorieles: kort nieuwe theorie over het cytoskelet 
 
 ### Het cytoskelet
 
+![Drie panelen: microtubuli als holle buis van tubuline, microfilamenten als twee gedraaide actineketens, en intermediaire filamenten als gevlochten eiwitdraden.](img/figuren/cel-les07-cytoskelet.svg =960x348)
+*Dik en stug, dun en samentrekkend, of blijvend en trekvast. Eigen figuur.*
+
 > [!KERN]
 > Het cytoskelet is een netwerk van eiwitvezels dat de cel vorm en stevigheid geeft, organellen verplaatst en de cel laat bewegen en delen.
 
@@ -2415,6 +2458,12 @@ NADH absorbeert licht bij {oranje:340 nm}, NAD⁺ niet. Daarop berusten veel enz
 > Wat gebeurt er met de ATP-productie in een mitochondrion als er geen O₂ is? Leg uit via de elektronentransportketen.
 
 ### Fermentatie en anaerobe ademhaling
+
+![Links fermentatie: glucose wordt pyruvaat en daarna melkzuur of ethanol, met 2 ATP. Rechts anaerobe ademhaling met een elektronentransportketen die eindigt op nitraat of sulfaat.](img/figuren/cel-les07-fermentatie-of-ademhaling.svg =642x368)
+*Allebei zonder zuurstof, maar alleen rechts is er een elektronentransportketen. Eigen figuur.*
+
+> [!LET OP] Anaeroob is niet hetzelfde als fermentatie
+> Fermentatie heeft helemaal geen elektronentransportketen en levert alleen de ATP uit de glycolyse. Anaerobe ademhaling heeft die keten wel; alleen is de laatste acceptor iets anders dan zuurstof.
 
 > [!KERN]
 > Zonder zuurstof kan een cel toch ATP maken. Bij anaerobe ademhaling gebruikt de keten een andere eindacceptor dan O₂; bij fermentatie wordt helemaal geen keten gebruikt en levert alleen de glycolyse ATP.
