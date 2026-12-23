@@ -465,7 +465,9 @@ mark{background:#ffe27a;color:#14202b;border-radius:2px;padding:0 .1em}
 .flip-kaart[data-veeg="opnieuw"]{box-shadow:0 0 0 4px var(--bad)}
 .flip-kaart[data-veeg="goed"]{box-shadow:0 0 0 4px var(--good)}
 .flip-kaart[data-veeg="makkelijk"]{box-shadow:0 0 0 4px var(--accent)}
-.flip-kaart{touch-action:pan-y}
+/* De kaart krijgt de hele beweging, ook omhoog ("makkelijk"). Met pan-y hield de browser elke
+   verticale veeg zelf en kwam die keuze nooit aan. Scrollen doe je naast de kaart. */
+.flip-kaart{touch-action:none}
 .grade .btn.btn-primary small{color:var(--accent-ink)}
 .sneltoets-hint{font-size:.78rem}
 
@@ -3257,8 +3259,10 @@ td.vg-pc{width:170px}
 .bi-tools{margin:0;padding-left:1.2em}
 .bi-tools li{margin:0 0 6px}
 /* Oefenen */
-.bi-veld{display:inline-flex;gap:8px;align-items:center;font-weight:600;font-size:.9rem;margin:0 0 10px}
-.bi-veld select,.bi-invoer input{min-height:40px;font:inherit;padding:0 8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+/* De keuzelijst is zo breed als zijn langste optie ("Les 11 · Grootte van een PCR-product uit
+   primerposities"). Op een smal scherm moet hij kunnen krimpen, anders schuift de pagina opzij. */
+.bi-veld{display:inline-flex;flex-wrap:wrap;gap:8px;align-items:center;font-weight:600;font-size:.9rem;margin:0 0 10px;max-width:100%}
+.bi-veld select,.bi-invoer input{min-height:40px;font:inherit;padding:0 8px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-width:0;max-width:100%}
 .bi-invoer{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .bi-invoer label{display:flex;gap:8px;align-items:center;font-weight:600}
 .bi-invoer input{width:min(220px,100%);font-family:var(--mono)}
