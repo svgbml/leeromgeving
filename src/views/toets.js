@@ -97,6 +97,9 @@ export default {
     const q0 = app.quiz;
     if (q0) await herstelBeelden(q0);
     if (signal.aborted) return;
+    // Een gedeelde link terwijl er een toets openstaat: die link stilletjes negeren is het
+    // vervelendst van alles, want je ziet gewoon je eigen vragen en denkt dat je meedoet.
+    if (q0 && !q0.klaar && params.seed && +params.seed !== q0.seed) return deelKeuze(main, signal, params, q0);
     if (q0 && !q0.klaar) return vraagScherm(main, signal);
     if (q0 && q0.klaar) return uitslag(main, signal);
     await startScherm(main, signal, params);
@@ -104,6 +107,35 @@ export default {
 };
 
 const opslaan = () => { const q = app.quiz; if (q) bewaarToets(app.mod.id, q.klaar ? null : zonderBeelden(q)); };
+
+// Je kunt maar één toets tegelijk open hebben. Komt er een gedeelde link binnen terwijl er een
+// toets loopt, dan kies jij wat er met de lopende toets gebeurt — niet de link.
+// Dezelfde regel als in het vragenscherm: een volgordevraag staat al door elkaar in `antwoord`,
+// dus die telt pas mee als je hem hebt aangeraakt.
+const ingevuld = it => it.kind === "volgorde" ? !!it.aangeraakt
+  : it.kind === "open" ? !!(it.tekst || "").trim()
+  : it.kind === "rekenen" ? !!(it.invoer || "").trim()
+  : ["koppel", "matrix", "meer", "invul"].includes(it.kind) ? Object.values(it.antwoord || {}).some(x => Array.isArray(x) ? x.length : x)
+  : it.answer !== null && it.answer !== undefined;
+
+function deelKeuze(main, signal, params, q) {
+  const bezig = q.items.filter(ingevuld).length;
+  main.innerHTML = `<div class="tt">
+    <section class="tt-box" role="region" aria-labelledby="tt-dk">
+      <div class="tt-box-h"><h1 id="tt-dk">Je hebt een gedeelde toets geopend</h1></div>
+      <p>Er staat al een toets van jezelf open: <b>${bezig}</b> van de <b>${q.items.length}</b>
+        ${q.items.length === 1 ? "vraag" : "vragen"} ingevuld. Er kan er maar één tegelijk open staan.</p>
+      <p class="tt-mute">Start je de gedeelde toets, dan vervalt de toets die nu openstaat en komt hij niet in je overzicht.</p>
+      <p class="row">
+        <button type="button" class="btn" data-actie="verder">Verder met mijn eigen toets</button>
+        <button type="button" class="btn tt-btn-w" data-actie="gedeeld">De gedeelde toets starten</button>
+      </p>
+    </section></div>`;
+  acties(main, {
+    verder: () => { zetParams({}); vraagScherm(main, signal); },
+    gedeeld: () => { bewaarToets(app.mod.id, null); app.quiz = null; startScherm(main, signal, params); }
+  }, signal);
+}
 
 // Foto's uit de versleutelde bank staan als data:-URI in de items. Die zijn te groot voor de opslag
 // van een lopende toets en horen daar ook niet onversleuteld: bewaard wordt een verwijzing, en bij
