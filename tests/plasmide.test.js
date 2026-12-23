@@ -240,3 +240,14 @@ test("bij een stopcodon midden in de fusie volgt geen tweede, tegenstrijdige mel
   const euk = controleer(["ori", "marker", "prom-euk", "kozak", "atg", "gen", "stop", "gfp", "stop", "polya"], "humaan");
   assert.deepEqual(van(euk, "fout"), ["Stopcodon vóór GFP"]);
 });
+
+test("een stopcodon vóór de TEV-site levert geen groen vinkje op", () => {
+  // De translatie stopt bij het stopcodon, dus er valt niets te knippen. Vroeger stond de fout
+  // en het compliment onder elkaar in hetzelfde oordeel.
+  const kapot = ["prom-pro", "rbs", "atg", "gen", "stop", "tev", "his", "term", "ori", "marker"];
+  assert.ok(fouten(kapot, "his-c").includes("Stopcodon vóór TEV"));
+  assert.ok(!van(controleer(kapot, "his-c"), "goed").includes("TEV-site tussen CDS en tag"));
+  // Zonder dat stopcodon klopt het wél.
+  const goed = ["prom-pro", "rbs", "atg", "gen", "tev", "his", "stop", "term", "ori", "marker"];
+  assert.ok(van(controleer(goed, "his-c"), "goed").includes("TEV-site tussen CDS en tag"));
+});

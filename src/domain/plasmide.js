@@ -428,6 +428,9 @@ export function controleer(ids, opdrachtId = "vrij") {
     const voor = rest.filter(x => x.i < tev.i), na = rest.filter(x => x.i > tev.i);
     if (!voor.length || !na.length) {
       voeg("fout", "TEV-site ligt niet tussen twee coderende delen", "De TEV-site hoort tússen de CDS en de tag; alleen dan knip je na de zuivering de tag eraf en houd je het eiwit over.", "dna-094");
+    } else if (stops.some(s => s.i > voor[voor.length - 1].i && s.i < na[0].i)) {
+      // Een stopcodon ertussen is hierboven al als fout gemeld; dan valt er niets te knippen en
+      // hoort hier geen compliment onder te staan.
     } else {
       voeg("goed", "TEV-site tussen CDS en tag", `Na de zuivering knipt TEV-protease tussen ${voor[voor.length - 1].d.naam} en ${na[0].d.naam}, en houd je het eiwit zonder tag over.`, "dna-094");
     }
