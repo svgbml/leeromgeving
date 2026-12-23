@@ -41,17 +41,50 @@ Dit document groeit mee met de module. Elke week komt de nieuwe les er onderaan 
 
 ### **Waar de les over gaat**
 
-Les 1 haalt de DNA-kennis uit jaar 1 op, introduceert leeruitkomst 1 en behandelt ethiek rond DNA-modificatie. De onderdelen van Les 1 gelden als **basiskennis** voor de hele module: ze worden niet apart getoetst, maar wel verondersteld bekend.
+Deze les legt de basis voor de module. Je doet drie dingen:
 
-Deze les duurt afwijkend lang; alle andere lessen zijn blokken van 2,5 uur.
+1.  **Ophalen** wat je in jaar 1 over DNA leerde. De rest van de module bouwt daarop voort.
+2.  **Overzicht krijgen** van leeruitkomst 1 (LU1): welke lessen er zijn en hoe je getoetst wordt.
+3.  **Nadenken over ethiek**: wat mag je doen met technieken die DNA veranderen?
+
+De stof van Les 1 geldt als **basiskennis**. Er komt geen apart toetsonderdeel over, maar je hebt haar in elke volgende les nodig. De les duurt anders dan de rest: alle andere lessen zijn blokken van 2,5 uur.
+
+### **Voorkennis uit jaar 1 in het kort**
+
+Kun je deze tabel uitleggen zonder te spieken, dan ben je klaar voor Les 2.
+
+| Begrip | Wat je moet weten |
+| :- | :- |
+| Bouwsteen | Een nucleotide is een suiker, een fosfaatgroep en een base |
+| Basenparing | A met T (twee waterstofbruggen), G met C (drie). In RNA staat U in plaats van T |
+| Richting | De strengen lopen tegengesteld. Je schrijft een sequentie altijd van 5' naar 3' |
+| Replicatie | DNA-polymerase bouwt nieuwe nucleotiden aan het 3'-uiteinde. Het heeft een primer nodig om te beginnen |
+| Transcriptie | RNA-polymerase leest DNA af en maakt RNA |
+| Splicing | In eukaryoten gaan de introns uit het pre-mRNA. De exons blijven over |
+| Translatie | Een ribosoom leest mRNA per drie basen, dus per codon |
+
+> [!VOORBEELD] Van eiwitlengte naar DNA-lengte
+> Een eiwit telt 150 aminozuren. Hoe lang is het coderende stuk DNA?
+>
+> 1.  Elk aminozuur kost één codon van drie basen: 150 × 3 = 450.
+> 2.  Het stopcodon levert geen aminozuur op, maar hoort er wel bij: 450 + 3 = {oranje:453 bp}.
+>
+> Controle: 453 / 3 = 151 codons, dus 150 aminozuren en één stop.
 
 ### **Opzet van LU1**
 
-LU1 DNA technologie en analyse telt **14 bijeenkomsten in week 1 tot en met 9**. Theorie en praktijk sluiten op elkaar aan. Je bereidt elke les voor met video's en voorbereidingsopdrachten, en per casustoets is er een formatieve oefentoets.
+LU1 heet voluit **DNA technologie en analyse** en telt **14 bijeenkomsten in week 1 tot en met 9**. Theorie en praktijk sluiten op elkaar aan. Je bereidt elke les voor met video's en opdrachten, en voor elke casustoets is er een formatieve oefentoets.
 
-De module bouwt voort op de DNA-module van jaar 1. Je maakt kennis met moleculaire en biotechnologische technieken om DNA te analyseren en manipuleren: kloneringstechnieken, real-time PCR en DNA-sequencing. Daarnaast genomica, biologische databases voor sequence-analyse, en de principes van fylogenetica.
+In jaar 1 leerde je hoe DNA werkt. Nu leer je ermee **werken**. De module loopt van maken naar meten naar vergelijken:
 
-De slides zijn grotendeels in het Engels vanwege de Engelstalige literatuur. De lessen zijn in het Nederlands en de twee Remindo-toetsen zijn ook in het Nederlands.
+| Blok | Vraag | Technieken |
+| :- | :- | :- |
+| Les 2 tot en met 5 | Hoe krijg ik een gen in een plasmide? | PCR, primerontwerp en klonering |
+| Les 6 tot en met 9 | Hoe lees of meet ik DNA? | Sanger, hybridisatie, real-time PCR en NGS |
+| Les 10 | Moet alles wat kan? | Presentatie over ethiek |
+| Les 11 tot en met 14 | Wat vertelt een sequentie me? | Databases, BLAST, fylogenie en SNP's |
+
+De meeste slides zijn in het Engels, omdat de literatuur dat ook is. De lessen en de twee Remindo-toetsen zijn in het Nederlands.
 
 #### **Officiële leeruitkomst**
 
@@ -59,108 +92,180 @@ De student beheerst gevorderde principes in (populatie)genetica, biotechnologie,
 
 ### **Toetsing**
 
-Twee schriftelijke Remindo-toetsen, in **week 4 en week 7**, met open en gesloten vragen, in het Nederlands. Het gemiddelde van beide toetsen moet {oranje:**minimaal 5,5**} zijn. Voor de eindopdracht moet een VLD behaald worden. Herkansingen voor toetsen en eindopdracht zijn in **week 10**.
+LU1 heeft drie onderdelen. Je maakt ze alle drie individueel.
 
-  - **Remindo LU1 toets DNA technologie I** — individueel, beoordeeld met een cijfer
-  - **Remindo LU1 toets DNA technologie II** — individueel, beoordeeld met een cijfer
-  - **Eindopdracht bio-informatica** — individueel, beoordeeld met NVD of VLD
+| Onderdeel | Wanneer | Stof | Beoordeling |
+| :- | :- | :- | :- |
+| Remindo DNA technologie I | Week 4 | Les 2 tot en met 5 | Cijfer |
+| Remindo DNA technologie II | Week 7 | Les 6 tot en met 9 | Cijfer |
+| Eindopdracht bio-informatica | Na de lessen 11 tot en met 14 | Les 11 tot en met 14 | NVD of VLD |
+
+De toetsen hebben open en gesloten vragen, in het Nederlands. Alle herkansingen zijn in **week 10**.
+
+> [!KERN] Wanneer heb je LU1 gehaald?
+> Het gemiddelde van de twee toetsen is {oranje:**minimaal 5,5**} én de eindopdracht is een {groen:**VLD**}.
+
+> [!VOORBEELD] Rekenen met het gemiddelde
+> Je haalt een 4,8 voor de eerste toets. Wat heb je voor de tweede nodig? Samen moeten ze 2 × 5,5 = 11 zijn, dus 11 − 4,8 = {oranje:6,2}.
 
 #### **Wat de eerste toets dekt, en hoe de oefentoets werkt**
 
-Dit staat zo in de mededeling van het docententeam van 27 november 2026, en die is leidend boven oudere overzichten.
+Dit komt uit de mededeling van het docententeam van 27 november 2026. Die gaat boven oudere overzichten.
 
-  - **DNA technologie I, kans 1 gaat over de stof van les 2 tot en met les 5.** Les 1 wordt niet apart getoetst; die stof geldt als basiskennis die verondersteld wordt
-  - Je hebt {oranje:**100 minuten**} van het begin tot het eind van de toets. Diezelfde 100 minuten gelden voor de formatieve oefentoets in Remindo
-  - De oefentoets **kijk je zelf na** en je mag hem **vijf keer** maken. Hij stond open van 29 november 12:00 uur tot 4 december 9:00 uur; de toets zelf was op vrijdagmiddag 4 december
-  - Praktische tip van het docententeam: vul elk vakje in, ook met een streepje als je het antwoord niet weet. Lege vakjes geven fouten bij het nakijken, en dan kun je soms geen nieuwe poging meer doen. Laat de oefentoets ook niet open staan terwijl je laptop in stand-by gaat
+  - **Kans 1 van DNA technologie I gaat over les 2 tot en met les 5.** De toets was op vrijdagmiddag 4 december 2026
+  - Je hebt {oranje:**100 minuten**}, van begin tot eind. Voor de oefentoets in Remindo geldt dezelfde tijd
+  - De oefentoets **kijk je zelf na** en je mag hem **vijf keer** maken. Hij stond open van 29 november 12:00 uur tot 4 december 9:00 uur
+
+> [!TIP] Zo loopt je oefentoets niet vast
+> Vul elk vakje in, desnoods met een streepje. Lege vakjes geven fouten bij het nakijken, en soms kun je dan geen nieuwe poging doen. Laat de toets ook niet open staan terwijl je laptop in stand-by gaat.
 
 ### **Welke les bij welk toetsonderdeel hoort**
 
-**Toets 1, DNA technologie I — lessen 2 tot en met 5:**
+| Les | Onderwerp | Waar het om draait | Hoort bij |
+| :- | :- | :- | :- |
+| 2 | Plasmiden | Onderdelen, vermeerdering en uitzonderingen | Toets 1 |
+| 3 | PCR en primer design | Eigenschappen van primers en een ontwerpworkshop | Toets 1 |
+| 4 | Kloneringsstrategieën I | Casussen met plasmidefeatures en klassiek kloneren | Toets 1 |
+| 5 | Kloneringsstrategieën II | TOPO TA, Gibson assembly, In-Fusion en Gateway | Toets 1 |
+| 6 | DNA-sequencing | Het principe, met de nadruk op Sanger | Toets 2 |
+| 7 | Hybridisatie | Principe, probesynthese en toepassingen | Toets 2 |
+| 8 | Real-time PCR | Probes, SYBR Green, efficiëntie en capaciteit | Toets 2 |
+| 9 | Next Generation Sequencing | Illumina, Ion Torrent, Oxford Nanopore en PacBio | Toets 2 |
+| 10 | Ethiek | Presentatie in een groepje | Verplichte deelname |
+| 11 | Databases | NCBI en Ensembl gebruiken | Eindopdracht |
+| 12 | BLAST en alignment | Sequenties zoeken en vergelijken | Eindopdracht |
+| 13 | Fylogenie | Principes van fylogenetica | Eindopdracht |
+| 14 | SNP's | Databases gebruiken om SNP's te analyseren | Eindopdracht |
 
-  - **Les 2 Plasmiden** — plasmid features, propagation and exceptions
-  - **Les 3 PCR en primer design** — characteristics of primers en primer design workshop
-  - **Les 4 Kloneringsstrategieën I** — cases met plasmidefeatures en de klassieke kloneringsstrategie
-  - **Les 5 Kloneringsstrategieën II** — TOPO TA cloning, Gibson assembly, In-Fusion en Gateway cloning
-
-**Toets 2, DNA technologie II — lessen 6 tot en met 9:**
-
-  - **Les 6 DNA-sequencing** — principe van DNA-sequencing, gericht op Sanger
-  - **Les 7 Hybridisatie** — principes van hybridisatie, probesynthese en toepassingen
-  - **Les 8 Real-time PCR** — principe van real-time PCR, probes en SYBR Green, berekening van efficiëntie en capaciteit
-  - **Les 9 Next Generation Sequencing** — Illumina, Ion Torrent, Oxford Nanopore en PacBio
-
-**Eindopdracht bio-informatica — lessen 11 tot en met 14:**
-
-  - **Les 11 Databases** — gebruik van NCBI en Ensembl
-  - **Les 12 BLAST en alignment** — principes en gebruik van BLAST en alignment
-  - **Les 13 Fylogenie** — principes van fylogenetica
-  - **Les 14 SNPs** — principes en gebruik van databases om SNPs te analyseren
-
-Les 10 is de ethiekpresentatie. Bij alle onderdelen van lessen 10 tot en met 14 is **deelname verplicht**.
+> [!LET OP]
+> Bij alle onderdelen van les 10 tot en met 14 is **deelname verplicht**.
 
 ### **Ethiek: normen, waarden en moraal**
 
-Deze begrippen worden in Les 1 strak afgebakend en kunnen letterlijk gevraagd worden.
+In het lab is de vraag meestal: lukt het? In de ethiek is de vraag: is het goed om dit te doen? Om daar scherp over te praten heb je vijf begrippen nodig.
 
-  - **Ethiek** — de tak van de filosofie die zich bezighoudt met de kritische bezinning op het juiste handelen; ook wel moraalfilosofie
-  - **Moraal** — het totaal aan opvattingen over handelingen die door een groep, individu of samenleving als goed of kwaad worden gezien; gevormd door normen en waarden en vaak onderdeel van een levensbeschouwing
-  - {blauw:**Normen**} — manieren van handelen, dus regels, die nageleefd moeten worden
-  - {paars:**Waarden**} — zaken of ideeën die mensen belangrijk vinden en daarom nastreven
-  - **Wetten** — normen die worden afgedwongen door het bestuur van een land
+| Begrip | Betekenis | Voorbeeld |
+| :- | :- | :- |
+| {paars:**Waarde**} | Iets wat mensen belangrijk vinden en daarom nastreven | Privacy |
+| {blauw:**Norm**} | Een regel voor hoe je handelt | Je deelt iemands DNA-gegevens niet zonder toestemming |
+| **Wet** | Een norm die het bestuur van een land afdwingt | De privacywet AVG |
+| **Moraal** | Alle opvattingen van een persoon, groep of samenleving over goed en kwaad, gevormd door normen en waarden | Wat jouw omgeving vindt van klonen |
+| **Ethiek** | De tak van de filosofie die kritisch nadenkt over juist handelen, ook wel moraalfilosofie | Onderzoeken of een DNA-databank te verdedigen is |
 
-> [!KERN]
-> De kernvraag van de les is het onderscheid tussen **mogelijkheid en wenselijkheid**: dat iets technisch kan, betekent niet dat het ook moet. Dat onderscheid is de rode draad door elke ethiekvraag in deze module.
+De moraal hoort vaak bij een levensbeschouwing. Ze verschilt dus per groep en verandert met de tijd.
+
+> [!TIP] Norm of waarde?
+> Kun je er "je moet" of "je mag niet" voor zetten, dan is het een {blauw:norm}. Is het een zelfstandig naamwoord dat je nastreeft, zoals veiligheid of eerlijkheid, dan is het een {paars:waarde}. Vraag bij elke norm: welke waarde beschermt deze regel?
+
+> [!KERN] Mogelijkheid en wenselijkheid
+> Dat iets technisch **kan**, betekent niet dat het ook **moet**. Mogelijkheid is een feitelijke vraag, die je met een experiment beantwoordt. Wenselijkheid is een waardevraag, die je met argumenten beantwoordt.
 
 ### **DNA-modificatie: drie voorbeelden uit de les**
 
-  - **Stier Herman** — transgene stier die een stuk humaan DNA droeg, met het idee dat zijn vrouwelijke nakomelingen humaan lactoferrine zouden produceren voor babymelk. Theoretisch een succes, in de praktijk niet
-  - **Aedes aegypti** — deze mug verspreidt onder meer dengue, zika en chikungunya. Genetisch gemodificeerde muggen worden ingezet om de populatie te beheersen, met twee genen: een self-limiting gen waardoor vrouwelijke nakomelingen de volwassenheid niet halen, en een fluorescent markergen dat oplicht onder speciaal rood licht zodat onderzoekers GM-muggen in het veld herkennen
-  - **Insulineproductie** — in Saccharomyces cerevisiae of Escherichia coli
+DNA veranderen doe je met een doel. Deze drie voorbeelden verschillen in wat er verandert, en ook in wie het risico draagt.
+
+![Drie panelen: stier Herman met een menselijk gen, een mug met een zelfbeperkend en een fluorescent gen, en een bacterie met een plasmide die insuline maakt.](img/figuren/dna-les01-dna-modificatie.svg =960x328)
+*Drie organismen met veranderd DNA. Eigen figuur.*
+
+  - **Stier Herman** droeg een stuk menselijk DNA. Het idee was dat zijn dochters humaan lactoferrine in hun melk zouden maken, voor babymelk. In theorie een succes, in de praktijk niet
+  - **Aedes aegypti** is een mug die onder meer dengue, zika en chikungunya verspreidt. Aangepaste muggen moeten de populatie kleiner maken. Het **zelfbeperkende gen** zorgt dat vrouwelijke nakomelingen niet volwassen worden. Het **fluorescente markergen** licht op onder speciaal rood licht, zodat onderzoekers de aangepaste muggen in het veld herkennen
+  - **Insuline** wordt gemaakt door Saccharomyces cerevisiae (gist) of Escherichia coli
+
+> [!VRAAG] Waarom richt het zelfbeperkende gen zich op vrouwtjes?
+> Bedenk welke muggen steken.
+>
+> [ANTWOORD]
+>
+> Alleen vrouwtjes steken en brengen het virus over. Sterven zij voordat ze volwassen zijn, dan zijn er minder stekende muggen én minder nakomelingen. Mannetjes overleven en geven het gen door.
+
+> [!NUT] Dezelfde techniek, een andere afweging
+> Insulinebacteriën blijven in een gesloten tank. Muggen laat je vrij in de natuur en kun je niet terughalen. Zulke verschillen kun je gebruiken in je ethiekpresentatie.
 
 ### **Gentherapie bij spinale musculaire atrofie (SMA)**
 
-Dit voorbeeld komt uitgebreid aan bod en is goed toetsbaar, omdat het twee verschillende therapieprincipes naast elkaar zet.
+Dit voorbeeld zet twee manieren naast elkaar om één ziekte te behandelen.
 
-Alfa-motorneuronen geven signalen door van het ruggenmerg naar skeletspieren. Bij SMA is het **SMN1-gen** defect of afwezig, waardoor het **SMN-eiwit** (survival motor neuron) ontbreekt en motorneuronen verloren gaan. Dat geeft problemen met ademhaling, beweging en eten. Let op het onderscheid: SMN1 en SMN2 zijn genen, SMN is het eiwit.
+#### **Wat er misgaat**
 
-  - {blauw:**Zolgensma**} — gentherapie met een adeno-geassocieerd virus serotype 9 (AAV9) dat een functionele kopie van het SMN-gen meedraagt. Let op: de slides spreken van een adenovirus, maar Zolgensma is een niet-replicerende recombinante AAV9-vector; adenovirus en adeno-geassocieerd virus zijn verschillende virusfamilies
-  - {paars:**Spinraza**} — een synthetisch antisense-oligonucleotide dat bindt aan SMN2. SMN2 is bij SMA niet aangedaan, maar levert door incorrecte splicing nauwelijks functioneel eiwit. Spinraza herstelt de splicing, waardoor exon 7 wel wordt meegenomen en het SMN2-gen alsnog functioneel SMN-eiwit oplevert dat het ontbrekende SMN1 deels vervangt. SMN2 levert minder eiwit op dan SMN1 en Spinraza moet elke vier maanden geïnjecteerd worden
+Alfa-motorneuronen geven signalen door van het ruggenmerg naar de skeletspieren. Ze hebben het **SMN-eiwit** (survival motor neuron) nodig om te overleven. Bij SMA is het **SMN1-gen** in beide kopieën defect of afwezig. De motorneuronen gaan verloren, en dat geeft problemen met bewegen, ademen en eten. Bij type I, een zeer ernstige vorm, is de mediane overleving zonder behandeling volgens de les 7 maanden.
+
+Je hebt ook een reservegen: **SMN2**. Dat lijkt sterk op SMN1, maar bij de splicing valt exon 7 er meestal uit. Daardoor levert het maar weinig werkend eiwit.
+
+![Vier panelen: gezond met veel SMN-eiwit uit SMN1, SMA met alleen wat eiwit uit SMN2, Zolgensma dat via AAV9 een SMN1-kopie brengt, en Spinraza dat exon 7 in SMN2-mRNA behoudt.](img/figuren/dna-les01-sma.svg =642x650)
+*SMA en twee behandelingen. Eigen figuur.*
+
+#### **Twee behandelingen naast elkaar**
+
+|  | {blauw:**Zolgensma**} | {paars:**Spinraza**} |
+| :- | :- | :- |
+| Wat is het? | Een AAV9-vector met een werkende SMN-kopie | Een synthetisch antisense-oligonucleotide |
+| Grijpt aan op | De cel krijgt een extra gen | Het pre-mRNA van SMN2 |
+| Effect | Vervangt de functie van SMN1 | Exon 7 blijft behouden, dus meer werkend eiwit |
+| Toediening | Eenmalig | Herhaald, in de onderhoudsfase elke vier maanden |
+
+Spinraza werkt doordat het op het pre-mRNA gaat zitten op de plek waar een remmend eiwit bindt. Dat eiwit kan de splicing dan niet meer verstoren. SMN2 vult zo het ontbrekende SMN1 deels aan.
 
 > [!KERN] Het verschil
-> Zolgensma {blauw:**vervangt het ontbrekende gen**}, Spinraza {paars:**repareert de splicing van een reservegen**}.
+> Zolgensma {blauw:**vervangt het ontbrekende gen**}, Spinraza {paars:**verbetert de splicing van een reservegen**}.
+
+> [!LET OP] Twee dingen die je makkelijk verwisselt
+> **SMN1 en SMN2 zijn genen, SMN is het eiwit.** En de slides noemen Zolgensma een adenovirus, maar het is een **adeno-geassocieerd virus** (AAV9). Dat is een andere virusfamilie. De vector kan zich niet vermenigvuldigen.
+
+> [!VRAAG] Kan een behandelde patiënt SMA nog doorgeven?
+> Denk aan welke cellen behandeld worden.
+>
+> [ANTWOORD]
+>
+> Ja. Dit is **somatische** therapie: ze werkt in lichaamscellen, niet in eicellen of zaadcellen. De patiënt kan het defecte SMN1 dus nog steeds doorgeven. Alleen een ingreep in de kiembaan (germline) verandert wat je doorgeeft, en juist daarover gaat veel van het ethische debat.
 
 ### **De ethiekpresentatie (Les 10)**
 
-Je presenteert in een groepje van 3 tot 4 personen één onderwerp. Per docent mag een onderwerp maar één keer gepresenteerd worden. Je levert vooraf een top 3 in met motivatie; de indeling wordt daarna per docent bekendgemaakt.
+Je presenteert met een groepje van 3 of 4 studenten één onderwerp, in **les 10**. In het rooster heet die bijeenkomst presentatie ethiek. De opdracht is **verplicht** voor alle studenten van LU1.
 
-**Eisen aan de presentatie:**
+**Zo werkt de indeling:**
 
-  - Geef een goede uitleg van de techniek: wat kan het, wat doet het, wordt het al gebruikt en hoe
-  - Zorg voor een heldere opbouw en vermeld de voors en tegens
-  - Behandel de wet- en regelgeving: bestaat die, ben je het ermee eens, en zo niet, wat is er nodig
-  - Deel feiten aan het begin, geef daarna voor- en nadelen, en eindig met je eigen mening
+1.  Vorm zelf een groepje
+2.  Lever voor de deadline een top 3 van onderwerpen in, met motivatie. Dat kan via het formulier bij les 10 of per mail aan het docententeam
+3.  Bekijk de indeling, die onder les 10 verschijnt. Per docent komt elk onderwerp maar één keer voor
 
-**De acht onderwerpen:** genetische modificatie; bio-robots en cyborgdieren; DNA-profiling, databank en genetisch paspoort; biohacking of do-it-yourself biology; reproductief kloneren; kloneren en xenotransplantatie; voorspellen van genetische ziekten en exoom-sequencing; pre-implantatiediagnostiek en eugenetica.
+Geef je niets door, dan kiest het docententeam een onderwerp en groepje voor je.
 
-**Wat erover is aangekondigd (november en december 2026):**
+**De acht onderwerpen:**
 
-  - De presentatie is een **verplichte opdracht** voor alle studenten van LU1, en hij vindt plaats in **les 10**. In het rooster staat die bijeenkomst niet als theorieles DNA technologie en analyse, maar als presentatie ethiek
-  - Je vormt zelf een groepje en levert **drie voorkeursonderwerpen** in vóór de opgegeven deadline, via het invulformulier bij les 10 of per mail aan het docententeam. Geef je niets door, dan word je ingedeeld: onderwerp en groepje worden dan voor je gekozen
-  - De indeling per groep en onderwerp wordt onder les 10 gepubliceerd
-  - Dit maakt ook de oude onduidelijkheid op de slides overbodig: er wordt gepresenteerd in **les 10**, niet in les 14
+1.  Genetische modificatie
+2.  Bio-robots en cyborgdieren
+3.  DNA-profiling, databank en genetisch paspoort
+4.  Biohacking of do-it-yourself biology
+5.  Reproductief kloneren
+6.  Kloneren en xenotransplantatie
+7.  Voorspellen van genetische ziekten en exoom-sequencing
+8.  Pre-implantatiediagnostiek en eugenetica
+
+**Wat erin moet:**
+
+  - Een goede uitleg van de techniek: wat kan het, wordt het al gebruikt en hoe?
+  - Een heldere opbouw: eerst feiten, dan voor- en nadelen, dan je eigen mening
+  - De wet- en regelgeving: bestaat die, ben je het ermee eens, en zo niet, wat is er nodig?
 
 #### **Hoe je zo'n presentatie opbouwt**
 
-De eisen hierboven zijn de harde kant. Wat een presentatie goed maakt, is dat hij verder komt dan een rij voor- en nadelen:
+Een goede presentatie is meer dan een rij voor- en nadelen. Deze volgorde helpt:
 
-1.  Leg de techniek kort uit. Dit is de aanloop, niet het doel
-2.  Stel **één scherpe wenselijkheidsvraag**, bijvoorbeeld: mag een forensische DNA-databank ook gebruikt worden om familieleden van een gezochte persoon op te sporen?
+1.  Leg de techniek kort uit. Dat is de aanloop, niet het doel
+2.  Stel **één scherpe vraag over wenselijkheid**
 3.  Benoem de belanghebbenden: wie wint, wie draagt het risico, wie beslist?
-4.  Orden de argumenten en noem per argument de waarde eronder: veiligheid, privacy, rechtvaardigheid, autonomie
-5.  Neem een positie in en zeg onder welke voorwaarden die positie verandert
+4.  Orden de argumenten en noem bij elk de waarde eronder: veiligheid, privacy, rechtvaardigheid of autonomie
+5.  Neem een standpunt in en zeg wanneer je van mening zou veranderen
 
-Een presentatie die alleen risico's opsomt, blijft hangen in de mogelijkheidsvraag. De stap naar wenselijkheid is precies wat deze opdracht toetst.
+> [!VOORBEELD] Van onderwerp naar standpunt
+> **Onderwerp:** DNA-databank.
+> **Vraag:** mag de politie een forensische databank gebruiken om familieleden van een gezochte persoon op te sporen?
+> **Belanghebbenden:** slachtoffers, de samenleving, en familieleden die zelf niets deden.
+> **Waarden:** veiligheid tegenover privacy.
+> **Standpunt:** ja, maar alleen bij zware misdrijven en na toestemming van een rechter.
+
+> [!LET OP]
+> Som je alleen risico's op, dan blijf je hangen bij de vraag of iets kan. Maak de stap naar de vraag of je het moet willen.
 
 ### **Veelgemaakte fouten in Les 1**
 
@@ -175,11 +280,24 @@ Een presentatie die alleen risico's opsomt, blijft hangen in de mogelijkheidsvra
 
 1.  Leg het verschil uit tussen normen, waarden en wetten, met van elk een voorbeeld uit de biotechnologie.
 2.  Wat is het verschil tussen mogelijkheid en wenselijkheid? Werk dat uit voor CRISPR/Cas9 bij menselijke embryo's.
-3.  Noem de twee gentherapieën voor SMA en leg per therapie uit waar hij op aangrijpt.
+3.  Noem de twee behandelingen voor SMA en leg uit waar elk op aangrijpt.
 4.  Waarom is SMN2 geen volledige vervanger van SMN1?
-5.  Welke twee genen zitten in de genetisch gemodificeerde Aedes aegypti, en wat doet elk gen?
+5.  Welke twee genen zitten in de aangepaste Aedes aegypti, en wat doet elk gen?
 6.  Welke lessen horen bij toets 1, welke bij toets 2 en welke bij de eindopdracht?
-7.  Wat moet je gemiddeld halen voor de twee Remindo-toetsen, en wat is het oordeel voor de eindopdracht?
+7.  Wat moet je halen voor de twee toetsen en voor de eindopdracht?
+8.  Een eiwit telt 210 aminozuren. Hoe lang is het coderende DNA, met stopcodon?
+
+> [!VRAAG] Klaar? Kijk jezelf na
+> [ANTWOORD]
+>
+> 1.  Een waarde is iets wat je nastreeft (veiligheid). Een norm is de gedragsregel erbij (laat geen aangepaste bacteriën vrij). Een wet is een norm die de overheid afdwingt (de ggo-regels).
+> 2.  Mogelijkheid: kan CRISPR een embryo gericht aanpassen, en hoe vaak gaat het mis? Wenselijkheid: mogen we erfelijke veranderingen doorgeven aan mensen die daar niet over konden beslissen?
+> 3.  Zolgensma brengt met AAV9 een werkende genkopie in de cel. Spinraza bindt het pre-mRNA van SMN2 en houdt exon 7 erin.
+> 4.  Bij SMN2 valt exon 7 meestal weg tijdens de splicing, dus er ontstaat weinig werkend SMN-eiwit.
+> 5.  Een zelfbeperkend gen, waardoor vrouwelijke nakomelingen niet volwassen worden, en een fluorescent markergen om de muggen te herkennen.
+> 6.  Toets 1: les 2 tot en met 5. Toets 2: les 6 tot en met 9. Eindopdracht: les 11 tot en met 14.
+> 7.  Gemiddeld minimaal 5,5 voor de toetsen, en een VLD voor de eindopdracht.
+> 8.  210 × 3 + 3 = 633 bp.
 
 ### **Bronnen bij Les 1**
 
@@ -188,7 +306,7 @@ Een presentatie die alleen risico's opsomt, blijft hangen in de mogelijkheidsvra
 **Bronnen die op de slides worden aangehaald:** Boom Management, Ethiek, wat is dat; CDC over genetisch gemodificeerde muggen; PNAS 116(48):23866 over gentherapie bij SMA; Spierfonds, het verhaal van Mees; The Economist, augustus 2015 en 26 november 2018 over morele dilemma's in de life sciences.
 
 > [!LET OP]
-> Op de slide over de ethiekpresentatie staat zowel dat er in Les 10 als in Les 14 gepresenteerd wordt. Het officiële lesoverzicht houdt Les 10 aan; controleer dit bij je docent.
+> Op één slide staat dat je de ethiekpresentatie in les 14 geeft. Dat is achterhaald: het lesoverzicht en de latere mededelingen houden les 10 aan.
 
 ## **Les 2 – Plasmiden**
 
