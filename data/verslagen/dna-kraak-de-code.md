@@ -1598,112 +1598,157 @@ Bronnen die op de slides worden aangehaald: Addgene, Plasmids 101 restriction cl
 
 ### **Waar de les over gaat**
 
-De laatste les van toetsonderdeel 1. Na de klassieke restrictie-enzym-klonering uit Les 4 komen hier drie modernere technieken aan bod: TOPO TA cloning, Gibson assembly met In-Fusion, en Gateway cloning. Daarna volgen de kloneeropdrachten in Photo51.
+De klassieke methode uit Les 4 heeft twee lastige eisen: je hebt restrictiesites nodig, en die sites mogen niet in je insert zitten. De technieken in deze les omzeilen dat elk op hun eigen manier.
+
+| Techniek | Hoe het plakt | Sterk punt | Zwak punt |
+| :- | :- | :- | :- |
+| Klassiek (Les 4) | Restrictie-enzym en ligase | Bekend en goedkoop | Je hebt bruikbare sites nodig |
+| TOPO TA | Eén A tegenover één T | Heel snel, geen ligase nodig | Niet richtinggevoelig |
+| Gibson en In-Fusion | Overlappende uiteinden | Meerdere fragmenten tegelijk, elke sequentie mag | Primerontwerp luistert nauw |
+| Gateway | Recombinatie van att-sites | Eén insert naar veel vectoren | Dure kit, vaste sites blijven achter |
+
+Daarna volgen de kloneeropdrachten in Photo51.
+
+> [!KERN] De rode draad
+> Alle vier moeten ze hetzelfde bereiken: de uiteinden van insert en vector moeten **bij elkaar passen**. Ze verschillen alleen in hoe ze die passende uiteinden maken.
 
 ### **TOPO TA cloning**
 
-TOPO TA cloning berust op het vermogen van de complementaire basenparen adenine en thymine om te hybridiseren en waterstofbruggen te vormen.
+De simpelste manier om uiteinden te laten passen: geef de insert één uitstekende **A** en de vector één uitstekende **T**. Die twee vormen een basenpaar, en meer is er niet nodig.
 
-  - De vector bevat een 3'-T-overhang; de 3'-A-overhang moet je zelf aan de insert toevoegen. Beide overhangs zitten dus aan een 3'-uiteinde, want alleen dan komen de A en de T tegenover elkaar te liggen
-  - PCR-inserts gemaakt met sommige polymerasen, zoals Taq, hebben al een A-overhang
-  - De meeste high-fidelity polymerasen, die je gebruikt om foutloze inserts te maken, voegen die A níét toe; ze leveren blunt ends
-  - Je voegt de A alsnog toe met een mengsel van Taq-polymerase, dATPs en Taq-buffer
+![Drie stappen: de insert krijgt een 3'-A, de vector heeft een 3'-T met topoisomerase eraan, en beide worden aan elkaar gesloten.](img/figuren/dna-les05-topo-ta.svg =984x328)
+*TOPO TA cloning in drie stappen. Eigen figuur.*
 
-> [!LET OP]
-> Let op een fout in de periode-2-slides: daar staat dat de vector een **5'-T-overhang** heeft. Dat kan niet kloppen met een 3'-A aan de insert, want dan liggen de A en de T niet tegenover elkaar. De T-overhang van de TOPO-vector zit aan het **3'-uiteinde**. Dezelfde slides noemen bovendien dat topoisomerase I de uiteinden na het knippen weer religeert; dat is precies de ligase-functie die de techniek bruikbaar maakt.
+  - Beide overhangs zitten aan een **3'-uiteinde**. Alleen dan komen de A en de T tegenover elkaar te liggen
+  - Taq-polymerase zet vanzelf een A aan het eind van elk product
+  - High-fidelity polymerasen doen dat niet; die leveren botte uiteinden
+  - Heb je een high-fidelity product, dan voeg je de A alsnog toe met Taq, dATP en Taq-buffer
+
+> [!LET OP] Twee fouten op de periode-2-slides
+> Daar staat dat de vector een **5'-T-overhang** heeft. Dat kan niet: dan liggen de A en de T niet tegenover elkaar. De T zit aan het **3'-uiteinde**. Ook staat er dat topoisomerase I de uiteinden na het knippen weer religeert, alsof dat een bijzaak is. Juist die ligase-functie maakt de techniek bruikbaar.
 
 #### **Fidelity van DNA-polymerasen**
 
-Fidelity is het vermogen van een polymerase om een template accuraat te kopiëren. Proofreading berust op 3' naar 5' exonuclease-activiteit: het verwijdert foute nucleotiden van het 3'-uiteinde van de groeiende streng voordat ze definitief worden ingebouwd.
+Fidelity is hoe nauwkeurig een polymerase kopieert. Dat komt vooral door **proofreading**: 3' naar 5' exonuclease-activiteit haalt een verkeerd ingebouwde base er meteen weer uit.
 
-  - 5' naar 3' DNA-polymerase-activiteit — aanwezig bij zowel Taq als high-fidelity enzymen
-  - 5' naar 3' exonuclease — aanwezig bij Taq, afwezig bij de meeste high-fidelity enzymen. Die Taq-activiteit is belangrijk voor nick translation in Les 7
-  - 3' naar 5' exonuclease (proofreading) — afwezig bij Taq, sterk aanwezig bij high-fidelity enzymen
-  - Fidelity — Taq is de referentie (1×); high-fidelity enzymen halen tot 280× Taq
-  - Terminal transferase — Taq laat een 3'-A achter, high-fidelity enzymen laten blunt ends achter
+| Eigenschap | Taq | High-fidelity |
+| :- | :- | :- |
+| 5' naar 3' polymerase | Ja | Ja |
+| 5' naar 3' exonuclease | Ja; nodig voor nick translation in Les 7 | Meestal niet |
+| 3' naar 5' exonuclease (proofreading) | Nee | Ja, sterk |
+| Nauwkeurigheid | De maatstaf, 1× | Tot 280× Taq |
+| Uiteinde van het product | 3'-A | Bot |
+
+> [!TIP] Welk enzym kies je?
+> Gaat je product in een eiwit, dan wil je **high-fidelity**: een fout in de sequentie is een fout in je eiwit. Doe je alleen een controle-PCR, dan is Taq prima en goedkoper.
 
 #### **Het principe: topoisomerase I**
 
-Topoisomerase I werkt zowel als restrictie-enzym als als ligase. Het enzym uit het vacciniavirus herkent de site 5'-(C/T)CCTT-3'.
+Topoisomerase I doet hier twee dingen tegelijk: het knipt én het plakt.
 
-Zodra die site herkend is, vormt het enzym een binding met het fosfaat aan de 3'-T en breekt het één DNA-streng, waardoor het DNA kan ontwinden. De energie van die breuk wordt opgeslagen als een covalente binding tussen de geknipte 3'-streng en een tyrosylrest van topoisomerase I. Komt er een 5'-hydroxylgroep van een andere DNA-streng langs, dan valt die de covalente binding aan, worden de twee strengen verbonden en komt het topoisomerase weer vrij.
+Het enzym uit het vacciniavirus herkent de site 5'-(C/T)CCTT-3'. Daar breekt het één streng en gaat het met een tyrosylrest vastzitten aan het 3'-fosfaat. De energie van de verbroken binding blijft zo bewaard. Komt er een 5'-hydroxylgroep van een ander stuk DNA langs, dan valt die de binding aan: de strengen worden verbonden en het enzym laat los.
+
+Daarom heb je geen ligase en geen ATP nodig; de energie zat al in de vastgehouden binding.
 
 ### **Gibson assembly**
 
-Gibson assembly voegt naast elkaar liggende DNA-fragmenten met complementaire uiteinden samen. Je werkt met een overlap van 15 tot 40 bp met de complementaire streng van het fragment waaraan je wilt koppelen.
+Gibson plakt fragmenten aan elkaar die **dezelfde sequentie** aan hun uiteinden delen, een overlap van 15 tot 40 bp. Je kiest die overlap zelf en bouwt hem in je primers in, dus je hebt geen restrictiesites nodig.
 
-De techniek gebruikt drie enzymactiviteiten:
+![Drie stappen: het exonuclease knabbelt de 5'-uiteinden weg, de enkelstrengs overlappen hechten aan elkaar, en polymerase en ligase maken het af.](img/figuren/dna-les05-gibson.svg =984x328)
+*Gibson assembly in drie stappen, alles in één buisje. Eigen figuur.*
 
-  - 5' naar 3' exonuclease — knabbelt de 5'-uiteinden terug
-  - DNA-polymerase — verlengt de 3'-uiteinden
-  - DNA-ligase — sluit de nicks
+Alle drie de enzymen zitten in één mix en werken na elkaar:
 
-Je kunt hiermee meerdere fragmenten tegelijk en in een vooraf bepaalde volgorde inbouwen, bijvoorbeeld wanneer je leptine én GFP in één vector wilt zetten terwijl de reporter nog niet in de vector zit. Het grote voordeel is dat je elke willekeurige DNA-sequentie als overlap kunt gebruiken; restrictiesites zijn niet nodig.
+| Enzym | Wat het doet |
+| :- | :- |
+| 5' naar 3' exonuclease | Knabbelt de 5'-uiteinden weg, zodat enkelstrengs 3'-staarten overblijven |
+| DNA-polymerase | Vult de gaten weer aan nadat de staarten gehecht zijn |
+| DNA-ligase | Sluit de laatste nicks |
+
+Zo bouw je meerdere fragmenten tegelijk in, in een volgorde die je zelf bepaalt. Handig als je bijvoorbeeld leptine én GFP in één vector wilt zetten terwijl de reporter er nog niet in zit.
 
 ### **In-Fusion cloning**
 
-In-Fusion lijkt op Gibson assembly, maar verschilt in de details.
+In-Fusion werkt met hetzelfde idee als Gibson, maar met een andere enzymmix en een laatste stap in de bacterie.
 
-1.  Je gebruikt een complementaire doelsequentie van 18 tot 25 nucleotiden plus een extensie van 15 nucleotiden die complementair is aan je vector
-2.  Je amplificeert de insert met PCR
-3.  Je combineert insert en gelineariseerde vector met de IF-enzymmix, die de 3'-uiteinden van zowel insert als vector terugknabbelt
-4.  Je anneelt vector en insert in vitro en transformeert naar speciale competente cellen die de insert covalent in de vector binden
+1.  Ontwerp primers met 18 tot 25 nucleotiden die aan je doel binden, plus een extensie van 15 nucleotiden die bij je vector past
+2.  Maak de insert met PCR
+3.  Meng insert en gelineariseerde vector met de IF-enzymmix, die de uiteinden terugknabbelt zodat ze kunnen hechten
+4.  Transformeer naar speciale competente cellen, die de insert covalent in de vector vastzetten
 
-#### **Voor- en nadelen van Gibson en In-Fusion**
+#### **Gibson en In-Fusion naast elkaar**
 
-Voordelen: directionele klonering; elke insert op elke plek in elke vector die je kiest, met 20 tot 40 bp overlap tussen de fragmenten; geen restrictiedigestie of fosfatase nodig, behalve voor de vector. In-Fusion is bovendien vrij van restrictiedigestie, fosfatase én ligase.
+| | Gibson assembly | In-Fusion |
+| :- | :- | :- |
+| Overlap | 15 tot 40 bp | 15 nucleotiden met de vector |
+| Richting | {groen:Stuurbaar} | {groen:Stuurbaar} |
+| Restrictie-enzym nodig? | Alleen om de vector te openen | Alleen om de vector te openen |
+| Ligase nodig? | Ja, in de mix | Nee |
+| Kleine fragmenten | {rood:Onder ongeveer 200 bp kan het exonuclease ze helemaal opeten} | {groen:Geen probleem} |
+| Meerdere fragmenten tegelijk | Ja | Ja |
 
-Nadelen: extra zorg bij het primerontwerp, en fragmenten kleiner dan 200 bp kunnen door de exonucleasen helemaal weggeknabbeld worden tot enkelstrengs DNA. In-Fusion heeft dat laatste probleem niet.
+> [!NUT] Waarom deze technieken het lab veranderd hebben
+> Je bent niet langer afhankelijk van toevallig bruikbare restrictiesites. Je plakt elk stuk op elke plek, en je laat geen ongewenste extra basen achter. Dat scheelt vaak weken zoeken naar een geschikt enzym.
 
 ### **Gateway cloning**
 
-Gateway is een systeem om een insert snel in een groot aantal verschillende vectoren te kloneren, zonder restrictie-enzymen en zonder ligasen. Je plaatst de insert eerst in een entry-plasmide, van waaruit je hem snel naar allerlei destination-plasmiden kunt overzetten.
+Stel dat je hetzelfde gen in tien verschillende vectoren wilt hebben: voor bacteriën, voor zoogdiercellen, met en zonder tag. Tien keer klassiek kloneren is veel werk. Gateway lost dat op: je zet de insert **één keer** in een entry-vector en kopieert hem daarna in één reactie naar elke doelvector.
 
-Het is een in-vitroversie van de recombinatie die plaatsvindt wanneer de lambda-faag een bacterie infecteert en zichzelf in het gastheergenoom invoegt. Het berust op recombinatie tussen attachment sites van de faag en de bacterie, attP en attB.
+Er komt geen restrictie-enzym en geen ligase aan te pas. Gateway gebruikt de recombinatie waarmee de lambda-faag zichzelf in het bacteriegenoom invoegt, maar dan in een buisje.
 
-> [!KERN] Belangrijk
-> attB en attP lijken sterk op elkaar maar zijn niet identiek, en ze zijn níét complementair. De recombinatie berust niet op Watson-Crick-basenparing maar op eiwit-gemedieerde plaatsspecifieke recombinatie. De recombinase-enzymen binden aan motieven binnen attB en attP, lijnen de sites uit en katalyseren een strenguitwisseling.
+![Twee reacties: de BP-reactie maakt van attB en attP een entry clone met attL, de LR-reactie maakt daar met Xis erbij een expression clone met attB van.](img/figuren/dna-les05-gateway.svg =642x308)
+*De BP- en de LR-reactie. Eigen figuur.*
 
-#### **De BP-reactie**
+> [!KERN] att-sites paren niet
+> attB en attP lijken op elkaar, maar ze zijn niet identiek en ook **niet complementair**. De recombinatie berust niet op basenparing, maar op eiwitten die de sites naast elkaar leggen en de strengen uitwisselen.
 
-In de eerste stap recombineert een insert in een donorvector tot een entry clone. Daarbij worden attB1 en attB2 van de insert gecombineerd met attP1 en attP2 van de vector, met een mix van faag-gecodeerd integrase (Int) en bacterieel integration host factor (IHF).
+#### **De twee reacties**
 
-Int en IHF binden aan attP in de donorvector. Dat complex koppelt met attB in het PCR-product. Er ontstaan DNA-nicks aan de uiteinden van het O-gebied van zowel attP als attB, waardoor uitwisseling optreedt en de hybride sites attL en attR ontstaan.
+| | BP-reactie | LR-reactie |
+| :- | :- | :- |
+| Je begint met | attB (insert) en attP (donorvector) | attL (entry clone) en attR (destination vector) |
+| Je houdt over | attL: de entry clone | attB: de expression clone |
+| Enzymen | Int en IHF | Int, IHF {oranje:én Xis} |
+| Waarvoor | De insert vastleggen | De insert naar de eindvector brengen |
 
-Na de BP-reactie heten de nieuwe sites attL1 en attL2: elk half attB en half attP. De attB1- en attB2-sites voeg je toe aan je primers.
+Xis (excisionase) is er alleen bij de LR-reactie nodig, want daar moet de insert eerst **uit** de entry clone geknipt worden. Int en IHF doen bij beide reacties mee.
 
-#### **De LR-reactie**
+> [!TIP] Hoe je de namen onthoudt
+> **B**egin en **P**artner geven **L**inks en **R**echts. Draai je het om (L en R), dan krijg je B en P weer terug. De letters wisselen dus heen en weer tussen de twee reacties.
 
-In de tweede stap recombineert de insert vanuit de entry clone naar een destination vector, met attL1 en attL2 van de entry clone en attR1 en attR2 van de destination vector. Het resultaat is de expression clone.
-
-De LR-reactie gebruikt Int, IHF én excisionase (Xis). Xis is nodig om de insert uit de entry vector te knippen. Na de LR-reactie ontstaan weer attB1 en attB2 in de expression clone.
-
-Samengevat: Int en IHF doen mee aan zowel BP als LR; Xis alleen aan LR.
+De attB1- en attB2-sites zet je zelf in je primers, net zoals je bij klassiek kloneren restrictiesites toevoegt.
 
 #### **De Gateway-cassette en het ccdB-gen**
 
-Een expressiecassette is een DNA-segment dat ontworpen is voor efficiënte expressie van een bepaald gen. De Gateway-cassette bevat naast een chlooramfenicol-resistentiegen (CmR) het ccdB-gen, dat toxisch is voor de meeste E. coli-stammen.
+Hoe weet je dat de recombinatie gelukt is? Door de vectoren die het níét deden te laten doodgaan.
 
-Het ccdB-gen codeert voor een gif dat DNA-gyrase vangt, een enzym dat betrokken is bij replicatie en transcriptie in bacteriën. Daardoor ontstaan dubbelstrengs breuken en gaat de bacterie dood. In de BP-reactie wissel je de inhoud van de Gateway-cassette uit voor bijvoorbeeld een CDS.
+De Gateway-cassette bevat naast een chlooramfenicol-resistentiegen (CmR) het **ccdB**-gen. Dat codeert voor een gif dat DNA-gyrase vastzet, een enzym dat de bacterie nodig heeft voor replicatie en transcriptie. Het gevolg zijn dubbelstrengs breuken, en de cel gaat dood.
 
-Een typische Gateway-cassette in een donorvector: \[attP1\]; \[promotor\]; \[RBS\]; \[CmR\]; \[RBS\]; \[ccdB\]; \[attP2\]; \[terminator\]. Na de BP-reactie houd je over: \[attL1\]; \[CDS\]; \[attL2\]; \[terminator\].
+Lukt de reactie, dan ruilt je insert de cassette uit en is ccdB weg. Lukt het niet, dan zit ccdB er nog en overleeft de cel niet. Je selecteert dus vanzelf op geslaagde constructen.
+
+Een cassette in een donorvector ziet er zo uit: attP1, promotor, RBS, CmR, RBS, ccdB, attP2, terminator. Na de BP-reactie houd je over: attL1, jouw CDS, attL2, terminator.
 
 #### **Selectie van getransformeerde cellen**
 
-Zowel de BP- als de LR-reactie leveren ongewenste, toxische bijproducten op waartegen je in DH5-alfa kunt deselecteren.
-
-  - Vectoren mét een intacte Gateway-cassette kweek je op in DB3.1 of ccdB survival 2 T1R-cellen
-  - Entry clones en vectoren ná de BP- of LR-reactie, dus zonder cassette, kweek je op in DH5-alfa
+| Wat je vermeerdert | Stam | Waarom |
+| :- | :- | :- |
+| Vector mét intacte Gateway-cassette | DB3.1 of ccdB survival 2 T1R | Die stammen zijn ongevoelig voor ccdB |
+| Entry clone of expression clone, dus zonder cassette | DH5-alfa | Gewone stam; ccdB zou hem doden |
 
 ### **Primerontwerp per kloneringstechniek**
 
-Alle technieken vragen een nucleotidesequentie die aan je doel bindt. Daarbovenop voeg je de herkenningssites toe van de enzymen die de techniek gebruikt. Let op: die sites binden niet aan de template en tellen dus níét mee in de Tm-berekening van je primer.
+Elke primer bestaat uit twee delen: een stuk dat aan je **template** bindt, en een stuk dat de **techniek** nodig heeft. Dat tweede stuk hangt er in de eerste cycli los bij.
 
-  - Klassieke klonering — restrictiesites plus spacer
-  - TOPO TA — CCTT, onderdeel van de topoisomerase I-herkenningssite 5'-(C/T)CCTT-3'
-  - In-Fusion — 18 tot 25 nucleotiden complementair aan de doelsequentie en 15 nucleotiden aan de vector
-  - Gibson assembly — 15 tot 40 nucleotiden complementair aan het fragment waaraan gekoppeld wordt
-  - Gateway — de attB1- en attB2-sites
+| Techniek | Wat je aan de primer toevoegt |
+| :- | :- |
+| Klassiek | Restrictiesite plus een spacer van ongeveer 6 nucleotiden |
+| TOPO TA | CCTT, deel van de topoisomerase-site 5'-(C/T)CCTT-3' |
+| Gibson | 15 tot 40 nucleotiden die overlappen met het buurfragment |
+| In-Fusion | 18 tot 25 nucleotiden op je doel, plus 15 die bij de vector passen |
+| Gateway | De attB1- en attB2-sites |
+
+> [!LET OP] Tm berekenen
+> Alleen het deel dat **aan de template bindt** telt mee. De toegevoegde site of overlap hangt er in de eerste cycli nog los bij en doet dus niet mee aan de hechting.
 
 ### **De Leptine-EBFP2-casus, stap voor stap**
 
@@ -1718,6 +1763,12 @@ Doel: een leptine-fusie met EBFP2 tot expressie brengen in Addgene-plasmide 1489
 4.  Controleer of die enzymen ook in de leptine-CDS knippen. In dit geval niet
 5.  Kies het enzym: XhoI heeft de makkelijkste site om mee te werken
 6.  Ontwerp de primers met de XhoI-site erin
+
+![Twee rijen codonvakjes vanaf een startcodon: bij zeven nucleotiden valt het begin van de insert midden in een codon, bij negen precies op een codongrens.](img/figuren/dna-les05-leesraam-check.svg =642x308)
+*Tel de nucleotiden tussen het startcodon en de insert: alleen een veelvoud van drie houdt het leesraam heel. Eigen figuur.*
+
+> [!TIP] De controle in één handeling
+> Tel het aantal nucleotiden tussen het ATG en het eerste codon van je insert. Is dat deelbaar door 3, dan loopt het leesraam door. Zo niet, voeg er één of twee bij, vóór het startcodon en niet erna.
 
 Het leesraam is hier de valkuil. EBFP2 begint op 4504 bp in frame 1 en het startcodon op 4399 bp ligt eveneens in frame 1. Plak je de XhoI-site direct aan het leptine-startcodon, dan krijg je een {rood:frameshift}. Door één extra nucleotide tussen de restrictiesite en het startcodon te zetten herstel je het frame.
 
@@ -1821,6 +1872,22 @@ Bij les 5 staat sinds eind november een extra opdracht met drie sequentiebestand
 10. Je wilt een C-terminale fusie maken. Wat doe je met het stopcodon van je gen van interesse?
 11. Je hebt een insert via TA-cloning ingebouwd. Hoe controleer je de oriëntatie?
 12. Waarom geven insert-specifieke colony-PCR-primers geen uitsluitsel over de oriëntatie?
+
+> [!VRAAG] Klaar? Kijk jezelf na
+> [ANTWOORD]
+>
+> 1.  Een high-fidelity polymerase laat botte uiteinden achter, zonder de 3'-A die op de T van de vector moet passen. Je voegt de A alsnog toe met Taq, dATP en Taq-buffer.
+> 2.  Een 5' naar 3' exonuclease knabbelt de 5'-uiteinden weg, polymerase vult de gaten aan en ligase sluit de nicks.
+> 3.  In-Fusion heeft geen ligase nodig en heeft geen last van fragmenten onder 200 bp. De laatste stap gebeurt daar bovendien in speciale competente cellen.
+> 4.  Het exonuclease kan zo'n klein fragment helemaal opeten, zodat er alleen enkelstrengs DNA overblijft.
+> 5.  BP gebruikt Int en IHF. LR gebruikt Int, IHF én Xis.
+> 6.  BP: attB en attP erin, attL (en attR) eruit. LR: attL en attR erin, attB (en attP) eruit.
+> 7.  Het maakt een gif dat DNA-gyrase vastzet, waardoor de bacterie doodgaat. Zo overleven alleen cellen waarin de cassette door jouw insert vervangen is.
+> 8.  In DB3.1 of ccdB survival 2 T1R, want die zijn ongevoelig voor ccdB. DH5-alfa zou doodgaan aan het ccdB-product.
+> 9.  TOPO TA: CCTT. In-Fusion: 15 nucleotiden die bij de vector passen. Gateway: attB1 en attB2.
+> 10. Dat haal je eruit, anders stopt de translatie vóór de tag. De tag levert het stopcodon.
+> 11. Met een restrictiedigestie die verschillende fragmentgroottes geeft per richting, of met oriëntatie-specifieke primers in een colony-PCR.
+> 12. Die primers binden allebei in de insert zelf, dus ze geven hetzelfde product, hoe de insert er ook in zit.
 
 ### **Bronnen bij Les 5**
 
