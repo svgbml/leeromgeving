@@ -648,6 +648,12 @@ Een koolstofatoom dat aan twee andere C-atomen vastzit heet secundair, aan drie 
 
 ### Functionele groepen herkennen
 
+![Negen kaders met de structuur van alcohol, ether, amine, aldehyde, keton, carbonzuur, ester, amide en fosfaat, elk met het achtervoegsel dat erbij hoort.](img/figuren/bio-figuren-functionele-groepen.svg =960x420)
+*De negen groepen die in deze module terugkomen, met het achtervoegsel waaraan je ze in een naam herkent. Eigen figuur.*
+
+> [!TIP] Kijk eerst naar de C=O
+> De helft van deze groepen draait om een carbonylgroep. Zie je er een, vraag dan wat eraan vastzit: een H is een aldehyde, een C een keton, een OH een carbonzuur, een O-R een ester en een N een amide. Zonder C=O houd je alcohol, ether, amine en fosfaat over.
+
 > [!KERN]
 > Een functionele groep is een atoomgroep die de eigenschappen en reacties van een molecuul bepaalt.
 
@@ -2303,6 +2309,12 @@ Een histogram laat de verdeling van je data zien. Kies even brede klassen die op
 
 ### Nauwkeurig, precies en juist
 
+![Vier schietschijven: links dicht bij het midden en bij elkaar, dan netjes bij elkaar maar ernaast, dan verspreid rond het midden, en rechts verspreid én ernaast.](img/figuren/bio-figuren-nauwkeurig-precies.svg =960x170)
+*Juistheid is hoe dicht je bij de echte waarde zit, precisie hoe dicht je metingen bij elkaar liggen. Het zijn twee losse vragen. Eigen figuur.*
+
+> [!LET OP] Precies meten is nog niet goed meten
+> Een slecht gekalibreerde balans geeft iedere keer bijna hetzelfde antwoord, en toch is elk antwoord fout. Herhalen maakt je meting preciezer, niet juister; daarvoor heb je een referentie of een kalibratie nodig.
+
 > [!KERN]
 > Precisie gaat over de spreiding van herhaalde metingen, juistheid over de afstand van het gemiddelde tot de werkelijke waarde.
 
@@ -3562,6 +3574,12 @@ Een goed bijschrift is los te lezen: wat er gemeten is, waaraan, hoeveel herhali
 
 ### Polariteit van moleculen
 
+![Links een watermolecuul met een gebogen vorm waarin de ladingen niet wegvallen, rechts een lineair CO2-molecuul waarin de twee dipolen elkaar opheffen.](img/figuren/bio-figuren-polariteit.svg =642x348)
+*Polaire bindingen maken een molecuul nog niet polair: de vorm beslist. Eigen figuur.*
+
+> [!KERN] Twee vragen, in volgorde
+> Eerst: zijn de bindingen polair, dus verschillen de atomen genoeg in elektronegativiteit? Zo niet, klaar. Zo ja: is de vorm symmetrisch? Dan heffen de dipolen elkaar op en is het molecuul toch apolair, zoals bij CO₂ en CCl₄.
+
 > [!KERN]
 > Een molecuul is polair als het polaire bindingen heeft én de dipolen elkaar door de vorm niet opheffen.
 
@@ -4671,6 +4689,12 @@ Resultaten:
 > 2. Welke regels gelden voor het hoofdstuk Resultaten van een praktijkverslag?
 
 ### Isomerie
+
+![Vier panelen: structuurisomeren met butaan en isobutaan, cis-trans-isomeren om een dubbele binding, enantiomeren als spiegelbeelden, en een enzym dat maar één van beide spiegelbeelden accepteert.](img/figuren/bio-figuren-isomerie.svg =642x710)
+*Dezelfde formule, andere stof. Eigen figuur.*
+
+> [!TIP] Onderscheiden met twee vragen
+> Is de volgorde van de atomen anders? Dan zijn het structuurisomeren. Is de volgorde gelijk en alleen de ruimtelijke stand anders? Dan zijn het stereo-isomeren: cis-trans als het om een dubbele binding gaat, enantiomeren als ze elkaars spiegelbeeld zijn.
 
 > [!KERN]
 > Isomeren hebben dezelfde molecuulformule maar een andere structuur (constitutie-isomerie) of een andere ruimtelijke bouw (stereo-isomerie).
