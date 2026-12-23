@@ -2405,7 +2405,12 @@ De algemene beschrijving van het Southern-blotprincipe en van T-DNA-integratie v
 
 ### **Waar de les over gaat**
 
-De basis van real-time PCR: waarom eindpunt-PCR niet kwantitatief is, hoe je fluorescentie omzet in een getal, welke detectiechemie je kiest, en hoe je efficiëntie en Cq berekent.
+Een gewone PCR vertelt je óf iets er is. Real-time PCR vertelt je hoevéél. Het verschil zit in het moment van meten: niet achteraf op een gel, maar tijdens de reactie, cyclus voor cyclus.
+
+Deze les gaat over waarom dat nodig is, hoe je fluorescentie omzet in een getal, welke detectiechemie je kiest, en hoe je efficiëntie en Cq uitrekent.
+
+> [!KERN] De kern in één zin
+> De informatie over de starthoeveelheid zit in het **begin** van de curve, niet in het eind. Eindpunt-PCR meet precies op het moment dat die informatie al weg is.
 
 ### **Eindpunt-PCR: wat je wel en niet ziet**
 
@@ -2497,24 +2502,32 @@ Een passieve referentie, bijvoorbeeld ROX (carboxy-X-rhodamine), is een fluorofo
 
 Je voegt hem toe om te normaliseren voor kleine verschillen in volume tussen wells en voor verschillen in optisch pad, dus de afstand van de well tot de detector. Verschillende real-time PCR-systemen vragen verschillende optimale ROX-concentraties, door hun verschillende optische configuraties.
 
-### **Detectiechemie 1: DNA-bindende agentia en SYBR Green I**
+### **Detectiechemie 1: SYBR Green**
 
-DNA-bindende agentia binden DNA op twee manieren:
+Je moet de groei van je product kunnen zien. De goedkoopste manier: een kleurstof die oplicht zodra hij aan dubbelstrengs DNA zit.
 
-  - Intercalatie: de kleurstof schuift tussen de vlakken van de basen. Dit induceert grote conformatieveranderingen in het DNA
-  - Groove binding: binding in een groeve, zonder grote conformatieverandering
+![Twee panelen: SYBR Green geeft signaal bij zowel het amplicon als een primerdimeer, een probe alleen bij het amplicon.](img/figuren/dna-les08-sybr-of-probe.svg =642x328)
+*SYBR Green bindt elk dubbelstrengs DNA; een probe is kieskeurig. Eigen figuur.*
 
-Ze zijn vaak mutageen, maar in welke mate hangt af van hun eigenschappen. Over de groeven: de major groove is groot genoeg voor DNA-bindende factoren zoals transcriptiefactoren en is belangrijk voor replicatie en transcriptie; de minor groove is kleiner en minder betrokken bij DNA-proteïne-interactie. Groevebinders binden meestal de minor groove.
+#### **Hoe een kleurstof aan DNA gaat zitten**
 
-SYBR Green I bindt de minor groove en is minder mutageen dan ethidiumbromide; dat is vastgesteld met de Ames-test.
+| Manier | Wat er gebeurt |
+| :- | :- |
+| Intercalatie | De kleurstof schuift tussen de basenvlakken en vervormt het DNA flink |
+| Groevebinding | De kleurstof gaat in een groeve liggen, zonder grote vormverandering |
 
-#### **Hoe SYBR Green werkt**
+De **major groove** is breed genoeg voor eiwitten zoals transcriptiefactoren en telt mee bij replicatie en transcriptie. De **minor groove** is smaller en doet daar veel minder aan mee. Groevebinders gaan meestal in de minor groove zitten, en SYBR Green ook.
 
-Ongebonden geeft SYBR Green zeer lage fluorescentie; na binding aan dubbelstrengs DNA neemt de fluorescentie drastisch toe. Bij excitatie met licht van 490 nm fluoresceert het SYBR-DNA-complex bij 520 nm. Detectie vindt plaats tijdens de elongatiefase, omdat er dan dubbelstrengs product is.
+DNA-bindende kleurstoffen zijn vaak mutageen, maar niet allemaal even sterk. Met de Ames-test is vastgesteld dat SYBR Green I minder mutageen is dan ethidiumbromide.
 
-Voordelen: bruikbaar voor alle dsDNA-sequenties, en er is geen probe nodig.
+#### **Hoe SYBR Green signaal geeft**
 
-Nadelen: het is niet specifiek voor je gewenste product. Aspecifieke banden en primerdimeren geven ook signaal. Daarnaast geven langere amplicons een sterker signaal, omdat er meer bindplaatsen zijn.
+Los in oplossing fluoresceert SYBR Green nauwelijks. Zodra het aan dubbelstrengs DNA bindt, schiet de fluorescentie omhoog. Je exciteert bij 490 nm en meet bij 520 nm, tijdens de **elongatiefase**, want dan is er dubbelstrengs product.
+
+| Voordeel | Nadeel |
+| :- | :- |
+| Werkt voor elke dsDNA-sequentie | {rood:Niet specifiek}: primerdimeren en aspecifieke producten lichten ook op |
+| Geen probe nodig, dus goedkoop | Een langer amplicon geeft een sterker signaal, want er zijn meer bindplaatsen |
 
 ### **Smeltcurve-analyse: verplicht bij SYBR Green**
 
@@ -2545,52 +2558,55 @@ Een piek die ook in de NTC zit, kan onmogelijk van je template komen. Dat is de 
 
 ### **Detectiechemie 2: probes en FRET**
 
-Er zijn twee hoofdtypen probes in real-time PCR: hydrolyseprobes en hybridisatieprobes. Beide werken op FRET, Fluorescence Resonance Energy Transfer.
+Een probe is kieskeuriger: hij bindt alleen op jouw sequentie, dus een dimeer blijft donker. Alle probes werken op **FRET**: zit een quencher dicht bij een reporter, dan slikt hij diens signaal op. Pas als die twee uit elkaar komen, zie je licht.
 
-#### **Hydrolyseprobe**
+Er zijn twee hoofdtypen, en ze verschillen op één punt dat je moet onthouden.
 
-Je gebruikt een target-specifieke probe plus target-specifieke forward- en reverse-primers. De probes worden tijdens de PCR afgebroken.
+| | Hydrolyseprobe | (Duale) hybridisatieprobe |
+| :- | :- | :- |
+| Wat er met de probe gebeurt | {rood:Wordt kapotgeknipt} | {groen:Blijft heel} |
+| Wat het signaal losmaakt | Het 5' naar 3' exonuclease van Taq | De probes komen head-to-tail naast elkaar te liggen |
+| Je meet in de | Elongatiefase | Annealingfase |
+| Hoe je exciteert en meet | Reporter direct | Exciteren op de donor, meten op de acceptor |
 
-  - In een intacte probe zitten de fluorescente reporter (R) en de quencher (Q) zo dicht bij elkaar dat Q het signaal van R dooft, via FRET
-  - Tijdens de PCR wordt de probe verdrongen en geknipt door de 5'-3'-exonucleaseactiviteit van Taq-polymerase
-  - Doordat R van de probe wordt afgeknipt komt hij ver genoeg van Q af en gaat fluoresceren
-  - Detectie vindt plaats tijdens de elongatiefase
+> [!TIP] Het ezelsbruggetje
+> Hydrolyse = **h**akken: de probe gaat kapot, dus je meet als het polymerase langskomt, in de elongatie. Hybridisatie = **h**echten: de probe blijft heel en geeft signaal juist terwijl hij hecht, in de annealing.
 
-#### **(Duale) hybridisatieprobe**
+#### **Hoe een hydrolyseprobe werkt**
 
-Ook hier target-specifieke probe en primers, maar de probes worden níet afgebroken tijdens de PCR.
+![Drie stappen: de intacte probe met reporter en quencher naast elkaar, Taq dat de probe doorknipt, en de losgekomen reporter die oplicht.](img/figuren/dna-les08-hydrolyse-probe.svg =984x328)
+*De hydrolyseprobe in drie stappen. Eigen figuur.*
 
-  - De probes hybridiseren tijdens de annealingstap, in een head-to-tail-opstelling, waardoor FRET kan optreden
-  - Excitatie gebeurt bij de golflengte van de donorkleurstof, terwijl de emissie gemeten wordt bij de golflengte van de acceptorkleurstof
-  - Zijn de probes niet geanneald, dan is er geen emissie door de acceptor
-  - Detectie vindt plaats tijdens de annealingfase
+1.  De probe hecht aan zijn doel. Reporter en quencher zitten vlak bij elkaar, dus er komt geen licht uit
+2.  Het polymerase loopt tegen de probe aan, duwt hem los en knipt hem door met zijn 5' naar 3' exonuclease
+3.  De reporter drijft weg van de quencher en gaat fluoresceren
 
-Het contrast om te onthouden: hydrolyseprobe wordt afgebroken en meet in de elongatiefase; hybridisatieprobe blijft heel en meet in de annealingfase.
+Elke nieuwe streng maakt dus één reporter vrij. Het signaal loopt daarmee gelijk op met de hoeveelheid product.
 
-#### **Molecular beacons**
+#### **Molecular beacons en scorpion probes**
 
-Een type hybridisatieprobe. Kenmerken volgens de slides:
+![Links een molecular beacon die opengaat als de loop aan het doel bindt, rechts een scorpion probe die vastzit aan de primer.](img/figuren/dna-les08-beacon-scorpion.svg =642x328)
+*Twee hybridisatieprobes met een haarspeld. Eigen figuur.*
 
-  - 25 tot 40 nucleotiden lang, met een hairpinstructuur van een stam en een loop
-  - Het 5'- en 3'-uiteinde hebben complementaire sequenties van 5 tot 6 nucleotiden
-  - Het 5'-uiteinde draagt de fluorescente reporter, het 3'-uiteinde de quencher
-  - 15 tot 30 nucleotiden zijn complementair aan het target
-  - Ze worden niet afgebroken tijdens de PCR, geven een laag achtergrondsignaal en zijn zeer specifiek
+Een **molecular beacon** is 25 tot 40 nucleotiden lang en vouwt zich tot een haarspeld:
 
-> [!LET OP]
-> De slides schrijven dat de complementaire uiteinden de loop vormen en dat de hairpin het targetcomplementaire deel bevat. Dat is omgekeerd. De complementaire 5 tot 6 nucleotiden aan de uiteinden vormen de stam, en de loop daartussen is het deel van 15 tot 30 nucleotiden dat complementair is aan het target. Zo werkt het mechanisme ook: zolang de stam dicht is zitten reporter en quencher naast elkaar, en pas als de loop aan het target bindt gaat de hairpin open en komen ze van elkaar af.
+  - De 5 tot 6 nucleotiden aan het 5'- en het 3'-uiteinde zijn complementair aan elkaar en vormen de **stam**
+  - Daartussen zit de **loop** van 15 tot 30 nucleotiden, die complementair is aan je doel
+  - De reporter zit op het 5'-uiteinde, de quencher op het 3'-uiteinde
 
-#### **Scorpion probes**
+Zolang de stam dicht is, zitten reporter en quencher naast elkaar en zie je niets. Bindt de loop aan het doel, dan trekt de haarspeld open en komen ze uit elkaar. Beacons gaan niet kapot tijdens de PCR, geven weinig achtergrond en zijn heel specifiek.
 
-Ook een hybridisatieprobe, maar de probe zit vast aan de primer.
+> [!LET OP] Fout op de slides
+> Daar staat dat de complementaire uiteinden de loop vormen en de haarspeld het doelcomplementaire deel bevat. Dat is omgedraaid. De complementaire uiteinden zijn de **stam**; de **loop** past op je doel. Alleen zo werkt het mechanisme ook.
 
-  - Twee PCR-primers, waarvan één een probe is met een loop met een 5'-reporter en een 3'-quencher
-  - De loop bevat een sequentie die complementair is aan het target
-  - In de eerste amplificatiecyclus bindt de hairpinprimer het template, wordt de primer verlengd en wordt de sequentie die complementair is aan de loop op dezelfde streng aangemaakt
-  - Bij de volgende denaturatie en annealing hybridiseert de loop aan die targetsequentie op zijn eigen streng, waardoor de reporter van de quencher gescheiden wordt
-  - Een PCR-blocker, net stroomafwaarts van de quencher, voorkomt read-through tijdens de extensie van de tegenoverliggende streng
+Een **scorpion probe** is hetzelfde idee, maar de probe zit vast aan de primer:
 
-Het voordeel: de probe zit fysiek vast aan het product dat gedetecteerd moet worden, dus de annealing- en detectiestap kan heel kort zijn.
+1.  De haarspeldprimer bindt aan het template en wordt verlengd
+2.  Daarbij ontstaat op diezelfde streng de sequentie waar de loop op past
+3.  Na de volgende denaturatie en annealing vouwt de loop om naar dat stuk op zijn eigen streng; reporter en quencher raken van elkaar los
+4.  Een **PCR-blocker** net na de quencher voorkomt dat het polymerase van de tegenoverliggende streng er doorheen leest
+
+Omdat de probe fysiek aan het product vastzit, hoeft hij niet eerst zijn doel te zoeken. De annealing- en detectiestap kan daarom heel kort zijn.
 
 ### **De Cq-waarde bepalen**
 
@@ -2605,53 +2621,73 @@ De Cq-waarde is omgekeerd proportioneel aan de hoeveelheid doel-DNA in het monst
 
 ### **Dynamic range en efficiëntie**
 
-  - Dynamic range: de laagste en hoogste concentratie die in het lineaire bereik van een verdunningsreeks liggen
-  - Efficiëntie: de amplificatiefactor binnen het exponentiële bereik, van cyclus tot cyclus
+Om van een Cq een hoeveelheid te maken, heb je een ijklijn nodig: een verdunningsreeks waarvan je de concentraties kent.
 
-De slope, de richtingscoëfficiënt van de lijn door de verdunningsreeks, is de maat voor de PCR-efficiëntie. Bij aanwezigheid van inhibitoren kan de grafiek er anders uitzien.
+![Grafiek van Cq tegen log(aantal kopieën) met vier meetpunten op een dalende rechte lijn, en de formule E = 10^(-1/slope).](img/figuren/dna-les08-standaardcurve.svg =960x330)
+*De standaardcurve. Uit de steilheid van de lijn volgt de efficiëntie. Eigen figuur.*
+
+  - **Dynamic range**: de laagste en hoogste concentratie die nog op de rechte lijn liggen
+  - **Efficiëntie**: met welke factor het product per cyclus vermenigvuldigt, binnen het exponentiële deel
+  - **Slope**: de richtingscoëfficiënt van die lijn, en dus de maat voor de efficiëntie
+
+> [!LET OP] Een te mooie efficiëntie is een alarmbel
+> Boven de 110 procent kan niet: meer dan verdubbelen per cyclus bestaat niet. Zie je dat toch, dan zit er een pipetteerfout in je reeks of een remmer in je laagste verdunning. Zitten er remmers in, dan ligt de lijn ook niet meer recht.
 
 ### **Rekenen met real-time PCR**
 
-#### **Aantal moleculen na de PCR**
+#### **Hoeveel moleculen heb je na afloop?**
 
-Bij perfecte, 100 procent efficiënte amplificatie verdubbelt het product elke cyclus: Nt = N0 maal 2 tot de macht cycli. Start je met 10 kopieën, dan heb je na 37 cycli 10 maal 2^37, dus ongeveer {groen:1,37 maal 10^12 kopieën}.
+Bij een perfecte PCR verdubbelt het product elke cyclus:
 
-Maar de efficiëntie is zelden 100 procent. Dan gebruik je Nt = N0 maal (1 + E) tot de macht cycli, met E de efficiëntie als fractie:
+> N\_t = N\_0 × 2^cycli
 
-  - Bij E = 100 procent is E/100 = 1, dus (1+1) = 2 en je krijgt de oude formule terug
-  - Bij E = 80 procent is E/100 = 0,8, dus (1+0,8) = 1,8
+Start je met 10 kopieën, dan heb je na 37 cycli 10 × 2³⁷ ≈ {groen:1,37 × 10¹² kopieën}.
 
-#### **Waarom efficiëntie zo zwaar weegt**
+In de praktijk is de efficiëntie zelden 100 procent. Dan gebruik je:
 
-Twee gevallen, beide startend met 100 kopieën en 30 cycli:
+> N\_t = N\_0 × (1 + E)^cycli
 
-  - E = 0,9: Nt = 100 maal 1,9^30 = {groen:2,3 maal 10^10}
-  - E = 0,8: Nt = 100 maal 1,8^30 = {groen:4,6 maal 10^9}
+waarin E de efficiëntie als **fractie** is. Bij 100 procent is E = 1, dus (1+1) = 2 en je hebt de eerste formule terug. Bij 80 procent is E = 0,8, dus de factor is 1,8.
 
-Tien procent hogere efficiëntie levert na 30 cycli ongeveer 5 keer meer product op. Een lagere efficiëntie betekent dus minder moleculen na de reactie, en daarvoor moet je corrigeren. De efficiëntie wordt bepaald door de primerset: elke primerset heeft zijn eigen PCR-efficiëntie.
+#### **Waarom tien procent zo veel uitmaakt**
 
-#### **De efficiëntie uit de slope berekenen**
+Twee reacties, beide met 100 kopieën en 30 cycli:
 
-De formule is E = 10 tot de macht (-1 gedeeld door slope). Voorbeeld uit de slides, met slope -3,703:
+| Efficiëntie | Berekening | Resultaat |
+| :- | :- | :- |
+| 90 % | 100 × 1,9³⁰ | {groen:2,3 × 10¹⁰} |
+| 80 % | 100 × 1,8³⁰ | {groen:4,6 × 10⁹} |
 
-  - 10^(-1/-3,703) = 10^0,270 = 1,862
-  - De efficiëntie van de primer is dan 1,862 min 1 = {groen:86,2 procent}
+Tien procentpunt verschil levert na 30 cycli ruim {oranje:5 keer} zoveel product op. Omdat elke primerset zijn eigen efficiëntie heeft, moet je daarvoor corrigeren voordat je twee assays met elkaar vergelijkt.
 
-> [!LET OP]
-> Let goed op de notatie. In de formule Nt = N0 maal (1+E)^cycli is E de efficiëntie als fractie, dus 0,862. Maar 10^(-1/slope) levert de amplificatiefactor (1+E), dus 1,862. De slides noemen beide E. Reken dus altijd eerst uit of je de factor of de fractie in handen hebt; vandaar ook de aftrekking van 1 om op het percentage te komen.
+#### **De efficiëntie uit de slope halen**
 
-Bij 100 procent efficiëntie is de amplificatiefactor 2 en is de slope -1 gedeeld door log(2) = -3,32. Een slope van {oranje:ongeveer -3,3} is dus optimaal.
+> E = 10^(−1 / slope)
 
-#### **Uitgewerkte opgave: PCR-efficiëntie en Cq**
+Voorbeeld met slope −3,703:
 
-Gegeven een verdunningsreeks met slope -3,364 en een snijpunt met de y-as van 42,90, dat het detectielimiet is bij een N0 van 1. Benodigde formules: E = 10^(-1/slope), en Cq (y) = slope (a) maal log(concentratie (x)) plus intercept (b).
+1.  10^(−1 / −3,703) = 10^0,270 = 1,862
+2.  Dat is de **amplificatiefactor**. De efficiëntie is 1,862 − 1 = {groen:86,2 procent}
 
-Efficiëntie: E = 10^(-1/-3,364) = 10^0,297 = 1,982, {groen:dus 98 procent}.
+> [!LET OP] Factor of fractie?
+> In N\_t = N\_0 × (1+E)^cycli is E de **fractie** (0,862). Maar 10^(−1/slope) geeft de **factor** (1,862). De slides noemen ze allebei E. Reken dus eerst uit wat je in handen hebt, en trek er 1 af als je het percentage wilt.
 
-Cq bij Nt = 10^9: de x-as is logaritmisch, dus je kunt y = ax + b gebruiken. Cq = -3,364 maal log(10^9) plus 42,90 = -3,364 maal 9 plus 42,90 = -30,276 {groen:plus 42,90 = 12,62}.
+Bij 100 procent efficiëntie is de factor 2, en dan is de slope −1 / log(2) = −3,32. Een slope van {oranje:ongeveer −3,3} is dus wat je wilt zien.
 
-> [!LET OP]
-> De docentenversie {rood:noemt hier 12,90} als uitkomst. Dat volgt niet uit de gegeven getallen. Met slope -3,364 en intercept 42,90 is het antwoord 12,62. Wil je op 12,90 uitkomen, dan moet het intercept 43,18 zijn. Reken bij deze vraag dus zelf na en schrijf de tussenstap -3,364 maal 9 = -30,276 op; dan is je antwoord verdedigbaar wat er ook in het antwoordmodel staat.
+#### **Uitgewerkte opgave: efficiëntie en Cq**
+
+Gegeven: een verdunningsreeks met slope −3,364 en een snijpunt met de y-as van 42,90. Dat snijpunt is de Cq bij N\_0 = 1, dus het detectielimiet.
+
+**De efficiëntie:**
+
+> E = 10^(−1 / −3,364) = 10^0,297 = 1,982 → {groen:98 procent}
+
+**De Cq bij 10⁹ kopieën.** De x-as is logaritmisch, dus je mag gewoon y = ax + b invullen:
+
+> Cq = −3,364 × log(10⁹) + 42,90 = −3,364 × 9 + 42,90 = −30,276 + 42,90 = {groen:12,62}
+
+> [!LET OP] Het antwoordmodel klopt hier niet
+> De docentenversie geeft {rood:12,90}. Dat volgt niet uit deze getallen; daarvoor zou het intercept 43,18 moeten zijn. Schrijf de tussenstap −3,364 × 9 = −30,276 op, dan is je antwoord verdedigbaar wat er ook in het model staat.
 
 ### **Waarom PCR niet puur exponentieel is**
 
@@ -2738,6 +2774,36 @@ VB8.2 vraagt wat het plateau-effect veroorzaakt. Het antwoord is de lijst met ze
 24. Waarom is PCR-amplificatie logistisch en niet exponentieel?
 25. Waarom meet je bij genexpressie een referentiegen mee, en waarvoor corrigeert dat?
 26. Welke vier toepassingen heeft HRM?
+
+> [!VRAAG] Klaar? Kijk jezelf na
+> [ANTWOORD]
+>
+> 1.  Je meet in de plateaufase, en daar is de hoeveelheid product niet meer afhankelijk van hoeveel template je begon.
+> 2.  Het begin van de exponentiële fase hangt af van de template: meer template betekent eerder beginnen. De plateaufase niet.
+> 3.  Je moet het product op gel bekijken, de gevoeligheid is laag, de dynamic range is klein en het is niet kwantitatief.
+> 4.  Voordelen: kwantitatief, geen bewerking achteraf (dus minder contaminatie en hoge doorzet), en een enorm meetbereik. Nadelen: dure apparatuur, veel technische kennis nodig en een uitgebreidere opzet met efficiëntievalidatie.
+> 5.  Voor reverse transcription. Níet voor real-time.
+> 6.  qPCR is de kwantitatieve vorm van real-time PCR. Real-time PCR kan ook alleen kwalitatief gebruikt worden.
+> 7.  Quantification cycle. Niet Ct (threshold cycle), Cp (crossing point) of TOP (take-off point).
+> 8.  R is de ruwe fluorescentie. Rn is R gedeeld door de passieve referentie en corrigeert voor volumeverschillen per well. ΔRn is Rn min de achtergrond uit de NTC en corrigeert voor ruis.
+> 9.  Om te corrigeren voor kleine volumeverschillen en voor verschillen in optisch pad. Zou het signaal met de hoeveelheid DNA meebewegen, dan kun je er niet mee delen.
+> 10. Bij intercalatie schuift de kleurstof tussen de basenvlakken en vervormt het DNA. Bij groevebinding gaat hij in een groeve liggen, zonder grote vormverandering.
+> 11. SYBR Green bindt élk dubbelstrengs DNA, dus je moet achteraf controleren of je één product hebt. Een probe bindt alleen je doel, dus dat is niet nodig.
+> 12. De piek die ook in de NTC zit kan niet van je template komen: dat zijn primerdimeren.
+> 13. Hydrolyseprobe in de elongatiefase, want dan knipt Taq hem door. Hybridisatieprobe in de annealingfase, want dan liggen de probes naast elkaar.
+> 14. In de intacte probe dooft de quencher de reporter via FRET. Taq knipt de probe met zijn 5' naar 3' exonuclease, de reporter komt los en gaat fluoresceren.
+> 15. De loop.
+> 16. Die voorkomt dat het polymerase van de tegenoverliggende streng door de probe heen leest.
+> 17. De baseline is het signaal van de eerste cycli, dus de ruis. De threshold is de grens waarboven het signaal daar significant bovenuit komt.
+> 18. In A. Een lagere Cq betekent meer startmateriaal; het verschil van 9 cycli komt neer op ongeveer 500 keer zoveel.
+> 19. 10^(1/3,10) = 2,10, dus 110 procent: bóven de 100. Dat is verdacht en wijst eerder op een fout in de reeks of op remming.
+> 20. 10^(1/3,50) = 1,93, dus ongeveer 93 procent.
+> 21. 50 × 1,85²⁵ ≈ 2,4 × 10⁸ moleculen.
+> 22. Omdat de efficiëntie in de macht staat: 1,9³⁰ gedeeld door 1,8³⁰ is ruim 5.
+> 23. Substraat raakt op, reagentia worden onstabiel, eindproducten remmen (pyrofosfaat, duplex-DNA), aspecifieke producten concurreren om reagentia, product hybridiseert weer met zichzelf, denaturatie wordt onvolledig, en verontreinigingen remmen het polymerase.
+> 24. Omdat de reactie een begrensde capaciteit heeft: op een gegeven moment vlakt de groei af en ontstaat een plateau.
+> 25. Omdat de RNA-extractie per monster anders kan uitvallen. Het referentiegen corrigeert daarvoor, zodat wat overblijft echt expressieverschil is.
+> 26. Mutation discovery of gene scanning, mutatieanalyse, SNP-detectie en methylatie-analyse.
 
 ### **Bronnen bij Les 8**
 
