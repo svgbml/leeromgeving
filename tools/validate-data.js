@@ -140,6 +140,11 @@ for (const m of lijst) {
   const r = controleerToetsbank(bank, { module: m.id, bestaat: existsSync, lessen });
   for (const x of r.fouten) fout(pad, x);
   for (const x of r.waarschuwingen) let_op(pad, x);
+  // Een onderdeel uit een andere module heeft de toetsbank van die module nodig.
+  for (const d of (bank.toetsmatrijzen || []).flatMap(t => t.delen || [])) {
+    const ander = d.module && lijst.find(x => x.id === d.module);
+    if (d.module && !(ander && existsSync(ander.bestand.replace(".json", ".toetsbank.json")))) fout(pad, `toetsmatrijs: module "${d.module}" heeft geen toetsbank`);
+  }
   if (!r.fouten.length) console.log(`✓ ${m.id}: toetsbank met ${bank.vragen.length} vragen en ${(bank.casussen || []).length} casussen`);
 }
 

@@ -3,7 +3,6 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import vm from "node:vm";
-import { verdeelPunten } from "../src/domain/examentoets.js";
 import { leesGetal, goedGerekend } from "../src/domain/rekenen.js";
 import { clozes, richCloze, sessieSleutels } from "../src/domain/kaarten.js";
 import { samenvoegen, voegProgSamen, emptyProg, normaliseProg, SYNC_VERSIE } from "../src/domain/progress.js";
@@ -12,11 +11,6 @@ import { moduleSummary } from "../src/domain/stats.js";
 const kaart = (last, extra = {}) => ({ iv: 1, reps: 1, lapses: 0, due: last + 1, s: 2, d: 5, last, ...extra });
 const prog = x => ({ ...emptyProg(), ...x });
 const foto = (modules, x = {}) => ({ versie: SYNC_VERSIE, t: 0, modules, dagboek: {}, mijlpalen: {}, toetsdata: {}, toetsdataT: 0, ...x });
-
-test("matrix: elke rij is minstens één punt waard", () => {
-  assert.deepEqual(verdeelPunten(2, 4), [1, 1, 1, 1]);
-  assert.deepEqual(verdeelPunten(6, 4), [2, 2, 1, 1]);
-});
 
 test("getallen: duizendpunten, macht van tien, minteken en eenheid", () => {
   assert.equal(leesGetal("64.000.000"), 64e6);
