@@ -12,15 +12,13 @@ import { labStand, sessieGedaan, SESSIE_VINK } from "../domain/samenhang.js";
 import { herkenTechnieken, sessieTekst } from "../domain/analyse.js";
 import { labKop, dossier, herkomstLb, zijpaneel, praktijktoets, geenSessiesLb, fout, gedaanPil, ICOON } from "../ui/lab-dossier.js";
 import { app, laadVleugelData, laadAnalyseRecepten, laadDeadlines, labVinkjes, zetLabVinkje } from "../core/store.js";
+import { haal } from "../core/kluis.js";
 import { $, acties, say } from "../core/dom.js";
 import { zetParams, link } from "../core/router.js";
 
-const cache = new Map();
-function laadTekst(pad) {
-  if (!cache.has(pad)) cache.set(pad, fetch(pad)
-    .then(r => (r.ok ? r.text() : "")).catch(() => ""));
-  return cache.get(pad);
-}
+// De handleidingen staan versleuteld in de kluis, niet als los bestand: ophalen gaat via haal().
+// Lukt het niet (kluis dicht of offline), dan vindt de herkenning het met de experimentnamen.
+const laadTekst = pad => haal(pad).catch(() => "");
 
 const standRegel = stand =>
   `${stand.gedaan} van de ${stand.sessies} ${stand.sessies === 1 ? "sessie" : "sessies"} uitgewerkt.`;
