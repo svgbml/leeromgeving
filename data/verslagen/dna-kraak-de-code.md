@@ -4301,12 +4301,20 @@ De definitie heeft echter een drempel. We noemen een variant geen SNP tenzij die
 
 #### **Transitie en transversie**
 
-SNPs ontstaan door substitutie van één basenpaar. Daarbij geldt het onderscheid:
+Een SNP ontstaat door substitutie van één basenpaar. Of dat een transitie of een transversie heet, hangt af van de chemische groep waar de basen in zitten.
 
-  - {blauw:Transitie}: purine naar purine (A en G) of pyrimidine naar pyrimidine (C en T)
-  - {paars:Transversie}: purine naar pyrimidine of omgekeerd
+![A en G staan in een kader purines, C en T in een kader pyrimidines. Pijlen binnen een kader heten transitie, pijlen tussen de kaders transversie.](img/figuren/dna-les14-transitie-transversie.svg =960x330)
+*Binnen de groep blijven is een transitie, oversteken is een transversie. Eigen figuur.*
 
-Het voorbeeld in de slides is een transversie, waarbij een thymine in de plaats komt van een guanine. G naar T is inderdaad purine naar pyrimidine, dus een transversie.
+| | Wat er verandert | Voorbeeld |
+| :- | :- | :- |
+| {blauw:Transitie} | Purine naar purine, of pyrimidine naar pyrimidine | A naar G, C naar T |
+| {paars:Transversie} | Purine naar pyrimidine, of andersom | G naar T, A naar C |
+
+> [!TIP] Onthouden met twee letters
+> Tran**si**tie blijft bin**si**de de eigen groep; tran**s**ver**s**ie **s**teekt over. Of simpeler: ken je purines (A en G) en pyrimidines (C en T) uit je hoofd, dan is de rest rekenwerk.
+
+Het voorbeeld in de slides is G naar T: purine naar pyrimidine, dus een {paars:transversie}.
 
 ### **Minor allele frequency**
 
@@ -4340,16 +4348,24 @@ En de bredere context die de openingsslide schetst: DNA-sequentie, dus het genot
 
 ### **HGVS-nomenclatuur**
 
-De standaard komt van de Human Genome Variation Society. Een beschrijving begint met een accessiecode naar een sequentie in een database die als referentiesequentie dient, gevolgd door een letterprefix dat aangeeft welk type referentiesequentie dat is. Voorbeeld: OX176218.1:c.301A\>G.
+Een variant beschrijven in gewone taal werkt niet: "een A die een G wordt, ergens vooraan in het gen" is niet terug te vinden. De Human Genome Variation Society heeft daarom één vaste schrijfwijze vastgelegd, en die is opgebouwd uit onderdelen die elk precies één ding zeggen.
 
-Het letterprefix is verplicht. De geaccepteerde prefixen:
+![De code OX176218.1:c.301A>G uit elkaar getrokken: de accessiecode is de referentie, c. zegt coderend DNA, 301 is de positie, A is de referentiebase en G is jouw base.](img/figuren/dna-les14-hgvs-opbouw.svg =960x230)
+*Elk onderdeel van een HGVS-code zegt precies één ding. Eigen figuur.*
 
-  - g. voor een genomische referentiesequentie
-  - c. voor een coderende DNA-referentiesequentie
-  - m. voor een mitochondriale DNA-referentiesequentie
-  - n. voor een niet-coderende DNA-referentiesequentie
-  - r. voor een RNA-referentiesequentie, dus een transcript
-  - p. voor een proteïne-referentiesequentie
+De beschrijving begint altijd met een accessiecode naar de sequentie in een database die als referentie dient. Daarna volgt het letterprefix, en dat is verplicht: het zegt wát voor referentie je gebruikt.
+
+| Prefix | Referentiesequentie |
+| :- | :- |
+| g. | Genomisch DNA |
+| c. | Coderend DNA |
+| m. | Mitochondriaal DNA |
+| n. | Niet-coderend DNA |
+| r. | RNA, dus een transcript |
+| p. | Eiwit |
+
+> [!LET OP] Zonder referentie betekent een nummer niets
+> Hetzelfde nucleotide krijgt in een g.-notatie een heel ander nummer dan in een c.-notatie, en bij een ander transcript van hetzelfde gen verschuift de c.-nummering opnieuw. Een losse "c.301A>G" zonder accessiecode is dus niet te controleren.
 
 #### **De typen variatie**
 
@@ -4373,15 +4389,19 @@ Dat verschil tussen de haakjes is het hele punt: de plaatsing van de blokhaken, 
 
 #### **Varianten in introns**
 
-Hoe je intronposities aangeeft bij een coderende referentie:
+In een c.-notatie worden alleen de exonposities geteld: van c.701 springt de nummering meteen door naar c.702 in het volgende exon. Een variant midden in het intron heeft dan geen eigen nummer. HGVS lost dat op door vanaf de dichtstbijzijnde exonpositie te tellen.
 
-  - OX176218.1:c.701+76A\>G betekent: op de 76e positie van het intron dat ná coderende positie 701 begint, heeft de referentie een A en onze variant een G
-  - OX176218.1:c.702-55T\>C betekent: op de 55e positie vóór het einde van het intron dat eindigt vóór coderende positie 702, heeft de referentie een T en onze variant een C
+![Twee exonen met een intron ertussen. Vanaf c.701 telt een groene pijl 76 posities het intron in, vanaf c.702 telt een oranje pijl 55 posities terug.](img/figuren/dna-les14-intronpositie.svg =960x260)
+*Zit de variant in de eerste helft van het intron, dan tel je vooruit met een plus; zit hij in de tweede helft, dan tel je terug met een min. Eigen figuur.*
 
-> [!KERN] Intronposities tellen
-> Is de referentie coderend DNA, dan worden alleen de exonposities geteld. Zit de variant in de eerste helft van het intron, dan tel je vooruit met een plus vanaf de laatste exonpositie ervoor; zit hij in de tweede helft, dan tel je terug met een min vanaf de eerste exonpositie erna.
+  - c.701+76A\>G: op de 76e positie van het intron dat ná coderende positie 701 begint, staat in de referentie een A en in jouw sequentie een G
+  - c.702-55T\>C: op de 55e positie vóór het einde van het intron dat vóór coderende positie 702 eindigt, staat een T in plaats van een C
 
-Belangrijk verschil: is de referentie genomisch (g.), dan worden de intronposities wél meegeteld, en geef je intronposities dus net zo aan als exonposities. De plus- en min-notatie is specifiek voor een coderende referentie.
+> [!KERN] Vooruit of terug
+> Dichter bij het vorige exon: plus. Dichter bij het volgende exon: min. Je kiest dus altijd het exon waar je het snelst bij bent, zodat het getal klein blijft.
+
+> [!LET OP] Alleen bij een c.-referentie
+> Is de referentie genomisch (g.), dan tellen de intronposities gewoon mee en geef je een intronpositie net zo aan als een exonpositie. De plus- en min-notatie hoort bij een coderende referentie.
 
 Het voorbeeld in de slides heeft drie exonen op de coderende posities 1 tot 370, 371 tot 701 en 702 tot 867, met twee intronen ertussen.
 
@@ -4414,20 +4434,21 @@ Wat betekent GJB2:c.76A\>C? Een substitutie in het GJB2-gen, op coderende positi
 
 #### **Zelf de code opstellen**
 
-Hier komt de 3'-regel in het spel: als een variant op meerdere manieren beschreven kan worden, kies je altijd de meest 3' gelegen mogelijkheid.
+Hier komt de 3\'-regel in beeld: kan een variant op meerdere manieren beschreven worden, dan kies je altijd de meest 3\' gelegen mogelijkheid. Dat is geen inhoudelijke keuze, maar een afspraak, zodat twee labs dezelfde variant hetzelfde opschrijven.
 
-MetTrpSerSerSerHisAsp verandert in MetTrpSerSerHisAsp. Er verdwijnt één serine uit een reeks van drie, op de posities 3, 4 en 5. Door de 3'-regel noteer je de laatste: {groen:p.Ser5del}. De slides schrijven hier p.5del, zonder het aminozuur; de volledige notatie noemt het aminozuur mee.
+**MetTrpSerSerSerHisAsp wordt MetTrpSerSerHisAsp.** Er verdwijnt één serine uit een reeks van drie, op de posities 3, 4 en 5. De 3\'-regel kiest de laatste: {groen:p.Ser5del}. De slides schrijven p.5del zonder het aminozuur; de volledige notatie noemt het mee.
 
-ATGTGGTCCAGTTCCCACGAT verandert in ATGTGGTCCTCCCACGAT. Er verdwijnen drie nucleotiden. Nagerekend is er maar één mogelijkheid die past, namelijk het verwijderen van AGT op de posities 10 tot en met 12. Dus {groen:c.10\_12del}.
+**ATGTGGTCCAGTTCCCACGAT wordt ATGTGGTCCTCCCACGAT.** Er verdwijnen drie nucleotiden. Nagerekend past er maar één mogelijkheid: AGT op de posities 10 tot en met 12, dus {groen:c.10\_12del}.
 
-TGGGGCAT verandert in TGGGCAT. Er verdwijnt één G uit een reeks van vier, dus de posities 2, 3, 4 en 5 passen allemaal. De 3'-regel kiest de laatste: {groen:c.5del}. Dit is ook de opgave die in de slides als -TGGGGCAT- naar -TGGG\_CAT- staat, met het label 3'-regel.
+**TGGGGCAT wordt TGGGCAT.** Er verdwijnt één G uit een reeks van vier, dus de posities 2, 3, 4 en 5 passen allemaal. De 3\'-regel kiest de laatste: {groen:c.5del}.
 
-ATGCCCA verandert in ATGCCCCA. Er komt één C bij in een reeks van drie C's. De slides geven als antwoord {rood:c.6\_7insC}. Dat is niet HGVS-conform.
+**ATGCCCA wordt ATGCCCCA.** Er komt één C bij in een reeks van drie C\'s. De slides geven {rood:c.6\_7insC}, en dat is niet HGVS-conform.
 
-Waarom niet: volgens HGVS is een insertie die een kopie is van de direct voorafgaande sequentie geen insertie maar een duplicatie. De toegevoegde C staat direct achter een bestaande C, dus het is een duplicatie. Met de 3'-regel wordt dat {groen:c.6dup}. Gebruik die notatie; vermeld eventueel dat het antwoordmodel c.6\_7insC geeft.
+![Twee panelen: links wordt een C toegevoegd achter een rij C\'s, wat een duplicatie is en c.6dup heet; rechts wordt een A tussen andere basen gezet, wat wel een insertie is.](img/figuren/dna-les14-dup-of-ins.svg =642x328)
+*Is de toegevoegde base een kopie van de buur, dan is het een dup en geen ins. Eigen figuur.*
 
 > [!KERN] dup of ins?
-> Bij een enkelvoudige toevoeging in een homopolymere reeks is het altijd een dup, nooit een ins. Een ins gebruik je alleen als de ingevoegde sequentie géén kopie is van wat er direct voor staat.
+> Is de toegevoegde sequentie een kopie van wat er direct vóór staat, dan is het volgens HGVS een duplicatie, geen insertie. De toegevoegde C staat achter een bestaande C, dus met de 3\'-regel wordt het {groen:c.6dup}. Gebruik die notatie, en vermeld eventueel dat het antwoordmodel c.6\_7insC geeft.
 
 #### **Varianten op RNA-niveau**
 
@@ -4534,6 +4555,44 @@ Die -1-positie is de acceptor splice site, in de slides splice receptor site gen
 32. Ontleed c.1977-1G\>A in vier delen.
 33. Waarom is de -1-positie van een intron zo kritisch?
 34. Ontleed IVS 14-1G\>A, en zeg waarom je deze notatie niet zelf moet gebruiken.
+
+> [!VRAAG] Klaar? Kijk jezelf na
+> [ANTWOORD]
+>
+> 1.  Naar het moment van ontstaan: afhankelijk of onafhankelijk van de replicatie. En naar het celtype: somatisch (niet erfelijk) of germ-line (erfelijk).
+> 2.  Omdat ze niet in de gameten zitten en dus niet worden doorgegeven. Evolutie werkt alleen op wat overgaat naar de volgende generatie.
+> 3.  Een variatie in één nucleotide op een bepaalde positie, die erfelijk is en in meer dan 1 procent van de populatie voorkomt.
+> 4.  Gemiddeld één per 1.000 nucleotiden, dus ruwweg 10 miljoen in het humane genoom.
+> 5.  Elke SNP is een variant, maar niet elke variant is een SNP: een zeldzame variant haalt de drempel van 1 procent niet.
+> 6.  Een transitie blijft binnen de purines of binnen de pyrimidines; een transversie steekt over. G naar T is purine naar pyrimidine, dus een transversie.
+> 7.  Het aandeel van het op één na meest voorkomende allel. Common: meer dan 5 procent. Low frequency: 1 tot 5 procent. Rare: minder dan 1 procent.
+> 8.  Om verbanden te vinden tussen varianten en ziektefenotypen in grote populaties.
+> 9.  Omdat je een zeldzame variant alleen tegenkomt als je genoeg mensen bemonstert. Hoe zeldzamer de variant, hoe groter de steekproef.
+> 10. Families: linkage studies, simpele overerving, één gen met een groot effect, een zeldzame variant, ongeveer 600 STR-markers. Populaties: association studies, complexe overerving, meerdere genen met kleine bijdragen plus omgeving, gangbare varianten, meer dan 500.000 SNP-markers.
+> 11. g. genomisch, c. coderend DNA, m. mitochondriaal, n. niet-coderend, r. RNA, p. eiwit.
+> 12. Met een accessiecode naar de referentiesequentie in een database.
+> 13. c.123A>G, c.123del, c.123dup, c.123_124insC en c.123_128delinsGTAT.
+> 14. Omdat anders niet duidelijk is of de insertie vóór of ná die positie valt.
+> 15. In het eerste geval liggen de twee varianten op verschillende allelen, in het tweede op hetzelfde allel. De plaatsing van de blokhaken bepaalt dat.
+> 16. c.701+76A>G: de 76e positie van het intron dat ná c.701 begint. c.702-55T>C: de 55e positie vóór het einde van het intron dat vóór c.702 eindigt.
+> 17. Met een plus als de variant dichter bij het vorige exon ligt, met een min als hij dichter bij het volgende exon ligt.
+> 18. Bij een c.-referentie tellen alleen de exonposities mee, dus heb je de plus- en min-notatie nodig. Bij een g.-referentie tellen de intronposities gewoon mee.
+> 19. c.51_52insTATAC, want TATAC is vijf nucleotiden en dus geen veelvoud van drie. TATTTT is er zes en blijft in frame.
+> 20. Omdat de referentie al vastlegt welke nucleotiden er op die posities staan, maar niet welke extra nucleotiden jouw variant heeft.
+> 21. De eerste zit tussen de coderende posities 51 en 52. De tweede zit in een intron, 51 posities vóór coderende positie 52.
+> 22. De ronde haakjes betekenen voorspeld; zonder haakjes is het op eiwitniveau vastgesteld.
+> 23. Dat er een tryptofaan is ingevoegd tussen de aminozuren 28 en 29, en dat dat gevolg voorspeld is.
+> 24. Kan een variant op meerdere manieren worden beschreven, dan kies je de meest 3' gelegen mogelijkheid. Je gebruikt hem bij deleties, duplicaties en inserties in herhalingen.
+> 25. p.Ser5del: er verdwijnt een serine uit een reeks van drie, en de 3'-regel kiest de laatste.
+> 26. c.5del. Er verdwijnt één G uit een reeks van vier, dus de posities 2 tot en met 5 passen allemaal; de 3'-regel kiest positie 5.
+> 27. c.6dup. De toegevoegde C is een kopie van de C die er direct voor staat, en dat heet volgens HGVS een duplicatie.
+> 28. Een dup als de toegevoegde sequentie een kopie is van wat er direct voor staat, anders een ins.
+> 29. Een stille of synonieme mutatie. De derde positie van het codon verandert, maar door de redundantie van de genetische code blijft het aminozuur fenylalanine.
+> 30. Een missense-mutatie: glycine wordt valine.
+> 31. Junctional Epidermolysis Bullosa, een zeldzame ziekte met zeer fragiele huid. Oorzaak: afwezigheid of functieverlies van laminine 332, type VII collageen of integrine alfa-6-bèta-4.
+> 32. c. is een coderende referentie, 1977 de coderende positie, -1 de laatste nucleotide van het voorafgaande intron, en G>A een substitutie die een transitie is.
+> 33. Omdat dat de acceptor splice site is. Is die stuk, dan kan het spliceosoom het intron niet goed verwijderen en raakt het eiwit zwaar beschadigd.
+> 34. IVS staat voor intervening sequence, 14 is intron 14, -1 is de acceptor splice site en G>A de substitutie. IVS is geen officiële HGVS-nomenclatuur, dus je schrijft zelf c.1977-1G>A.
 
 ### **Bronnen bij Les 14**
 
