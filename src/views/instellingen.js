@@ -4,7 +4,7 @@
 // met regels van drie kolommen: naam, uitleg, bediening. Keuzes met weinig opties zijn
 // keuzerondjes (zichtbaar in één oogopslag), lange lijsten blijven een keuzelijst.
 import { esc } from "../domain/text.js";
-import { app, instellingen, zetInstelling, fetchData } from "../core/store.js";
+import { app, instellingen, zetInstelling, fetchData, laadToetsbank } from "../core/store.js";
 import { $, $$, acties, toast, say, download, datumTijd } from "../core/dom.js";
 import { mapMogelijk, kiesMap, ontkoppelMap, syncMap, zetGist, syncGist, syncStatus } from "../core/sync.js";
 import { installeerbaar, installeer } from "../core/pwa.js";
@@ -272,10 +272,22 @@ export default {
         catch { msg("#meldmsg", "Kopiëren lukte niet; gebruik Downloaden als tekst."); }
       },
       installeer: async () => { await installeer(); teken(); },
+      // Niet alleen de begrippen: het verslag en de oefenvragen zijn eigen bestanden, en die
+      // heb je offline net zo hard nodig. Mislukt er iets, dan zeggen we dat ook.
       offline: async el => {
-        el.disabled = true; let n = 0;
-        for (const m of app.modules) { await fetchData(m).catch(() => {}); n++; msg("#offmsg", `${n} van ${app.modules.length} modules opgehaald…`); }
-        msg("#offmsg", "Alle modules zijn offline beschikbaar."); el.disabled = false;
+        el.disabled = true; let n = 0; const mislukt = [];
+        const binnen = pad => fetch(pad).then(r => { if (!r.ok) throw new Error(String(r.status)); });
+        for (const m of app.modules) {
+          const verslagen = [m.verslag, m.id === "dna-kraak-de-code" ? m.verslag?.replace(/\.md$/, ".bioinformatica.md") : null];
+          await Promise.all([fetchData(m), laadToetsbank(m), ...verslagen.filter(Boolean).map(binnen)])
+            .catch(() => mislukt.push(m.titel));
+          n++;
+          msg("#offmsg", `${n} van de ${app.modules.length} modules opgehaald…`);
+        }
+        msg("#offmsg", mislukt.length
+          ? `Niet gelukt voor ${mislukt.join(", ")}. Probeer het opnieuw als je weer internet hebt.`
+          : "Alle modules staan offline klaar: begrippen, verslag en oefenvragen.");
+        el.disabled = false;
       }
     }, signal);
   }
