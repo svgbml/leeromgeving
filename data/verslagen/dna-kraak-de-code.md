@@ -2096,21 +2096,134 @@ Bronnen die op de slides worden aangehaald: Wetterstrand K.A., DNA Sequencing Co
 
 ### **Waar de les over gaat**
 
-Deze les is geen theorieles met slides, maar een werkopdracht: je leest een Southern blot uit een echte publicatie en leidt daaruit af waar transformerend DNA is geïntegreerd, hoe vaak, en of de expressiecassette nog heel is. De casus is Bt-rijst.
+Knip je een heel genoom met een restrictie-enzym, dan krijg je zoveel fragmenten dat je op de gel alleen een veeg ziet. Hybridisatie haalt uit die veeg precies het fragment dat je zoekt: je laat een gelabelde, enkelstrengs probe aan zijn complement binden en maakt alleen dat zichtbaar.
 
-### **Southern blotting: het principe**
+De les bestaat uit twee delen. Eerst de techniek: hoe een blot werkt, hoe je een probe maakt en wat de hybridisatie-omstandigheden doen. Daarna een werkopdracht waarin je een echte Southern blot uit een publicatie leest: de casus Bt-rijst.
 
-Achtergrond, niet uit de opdracht zelf. Southern blotting is de klassieke methode om één specifieke DNA-sequentie terug te vinden in een complex genoom. De stappen:
+> [!KERN] Waarom dit werkt
+> Een probe bindt alleen waar hij past. Een label maakt alleen de probe zichtbaar. Samen laten die twee één fragment oplichten tussen duizenden.
 
-1.  Genomisch DNA isoleren
-2.  Knippen met een restrictie-enzym; dat zet het genoom om in een reproduceerbaar patroon van fragmenten
-3.  Scheiden op grootte met gelelektroforese
-4.  Denatureren en blotten: het enkelstrengs DNA wordt overgebracht op een membraan, op dezelfde plaats als in de gel
-5.  Hybridiseren met een gelabelde, enkelstrengs probe die complementair is aan de gezochte sequentie
-6.  Wassen en detecteren: elk fragment dat de probe bindt geeft één hybridisatiesignaal (band)
+### **Southern, Northern en Western: dezelfde truc, drie doelen**
 
-> [!KERN]
-> Wat een band je vertelt: de aanwezigheid van de sequentie, en via de loophoogte de grootte van het restrictiefragment waarin die sequentie zit. Dat laatste is de sleutel tot deze hele opdracht.
+De drie blots werken volgens hetzelfde stramien: scheiden op gel, overbrengen op een membraan, en met een probe één doel zichtbaar maken. Ze verschillen alleen in wat je zoekt en waarmee je het zoekt.
+
+![Drie panelen: Southern met een ssDNA-probe op DNA, Northern met een ssRNA-probe op RNA, Western met een antilichaam op een eiwit.](img/figuren/dna-les07-blots.svg =960x328)
+*Dezelfde opzet, drie doelen. Eigen figuur.*
+
+| Blot | Wat je aantoont | Probe | Wat je ermee te weten komt |
+| :- | :- | :- | :- |
+| Southern | DNA | Enkelstrengs DNA | Zit het gen erin, hoe vaak, in welk fragment |
+| Northern | RNA | Enkelstrengs RNA | Wordt het gen afgelezen, en hoeveel |
+| Western | Eiwit | Antilichaam | Wordt het eiwit gemaakt; komt terug in de eiwitmodule |
+
+> [!TIP] Hoe je de namen onthoudt
+> Southern is de achternaam van de bedenker, Edwin Southern. De andere twee zijn als grap naar windrichtingen vernoemd: Northern voor RNA, Western voor eiwit.
+
+### **De procedure: van gel naar membraan**
+
+Je kunt niet rechtstreeks op een gel hybridiseren: die is te kwetsbaar en het DNA spoelt eruit. Daarom breng je het DNA eerst over op een membraan dat je wel kunt wassen en bewaren.
+
+![Stapel voor capillair blotten: bufferbak, filterpapieren brug, gel, membraan, stapel papieren handdoeken en een gewicht, met pijlen die de buffer omhoog voeren.](img/figuren/dna-les07-capillair-blotten.svg =960x320)
+*Capillair blotten. De stapel handdoeken zuigt de buffer omhoog en het DNA mee. Eigen figuur.*
+
+| Stap | Wat je doet | Waarom |
+| :- | :- | :- |
+| 1 | Gelelektroforese | Scheiden op grootte |
+| 2 | Gel in HCl | Gedeeltelijke depurinering; grote fragmenten breken in kleinere, die beter overgaan |
+| 3 | Denatureren met NaOH | Het DNA wordt enkelstrengs; anders kan een probe nergens aan binden |
+| 4 | Neutraliseren in zoutbuffer | Bevordert de overdracht naar het membraan |
+| 5 | Blotten in 20× SSC | Het DNA gaat naar het membraan, op precies dezelfde plek |
+| 6 | Hybridiseren met gelabelde probe | De probe bindt aan zijn complement |
+| 7 | Wassen en detecteren | Alles wat niet gebonden is gaat eraf; wat overblijft is je signaal |
+
+#### **Membraan en fixatie**
+
+| Membraan | Kenmerk |
+| :- | :- |
+| Nitrocellulose | De klassieke keuze, goedkoper |
+| Positief geladen nylon | Bindt nucleïnezuren sterker, dus een feller signaal |
+
+Of je het DNA daarna nog moet vastzetten, hangt af van de buffer. Met een **alkalische** transferbuffer bindt het DNA tijdens de overdracht al covalent; dan hoeft er niets meer. Met een **neutrale** buffer fixeer je achteraf, met UV-licht of door te bakken bij 80 °C.
+
+> [!LET OP] Klassiek of semi-droog blotten
+> Bij klassiek capillair blotten trekt de buffer het DNA mee omhoog; dat duurt 6 tot 24 uur. Bij semi-droog blotten doet een **elektrische stroom** het werk, en is het DNA in zo'n 10 minuten over.
+
+### **De probe: hoe je er een label in krijgt**
+
+Een probe is een stuk enkelstrengs DNA of RNA dat past op wat je zoekt, met een label eraan. Je maakt hem door een nieuwe streng te synthetiseren waarin één van de nucleotiden gelabeld is.
+
+![Drie manieren om een gelabelde probe te maken: nick translation, random priming en in-vitrotranscriptie.](img/figuren/dna-les07-probe-maken.svg =984x328)
+*Drie manieren om een label in een probe te krijgen. Eigen figuur.*
+
+| Methode | Hoe het begint | Welk enzym | Wat je krijgt |
+| :- | :- | :- | :- |
+| Nick translation | DNase I maakt enkelstrengs breuken met een vrij 3'-OH | DNA-polymerase I, met zowel 5' naar 3' exonuclease als polymerase | Gelabeld dsDNA; gelijkmatig over lange fragmenten |
+| Random priming | Denatureren, daarna binden willekeurige hexameren | Klenow: polymerase plus proofreading, {rood:geen} 5' naar 3' exonuclease | Gelabeld dsDNA, hoge opbrengst |
+| In-vitrotranscriptie | Je stuk DNA zit tussen twee promotoren in een vector | SP6- of T7-RNA-polymerase | Gelabeld {paars:ssRNA} |
+
+> [!KERN] Waarom juist die enzymen
+> Nick translation heeft het 5' naar 3' exonuclease nodig: het eet de oude streng vooruit op en vervangt hem. Bij random priming wil je dat juist **niet**, want dan zou het enzym de pas gemaakte probestukken voor zich uit opeten. Daarom gebruik je Klenow, polymerase I zonder die activiteit.
+
+> [!LET OP] Richting bij een RNA-probe
+> Een ssRNA-probe moet complementair zijn aan zijn doel, dus antisense ten opzichte van het mRNA. Zit je insert verkeerd om tussen de promotoren, dan maak je de verkeerde streng en bindt je probe nergens aan.
+
+#### **Welke labels zijn er?**
+
+| Soort | Voorbeeld | Hoe je het ziet |
+| :- | :- | :- |
+| Isotoop | 32P, 3H, 14C | Röntgenfilm (autoradiografie) of een scintillatieteller |
+| Niet-isotoop, direct | Nucleotide met een fluorofoor eraan | Fluorescentie meten |
+| Niet-isotoop, indirect | Biotine of digoxigenine | Streptavidine of een antilichaam eraan, met een kleurstof of een enzym dat een substraat omzet |
+
+### **Stringentie: hoe streng wordt er geselecteerd?**
+
+Stringentie is hoe goed de probe moet passen om te blijven zitten. Je stelt dat zelf in, met temperatuur, zoutconcentratie en formamide.
+
+![Twee panelen: bij lage stringentie blijft een probe met twee mismatches hangen, bij hoge stringentie alleen een probe die helemaal past.](img/figuren/dna-les07-stringentie.svg =642x328)
+*Stringentie bepaalt hoeveel mismatches je toelaat. Eigen figuur.*
+
+| Knop | Hoge stringentie | Lage stringentie |
+| :- | :- | :- |
+| Temperatuur | {groen:Hoog} | {oranje:Laag} |
+| Zout (Na⁺) | {groen:Laag} | {oranje:Hoog} |
+| Formamide | {groen:Veel} | {oranje:Weinig} |
+| Gevolg | Alleen een goede match blijft zitten; schoon signaal | Ook een probe die wat afwijkt blijft hangen; meer achtergrond |
+
+Waarom zout zo werkt: de suiker-fosfaatruggengraat is negatief geladen, en twee strengen stoten elkaar dus af. Natriumionen schermen die lading af, zodat de strengen makkelijker bij elkaar komen. Veel zout betekent dus een hogere Tm en losser binden; weinig zout betekent strenger.
+
+#### **Smelttemperatuur van een lang hybride**
+
+De Tm is de temperatuur waarbij de helft van de moleculen dubbelstrengs is. De vuistregel van 2 °C per A of T en 4 °C per G of C geldt alleen tot ongeveer 20 bp. Voor een hybride langer dan 50 nucleotiden hangt de Tm af van vier dingen:
+
+  - De lengte in basenparen
+  - Het GC-percentage; meer GC geeft een hogere Tm
+  - De zoutconcentratie
+  - Het formamidepercentage; formamide verlaagt de Tm
+
+> [!TIP] Je hoeft de lange formule niet te kennen
+> Wat je wél moet kunnen: zeggen welke kant een knop op gaat. Temperatuur omhoog betekent strenger. Zout omlaag betekent strenger. Formamide erbij betekent strenger.
+
+#### **Achtergrond tegengaan**
+
+  - **Prehybridisatie**: je verzadigt eerst alle plekken op het membraan waar geen doel zit, zodat de probe daar niet blijft plakken
+  - **Tijdens de hybridisatie**: de temperatuur bepaalt hoeveel ruis je toelaat
+  - **Na afloop**: wassen haalt de niet-gebonden probe weg; hoe warmer en zoutarmer je wast, hoe schoner de blot
+
+### **Andere toepassingen van hybridisatie**
+
+Dezelfde truc, probe bindt aan complement, zit in veel meer technieken dan alleen blots.
+
+| Toepassing | Hoe hybridisatie erin zit |
+| :- | :- |
+| Beadselectie | Dynabeads met oligo(dT)₂₅ vangen de poly-A-staart van mRNA, zodat je mRNA uit totaal-RNA haalt |
+| NGS (Les 9) | Op een Illumina-flowcell hecht je fragment aan vaste oligo's; probes kunnen ook vooraf een deel van het genoom selecteren |
+| DNA-microarray | Duizenden probes op vaste plekken; gelabeld monster erover, en je meet per plek hoeveel bindt |
+| FISH | Fluorescente probes op chromosomen of cellen, om te zien waar een gen ligt of welk chromosoom afwijkt |
+
+### **Wat een band je eigenlijk vertelt**
+
+> [!KERN] Twee dingen tegelijk
+> Een band zegt dat de gezochte sequentie aanwezig is, en de **loophoogte** zegt hoe groot het restrictiefragment is waarin die sequentie zit. Dat tweede is de sleutel tot de hele opdracht hieronder.
 
 ### **De casus: Bt-rijst**
 
@@ -2231,20 +2344,54 @@ Nuttig om te weten, zodat je niet gaat twijfelen aan je eigen antwoord:
 
 ### **Toets jezelf**
 
-1.  Noem de zes stappen van een Southern blot, van DNA-isolatie tot detectie.
-2.  Wat bepaalt de grootte van een GUS-hybridisatiesignaal in BamHI-geknipt DNA van een transformant?
-3.  Waarom verschillen de bandgroottes tussen transformanten?
-4.  Je ziet in één plant vier banden van verschillende grootte met de GUS-probe. Wat concludeer je?
-5.  Hoe toon je aan dat een plasmide autonoom repliceert in plaats van geïntegreerd is? Noem twee manieren om het DNA voor te bereiden.
-6.  Waarom gebruik je voor de cassette-integriteit HindIII en niet BamHI?
-7.  Waarom is de verwachte bandgrootte bij de HindIII-opzet vooraf bekend, en bij de BamHI-opzet niet?
-8.  Je verwacht 4,1 kb en ziet een band van 2,2 kb. Wat is er gebeurd?
-9.  Welke van de vijf vragen uit Deel C kun je níet met Southern blotting beantwoorden, en waarmee dan?
-10. Waarom zie je een gesplitste, niet-functionele cassette nog steeds op de blot?
-11. Welk eiwit codeert GUS, en wat is de functie ervan in deze constructie?
-12. Waarvoor dient hph op het Ti-plasmide?
-13. Noem vier nadelen van Bt-rijst, waarvan minstens twee die niets met de insecten te maken hebben.
-14. Waarom is het bezwaarlijk dat de toxine-expressie constitutief is?
+1.  Noem de zeven stappen van een Southern blot, van gelelektroforese tot detectie.
+2.  Waarom moet het DNA gedenatureerd zijn voordat de probe kan binden?
+3.  Welke twee membranen kun je gebruiken, en wat is het verschil?
+4.  Wanneer hoef je het DNA na het blotten niet meer te fixeren?
+5.  Wat is het verschil tussen klassiek capillair blotten en semi-droog blotten?
+6.  Welke twee activiteiten van DNA-polymerase I zijn nodig voor nick translation?
+7.  Waarom gebruik je bij random priming Klenow en niet het hele polymerase I?
+8.  Hoe maak je een gelabelde ssRNA-probe, en waar moet je bij het kloneren op letten?
+9.  Noem een isotoop en een niet-isotoop label, en hoe je elk detecteert.
+10. Je hebt te veel achtergrond op je blot. Welke drie knoppen kun je omdraaien, en welke kant op?
+11. Waarom verhoogt veel zout de Tm?
+12. Waarvoor dient een prehybridisatiestap?
+13. Wat bepaalt de grootte van een GUS-hybridisatiesignaal in BamHI-geknipt DNA van een transformant?
+14. Waarom verschillen de bandgroottes tussen transformanten?
+15. Je ziet in één plant vier banden van verschillende grootte met de GUS-probe. Wat concludeer je?
+16. Hoe toon je aan dat een plasmide autonoom repliceert in plaats van geïntegreerd is? Noem twee manieren om het DNA voor te bereiden.
+17. Waarom gebruik je voor de cassette-integriteit HindIII en niet BamHI?
+18. Je verwacht 4,1 kb en ziet een band van 2,2 kb. Wat is er gebeurd?
+19. Welke van de vijf vragen uit Deel C kun je níet met Southern blotting beantwoorden, en waarmee dan?
+20. Waarom zie je een gesplitste, niet-functionele cassette nog steeds op de blot?
+21. Waarvoor dienen GUS en hph op het Ti-plasmide?
+22. Noem vier nadelen van Bt-rijst, waarvan minstens twee die niets met de insecten te maken hebben.
+
+> [!VRAAG] Klaar? Kijk jezelf na
+> [ANTWOORD]
+>
+> 1.  Gelelektroforese, HCl (depurinering), NaOH (denaturatie), neutraliseren, blotten in 20× SSC, hybridiseren met de gelabelde probe, wassen en detecteren.
+> 2.  Een probe kan alleen basenparen vormen met een enkelstrengs doel. Tegen dubbelstrengs DNA is geen plek vrij.
+> 3.  Nitrocellulose is de klassieke, goedkopere keuze. Positief geladen nylon bindt nucleïnezuren sterker en geeft een feller signaal.
+> 4.  Bij een alkalische transferbuffer; dan bindt het DNA tijdens de overdracht al covalent aan het membraan.
+> 5.  Klassiek wordt het DNA meegevoerd door buffer die door de stapel omhoog wordt gezogen, in 6 tot 24 uur. Semi-droog gebeurt het met een elektrische stroom, in ongeveer 10 minuten.
+> 6.  De 5' naar 3' exonuclease-activiteit, om de oude streng voor zich uit af te breken, en de polymerase-activiteit, om er een gelabelde streng voor terug te leggen.
+> 7.  Klenow mist de 5' naar 3' exonuclease-activiteit. Het hele polymerase I zou de stukken probe die er al liggen weer opeten.
+> 8.  Je kloneert je DNA tussen twee promotoren in een vector en transcribeert in vitro met bijvoorbeeld SP6-polymerase en één gelabeld NTP. Let op de oriëntatie: de probe moet antisense zijn ten opzichte van het mRNA.
+> 9.  32P detecteer je met röntgenfilm of een scintillatieteller. Biotine detecteer je indirect, met streptavidine dat een kleurstof of een enzym meebrengt.
+> 10. Temperatuur omhoog, zout omlaag, formamide erbij. En wassen na afloop onder diezelfde strengere omstandigheden.
+> 11. Natriumionen schermen de negatieve lading van de ruggengraat af, zodat de strengen elkaar minder afstoten en de duplex stabieler is.
+> 12. Die verzadigt de plekken op het membraan waar geen doel zit, zodat de probe daar niet aan blijft plakken.
+> 13. De afstand tussen de vaste BamHI-site in het transformerende DNA en de eerstvolgende BamHI-site in het plantengenoom.
+> 14. Omdat die tweede site per integratieplaats ergens anders ligt. T-DNA integreert via non-homologous end joining, dus zonder vaste doelplaats.
+> 15. Vier integraties, op vier verschillende plaatsen in het genoom.
+> 16. Breng het DNA ongeknipt op gel, of knip met een enzym dat niet in het plasmide knipt. Een autonoom plasmide geeft dan in alle transformanten dezelfde band, ter grootte van het plasmide.
+> 17. HindIII knipt aan beide zijden van de cassette, dus beide grenzen liggen in het transformerende DNA en de verwachte grootte staat vast. Bij BamHI ligt één grens in het genoom en varieert de grootte juist.
+> 18. De crossing-over heeft binnen de cassette plaatsgevonden, dus die is gesplitst en niet meer functioneel.
+> 19. Vraag 4 (aantal kopieën per celkern) en vraag 5 (verband met expressie). Daarvoor gebruik je real-time PCR, en voor expressie ook Western blotting of ELISA.
+> 20. De probe bindt nog steeds aan het achtergebleven stuk cryA, ook al is de cassette in tweeën gebroken.
+> 21. GUS is het reportergen (β-glucuronidase) en hph geeft hygromycineresistentie, de selectiemarker.
+> 22. Bijvoorbeeld: verspreiding naar wilde planten door kruisbestuiving, resistentie bij insecten, antibioticaresistentie in de voedselketen, afhankelijkheid van één leverancier voor zaaigoed, en een onnodige marker (GUS) in voedsel.
 
 ### **Bronnen bij Les 7**
 
