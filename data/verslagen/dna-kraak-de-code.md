@@ -3691,9 +3691,17 @@ Hieruit volgt de kernrelatie die je moet kennen:
 
 Met een langere query zakt de E-value dus snel. Met een grotere database, miljarden sequenties, gaat hij weer omhoog. Maar is je sequentie van redelijke lengte, dan verwacht je ook in een grote database geen toevallige match.
 
-#### **De conclusie**
+#### **Waar de E-value van afhangt**
 
-Hoe lager de E-value, hoe significanter het resultaat, omdat de kans om die sequentie dóór toeval te vinden heel klein is. De formulering uit de les: de sequentie is bedoeld om daar te zijn; Mother Nature wil hem daar hebben.
+![Links een lange query tegen een kleine database met een lage E-value, rechts een korte query tegen een grote database met een hoge E-value.](img/figuren/dna-les12-e-value-factoren.svg =642x328)
+*Twee dingen bepalen hoe vaak toeval je een treffer oplevert: hoe lang je query is en hoe groot de database. Eigen figuur.*
+
+| | Effect op de E-value |
+| :- | :- |
+| Langere query | {groen:Omlaag}: zo'n lang stuk vind je bijna nooit per ongeluk |
+| Grotere database | {rood:Omhoog}: meer plekken waar het toevallig kan staan |
+
+Hoe lager de E-value, hoe significanter het resultaat, want de kans dat je die sequentie dóór toeval vindt is dan heel klein. Zoals de les het zegt: de sequentie is bedoeld om daar te zijn.
 
 #### **En wat als de query degeneraat is?**
 
@@ -3716,15 +3724,19 @@ Die eigenschappen worden samengevat in een Raw Score (S).
 
 #### **De Raw Score**
 
-De raw score van een alignment is de som van substitutie- en gapscores.
+De raw score van een alignment is de som van de substitutiescores en de gapscores.
 
-  - Voor DNA kun je alleen de matches tellen en de mismatches niet, of je geeft penalties voor de mismatches
-  - Gapscores bestaan uit penalties voor het aantal gaps en voor de lengte van elke gap
-  - De keuze van gapkosten is empirisch, maar het is gebruikelijk om een hoge waarde te kiezen voor het aantal gaps en een lagere voor de gaplengtes
+  - Voor DNA tel je de matches, en geef je mismatches eventueel een penalty
+  - Gapscores bestaan uit een penalty voor het **openen** van een gap en een penalty voor de **lengte** ervan
+  - De keuze van die kosten is empirisch, maar in de praktijk is openen duur en verlengen goedkoop
 
-Waarom dat laatste logisch is: één insertie of deletie is één mutatiegebeurtenis, of die nu één of tien basen lang is. Een nieuwe gap openen is dus evolutionair duurder dan een bestaande gap verlengen.
+![Links één gap van vijf basen, dus één keer openen; rechts vijf losse gaps, dus vijf keer openen.](img/figuren/dna-les12-gapkosten.svg =642x348)
+*Openen is duur, verlengen goedkoop. Eigen figuur.*
 
-Niet alle nucleotidesubstituties zijn gelijk, en sommige komen vaker voor dan andere, dus in de praktijk tellen we ze niet allemaal hetzelfde. Daarvoor gebruiken we een substitutiematrix met specifieke waarden per substitutie. Dat is vooral belangrijk voor aminozuursequenties, waar het verschil tussen substituties van verschillende aminozuren heel groot kan zijn.
+> [!KERN] Waarom dat logisch is
+> Eén insertie of deletie is **één mutatiegebeurtenis**, of die nu één of tien basen lang is. Vijf losse gaten zijn vijf gebeurtenissen, en dus veel onwaarschijnlijker. De scoring volgt dus de biologie.
+
+Niet alle substituties zijn even waarschijnlijk, dus tellen we ze ook niet allemaal hetzelfde. Daarvoor is een **substitutiematrix**: een tabel met een eigen score per vervanging. Bij aminozuren maakt dat veel meer uit dan bij nucleotiden.
 
 #### **Wat een hogere Raw Score oplevert**
 
@@ -3767,14 +3779,17 @@ Dat Positives altijd groter of gelijk is aan Identities volgt direct uit die def
 
 #### **Waarom aminozuren een matrix nodig hebben**
 
-Verschillende aminozuren hebben verschillende eigenschappen, meer dan verschillende nucleotiden, dus sommige veranderingen zijn veel waarschijnlijker dan andere. Daarvoor gebruiken we een substitutiematrix.
+Bij DNA zijn alle vier de basen chemisch vergelijkbaar. Bij aminozuren niet: twintig stuks, met heel verschillende eigenschappen. Of een vervanging het eiwit kapotmaakt, hangt af van wélke twee het betreft.
 
-De biologische logica: aminozuren variëren in hun fysisch-chemische eigenschappen, en er zijn groepen die op elkaar lijken. Één aminozuur vervangen door een heel vergelijkbaar aminozuur, bijvoorbeeld leucine door isoleucine, beïnvloedt de structuur en functie van het proteïne niet erg. Zulke vervangingen gebeuren dus veel vaker tijdens divergentie, en krijgen daarom geen grote penalty.
+![Links Leu naar Ile, beide hydrofoob, met een vinkje; rechts Leu naar Asp, hydrofoob tegenover geladen, met een kruisje.](img/figuren/dna-les12-aminozuur-ruil.svg =642x348)
+*Een ruil binnen dezelfde chemische groep is goedkoop, een ruil tussen groepen duur. Eigen figuur.*
 
-> [!LET OP]
-> Let op een tegenstrijdigheid in de slides. Op één slide staat: het verwisselen van aminozuren met dezelfde eigenschappen is EXPENSIVE, dus minder waarschijnlijk binnen korte evolutionaire tijd. Dat spreekt alle omringende slides tegen. De juiste richting is: aminozuren met dezelfde eigenschappen verwisselen is goedkoop en gebeurt juist vaak; een aminozuur vervangen door één met heel ándere eigenschappen is duur en krijgt een grote penalty. Houd die richting aan.
+Leucine vervangen door isoleucine verandert bijna niets aan structuur en functie. Zulke ruilen gebeuren dus vaak tijdens divergentie, en krijgen daarom een kleine penalty of zelfs een positieve score. Een aminozuur vervangen door één met heel andere eigenschappen is zeldzaam, en krijgt een grote penalty.
 
-De bijbehorende regel die wél klopt: sequenties met aminozuren met vergelijkbare eigenschappen staan evolutionair dichter bij elkaar. Een scoringsmatrix bevat daarom waarden die proportioneel zijn aan de kans dat het ene aminozuur door het andere wordt vervangen, voor alle mogelijke veranderingen.
+Een scoringsmatrix bevat precies dat: per mogelijke vervanging een waarde die meebeweegt met hoe waarschijnlijk die vervanging is.
+
+> [!LET OP] Tegenstrijdigheid in de slides
+> Op één slide staat dat het verwisselen van aminozuren met dezelfde eigenschappen EXPENSIVE is. Dat spreekt alle omringende slides tegen. De juiste richting is andersom: {groen:dezelfde eigenschappen is goedkoop en gebeurt vaak}, {rood:andere eigenschappen is duur}.
 
 #### **Hoe de score wordt opgebouwd**
 
@@ -3786,14 +3801,19 @@ De bit-score- en E-value-regels zijn bij BLASTP hetzelfde als bij BLASTN.
 
 #### **PAM en BLOSUM**
 
-PAM en BLOSUM doen in feite hetzelfde, maar op een iets andere manier. Op basis van de cutoff-waarde van overeenkomst bestaan er verschillende versies, die passen bij verschillende behoeften:
+PAM en BLOSUM doen hetzelfde werk, maar hun nummers lopen in tegengestelde richting. Dat is een klassieke verwarring.
 
-  - BLOSUM80 of PAM1: voor sterker verwante proteïnen
-  - BLOSUM62 of PAM120: midrange, rond 62 procent identiteit
-  - BLOSUM45 of PAM250: voor ver verwante proteïnen
+![Een schaal van sterk verwant naar ver verwant, met BLOSUM 80, 62 en 45 erboven en PAM 1, 120 en 250 eronder; de BLOSUM-nummers dalen naar rechts, de PAM-nummers stijgen.](img/figuren/dna-les12-blosum-pam.svg =960x300)
+*Bij BLOSUM betekent een hoger nummer sterker verwant, bij PAM juist een lager nummer. Eigen figuur.*
 
-> [!LET OP]
-> Let op de tegengestelde richting van de twee nummeringen, want dat is een klassieke verwarring: bij BLOSUM betekent een hóger nummer sterker verwant, bij PAM betekent een lager nummer sterker verwant. BLOSUM62 is de standaardkeuze van BLASTP.
+| Voor welke eiwitten | BLOSUM | PAM |
+| :- | :- | :- |
+| Sterk verwant | 80 | 1 |
+| Midrange, rond 62 procent identiteit | {groen:62, de standaard van BLASTP} | 120 |
+| Ver verwant | 45 | 250 |
+
+> [!TIP] Hoe je de richting onthoudt
+> **BLOSUM** is genoemd naar het **identiteitspercentage** van de blokken waaruit hij is afgeleid: hoger getal, meer identiteit, dus sterker verwant. **PAM** telt **geaccepteerde mutaties** per 100 aminozuren: hoger getal, meer mutaties, dus verder uit elkaar.
 
 ### **De BLAST-output lezen**
 
@@ -3811,13 +3831,19 @@ Een High-scoring Segment Pair (HSP) is een lokale alignment zonder gaps die éé
 
 #### **De kolommen in de hit list**
 
-  - Max score: de bit-score. Heeft de hit-sequentie meerdere losse stukken die met de query matchen, dus meerdere HSPs, dan is de max score de hoogste van die segmentscores
-  - Total score: vaak hetzelfde als de max score, maar matchen meerdere stukken van een hit met de query, dan is het de som van al die segmentscores
-  - Query cover: het percentage van de querylengte dat in de gealigneerde segmenten zit
-  - Perc. Ident: het percentage posities dat tussen query en hit matcht
-  - Acc. len: de lengte van de sequentie in de database
+| Kolom | Wat er staat |
+| :- | :- |
+| Max score | De bit-score. Bestaat de hit uit meerdere losse stukken (HSPs), dan is dit de hoogste daarvan |
+| Total score | De som van alle segmentscores van die hit |
+| Query cover | Welk percentage van jouw query in de gealigneerde stukken zit |
+| Perc. Ident | Welk percentage van de posities werkelijk matcht |
+| Acc. len | De lengte van de sequentie in de database |
 
-Een handige controle: is de query cover 100 procent, dan zijn max score en total score gelijk. Zijn ze níet gelijk, dan weet je dus meteen dat de hit uit meerdere losse HSPs bestaat en dat niet je hele query gedekt is.
+> [!TIP] Een snelle controle
+> Zijn **max score en total score gelijk**, dan bestaat de hit uit één stuk. Verschillen ze, dan weet je meteen dat de hit uit meerdere losse HSPs bestaat en dat je query niet in één stuk gedekt is.
+
+> [!LET OP] Kijk niet alleen naar de bovenste hit
+> Een hit kan een prachtige E-value hebben op een stuk van 60 basen, terwijl je query 900 lang is. Dan is je query cover 7 procent, en zegt die hit weinig over je sequentie als geheel. Lees E-value, query cover en identiteit altijd samen.
 
 ### **Local tegenover global alignment**
 
@@ -3908,6 +3934,40 @@ Die eerste twee toepassingen zijn elkaars spiegelbeeld en zijn een klassieke toe
 28. Wat is een MSA, en waarvoor gebruik je die juist níet?
 29. Hoe ontwerp je met een MSA universele primers, en hoe soortspecifieke primers?
 30. Noem vijf andere toepassingen van een MSA.
+
+> [!VRAAG] Klaar? Kijk jezelf na
+> [ANTWOORD]
+>
+> 1.  Het aantal sequenties dat je puur door toeval zou verwachten te vinden met dezelfde overeenkomst met je query, of meer.
+> 2.  Laag, zo dicht mogelijk bij nul. Dan is de kans dat je die treffer aan toeval te danken hebt verwaarloosbaar.
+> 3.  De kans op GTAC is (1/4)⁴ = 1/256. Keer 4096 posities geeft 16 keer.
+> 4.  Omdat 4093 en 4096 nauwelijks verschillen; bij lange sequenties valt die correctie weg in de ruis.
+> 5.  (1/4)¹⁶ × 4096 = 9,54 × 10⁻⁷.
+> 6.  Een langere query verlaagt de E-value, een grotere database verhoogt hem.
+> 7.  Drie degenerate posities (twee keer Y, één keer K) en 23 gewone. De kans is (1/4)²³ × (1/2)³ = 1,78 × 10⁻¹⁵.
+> 8.  Y is pyrimidine (C of T), K is keto (G of T) en R is purine (A of G).
+> 9.  Gaps, goede of perfecte matches, en mismatches.
+> 10. Uit een penalty voor het openen van een gap en een penalty voor de lengte. Openen is duurder omdat elke nieuwe gap een aparte mutatiegebeurtenis is, terwijl verlengen bij dezelfde gebeurtenis hoort.
+> 11. Omdat een raw score afhangt van de gebruikte scores en sequenties. De oplossing is de genormaliseerde bit-score, met lambda en K.
+> 12. Ongeveer twee keer de lengte van de query.
+> 13. E = m × n / 2^S', waarin m de lengte van de query is en n de totale lengte van de database.
+> 14. Omdat S' in de exponent van de noemer staat: een hogere bit-score maakt de noemer veel groter.
+> 15. Een bit-score van ongeveer twee keer de lengte van je query, en een E-value heel dicht bij nul.
+> 16. Identities zijn de posities waar de karakters identiek zijn; Positives zijn de posities waar ze verschillen maar de substitutie positief scoort in de matrix. Positives is altijd groter of gelijk.
+> 17. Omdat de twintig aminozuren sterk in eigenschappen verschillen, dus de ene vervanging is veel ingrijpender dan de andere. De vier nucleotiden lijken chemisch veel meer op elkaar.
+> 18. Omdat ze allebei hydrofoob zijn en ongeveer even groot. Het eiwit verandert er nauwelijks door, dus zo'n ruil komt vaak voor.
+> 19. Een award voor identiteit, een penalty voor een gap, en voor een niet-identieke positie de waarde uit de matrix.
+> 20. Sterk verwant: BLOSUM80 of PAM1. Ver verwant: BLOSUM45 of PAM250.
+> 21. BLOSUM62.
+> 22. Tegengesteld: bij BLOSUM betekent een hoger nummer sterker verwant, bij PAM een lager nummer.
+> 23. Een High-scoring Segment Pair: een lokale alignment zonder gaps met een van de hoogste scores in de zoekopdracht.
+> 24. Dat de hit uit meerdere losse HSPs bestaat; de total score telt ze bij elkaar op.
+> 25. Het percentage van je query dat in de gealigneerde stukken zit. Is die 100 procent, dan zijn max score en total score gelijk.
+> 26. Local zoekt kleinere stukken die goed passen; global probeert de hele lengte te matchen. Zoek je een stuk terug, neem local. Wil je twee sequenties over hun volle lengte vergelijken, neem global.
+> 27. Local wijst de echt overeenkomende delen aan en zet er één grote gap tussen. Global smeert de korte sequentie uit over de hele lange en levert een rommelige alignment met veel gaps op.
+> 28. Het aligneren van meer dan twee sequenties tegelijk. Je gebruikt het níet om databases te doorzoeken; dat doe je met BLAST.
+> 29. Universele primers ontwerp je op de stukken die in alle sequenties hetzelfde zijn. Soortspecifieke primers ontwerp je juist op een stuk dat alleen in die ene soort zo staat.
+> 30. Fylogenetische analyse, evolutie volgen, verwantschappen tussen soorten afleiden, infectiebronnen identificeren en functionele domeinen in eiwitten vinden.
 
 ### **Bronnen bij Les 12**
 
