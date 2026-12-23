@@ -824,6 +824,12 @@ Een cel bevat ongeveer 10 tot 30 pg RNA.
 
 ### **RNA-processing bij eukaryoten**
 
+![Drie stappen: pre-mRNA met exonen en intronen, daarna een cap aan de 5-kant en een poly-A-staart aan de 3-kant, en ten slotte splicing waarbij de intronen eruit worden geknipt.](img/figuren/ont-figuren-rna-processing.svg =984x348)
+*Wat er met het pre-mRNA gebeurt voordat het de kern verlaat. Eigen figuur.*
+
+> [!TIP] Waarom alleen eukaryoten
+> Een bacterie heeft geen kern: het ribosoom begint al te vertalen terwijl het RNA nog gemaakt wordt. Er is dan geen tijd en geen plaats om te knippen en plakken. Processing hoort dus bij eukaryoten.
+
 > [!KERN]
 > Een eukaryoot pre-mRNA krijgt een 5′-cap, een poly-A-staart en wordt gespliced voordat het als rijp mRNA de kern uit mag.
 
@@ -929,6 +935,12 @@ Alle cellen van een organisme hebben dezelfde genen, maar niet alle genen staan 
 > - Waarom heeft het lac-operon toch een beetje expressie zonder lactose? *(Lekkende expressie: de repressor bindt niet permanent.)*
 
 ### **Negatieve controle: inductie en repressie**
+
+![Links het lac-operon: de repressor zit op de operator en lactose haalt hem eraf. Rechts het trp-operon: de repressor past er pas op als tryptofaan eraan gebonden is.](img/figuren/ont-figuren-negatieve-controle.svg =642x368)
+*Twee keer negatieve controle, maar met een tegengestelde schakelaar. Eigen figuur.*
+
+> [!KERN] Hetzelfde principe, omgekeerd geschakeld
+> In beide gevallen zet een repressor de genen uit; dat maakt het negatieve controle. Het verschil zit in wanneer die repressor werkt. Bij lac maakt de stof (lactose) hem los, bij trp maakt de stof (tryptofaan) hem juist werkzaam. Een afbraakroute staat standaard uit, een aanmaakroute standaard aan.
 
 > [!KERN]
 > Bij negatieve controle zet een repressor het gen uit. Er zijn twee varianten: inductie (een substraat haalt de repressor weg) en repressie (een eindproduct activeert de repressor).
@@ -1072,6 +1084,12 @@ Het AUG ligt niet aan het begin van het mRNA: ervoor zit de 5′-UTR, die niet w
 > - Met welk aminozuur begint elk nieuw gemaakt eiwit? *(Methionine, al wordt het later soms afgeknipt.)*
 
 ### **De drie fasen van de translatie**
+
+![Drie stappen rond een ribosoom met de plaatsen E, P en A: een tRNA komt de A-plaats binnen, er ontstaat een peptidebinding, en het ribosoom schuift één codon op waarbij het lege tRNA via de E-plaats vertrekt.](img/figuren/ont-figuren-translatie-cyclus.svg =984x348)
+*De elongatiecyclus. Deze drie stappen herhalen zich voor elk aminozuur. Eigen figuur.*
+
+> [!TIP] Onthoud de volgorde met A-P-E
+> Een tRNA komt **A**an in de A-plaats, draagt zijn aminozuur over in de **P**-plaats, en gaat **E**ruit via de E-plaats. Het ribosoom beweegt over het mRNA, niet andersom.
 
 > [!KERN]
 > Ook translatie kent initiatie, elongatie en terminatie. Het ribosoom leest het mRNA van 5′ naar 3′ en bouwt het eiwit van N- naar C-terminus.
@@ -1281,6 +1299,9 @@ De les start met een oefening in transcriptie en translatie en gaat daarna over 
 | Monohybride / dihybride | Heterozygoot voor één / twee kenmerken |
 
 ### **Het model van Mendel**
+
+![Een punnettvierkant van de kruising Aa met Aa, met de uitkomsten AA, Aa, Aa en aa, en daaronder de verhouding 3 staat tot 1.](img/figuren/ont-figuren-punnettvierkant.svg =960x300)
+*De monohybride kruising. Let op het verschil: het fenotype valt 3 : 1 uit, het genotype 1 : 2 : 1. Eigen figuur.*
 
 > [!KERN]
 > Mendel verklaarde de verhouding {oranje:3 : 1 in de F2} met vier ideeën. Hij kende geen chromosomen, maar zijn model past precies op wat er in de meiose gebeurt.
