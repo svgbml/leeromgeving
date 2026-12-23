@@ -268,7 +268,7 @@ function render(main) {
           <tbody>${hist.map(h => {
             const weak = Object.entries(h.per).sort((a, b) => a[1].ok / a[1].n - b[1].ok / b[1].n)[0];
             const pp = h.punten ?? h.ok, m = h.maxPunten ?? h.n, c = cijfer(pp, m);
-            return `<tr><td>${datum(h.date)}${h.examen ? ` <span class="vg-tag">examen</span>` : ""}</td><td class="vg-n">${pp}/${m}</td><td class="vg-n"><span class="vg-pill vg-${c >= 5.5 ? "g" : "r"}">${cijferTekst(c)}</span></td><td>${weak ? esc(weak[0]) : "–"}</td></tr>`; }).join("")}</tbody>
+            return `<tr><td>${datum(h.date)}${h.examen ? ` <span class="vg-tag">examen</span>` : ""}</td><td class="vg-n">${String(pp).replace(".", ",")}/${String(m).replace(".", ",")}</td><td class="vg-n"><span class="vg-pill vg-${c >= 5.5 ? "g" : "r"}">${cijferTekst(c)}</span></td><td>${weak ? esc(weak[0]) : "–"}</td></tr>`; }).join("")}</tbody>
         </table></div>` : `<p class="vg-msg vg-msg-laatst">Nog geen toetsen gemaakt.</p>`}
       </section>
     </div>

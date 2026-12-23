@@ -11,9 +11,16 @@
 // toets van samen: op lessen, onderwerpen, bron en de verdeling over vraagtypes. Pure logica.
 //
 // Vormen in de bank → vraagtype van de toets:
-//   opties + correct → mc        kern → open           paren → koppel     volgorde → volgorde
-//   matrix           → mc (één meerkeuzevraag per rij, zoals Remindo per rij nakijkt)
-//   reken            → rekenen   aanwijs → aanwijs
+//   opties + correct (getal) → mc     opties + correct (lijst) → meer (meerdere antwoorden)
+//   kern → open     paren → koppel    volgorde → volgorde    reken → rekenen    aanwijs → aanwijs
+//   matrix → matrix (één tabel; punten per rij)      { kolommen: [..], rijen: [[label, goed], ..] }
+//     `goed` is een kolomnummer, of een lijst als er meer dan één vinkje in de rij hoort; een derde
+//     element { src, alt } zet een afbeelding in de rij.
+//   invul → invul (keuzelijsten in een zin)   { tekst: "De cel {0} en {1}.", lijsten: [{ opties, correct }, ..] }
+// Een optie is tekst of een afbeelding: { src, alt, tekst? }.
+//
+// `toetsmatrijzen` in de eigen bank beschrijven een hele toets zoals de opleiding hem opbouwt: per
+// onderdeel het aantal vragen, de lessen en de verdeling, eventueel uit de bank van een andere module.
 // Een vraag die bij een casus hoort telt als type "casus"; de deelvragen van een casus blijven bij
 // elkaar en op volgorde, als één pagina in de toetsweergave (zie toets-casus.js).
 import { TYPEN } from "./quiz.js";
@@ -34,23 +41,22 @@ function gewogen(lijst, gewicht, rnd) {
 
 export const heeftBank = bank => Array.isArray(bank?.vragen) && bank.vragen.length > 0;
 
-/** De vorm van een bankvraag: matrix, paren, volgorde, opties, kern, reken of aanwijs (null = geen). */
+/** De vorm van een bankvraag: matrix, invul, paren, volgorde, opties, meer, kern, reken of aanwijs (null = geen). */
 export function vormVan(v) {
   if (!v) return null;
   if (v.matrix && Array.isArray(v.matrix.rijen) && v.matrix.rijen.length) return "matrix";
+  if (Array.isArray(v.invul?.lijsten) && v.invul.lijsten.length) return "invul";
   if (Array.isArray(v.paren) && v.paren.length) return "paren";
   if (Array.isArray(v.volgorde) && v.volgorde.length) return "volgorde";
-  if (Array.isArray(v.opties) && v.opties.length) return "opties";
+  if (Array.isArray(v.opties) && v.opties.length) return Array.isArray(v.correct) ? "meer" : "opties";
   if (Array.isArray(v.kern) && v.kern.length) return "kern";
   if (v.reken && Number.isFinite(v.reken.antwoord)) return "reken";
   if (v.aanwijs && v.aanwijs.afbeelding && Array.isArray(v.aanwijs.gebieden) && v.aanwijs.gebieden.length) return "aanwijs";
   return null;
 }
-const TYPE_VAN_VORM = { matrix: "mc", opties: "mc", kern: "open", paren: "koppel", volgorde: "volgorde", reken: "rekenen", aanwijs: "aanwijs" };
+const TYPE_VAN_VORM = { matrix: "matrix", invul: "invul", meer: "meer", opties: "mc", kern: "open", paren: "koppel", volgorde: "volgorde", reken: "rekenen", aanwijs: "aanwijs" };
 /** Het vraagtype (zie TYPEN in quiz.js) waaronder een losse bankvraag valt. */
 export const typeVanVorm = vorm => TYPE_VAN_VORM[vorm] || null;
-/** Hoeveel toetsitems een bankvraag oplevert (een matrix één per rij). */
-export const itemsPerVraag = v => vormVan(v) === "matrix" ? v.matrix.rijen.length : vormVan(v) ? 1 : 0;
 
 // Het antwoordmodel: de sleutel (officiële bank) of de kernpunten, met de uitleg eronder.
 function modelVan(v) {
@@ -58,17 +64,13 @@ function modelVan(v) {
   return [v.sleutel || kern, v.waarom].filter(Boolean).join("<br><br>");
 }
 
-// Punten eerlijk verdelen over de rijen van een matrixvraag: de rest gaat naar de eerste rijen.
-// Elke rij is een eigen meerkeuzevraag en dus minstens 1 punt waard, anders telt een fout als "Goed. 0 van 0".
-export function verdeelPunten(totaal, n) {
-  const heel = Math.floor(totaal / n), rest = Math.round(totaal - heel * n);
-  return Array.from({ length: n }, (_, i) => Math.max(1, heel + (i < rest ? 1 : 0)));
-}
+// Een optie of matrixrij kan een afbeelding zijn in plaats van (of naast) tekst.
+const optieMetId = (o, i) => typeof o === "string" ? { id: `o${i}`, text: o } : { id: `o${i}`, text: o.tekst || "", beeld: { src: o.src, alt: o.alt || "" } };
 
 function basis(v, bron, extra) {
   return {
     id: v.id, vraag: v.vraagId || v.id, punten: v.punten ?? 1, behaald: null, answer: null,
-    groep: `Les ${v.les_nr} · ${v.onderwerp || "overig"}`, lesNr: v.les_nr ?? null, onderwerp: v.onderwerp || "",
+    groep: v.les_nr == null ? v.onderwerp || "Overig" : `Les ${v.les_nr} · ${v.onderwerp || "overig"}`, lesNr: v.les_nr ?? null, onderwerp: v.onderwerp || "",
     bron, model: modelVan(v), valkuil: v.valkuil || "",
     ...(v.kaart ? { kaart: v.kaart } : {}),
     ...(v.afbeelding ? { afbeelding: v.afbeelding } : {}), ...(Array.isArray(v.afbeeldingen) ? { afbeeldingen: v.afbeeldingen } : {}),
@@ -85,14 +87,17 @@ function basis(v, bron, extra) {
 export function itemsVan(v, mix, bron = "eigen") {
   const vorm = vormVan(v);
   if (vorm === "matrix") {
-    const { kolommen, rijen } = v.matrix;
-    const punten = v.matrix.punten || verdeelPunten(v.punten ?? rijen.length, rijen.length);
-    return rijen.map(([label, goed], i) => {
-      const opts = mix(kolommen.map((text, k) => ({ id: `k${k}`, text })));
-      return basis({ ...v, vraagId: v.id, id: `${v.id}-r${i}`, punten: punten[i] }, bron, {
-        kind: "mc", variant: "antwoord", opts, correct: `k${goed}`, prompt: v.vraag, intro: `<b>${label}</b>`
-      });
-    });
+    const { kolommen, rijen, punten } = v.matrix;
+    const rij = ([label, goed, beeld], i) => ({ id: `r${i}`, label: label || "", goed: [goed].flat(), gewicht: punten?.[i] ?? 1, ...(beeld ? { beeld } : {}) });
+    return [basis(v, bron, { kind: "matrix", prompt: v.vraag, kolommen, rijen: rijen.map(rij),
+      meer: rijen.some(r => Array.isArray(r[1])), antwoord: {} })];
+  }
+  if (vorm === "invul") {
+    return [basis(v, bron, { kind: "invul", prompt: v.vraag, zin: v.invul.tekst, antwoord: {},
+      lijsten: v.invul.lijsten.map((l, i) => ({ id: `l${i}`, goed: `o${l.correct}`, opts: mix(l.opties.map(optieMetId)) })) })];
+  }
+  if (vorm === "meer") {
+    return [basis(v, bron, { kind: "meer", prompt: v.vraag, opts: mix(v.opties.map(optieMetId)), goed: v.correct.map(c => `o${c}`), antwoord: {} })];
   }
   if (vorm === "paren") {
     const paren = v.paren.map((p, i) => ({ id: `p${i}`, term: p.term, oms: p.oms }));
@@ -104,7 +109,7 @@ export function itemsVan(v, mix, bron = "eigen") {
     return [basis(v, bron, { kind: "volgorde", prompt: v.vraag, stappen: v.volgorde, antwoord: start })];
   }
   if (vorm === "opties") {
-    const opts = mix(v.opties.map((text, i) => ({ id: `o${i}`, text })));
+    const opts = mix(v.opties.map(optieMetId));
     return [basis(v, bron, { kind: "mc", variant: "antwoord", prompt: v.vraag, opts, correct: `o${v.correct}` })];
   }
   if (vorm === "kern") {
@@ -136,26 +141,26 @@ const casusBlok = (c, sleutel, punten, letter, n) => ({
 
 /**
  * Alle bruikbare vragen uit de banken, na filteren.
- * @param {{eigen?: object|null, slides?: object|null, officieel?: object|null}} banken
+ * @param {{eigen?: object|null, slides?: object|null, officieel?: object|null, extra?: object|null}} banken
+ *   `extra`: vragen van een andere module, voor het foutenboek.
  * @param {{lessen?: number[], onderwerpen?: string[], bron?: "alles"|"officieel"|"eigen", ids?: string[]|null}} filter
- * @returns {{v: object, bron: string, casus: object|null, sleutel: string|null, n: number, type: string}[]}
+ * @returns {{v: object, bron: string, casus: object|null, sleutel: string|null, type: string}[]}
  */
 export function bankVragen(banken = {}, { lessen = [], onderwerpen = [], bron = "alles", ids = null } = {}) {
   const uit = [];
   // [sleutel, bron, bank]: de sleutel houdt casussen uit verschillende banken uit elkaar.
-  const bronnen = [["eigen", "eigen", banken.eigen], ["slides", "eigen", banken.slides], ["officieel", "officieel", banken.officieel]]
+  const bronnen = [["eigen", "eigen", banken.eigen], ["slides", "eigen", banken.slides], ["officieel", "officieel", banken.officieel], ["extra", "eigen", banken.extra]]
     .filter(([, b, bank]) => bank && (bron === "alles" || bron === b));
   const lesSet = new Set(lessen.map(Number)), ondSet = new Set(onderwerpen), idSet = ids ? new Set(ids) : null;
   for (const [sl, b, bank] of bronnen) {
     const casussen = new Map((bank.casussen || []).map(c => [c.id, c]));
     for (const v of bank.vragen || []) {
-      const n = itemsPerVraag(v);
-      if (!n) continue;
+      if (!vormVan(v)) continue;
       if (lesSet.size && !lesSet.has(Number(v.les_nr))) continue;
       if (ondSet.size && !ondSet.has(v.onderwerp)) continue;
       if (idSet && !idSet.has(v.id)) continue;
       const c = v.casus != null ? casussen.get(v.casus) || null : null;
-      uit.push({ v, bron: b, casus: c, sleutel: c ? `${sl}:${c.id}` : null, n, type: c ? "casus" : typeVanVorm(vormVan(v)) });
+      uit.push({ v, bron: b, casus: c, sleutel: c ? `${sl}:${c.id}` : null, type: c ? "casus" : typeVanVorm(vormVan(v)) });
     }
   }
   return uit;
@@ -165,14 +170,14 @@ export function bankVragen(banken = {}, { lessen = [], onderwerpen = [], bron = 
 export function bankVoorraad(banken, filter) {
   const voorraad = Object.fromEntries(TYPEN.map(t => [t, 0]));
   const lijst = bankVragen(banken, filter);
-  for (const x of lijst) voorraad[x.type] += x.n;
-  return { voorraad, items: lijst.reduce((s, x) => s + x.n, 0), vragen: lijst.length };
+  for (const x of lijst) voorraad[x.type]++;
+  return { voorraad, items: lijst.length };
 }
 
 /** Lesnummers met vragen erin, met het aantal toetsitems per les. */
 export function bankLessen(banken, bron = "alles") {
   const per = new Map();
-  for (const x of bankVragen(banken, { bron })) per.set(Number(x.v.les_nr), (per.get(Number(x.v.les_nr)) || 0) + x.n);
+  for (const x of bankVragen(banken, { bron })) per.set(Number(x.v.les_nr), (per.get(Number(x.v.les_nr)) || 0) + 1);
   return [...per.entries()].filter(([nr]) => Number.isFinite(nr)).sort((a, b) => a[0] - b[0]).map(([nr, n]) => ({ nr, n }));
 }
 
@@ -183,14 +188,15 @@ export function bankOnderwerpen(banken, bron = "alles") {
   return [...gezien.entries()].map(([onderwerp, les]) => ({ onderwerp, les })).sort((a, b) => (a.les || 0) - (b.les || 0));
 }
 
-const NAAM = { casus: "casus", koppel: "koppel", volgorde: "volgorde", rekenen: "reken", aanwijs: "aanwijs", mc: "meerkeuze", open: "open " };
+const NAAM = { casus: "casus", koppel: "koppel", volgorde: "volgorde", rekenen: "reken", aanwijs: "aanwijs", mc: "meerkeuze", open: "open ",
+  matrix: "matrix", meer: "meer-antwoord", invul: "keuzelijst" };
 
 /**
  * Stelt een toets samen.
  * @param {{eigen?: object|null, officieel?: object|null}} banken
  * @param {{n?: number, mix?: object, lessen?: number[], onderwerpen?: string[], bron?: string, ids?: string[]|null,
  *          random?: () => number, weightOf?: (id: string) => number}} opts
- *   `n` telt toetsitems (een matrixvraag telt per rij). `mix` = gewichten per vraagtype (zie MIX_STD).
+ *   `n` telt vragen (elke deelvraag van een casus is er één). `mix` = gewichten per vraagtype (zie MIX_STD).
  * @returns {{items: object[], aanpassing: string[]}}
  */
 export function bouwToets(banken, { n = 20, mix: mIn = {}, lessen = [], onderwerpen = [], bron = "alles", ids = null,
@@ -207,8 +213,8 @@ export function bouwToets(banken, { n = 20, mix: mIn = {}, lessen = [], onderwer
     else los[x.type].push(x);
   }
   const voorraad = Object.fromEntries(TYPEN.map(t => [t, 0]));
-  for (const x of pool) voorraad[x.type] += x.n;
-  const totaal = pool.reduce((s, x) => s + x.n, 0);
+  for (const x of pool) voorraad[x.type]++;
+  const totaal = pool.length;
 
   // Typen zonder voorraad vallen af; hun deel gaat naar meerkeuze en open.
   const m = Object.fromEntries(TYPEN.map(t => [t, Math.max(0, +mIn[t] || 0)]));
@@ -238,20 +244,18 @@ export function bouwToets(banken, { n = 20, mix: mIn = {}, lessen = [], onderwer
   // Een casus past (eventueel ingekort tot de eerste deelvragen) in het budget dat over is.
   const neemCasus = (e, budget) => {
     const vrij = e.vragen.filter(x => !gebruikt.has(x));
-    const neem = [];
-    let som = 0;
-    for (const x of vrij) { if (som + x.n > budget) break; neem.push(x); som += x.n; }
+    const neem = vrij.slice(0, budget);
     if (!neem.length) return 0;
     neem.forEach(x => gebruikt.add(x));
     // Al eerder een deel van deze casus gekozen (ingekort)? Dan erbij, zodat de casus één blok blijft.
     if (e.blok) e.blok.vragen.push(...neem);
     else gekozen.push(e.blok = { vragen: neem, casus: e.casus, sleutel: neem[0].sleutel });
-    return som;
+    return neem.length;
   };
   const neemLos = (x, budget) => {
-    if (gebruikt.has(x) || x.n > budget) return 0;
+    if (gebruikt.has(x) || budget < 1) return 0;
     gebruikt.add(x); gekozen.push({ vragen: [x], casus: null });
-    return x.n;
+    return 1;
   };
 
   const eenheden = gewogen([...casusEenheden.values()], e => e.vragen.reduce((s, x) => s + gewicht(x), 0) / e.vragen.length, random);
@@ -282,7 +286,23 @@ export function bouwToets(banken, { n = 20, mix: mIn = {}, lessen = [], onderwer
   return { items: mix(blokken).flat(), aanpassing };
 }
 
-const VORM_SLEUTELS = ["opties", "kern", "paren", "volgorde", "matrix", "reken", "aanwijs"];
+/**
+ * Stelt een hele toets samen volgens een toetsmatrijs: per onderdeel een eigen aantal en verdeling.
+ * @param {{delen: {naam: string, n: number, module?: string, lessen?: number[], onderwerpen?: string[], mix?: object}[]}} matrijs
+ * @param {(module: string|undefined) => object} bankenVan  De banken bij een onderdeel (undefined = deze module).
+ */
+export function bouwMatrijs(matrijs, bankenVan, { random = Math.random, weightOf } = {}) {
+  const items = [], aanpassing = [];
+  for (const d of matrijs.delen) {
+    const r = bouwToets(bankenVan(d.module), { n: d.n, mix: d.mix, lessen: d.lessen, onderwerpen: d.onderwerpen, random, weightOf });
+    // Een lesnummer van een andere module zegt hier niets; toon dan het onderdeel.
+    for (const it of r.items) items.push({ ...it, deel: d.naam, ...(d.module ? { lesNr: null, groep: `${d.naam} · ${it.onderwerp || "overig"}` } : {}) });
+    aanpassing.push(...(r.items.length ? r.aanpassing : ["geen vragen gevonden"]).map(a => `${d.naam}: ${a}`));
+  }
+  return { items, aanpassing };
+}
+
+const VORM_SLEUTELS = ["opties", "kern", "paren", "volgorde", "matrix", "invul", "reken", "aanwijs"];
 const RICH_TAGS = new Set(["b", "i", "u", "em", "strong", "br", "sup", "sub", "ul", "ol", "li", "p", "table", "thead", "tbody", "tr", "th", "td", "caption"]);
 
 /**
@@ -302,6 +322,8 @@ export function controleerToetsbank(bank, { module, bestaat = () => true, lessen
     if (!a.src.startsWith("data:image/") && !bestaat(a.src)) fout(waar, `afbeelding ${a.src} bestaat niet`);
     if (!isStr(a.alt)) fout(waar, `afbeelding ${a.src} mist een alt-tekst`);
   };
+  // Eén geldig volgnummer, of een lijst met minstens één geldig en geen dubbel.
+  const kolommen = (x, n) => { const l = [x].flat(); return l.length > 0 && new Set(l).size === l.length && l.every(i => Number.isInteger(i) && i >= 0 && i < n); };
   if (!bank || typeof bank !== "object") return { fouten: ["geen object"], waarschuwingen };
   if (module && bank.module !== module) fout("module", `"${bank.module}" ≠ "${module}"`);
   if (!Array.isArray(bank.vragen) || !bank.vragen.length) fout("vragen", "ontbreekt of is leeg");
@@ -332,10 +354,11 @@ export function controleerToetsbank(bank, { module, bestaat = () => true, lessen
     if (!isStr(v.vraag)) fout(w, "vraagtekst ontbreekt");
     if (v.punten !== undefined && !(typeof v.punten === "number" && v.punten > 0)) fout(w, "punten moet een positief getal zijn");
     const vormen = VORM_SLEUTELS.filter(k => v[k] !== undefined);
-    if (vormen.length !== 1) fout(w, vormen.length ? `meer dan één vorm (${vormen.join(", ")})` : "geen vorm (opties, kern, paren, volgorde, matrix, reken of aanwijs)");
+    if (vormen.length !== 1) fout(w, vormen.length ? `meer dan één vorm (${vormen.join(", ")})` : "geen vorm (opties, kern, paren, volgorde, matrix, invul, reken of aanwijs)");
     if (v.opties !== undefined) {
       if (!Array.isArray(v.opties) || v.opties.length < 2) fout(w, "opties: minstens twee");
-      else if (!Number.isInteger(v.correct) || v.correct < 0 || v.correct >= v.opties.length) fout(w, "correct wijst buiten de opties");
+      else if (!kolommen(v.correct, v.opties.length)) fout(w, "correct wijst buiten de opties");
+      for (const o of Array.isArray(v.opties) ? v.opties : []) if (typeof o !== "string") afb(w, o);
     }
     if (v.kern !== undefined && !(Array.isArray(v.kern) && v.kern.length && v.kern.every(isStr))) fout(w, "kern: een lijst kernpunten");
     if (v.paren !== undefined && !(Array.isArray(v.paren) && v.paren.length >= 2 && v.paren.every(p => isStr(p?.term) && isStr(p?.oms)))) fout(w, "paren: minstens twee {term, oms}");
@@ -343,7 +366,14 @@ export function controleerToetsbank(bank, { module, bestaat = () => true, lessen
     if (v.matrix !== undefined) {
       const k = v.matrix?.kolommen, r = v.matrix?.rijen;
       if (!Array.isArray(k) || k.length < 2 || !Array.isArray(r) || !r.length) fout(w, "matrix: kolommen (≥ 2) en rijen nodig");
-      else for (const rij of r) if (!Array.isArray(rij) || !isStr(rij[0]) || !Number.isInteger(rij[1]) || rij[1] < 0 || rij[1] >= k.length) { fout(w, `matrix: rij ${JSON.stringify(rij).slice(0, 60)} klopt niet`); break; }
+      else for (const rij of r) if (!Array.isArray(rij) || !(isStr(rij[0]) || rij[2]) || !kolommen(rij[1], k.length)) { fout(w, `matrix: rij ${JSON.stringify(rij).slice(0, 60)} klopt niet`); break; } else if (rij[2]) afb(w, rij[2]);
+    }
+    if (v.invul !== undefined) {
+      const l = Array.isArray(v.invul?.lijsten) ? v.invul.lijsten : [];
+      const gaten = [...String(v.invul?.tekst ?? "").matchAll(/\{(\d+)\}/g)].map(m => +m[1]);
+      if (!l.length || gaten.length !== l.length || l.some((_, i) => !gaten.includes(i))) fout(w, "invul: elk gat {0}, {1}, … hoort bij precies één lijst");
+      for (const x of l) if (!Array.isArray(x?.opties) || x.opties.length < 2 || !x.opties.every(isStr) || !Number.isInteger(x.correct) || !kolommen(x.correct, x.opties.length)) { fout(w, "invul: elke lijst heeft minstens twee opties en een geldig correct"); break; }
+      tags(w, v.invul?.tekst); kaleTags(w, v.invul?.tekst);
     }
     if (v.reken !== undefined) {
       if (!Number.isFinite(v.reken?.antwoord)) fout(w, "reken: antwoord moet een getal zijn");
@@ -367,7 +397,13 @@ export function controleerToetsbank(bank, { module, bestaat = () => true, lessen
       else casussen.set(v.casus, casussen.get(v.casus) + 1);
     }
     for (const a of v.afbeeldingen || []) afb(w, a);
-    for (const x of [v.vraag, v.waarom, v.valkuil, ...(Array.isArray(v.opties) ? v.opties : [])]) { tags(w, x); kaleTags(w, x); }
+    for (const x of [v.vraag, v.waarom, v.valkuil, ...(Array.isArray(v.opties) ? v.opties.map(o => o?.tekst ?? (typeof o === "string" ? o : "")) : [])]) { tags(w, x); kaleTags(w, x); }
+  }
+  for (const m of bank.toetsmatrijzen || []) {
+    const w = `toetsmatrijs ${m?.id ?? "?"}`;
+    if (!isStr(m?.id) || !isStr(m?.titel)) fout(w, "id en titel nodig");
+    if (!Array.isArray(m?.delen) || !m.delen.length) { fout(w, "delen ontbreekt"); continue; }
+    for (const d of m.delen) if (!isStr(d?.naam) || !(Number.isInteger(d.n) && d.n > 0)) fout(w, "elk onderdeel heeft een naam en een aantal n");
   }
   for (const [id, n] of casussen) if (n < 2) fout(`casus ${id}`, `heeft ${n} ${n === 1 ? "vraag" : "vragen"}; minstens 2`);
   return { fouten, waarschuwingen };

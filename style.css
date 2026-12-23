@@ -1670,6 +1670,41 @@ body.focus .fc-work{grid-template-columns:minmax(0,1fr);max-width:860px;margin:0
 .tt-kterm{flex:1 1 200px;font-weight:600;overflow-wrap:anywhere}
 .tt-sel{min-height:44px;padding:0 10px;border:1px solid var(--tt-rand);border-radius:3px;background:var(--card);color:var(--ink);font:inherit}
 .tt-kjuist{font-size:.84rem;font-weight:600;color:var(--muted)}
+/* Afbeelding als optie of matrixrij: eigen tekeningen hebben een witte achtergrond. */
+.tt-optb{display:block;width:auto;max-width:100%;max-height:150px;background:#fff;border-radius:2px}
+.tt-vink{flex:none;width:22px;height:22px;margin:0 4px;accent-color:var(--accent)}
+label.tt-opt:not(.ok,.no,.dim){cursor:pointer}
+.tt-invul{margin-top:16px;max-width:680px;line-height:3.2;overflow-wrap:anywhere}
+.tt-gat{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 8px;max-width:calc(100% - 8px);margin:0 4px;line-height:1.3;vertical-align:middle}
+.tt-gat .tt-sel{max-width:100%}
+.tt-gat.ok .tt-sel{border-color:var(--good);background:var(--good-soft);opacity:1}
+.tt-gat.no .tt-sel{border-color:var(--bad);background:var(--bad-soft);opacity:1}
+/* Matrix: een tabel als er ruimte is, anders per rij een blok met de keuzes onder elkaar. */
+.tt-mxw{container-type:inline-size;margin-top:16px}
+.tt-mx{border:1px solid var(--line);border-radius:3px;background:var(--card)}
+.tt-mxh{display:none}
+.tt-mxr{padding:10px 12px}
+.tt-mxr+.tt-mxr{border-top:1px solid var(--line)}
+.tt-mxl{font-weight:600;overflow-wrap:anywhere;margin-bottom:4px}
+.tt-mxc{display:flex;align-items:center;gap:10px;min-height:44px;padding:4px 8px;border-radius:3px;cursor:pointer}
+.tt-mxc:hover{background:var(--kop)}
+.tt-mxc input{flex:none;width:20px;height:20px;margin:0;accent-color:var(--accent)}
+.tt-mxc.ok{background:var(--good-soft)}
+.tt-mxc.no{background:var(--bad-soft)}
+.tt-mxm{font-weight:700}
+.tt-mxc.ok .tt-mxm{color:var(--good)}
+.tt-mxc.no .tt-mxm{color:var(--bad)}
+@container (min-width:560px){
+  .tt-mxh,.tt-mxr{display:grid;grid-template-columns:minmax(150px,1.6fr) repeat(var(--k),minmax(0,1fr))}
+  .tt-mxh{background:var(--kop);border-bottom:1px solid var(--line);font-size:.86rem;font-weight:600}
+  .tt-mxh span{padding:8px 6px;text-align:center;overflow-wrap:anywhere;hyphens:auto}
+  .tt-mxr{padding:0}
+  .tt-mxl{margin:0;padding:10px 12px;align-self:center}
+  .tt-mxc{justify-content:center;border-left:1px solid var(--line-zacht);border-radius:0}
+  .tt-mxk{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+}
+.tt-delen{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
+.tt-delen li>.tt-mute{display:block;font-size:.88rem}
 .tt-volg{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:6px;max-width:680px;counter-reset:stap}
 .tt-volg li{display:flex;align-items:center;gap:10px;min-height:48px;padding:4px 6px 4px 10px;border:1px solid var(--line);border-radius:3px;background:var(--card);counter-increment:stap}
 .tt-volg li::before{content:counter(stap);font-family:var(--mono);font-size:.8rem;font-weight:600;color:var(--muted);min-width:1.2em}

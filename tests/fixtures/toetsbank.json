@@ -62,6 +62,18 @@
         "gebieden": [{ "id": "a", "x": 0, "y": 0, "w": 100, "h": 12, "label": "bovenste laag" }, { "id": "b", "x": 0, "y": 40, "w": 100, "h": 20, "label": "middelste laag" }], "correct": "a" } },
     { "id": "fx-q23", "les_nr": 2, "onderwerp": "Celwand", "niveau": "onthouden", "punten": 1,
       "vraag": "Klik op de middelste laag.", "aanwijs": { "afbeelding": { "src": "img/gram-negatief.svg", "alt": "Schets van een celwand in lagen" },
-        "gebieden": [{ "id": "a", "x": 0, "y": 0, "w": 100, "h": 12, "label": "bovenste laag" }, { "id": "b", "x": 0, "y": 40, "w": 100, "h": 20, "label": "middelste laag" }], "correct": "b" } }
+        "gebieden": [{ "id": "a", "x": 0, "y": 0, "w": 100, "h": 12, "label": "bovenste laag" }, { "id": "b", "x": 0, "y": 40, "w": 100, "h": 20, "label": "middelste laag" }], "correct": "b" } },
+    { "id": "fx-q24", "les_nr": 1, "onderwerp": "Labveiligheid", "niveau": "onthouden", "punten": 2,
+      "vraag": "Wat hoort bij je standaardbescherming? (meerdere antwoorden)", "opties": ["Labjas", "Sandalen", "Veiligheidsbril", { "src": "img/gram-negatief.svg", "alt": "Schets van een celwand" }], "correct": [0, 2] },
+    { "id": "fx-q25", "les_nr": 2, "onderwerp": "Pipetteren", "niveau": "begrijpen", "punten": 1,
+      "vraag": "Maak de zin af.", "invul": { "tekst": "Je zuigt op tot de {0} stop en blaast uit tot de {1} stop.", "lijsten": [{ "opties": ["eerste", "tweede"], "correct": 0 }, { "opties": ["eerste", "tweede"], "correct": 1 }] } },
+    { "id": "fx-q26", "les_nr": 2, "onderwerp": "Celwand", "niveau": "begrijpen", "punten": 2,
+      "vraag": "Vink per laag alles aan wat klopt.", "matrix": { "kolommen": ["eiwit", "lipide", "suiker"], "rijen": [["Buitenmembraan", [0, 1, 2]], ["", [2], { "src": "img/gram-negatief.svg", "alt": "Schets van een celwand" }]] } }
+  ],
+  "toetsmatrijzen": [
+    { "id": "fx-m1", "titel": "Kleine proeftoets", "delen": [
+      { "naam": "Veiligheid", "n": 3, "lessen": [1], "mix": { "mc": 2, "meer": 1 } },
+      { "naam": "Van elders", "module": "andere-module", "n": 2, "onderwerpen": ["Gel"], "mix": { "mc": 1 } }
+    ] }
   ]
 }

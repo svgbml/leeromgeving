@@ -68,7 +68,7 @@ async function beantwoordPagina(page) {
   const kaarten = page.locator("#vraag [data-qi]:not(.tt-klaar)");
   for (let k = 0; k < 8 && await kaarten.count(); k++) {
     const kaart = kaarten.first();
-    const opt = kaart.locator(".tt-opt:not([disabled])").first();
+    const opt = kaart.locator("button.tt-opt:not([disabled])").first();
     if (await opt.count()) await opt.click();
     else if (await kaart.locator("[data-actie=toonModel]").count()) {
       await kaart.locator("textarea").fill("Een kort antwoord");
@@ -76,6 +76,7 @@ async function beantwoordPagina(page) {
       await page.locator("[data-qi] [data-actie=vastleggen]").first().click();
     } else if (await kaart.locator("[data-actie=controleer]").count()) {
       if (await kaart.locator("[data-invoer=reken]").count()) await kaart.locator("[data-invoer=reken]").fill("1");
+      if (await kaart.locator(".tt-vink, .tt-mxc input").count()) await kaart.locator(".tt-vink, .tt-mxc input").first().check();
       await kaart.locator("[data-actie=controleer]").click();
     } else if (await kaart.locator(".tt-hit:not([disabled])").count()) await kaart.locator(".tt-hit").first().click();
     else break;

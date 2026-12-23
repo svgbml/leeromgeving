@@ -156,6 +156,43 @@ test("een toets met alleen de officiële vragen, inclusief het puntenmodel van e
   expect(modelGezien, "geen open vraag tegengekomen in de hele toets").toBe(true);
 });
 
+test("een klaargezette toets met meerdere antwoorden, keuzelijsten en een matrix", async ({ page }) => {
+  const bank = JSON.parse(TOETSBANK);
+  bank.toetsmatrijzen = [{ id: "t", titel: "Proeftoets", delen: [
+    { naam: "Deel A", n: 1, onderwerpen: ["Labveiligheid"], mix: { meer: 1 } },
+    { naam: "Deel B", n: 1, onderwerpen: ["Pipetteren"], mix: { invul: 1 } },
+    { naam: "Deel C", n: 1, onderwerpen: ["Celwand"], lessen: [2], mix: { matrix: 1 } }] }];
+  bank.vragen = bank.vragen.filter(v => !v.matrix || v.id === "fx-q26");
+  await metBank(page, JSON.stringify(bank));
+  await kiesModule(page, "de-cel");
+  await page.goto("/#/toets");
+  const breed = () => page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+  const axe = async () => expect((await new AxeBuilder({ page }).analyze()).violations.map(v => `${v.id}: ${v.nodes.length}`)).toEqual([]);
+  await page.locator(".tt-matrijs").getByRole("button", { name: "Start als examen" }).click({ timeout: 15000 });
+  for (let i = 0; i < 3; i++) {
+    if (i) await page.getByRole("button", { name: "Volgende →" }).click();
+    await expect(page.locator(".tt-vink, .tt-gat select, .tt-mx").first()).toBeVisible();
+    await axe();
+    expect(await breed()).toBeLessThanOrEqual(0);
+    if (await page.locator(".tt-vink").count()) {
+      for (const naam of ["Labjas", "Veiligheidsbril"]) await page.getByRole("checkbox", { name: naam }).check();
+    } else if (await page.locator(".tt-mx").count()) {
+      const rijen = page.locator(".tt-mxr");
+      for (const k of [0, 1, 2]) await rijen.nth(0).locator("input").nth(k).check();
+      await rijen.nth(1).locator("input").nth(0).check();   // fout: alleen lipide is goed
+    } else {
+      await page.getByLabel("Keuzelijst 1").selectOption({ label: "eerste" });
+      await page.getByLabel("Keuzelijst 2").selectOption({ label: "tweede" });
+    }
+  }
+  await page.getByRole("button", { name: "Inleveren" }).click();
+  // Matrix: 1 van de 2 punten. Samen 2 + 1 + 1 = 4 van de 5.
+  await expect(page.getByRole("heading", { name: "Terugkoppeling per onderdeel" })).toBeVisible();
+  await expect(page.locator("main")).toContainText("4 van 5 punten");
+  await axe();
+  expect(await breed()).toBeLessThanOrEqual(0);
+});
+
 test("het toetsscherm met het kopje erbij blijft toegankelijk", async ({ page }) => {
   await metBank(page, TOETSBANK);
   await kiesModule(page, MODULE);

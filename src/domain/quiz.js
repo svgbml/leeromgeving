@@ -4,9 +4,11 @@
 import { plain, kort, shuffle, woorden } from "./text.js";
 import { sjablonenVoor, goedGerekend } from "./rekenen.js";
 
-export const MIX_STD = { mc: 45, open: 25, casus: 15, koppel: 8, volgorde: 4, rekenen: 3, aanwijs: 4 };
-export const TYPEN = ["mc", "open", "casus", "koppel", "volgorde", "rekenen", "aanwijs"];
-export const TYPENAAM = { mc: "Meerkeuze", open: "Open vraag", casus: "Casus", koppel: "Koppelen", volgorde: "Volgorde", rekenen: "Rekenen", aanwijs: "Aanwijzen" };
+export const MIX_STD = { mc: 45, open: 25, casus: 15, koppel: 8, volgorde: 4, rekenen: 3, aanwijs: 4, matrix: 12, meer: 5, invul: 5 };
+// De volgorde ligt vast: gedeelde links bewaren de verdeling op plek. Nieuwe types achteraan.
+export const TYPEN = ["mc", "open", "casus", "koppel", "volgorde", "rekenen", "aanwijs", "matrix", "meer", "invul"];
+export const TYPENAAM = { mc: "Meerkeuze", open: "Open vraag", casus: "Casus", koppel: "Koppelen", volgorde: "Volgorde", rekenen: "Rekenen", aanwijs: "Aanwijzen",
+  matrix: "Matrix", meer: "Meerdere antwoorden", invul: "Keuzelijst" };
 export const LETTERS = "ABCDEFGH";
 export const GEEN = "__geenvan__";
 export const VAAG = /^(deel|onderdeel|opgave|overig|algemeen|inleiding|diversen)\b/i;
@@ -95,6 +97,15 @@ export function rangschikAfleiders(alle, b, n = 12, sets = null) {
   return scores.sort((a, c) => c[0] - a[0]).slice(0, n).map(([, id]) => id);
 }
 
+// Deel van de punten, naar beneden afgerond op halve punten zoals de officiële toets ze geeft.
+// Halven tellen exact op, dus sommen krijgen geen afrondingsresten.
+const deelpunten = (deel, punten) => deel >= 1 - 1e-9 ? punten : Math.max(0, Math.floor(deel * punten * 2 + 1e-9) / 2);
+// Bij aanvinken gaat elk fout vinkje van de goede af; anders loont het om alles aan te vinken.
+const vinkjes = (gekozen, goed) => {
+  const raak = gekozen.filter(x => goed.includes(x)).length;
+  return Math.max(0, 2 * raak - gekozen.length) / goed.length;
+};
+
 // Score van een automatisch na te kijken vraag (alles behalve open).
 export function nakijken(it) {
   switch (it.kind) {
@@ -110,6 +121,12 @@ export function nakijken(it) {
     }
     case "rekenen": return goedGerekend(it.invoer, it.antwoordGetal, it.marge, it.eenheid) ? it.punten : 0;
     case "aanwijs": return it.answer === it.doel ? it.punten : 0;
+    case "matrix": {
+      const tot = it.rijen.reduce((s, r) => s + r.gewicht, 0);
+      return deelpunten(it.rijen.reduce((s, r) => s + r.gewicht * vinkjes(it.antwoord?.[r.id] || [], r.goed), 0) / tot, it.punten);
+    }
+    case "meer": return deelpunten(vinkjes(Object.keys(it.antwoord || {}).filter(k => it.antwoord[k]), it.goed), it.punten);
+    case "invul": return deelpunten(it.lijsten.filter(l => it.antwoord?.[l.id] === l.goed).length / it.lijsten.length, it.punten);
     default: return null;
   }
 }
@@ -279,6 +296,8 @@ export function createQuizGenerator({ data, weightOf = () => 1, random = Math.ra
   function buildItems(pool, n, mIn) {
     const p = pool.filter(toetsbaar);
     const m = Object.assign(Object.fromEntries(TYPEN.map(t => [t, 0])), mIn);
+    // Deze vormen bestaan alleen in de toetsbank, niet uit kaarten.
+    for (const t of ["matrix", "meer", "invul"]) m[t] = 0;
     const voorraad = typeVoorraad(p);
     const aanpassing = [];
     // Typen zonder voorraad vallen af; hun deel gaat naar meerkeuze en open.
