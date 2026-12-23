@@ -254,7 +254,17 @@ export default {
     acties(main, {
       open: async el => { await kiesModule(el.dataset.id); document.getElementById("module").value = el.dataset.id; ga(el.dataset.naar); },
       alle: () => { app.flash = null; ga("flashcards", { modus: "alle" }); },
-      datum: el => { zetToetsdatum(el.dataset.id, el.value); toast(el.value ? "Toetsdatum opgeslagen" : "Toetsdatum verwijderd"); ga("vandaag"); },
+      // Een datumveld meldt elke tussenstand die een geldige datum vormt: typ je 10-02-2026, dan
+      // is 10-02-0002 onderweg ook even "af". Opnieuw tekenen haalt het veld dan onder je vingers
+      // vandaan. Dus: wel meteen bewaren, pas opnieuw tekenen als je het veld verlaat.
+      datum: el => {
+        zetToetsdatum(el.dataset.id, el.value);
+        const af = () => { toast(el.value ? "Toetsdatum opgeslagen" : "Toetsdatum verwijderd"); ga("vandaag"); };
+        if (document.activeElement !== el) return af();
+        if (el.dataset.wacht) return;
+        el.dataset.wacht = "1";
+        el.addEventListener("blur", af, { once: true });
+      },
       plan: el => { const p = prog(el.dataset.id); p.limiet = +el.dataset.n; bewaar(el.dataset.id); if (el.dataset.id === app.mod.id) app.flash = null; toast(`Daglimiet op ${el.dataset.n} gezet`); ga("vandaag"); },
       klap: el => {
         const open = el.getAttribute("aria-expanded") !== "true";
