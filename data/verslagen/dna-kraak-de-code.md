@@ -4014,17 +4014,27 @@ Er zijn verschillende manieren om dezelfde verwantschappen in een boom weer te g
 
 ### **Clades**
 
-  - Een clade, ook monofyletische groep genaamd, is een groep organismen die één voorouder en álle nakomelingen daarvan omvat
-  - Polyfyletisch: een groep die de meest recente gemeenschappelijke voorouder van die organismen níet omvat
-  - Parafyletisch: een groep die wel de meest recente gemeenschappelijke voorouder van al haar leden omvat, maar niet alle nakomelingen van die voorouder
+Een **clade** is een groep die één voorouder omvat én alle nakomelingen daarvan. Zo'n groep heet ook monofyletisch. Twee andere groeperingen lijken erop, maar zijn het niet.
+
+![Drie keer dezelfde boom met tips A tot en met E. Monofyletisch: A, B en C samen. Parafyletisch: C, D en E, waarbij A en B ontbreken. Polyfyletisch: A en D, twee losse takken.](img/figuren/dna-les13-clades.svg =984x308)
+*Dezelfde boom, drie groeperingen. Alleen de eerste is een clade. Eigen figuur.*
+
+| Groep | Zit de gemeenschappelijke voorouder erin? | Zitten alle nakomelingen erin? |
+| :- | :- | :- |
+| {groen:Monofyletisch} | Ja | Ja |
+| {oranje:Parafyletisch} | Ja | {rood:Nee} |
+| {rood:Polyfyletisch} | {rood:Nee} | — |
 
 > [!KERN] Twee vragen, drie termen
-> De drie termen onderscheiden zich dus langs twee vragen. Zit de gemeenschappelijke voorouder erin? Nee: {rood:polyfyletisch}. Ja, en zitten alle nakomelingen erin? Ja: {groen:monofyletisch}. Nee: {oranje:parafyletisch}.
+> Zit de gemeenschappelijke voorouder er niet in, dan is het {rood:polyfyletisch} en houdt het op. Zit hij er wél in, dan beslist de tweede vraag: alle nakomelingen erbij is {groen:monofyletisch}, een paar missen is {oranje:parafyletisch}.
 
-Het collapsen of prunen van clades is gebruikelijke praktijk om een fylogenie makkelijker interpreteerbaar te maken; de les toont een complete boom met uitgestorven soorten tegenover een gecollapste boom zonder.
+> [!VOORBEELD] Het klassieke voorbeeld
+> "Reptielen" zonder de vogels is parafyletisch: de gemeenschappelijke voorouder zit erin, maar één tak nakomelingen, de vogels, is eruit gelaten. "Dieren die kunnen vliegen" is polyfyletisch: vleermuizen en vogels delen geen vliegende voorouder.
 
-> [!LET OP]
-> Let op de spelling in de slides: daar staat Monopheletic, Parapheletic en Polypheletic. De correcte spelling is monofyletisch, parafyletisch en polyfyletisch, in het Engels monophyletic, paraphyletic en polyphyletic.
+Clades collapsen of prunen is gewoon gebruik om een grote boom leesbaar te houden.
+
+> [!LET OP] Spelling in de slides
+> Daar staat Monopheletic, Parapheletic en Polypheletic. Het is monofyletisch, parafyletisch en polyfyletisch, in het Engels monophyletic, paraphyletic en polyphyletic.
 
 ### **Sister group, outgroup en de root**
 
@@ -4069,18 +4079,19 @@ Bootstrap-waarden ondersteunen de topologie. Ze geven aan hoeveel van de data de
 
 Het scenario uit de les: twee datasets kunnen dezelfde boom opleveren. Welke van de twee is betrouwbaarder? Dat kun je niet aan de boom zien; bootstrap vertelt het je.
 
-#### **Hoe het werkt: sampling with replacement**
+#### **Hoe het werkt: trekken met teruglegging**
 
-Bootstrapping is steekproeven nemen met teruglegging. Met replacement betekent hier dat je dezelfde positie meer dan één keer kunt uitkiezen. De procedure:
+![Drie stappen: de echte alignment met vijf posities, een nieuwe set waarin positie 2 twee keer is getrokken en positie 3 ontbreekt, en een stapel bomen waarvan er 87 van de 100 dezelfde groepering geven.](img/figuren/dna-les13-bootstrap.svg =984x348)
+*Bootstrapping: steeds opnieuw trekken uit je eigen data en kijken hoe vaak dezelfde boom eruit komt. Eigen figuur.*
 
-1.  Kies een willekeurige nucleotidepositie uit de oorspronkelijke dataset; die vormt de eerste positie van de bootstrap-dataset
-2.  Kies opnieuw een willekeurige positie; die vormt de tweede positie
-3.  Ga door tot je een nieuwe dataset van dezelfde grootte hebt
-4.  Maak van die nieuwe dataset een boom
-5.  Herhaal het resamplen en bomen maken, duizenden keren
+1.  Trek een willekeurige positie uit je alignment; die wordt de eerste positie van je nieuwe set
+2.  Trek opnieuw, uit de volledige oorspronkelijke set
+3.  Ga door tot je nieuwe set even groot is als het origineel
+4.  Bouw daar een boom van
+5.  Herhaal dat duizenden keren
 
-> [!KERN] Waarom met teruglegging?
-> Zou je zonder teruglegging werken, dan eindig je met precies dezelfde data, alleen in een andere volgorde. Dan zou elke replicaat dezelfde boom geven en meet je niets.
+> [!KERN] Waarom mét teruglegging?
+> Zonder teruglegging trek je uiteindelijk precies dezelfde posities, alleen in een andere volgorde. Elke replicaat zou dan dezelfde boom geven en je meet niets. Juist doordat sommige posities dubbel meetellen en andere wegvallen, zie je hoe gevoelig je boom is voor welke posities je toevallig hebt.
 
 #### **De uitkomst lezen**
 
@@ -4122,26 +4133,24 @@ Dus je kijkt bij de relevante node: staat er een speciatie-gebeurtenis, dan {bla
 ![Genboom: een voorouderlijk gen splitst bij knooppunt P in twee takken. De bovenste tak splitst bij knooppunt Q in mens gen-A en muis gen-A, de onderste tak bij knooppunt R in mens gen-B en muis gen-B.](img/toets/dna-kraak-de-code/l1112-genboom-duplicatie.svg =640x341)
 *P is een genduplicatie, Q en R zijn soortsplitsingen. Mens gen-A en muis gen-A zijn ortholoog; gen-A en gen-B zijn paraloog. Eigen figuur.*
 
-#### **De geboorte van genfamilies**
+#### **Wat er na een genduplicatie kan gebeuren**
 
-Genfamilies worden gevormd door genduplicaties. Alle genen komen uit genduplicaties, en genen die een gemeenschappelijke voorouder én gerelateerde functies delen, worden in genfamilies gegroepeerd.
+Genfamilies ontstaan door genduplicatie. Wat er daarna met de tweede kopie gebeurt, kan vier kanten op.
 
-Na een duplicatie kan er volgens de slidetekst een van drie dingen gebeuren:
+![Vier panelen: gene redundancy met twee keer dezelfde functie, gene copy loss met een pseudogen, neofunctionalisatie met een nieuwe functie, en subfunctionalisatie waarbij de oude taak over twee kopieën verdeeld raakt.](img/figuren/dna-les13-na-duplicatie.svg =642x650)
+*Vier mogelijke uitkomsten na een genduplicatie. Eigen figuur.*
 
-1.  Beide kopieën houden dezelfde functie, nuttig als hoge expressie van het gen nodig is
-2.  Één kopie wordt inactief door mutaties
-3.  Één kopie muteert en neemt een nieuwe functie aan
+| Uitkomst | Wat er gebeurt |
+| :- | :- |
+| Gene redundancy | Beide kopieën blijven hetzelfde doen; nuttig als je veel van dat eiwit nodig hebt |
+| Gene copy loss | Eén kopie wordt gedeleteerd of een pseudogen; je bent terug bij de oude situatie |
+| Neofunctionalisatie | Eén kopie verzamelt mutaties en krijgt een nieuwe functie |
+| Subfunctionalisatie | Elke kopie houdt een deel van de oude taak; samen doen ze nog het hele werk |
 
-De figuur die de les gebruikt, Canestro et al. 2013 Figuur 2, noemt er echter vier. De vierde is subfunctionalisatie: elke kopie verliest een deel van de oorspronkelijke functie, maar samen voeren ze nog de volledige functie van het voorouderlijke gen uit. De vier namen zoals de figuur ze geeft:
+> [!LET OP] Drie of vier?
+> De slidetekst noemt er drie en laat subfunctionalisatie weg; de bijbehorende figuur noemt er vier. Vraagt de toets om drie, geef de drie uit de tekst. Is de vraag open, noem dan alle vier.
 
-  - Gene redundancy: beide kopieën blijven in wezen onveranderd en functioneel redundant
-  - Gene copy loss: een van de kopieën wordt uit het genoom gedeleteerd of gepseudogeniseerd, waarmee de oorspronkelijke situatie wordt herstelt
-  - Neofunctionalisatie: een kopie accumuleert mutaties in de coderende sequentie of de bijbehorende regulatoire elementen, en verwerft daarmee nieuwe genfuncties
-  - Subfunctionalisatie: elke kopie verliest een deel van de oorspronkelijke functie, maar samen voeren ze de volledige functie uit
-
-Kun je er maar drie noemen, geef dan de drie uit de slidetekst; krijg je de vraag open gesteld, dan is subfunctionalisatie de vierde die het antwoord completeert.
-
-Het voorbeeld in de les: alle geurreceptoren in zes soorten geleedpotigen zijn ontstaan uit één voorouderlijk geurreceptorgen. Daarin zie je beide relaties tegelijk: de receptoren van verschillende soorten zijn onderling orthologen, de receptoren binnen één soort zijn paralogen.
+Het voorbeeld uit de les: alle geurreceptoren in zes soorten geleedpotigen komen uit één voorouderlijk receptorgen. Daarin zie je beide relaties tegelijk: receptoren van verschillende soorten zijn onderling {blauw:orthologen}, receptoren binnen één soort zijn {paars:paralogen}.
 
 ### **Een fylogenetische boom bouwen**
 
@@ -4208,6 +4217,42 @@ De logica van die eerste boom in stap 3 is het aardigste deel van deze pijplijn:
 30. Waarom maak je in stap 3 al een boom, voordat de definitieve analyse klaar is?
 31. Waaraan herken je een problematische sequentie in die eerste boom?
 32. Wat is een supermatrix?
+
+> [!VRAAG] Klaar? Kijk jezelf na
+> [ANTWOORD]
+>
+> 1.  Op moleculaire data, zoals DNA- of eiwitsequenties, of op morfologische data.
+> 2.  Een reeks organismen, populaties, cellen of genen die door voorouder-nakomelingrelaties verbonden zijn. Een lineage splitst bij soortvorming of bij genduplicatie.
+> 3.  In substituties per site, en dat correleert met verstreken evolutionaire tijd.
+> 4.  De tips zijn de huidige organismen of sequenties; de nodes zijn de splitsingsgebeurtenissen.
+> 5.  De meest recente gemeenschappelijke voorouder van alle taxa in de boom: de wortel.
+> 6.  Monofyletisch: de voorouder plus alle nakomelingen. Parafyletisch: de voorouder, maar niet alle nakomelingen. Polyfyletisch: de gemeenschappelijke voorouder zit er niet in.
+> 7.  Zit de gemeenschappelijke voorouder erin? En zo ja, zitten alle nakomelingen erin?
+> 8.  Om een grote boom leesbaar te houden.
+> 9.  Twee clades die elkaars naaste verwant zijn.
+> 10. Een organisme dat je als referentie meeneemt om de wortel te bepalen. Het moet buiten je studiegroep vallen: bestudeer je katten, neem dan bijvoorbeeld een hond.
+> 11. Zonder wortel weet je niet welke kant de tijd op loopt, en dus ook niet wie van wie afstamt.
+> 12. Tijd loopt van de wortel naar de tips; een boom toont verwantschap en geen vooruitgang; en takken om een knoop draaien verandert niets.
+> 13. Omdat alle tips even oud zijn: ze zijn allemaal nu. De volgorde van links naar rechts is alleen een tekenkeuze.
+> 14. De takstructuur, dus het patroon van verwantschap. Rotatie op een interne node verandert de topologie niet.
+> 15. Hoeveel van de data die groepering ondersteunt, uitgedrukt als percentage tussen 1 en 100.
+> 16. Dat je dezelfde positie meer dan één keer kunt trekken. Zonder teruglegging krijg je elke keer dezelfde data terug en meet je niets.
+> 17. Trek een willekeurige positie, trek opnieuw, ga door tot de set even groot is, bouw er een boom van, en herhaal dat duizenden keren.
+> 18. Dat de helft van de nieuwe datasets een boom met die groepering oplevert. Dat is zwakke steun.
+> 19. Niet aan de boom zelf; daarvoor kijk je naar de bootstrapwaarden.
+> 20. In 2010 werd cholera na de aardbeving opnieuw in Haïti geïntroduceerd. In 2016 erkende de VN een rol van haar vredestroepen uit Nepal daarin.
+> 21. Dat de isolaten uit Haïti en Nepal een meest recente gemeenschappelijke voorouder delen. De boom is gebaseerd op 752 SNPs uit 34 volledige genomen.
+> 22. Parsimony-informatief betekent dat een SNP onderscheid maakt tussen mogelijke topologieën. Homoplasie is dezelfde verandering die onafhankelijk op twee plekken in de boom ontstaat.
+> 23. Dat bijna alle informatieve karakters in één boom passen, dus dat de conclusie stevig staat.
+> 24. Genen met een gemeenschappelijke voorouder. De twee vormen zijn orthologen (ontstaan bij soortvorming) en paralogen (ontstaan bij genduplicatie).
+> 25. Je kijkt wat er bij de gedeelde knoop gebeurde. Een soortsplitsing geeft orthologen, een duplicatie binnen dezelfde soort geeft paralogen.
+> 26. Door genduplicatie: genen met een gemeenschappelijke voorouder en verwante functies horen in één familie.
+> 27. Gene redundancy, gene copy loss, neofunctionalisatie en subfunctionalisatie.
+> 28. Bij neofunctionalisatie krijgt één kopie een nieuwe functie erbij. Bij subfunctionalisatie verdelen de twee kopieën de oude functie onder elkaar.
+> 29. Homologen zoeken met all-against-all-vergelijkingen, die aligneren tot een MSA, daar een eerste boom van maken als controle, de MSA filteren, en de orthologen concateneren tot een supermatrix voor de uiteindelijke analyse.
+> 30. Als controle op je eigen dataset: zo zie je of er sequenties tussen zitten die er niet thuishoren.
+> 31. Aan een ongewoon lange tak.
+> 32. De aan elkaar geplakte alignments van alle orthologe genen, die je samen analyseert om de soortfylogenie af te leiden.
 
 ### **Bronnen bij Les 13**
 
