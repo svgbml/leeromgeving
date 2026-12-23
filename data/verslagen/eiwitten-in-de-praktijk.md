@@ -3952,6 +3952,12 @@ The summed effect of EPSPs and IPSPs determines whether an axon hillock will rea
 
 ### Eisen aan een afweersysteem en de eerste verdedigingslinie
 
+![Drie stappen: barrières zoals huid en slijmvlies, daarna de aangeboren afweer met fagocyten en NK-cellen, en ten slotte de adaptieve afweer met T- en B-cellen.](img/figuren/prak-figuren-afweerlinies.svg =984x348)
+*De drie linies. Elke volgende is langzamer op gang, maar gerichter. Eigen figuur.*
+
+> [!KERN] Snel of precies
+> De afweer moet twee dingen tegelijk: meteen reageren én precies de juiste indringer raken. Dat gaat niet in één systeem. De aangeboren afweer is er direct maar grof, de adaptieve is traag maar specifiek en onthoudt wat ze eerder zag.
+
 > [!KERN]
 > Het afweersysteem moet lichaamseigen van lichaamsvreemd onderscheiden, snel reageren en ziekteverwekkers opruimen. De eerste linie bestaat uit barrières.
 
@@ -4023,6 +4029,12 @@ Dit verklaart een bekend probleem: een antilichaam dat in ELISA goed werkt, kan 
 
 ### Adaptieve afweer: T-cellen
 
+![Links T-cellen die cel tot cel werken: een helper-T-cel die anderen aanzet en een cytotoxische T-cel die een zieke cel doodt. Rechts een plasmacel die antilichamen afgeeft die aan bacteriën plakken.](img/figuren/prak-figuren-t-cel-of-b-cel.svg =642x348)
+*De twee takken van de adaptieve afweer. Eigen figuur.*
+
+> [!TIP] Cellulair of humoraal
+> T-cellen moeten de andere cel aanraken: cellulaire afweer. B-cellen sturen antilichamen op pad die hun werk ook op afstand doen: humorale afweer. Zit de indringer ín een cel, dan heb je T-cellen nodig; zweeft hij vrij rond, dan volstaan antilichamen.
+
 > [!KERN]
 > Cytotoxische T-cellen doden geïnfecteerde cellen die een vreemd peptide op MHC I tonen; T-helpercellen herkennen MHC II op antigeenpresenterende cellen en sturen de rest aan.
 
@@ -4051,6 +4063,9 @@ De hoofdregel is: eiwitten die in de cel gemaakt zijn, komen op MHC I; eiwitten 
 > 2. Waarom ontsnapt een cel zonder MHC I toch niet altijd aan de afweer?
 
 ### Adaptieve afweer: B-cellen en antilichamen
+
+![Een Y-vormig antilichaam. Aan de twee bovenste uiteinden zit het variabele deel dat op het antigeen past; de stam is het constante deel.](img/figuren/prak-figuren-antilichaam.svg =960x240)
+*De vorm verklaart de functie: twee identieke armen om hetzelfde antigeen twee keer vast te pakken, en één stam waaraan afweercellen het antilichaam herkennen. Eigen figuur.*
 
 > [!KERN]
 > Een B-cel die zijn antigeen bindt en hulp krijgt van een T-helpercel, deelt en wordt plasmacel (maakt antilichamen) of geheugencel.
