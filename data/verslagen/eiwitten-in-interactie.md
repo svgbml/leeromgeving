@@ -117,6 +117,12 @@ Ondervoeding (malnutritie) is het niet binnenkrijgen van voldoende voeding. Een 
 
 ### Vertering
 
+![Een keten van mond, slokdarm, maag, dunne darm en dikke darm, met pancreas en lever als zijtak die enzymen, bicarbonaat en gal aan de dunne darm leveren.](img/figuren/int-figuren-spijsvertering.svg =960x340)
+*De route door het spijsverteringskanaal. Pancreas en lever liggen er niet in, maar leveren eraan. Eigen figuur.*
+
+> [!KERN] Waar gebeurt wat
+> In de maag begint de eiwitvertering, in de dunne darm gebeurt bijna al het werk, en de dikke darm wint vooral water terug. Opname vindt bijna helemaal in de dunne darm plaats.
+
 > [!KERN]
 > Voedsel wordt in vier stappen verwerkt: ingestie, digestie, absorptie en eliminatie. De chemische vertering is hydrolyse door enzymen; de meeste vertering en opname gebeurt in de dunne darm.
 
@@ -1102,6 +1108,12 @@ ATP is een hernieuwbare bron: het wordt opnieuw gemaakt door een fosfaatgroep aa
 
 ### Enzymen
 
+![Een energiediagram met twee krommen. De rode kromme zonder enzym heeft een hoge piek, de groene met enzym een veel lagere. Begin- en eindniveau zijn in beide gevallen gelijk.](img/figuren/int-figuren-activeringsenergie.svg =960x290)
+*Een enzym verlaagt de activeringsenergie. Het verandert niets aan ΔG, dus ook niets aan de ligging van het evenwicht. Eigen figuur.*
+
+> [!LET OP] Een enzym maakt een reactie niet mogelijk
+> Het maakt hem alleen sneller. Een reactie met een positieve ΔG gaat ook met enzym niet vanzelf; die moet gekoppeld worden aan een reactie die energie levert.
+
 > [!KERN]
 > Enzymen verlagen de activeringsenergie en versnellen zo reacties, zonder de ΔG of het evenwicht te veranderen. Temperatuur, pH, cofactoren en remmers beïnvloeden hun werking.
 
@@ -1154,6 +1166,17 @@ Cofactoren zijn niet-eiwit-helpers van een enzym. Ze kunnen anorganisch zijn, zo
 > **Aanvulling.** Dat verklaart waarom een tekort aan een vitamine of mineraal zich uit als het uitvallen van een hele reeks enzymreacties.
 
 #### Competitieve en niet-competitieve remming
+
+![Links een remmer die op de actieve plaats van het enzym zit zodat het substraat er niet bij kan, rechts een remmer die elders bindt en de vorm van het enzym verandert.](img/figuren/int-figuren-remming.svg =642x368)
+*Waar de remmer bindt, bepaalt wat er met Km en Vmax gebeurt. Eigen figuur.*
+
+| | Bindt aan | Vmax | Km |
+| :- | :- | :- | :- |
+| Competitief | De actieve plaats | Blijft gelijk | {rood:Omhoog} |
+| Niet-competitief | Een andere plek | {rood:Omlaag} | Blijft gelijk |
+
+> [!TIP] Waarom dat zo uitpakt
+> Een competitieve remmer verlies je door er genoeg substraat tegenaan te gooien, dus Vmax haal je nog steeds; je hebt er alleen meer substraat voor nodig, en dat zie je terug in een hogere Km. Een niet-competitieve remmer haal je er met substraat niet af, dus het maximum zelf zakt.
 
 Een competitieve remmer bindt in de actieve plaats en concurreert dus met het substraat. Een niet-competitieve remmer bindt ergens anders op het enzym, waardoor het enzym van vorm verandert en de actieve plaats minder effectief wordt.
 
@@ -1309,6 +1332,9 @@ Een competitieve remmer kun je wegconcurreren met extra substraat, een niet-comp
 De volledige aerobe afbraak van glucose: glycolyse, pyruvaatoxidatie, citroenzuurcyclus en oxidatieve fosforylering, met de ATP-balans en de stoffen die de keten verstoren. **Toetsdeel:** LU1, deeltoets 1.
 
 ### Celademhaling
+
+![Vier stappen: glycolyse in het cytosol, oxidatieve decarboxylering en de citroenzuurcyclus in de matrix, en de oxidatieve fosforylering in het binnenmembraan, elk met hun opbrengst.](img/figuren/int-figuren-celademhaling-overzicht.svg =654x692)
+*De vier stappen en wat ze opleveren. De eerste drie leveren vooral dragers; pas de vierde levert het meeste ATP. Eigen figuur.*
 
 > [!KERN]
 > Celademhaling oxideert glucose stap voor stap tot CO₂ en vangt de vrijkomende energie op in ATP. Elektronen gaan daarbij via NAD⁺ en FAD naar zuurstof.
@@ -1570,6 +1596,9 @@ De pentosefosfaatroute (PPP) loopt in het cytosol, parallel aan de glycolyse, en
 > **Aanvulling.** Daardoor kan de cel de verhouding NADPH tot ribose-5-fosfaat aanpassen aan wat ze op dat moment nodig heeft.
 
 #### Verschil tussen NADH en NADPH
+
+![Links NADH, dat uit de afbraak komt en naar de elektronentransportketen gaat om ATP te maken. Rechts NADPH, dat uit de pentosefosfaatroute komt en wordt gebruikt om op te bouwen.](img/figuren/int-figuren-nadh-of-nadph.svg =642x348)
+*Chemisch bijna identiek, maar de cel houdt ze gescheiden voor twee verschillende taken. Eigen figuur.*
 
 Chemisch verschillen ze maar in één fosfaatgroep, maar ze hebben een andere taak. NADH gaat naar de elektronentransportketen voor ATP-productie (katabolisme). NADPH levert reductiekracht voor biosynthese en voor de bescherming tegen oxidatieve stress (anabolisme).
 
