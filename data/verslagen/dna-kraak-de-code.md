@@ -1899,7 +1899,12 @@ Bronnen die op de slides worden aangehaald: Addgene, Plasmids 101 over TOPO clon
 
 ### **Waar de les over gaat**
 
-Het principe van DNA-sequencing, toegespitst op Sanger. Dit is de eerste les van toetsonderdeel 2.
+Tot nu toe keek je op een gel of je insert de juiste **lengte** had. Dat zegt niets over de **volgorde** van de basen. Sequencing leest die volgorde letter voor letter, en dat is de enige manier om zeker te weten dat je construct klopt.
+
+Deze les gaat over Sanger-sequencing: hoe het werkt, hoe je de uitslag leest en waar de grenzen liggen. Het is de eerste les van toetsonderdeel 2.
+
+> [!NUT] Waarom je dit altijd doet na een PCR
+> Een polymerase maakt soms een fout. Eén verkeerde base kan een aminozuur veranderen of een stopcodon maken. Op een gel zie je daar niets van; in de sequentie wel.
 
 ### **Van Sanger naar NGS: de context**
 
@@ -1920,63 +1925,112 @@ Deze technologie is niet verder ontwikkeld, onder meer vanwege de toxiciteit van
 
 ### **Het principe van Sanger-sequencing**
 
-Sanger is de chain termination method uit 1977. DNA-polymerase synthetiseert DNA, en in de reactiemix zitten zowel dNTPs als ddNTPs, met meer dNTPs dan ddNTPs.
+Sanger bedacht in 1977 een slimme truc. Laat DNA-polymerase een nieuwe streng maken, maar zorg dat de synthese af en toe **willekeurig stopt**. Doe je dat vaak genoeg, dan krijg je fragmenten van elke mogelijke lengte, en de laatste base van elk fragment verraadt welke base op die positie staat.
 
-Zodra er een ddNTP wordt ingebouwd stopt de DNA-synthese, omdat er geen 3'-OH-groep aanwezig is om de volgende fosfodiesterbinding te maken. Elk ddNTP is gelabeld om aan te geven of het A, T, C of G is.
+#### **Het ddNTP is de stopknop**
 
-Zo ontstaan extensieproducten van alle mogelijke lengtes, elk eindigend op een ddNTP aan het 3'-uiteinde. Het label van dat ddNTP vertelt welk nucleotide op die positie zit.
+![Twee nucleotiden naast elkaar: het dNTP heeft een 3'-OH waaraan de volgende base kan binden, het ddNTP heeft daar alleen een H.](img/figuren/dna-les06-ddntp.svg =642x328)
+*Een ddNTP mist de 3'-OH-groep, dus de keten kan niet verder. Schematisch, eigen figuur.*
 
-#### **Wat je nodig hebt voor de reactie**
+Een polymerase maakt een fosfodiesterbinding tussen het 3'-OH van de laatste base en het fosfaat van de volgende. Een **dideoxynucleotide (ddNTP)** heeft op die plek geen OH maar een H. Er is dus geen haakje meer, en de keten stopt.
+
+In de mix zitten veel dNTP's en weinig ddNTP's. Het polymerase pakt meestal een gewone base, maar nu en dan een terminator. Elk ddNTP draagt zijn eigen fluorescente kleurstof, zodat de kleur van het laatste nucleotide zegt of het A, C, G of T was.
+
+![Drie stappen: de mix met veel dNTP's en weinig ddNTP's, de synthese vanaf één primer, en fragmenten van elke lengte die elk op een ddNTP eindigen.](img/figuren/dna-les06-sanger-principe.svg =984x328)
+*Sanger-sequencing in drie stappen. Eigen figuur.*
+
+#### **Wat er in de reactie gaat**
 
   - DNA-template
   - DNA-polymerase
-  - dNTPs
-  - ddNTPs als terminator
-  - Eén primer: forward óf reverse, nooit allebei
+  - dNTP's
+  - ddNTP's als terminator
+  - **Eén** primer: forward óf reverse, nooit allebei
   - Buffer
 
-Oorspronkelijk werden vier aparte reacties opgezet, elk met één soort ddNTP. Let op: de ddNTPs zelf waren daarbij niet gelabeld. Het radioactieve label zat op een van de dNTPs, in het originele artikel van Sanger uit 1977 \[alfa-32P\]dATP, of op het 5'-uiteinde van de primer; daardoor werd elk extensieproduct radioactief, en de baan op de gel vertelde welk ddNTP de keten had afgebroken. Tegenwoordig krijgen ddATP, ddCTP, ddGTP en ddTTP elk een eigen fluorochroomlabel, zodat alles in één reactie kan.
+#### **Waarom Sanger geen PCR is**
 
-Belangrijk verschil met PCR: Sanger-sequencing geeft géén exponentiële toename van het aantal DNA-moleculen, en de gevormde moleculen kunnen niet als template dienen. Alleen het oorspronkelijk toegevoegde template wordt gebruikt. Daarom moet je een grote hoeveelheid template toevoegen, bijvoorbeeld een PCR-product.
+![Links PCR met twee primers waarbij het aantal producten verdubbelt, rechts Sanger met één primer waarbij er per cyclus één product bij komt.](img/figuren/dna-les06-pcr-vs-sanger.svg =642x308)
+*Met één primer groeit het aantal producten lineair, niet exponentieel. Eigen figuur.*
+
+| | PCR | Sanger |
+| :- | :- | :- |
+| Primers | Twee, naar elkaar toe | Eén |
+| Groei | Exponentieel: 2ⁿ | Lineair: één erbij per cyclus |
+| Dient het product als template? | Ja | {rood:Nee} |
+| Gevolg | Weinig startmateriaal volstaat | Je moet veel template toevoegen, bijvoorbeeld een PCR-product |
+
+> [!LET OP] De oude methode zag er anders uit
+> Vroeger zette je **vier aparte reacties** op, elk met één soort ddNTP. Die ddNTP's waren toen niet gelabeld: het radioactieve label zat op een van de dNTP's (in Sangers artikel uit 1977 \[alfa-32P\]dATP) of op het 5'-uiteinde van de primer. De baan op de gel vertelde dus welke base het was. Tegenwoordig heeft elk ddNTP zijn eigen kleur en kan alles in één reactie.
 
 ### **De zes stappen van Big-Dye Sanger-sequencing**
 
-1.  PCR-amplificatie — levert een hoge DNA-concentratie om de sequencing mee te starten
-2.  PCR clean-up — verwijdert primers die tijdens de amplificatie niet ingebouwd zijn
-3.  Cycle sequencing — de eigenlijke Sanger-reactie met de verschillend fluorochroom-gelabelde ddNTPs
-4.  Sequencing clean-up — verwijdert niet-ingebouwde ddNTPs, zout en andere verontreinigingen
-5.  Capillaire elektroforese — elke reactie wordt gescheiden om de sequentie op enkel-nucleotideresolutie te krijgen; maximaal 96 capillairen per instrument
-6.  Data-analyse — base-call-bestand analyseren met de software
+| Stap | Wat je doet | Waarom |
+| :- | :- | :- |
+| 1. PCR-amplificatie | Je maakt veel kopieën van je doel | Sanger verbruikt template zonder het te vermeerderen |
+| 2. PCR clean-up | Je haalt overgebleven primers en dNTP's weg | Oude primers zouden ook in de sequencingreactie starten |
+| 3. Cycle sequencing | De eigenlijke Sanger-reactie met gekleurde ddNTP's | Hier ontstaan de fragmenten van elke lengte |
+| 4. Sequencing clean-up | Je haalt vrije ddNTP's en zout weg | Vrije kleurstof geeft grote pieken aan het begin |
+| 5. Capillaire elektroforese | Scheiden op lengte, tot 96 capillairen tegelijk | Eén base verschil moet zichtbaar zijn |
+| 6. Data-analyse | De software bepaalt de basen | Van signaal naar sequentie |
+
+> [!TIP] Waar het meestal misgaat
+> De twee clean-ups worden het vaakst overgeslagen en veroorzaken de meeste slechte reads. Overgebleven primers geven dubbele sequenties, vrije kleurstof geeft rommel in de eerste basen.
 
 ### **Het electroferogram**
 
-Elk fluorochroom zendt bij excitatie door de laser licht uit met een andere golflengte. Daardoor worden alle vier de kleuren, en dus alle vier de basen, gedetecteerd en onderscheiden in één capillaire injectie.
+De laser laat elk fluorochroom oplichten met zijn eigen golflengte. Zo onderscheid je vier basen in één injectie, en je krijgt een grafiek met gekleurde pieken: het electroferogram.
 
 ![Sanger-chromatogram met gekleurde pieken per base](img/toets/dna-kraak-de-code/sanger-chromatogram.png =640x148)
 *Elke base geeft een piek in een eigen kleur. Afbeelding: Loris, publiek domein, Wikimedia Commons.*
 
+#### **Vier correcties die de software uitvoert**
+
+| Stap | Wat het oplost |
+| :- | :- |
+| Multicomponent-analyse | De emissiespectra van de kleurstoffen overlappen elkaar deels |
+| Base calling | Elke piek krijgt de juiste letter |
+| Mobility shift correction | De kleurstofmoleculen hebben elk een eigen gewicht en remmen het fragment anders af |
+| Quality value (QV) | Geeft per base de kans dat de call fout is |
+
+#### **Hoe betrouwbaar is een read?**
+
 ![Lijndiagram van de Q-waarde tegen de positie in de read; de curve stijgt steil, blijft hoog en zakt aan het eind weg. Drie gebieden zijn gemarkeerd met A, B en C.](img/toets/dna-kraak-de-code/l67-readkwaliteit.svg =640x320)
 *Q-waarde langs een read: A = rommelig begin, B = betrouwbaar deel, C = wegzakkende kwaliteit aan het eind. Eigen figuur.*
 
-De emissiespectra van de fluorochromen kunnen elkaar deels overlappen; de sequencingsoftware corrigeert dat.
+| Gebied | Wat je ziet | Wat je ermee doet |
+| :- | :- | :- |
+| A, de eerste tientallen basen | Lage Q, brede pieken | Wegknippen (trimmen); dit is normaal, geen mislukte run |
+| B, het middenstuk | Hoge Q, scherpe pieken | Dit is je bruikbare sequentie, ongeveer 500 tot 900 basen |
+| C, het eind | Q zakt weg, pieken lopen in elkaar | Wegknippen |
 
-#### **Vier analysestappen**
-
-  - Multicomponent-analyse — scheidingsmethode die corrigeert voor overlappende emissiespectra van de fluorochromen
-  - Base calling — wijst elke piek aan de juiste base toe
-  - Mobility shift correction — corrigeert verschillen in elektroforetische mobiliteit die ontstaan doordat de verschillende fluorescente kleurstofmoleculen aan de extensieproducten hangen
-  - Quality value (QV) — voorspelt de kans op een base-call-fout
+> [!LET OP] Wat Sanger niet kan
+> Een variant die in minder dan ongeveer {oranje:15 tot 20 procent} van de moleculen zit, verdwijnt in de ruis. Wil je zeldzame varianten aantonen, dan heb je NGS nodig (Les 9).
 
 ### **Een sequentiegel lezen**
 
-Dit is de klassieke toetsvraag en de meest gemaakte fout.
+Dit is de klassieke toetsvraag, en hier gaat het het vaakst mis. Je leest een sequentiegel {oranje:van onder naar boven}.
 
-Je leest een Sanger-sequentiegel {oranje:van onder naar boven}. Het eerste dideoxynucleotide dat tijdens de reactie wordt ingebouwd zit namelijk direct aan de primer; dat is dus het kleinste fragment, het migreert het snelst door de gel of het capillair en eindigt onderaan.
+![Gel met vier banen A, C, G en T en banden op verschillende hoogtes; van onder naar boven gelezen leveren ze de sequentie, en het template is het reverse complement.](img/figuren/dna-les06-gel-lezen.svg =960x420)
+*Van onder naar boven lezen geeft de nieuwe streng van 5' naar 3'. Eigen figuur.*
 
-Van onderaf lezen geeft je de nieuw gesynthetiseerde streng in 5' naar 3'-richting. De sequentie van het template, dus de streng die gelezen is, is daarvan het reverse complement.
+De reden is de fragmentlengte. Het eerste ddNTP dat ingebouwd wordt, zit vlak achter de primer. Dat geeft het **kortste** fragment, dat het verst door de gel of het capillair loopt en dus onderaan eindigt.
+
+> [!KERN] Twee stappen, in deze volgorde
+> 1. Lees van onder naar boven. Dat is de **nieuw gemaakte streng**, van 5' naar 3'.
+> 2. Wil je het **template**, neem dan het reverse complement.
 
 > [!VOORBEELD] Voorbeeld uit de les
-> De afgelezen sequentie is 5'-{blauw:ataaaaaactcagaacggcttcgta-3'}. Het template dat gesequencet werd, is dan 5'-{paars:tacgaagccgttctgagttttttat-3'}.
+> Je leest van onderaf 5'-{blauw:ataaaaaactcagaacggcttcgta-3'}. Het template was dan 5'-{paars:tacgaagccgttctgagttttttat-3'}.
+>
+> Controle: de **eerste** base die je afleest hoort bij de **laatste** base van het template. Een a tegenover een t klopt.
+
+> [!VRAAG] Oefen zelf
+> Je leest van onderaf 5'-ATGCCTAG-3'. Wat was het template?
+>
+> [ANTWOORD]
+>
+> Complement: TACGGATC. Omgekeerd: 5'-CTAGGCAT-3'.
 
 ### **Voorbereidingsvragen VB6.1 en VB6.2**
 
@@ -2010,10 +2064,27 @@ VB6.2 vervolg — Je kunt per run ongeveer 500 bp aflezen, maar je fragment is 3
 7.  Wat doet mobility shift correction, en waarom is die nodig?
 8.  Wat zegt de quality value?
 9.  Van welke kant lees je een sequentiegel, en waarom?
-10. Je leest van onderaf 5'-ATGCCTTAG-3'. Wat was de templatesequentie?
+10. Je leest van onderaf 5'-ATGCCTAG-3'. Wat was de templatesequentie?
 11. Je fragment is 3000 bp en je leest 500 bp per run. Hoe pak je dat aan?
 12. Noem drie manieren om een witte kolonie na blauw-wit screening nader te controleren.
 13. Waarom is Maxam-Gilbert niet doorontwikkeld?
+
+> [!VRAAG] Klaar? Kijk jezelf na
+> [ANTWOORD]
+>
+> 1.  Het polymerase maakt een nieuwe streng en stopt willekeurig als er een ddNTP wordt ingebouwd. De lengte van elk fragment zegt wáár het stopte, de kleur zegt wélke base dat was.
+> 2.  Een ddNTP heeft geen 3'-OH-groep, dus er kan geen fosfodiesterbinding met de volgende base gemaakt worden.
+> 3.  Met twee primers zou je twee sequenties door elkaar lezen. Eén primer geeft één startpunt en dus één leesrichting.
+> 4.  De producten eindigen op een ddNTP en kunnen geen template zijn. Er komt per cyclus maar één product bij, dus de groei is lineair.
+> 5.  PCR-amplificatie, PCR clean-up, cycle sequencing, sequencing clean-up, capillaire elektroforese en data-analyse.
+> 6.  Overgebleven primers starten ook in de sequencingreactie, wat een tweede sequentie door de jouwe heen geeft.
+> 7.  De vier kleurstoffen hebben elk een eigen gewicht en remmen het fragment verschillend af. De correctie zet de pieken weer op de juiste positie.
+> 8.  De kans dat de toegekende base fout is.
+> 9.  Van onder naar boven. Het kortste fragment loopt het verst en hoort bij de base vlak achter de primer.
+> 10. Complement TACGGATC, omgekeerd 5'-CTAGGCAT-3'.
+> 11. Meerdere runs met verschillende primers, verdeeld over het fragment en met overlap, zodat je elk stuk twee keer leest.
+> 12. Plasmide isoleren en knippen met restrictie-enzymen, een colony-PCR met een primer in de vector en een in de insert, of de insert sequencen.
+> 13. De chemicaliën zijn giftig, en de methode is bewerkelijker dan Sanger.
 
 ### **Bronnen bij Les 6**
 
