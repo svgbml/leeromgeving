@@ -1225,181 +1225,308 @@ Bronnen die op de slides worden aangehaald: GenScript, molecular cloning strateg
 
 ### **Waar de les over gaat**
 
-Twee onderwerpen: hoe je reportergenen en tags in een plasmide plaatst, en de klassieke kloneringsstrategie met restrictie-enzymen. Daartussen zit de bouwopdracht waarbij je met blokjes zelf plasmiden ontwerpt.
+Je hebt een plasmide (Les 2) en een insert uit de PCR (Les 3). Nu moet je die twee aan elkaar krijgen, en je wilt later kunnen zien of het gelukt is. Deze les gaat over twee vragen:
+
+1.  **Hoe bouw je het construct op?** Waar zet je een tag of reporter, en in welk leesraam?
+2.  **Hoe plak je het aan elkaar?** Dat is de klassieke strategie met restrictie-enzymen en ligase.
+
+Daartussen zit de bouwopdracht met blokjes, waarin je zelf plasmiden ontwerpt.
+
+> [!NUT] Waarom dit telt in het lab
+> Een fout in het leesraam of een restrictiesite die ook in je insert zit, merk je pas weken later, bij het sequencen. Deze les is bedoeld om dat vooraf te zien.
 
 ### **Wat een gen nodig heeft**
 
-Voor transcriptie:
+Een gen tot expressie brengen gebeurt in twee stappen, en elke stap heeft zijn eigen signalen nodig. Verwar ze niet: transcriptie leest **DNA** en maakt RNA, translatie leest **mRNA** en maakt eiwit.
 
-  - Promotor — sequentie aan het begin van het gen, aan het 5'-eind, waar RNA-polymerase en transcriptiefactoren binden. De mRNA-synthese start ergens stroomafwaarts hiervan
-  - Terminator — sequentie waar de mRNA-synthese stopt
+| Stap | Nodig | Waar staat het? |
+| :- | :- | :- |
+| Transcriptie starten | Promotor | Op het DNA, aan het 5'-eind van het gen |
+| Transcriptie stoppen | Terminator | Op het DNA, achter het gen |
+| Translatie starten | RBS (prokaryoot) of 5'-cap (eukaryoot) | Op het mRNA, vóór het startcodon |
+| Eerste aminozuur | Startcodon ATG, altijd methionine | Op het mRNA |
+| Translatie stoppen | Stopcodon | Op het mRNA |
 
-Voor translatie:
-
-  - Plek voor ribosomen om aan het mRNA te binden: de RBS in prokaryoten, meestal een 5'-cap in eukaryoten
-  - Startcodon — codeert voor het eerste aminozuur van het peptide, altijd methionine
-  - Stopcodon — waar de eiwitsynthese stopt
-
-> [!KERN] Belangrijk
-> De elementen die nodig zijn voor translatie liggen bínnen de elementen die nodig zijn voor transcriptie. Op het mRNA zie je achtereenvolgens 5'-UTR, startcodon, CDS, stopcodon en 3'-UTR. Diezelfde elementen heb je nodig wanneer je een gen door klonering tot expressie wilt brengen.
+> [!KERN] De elementen liggen in elkaar
+> De translatiesignalen liggen **binnen** de transcriptie-eenheid. Op het mRNA lees je achter elkaar: 5'-UTR, startcodon, CDS, stopcodon, 3'-UTR. Precies die volgorde moet je construct ook hebben.
 
 ### **Tags en reporters**
 
-Tags zijn sequenties die coderen voor eiwitten die je aan je tot expressie gebrachte gen toevoegt. Ze hebben twee hoofdfuncties: een reporter laat zien waar en wanneer een gen tot expressie komt, en een tag maakt het mogelijk het eiwit te isoleren uit andere eiwitten en celresten van de gastheer.
+Een eiwit is op zichzelf onzichtbaar. Je plakt er daarom een stuk aan dat je wél kunt zien of vastpakken.
 
-Zonder tag of reporter kun je de regulatie van een gen van interesse niet bestuderen.
+  - Een **reporter** laat zien *waar en wanneer* een gen aanstaat, bijvoorbeeld GFP dat oplicht
+  - Een **tag** laat je het eiwit *isoleren* uit alle andere eiwitten en celresten, bijvoorbeeld een HIS-tag
+
+Zonder tag of reporter kun je de regulatie van je gen niet volgen.
 
 #### **N-terminaal versus C-terminaal**
 
-  - N-terminaal — \[promotor\]; \[reporter of tag met startcodon\]; \[gen van interesse met of zonder startcodon en mét stopcodon\]
-  - C-terminaal — \[promotor\]; \[gen van interesse met startcodon en zónder stopcodon\]; \[reporter of tag met stopcodon\]
+De tag kan vooraan of achteraan. Welke kant het wordt, bepaalt waar het startcodon en het stopcodon staan.
 
-De positie is niet vrij te kiezen. Leptine bijvoorbeeld wordt uitgescheiden en daarbij wordt een stuk van de N-terminus afgeknipt; een HIS-tag kan daarom alleen aan de C-terminus.
+![Twee constructen: links de tag vóór het gen, rechts het gen vóór de tag, met daaronder het eiwit met de N- en C-kant.](img/figuren/dna-les04-tag-plek.svg =642x328)
+*De plek van de tag bepaalt welk onderdeel het start- en stopcodon draagt. Eigen figuur.*
+
+| | N-terminaal | C-terminaal |
+| :- | :- | :- |
+| Volgorde | promotor, tag, gen | promotor, gen, tag |
+| Startcodon zit bij | de tag | het gen |
+| Stopcodon zit bij | het gen | de tag |
+
+> [!LET OP] De plek is niet vrij te kiezen
+> Leptine wordt door de cel uitgescheiden. Daarbij knipt de cel een stuk van de **N-terminus** af, en een tag die daar zit gaat mee. Een HIS-tag kan bij leptine dus alleen aan de **C-terminus**.
 
 ### **Translationele versus transcriptionele fusie**
 
-Dit onderscheid is de kern van de les.
+Dit is de kern van de les. Het verschil zit in één vraag: wordt de reporter **deel van je eiwit**, of wordt het een **apart eiwit**?
+
+![Drie constructen: een translationele fusie die één eiwit geeft, een promotorfusie die alleen de reporter geeft, en een multicistronisch construct met IRES dat twee eiwitten geeft.](img/figuren/dna-les04-fusies.svg =960x328)
+*Drie manieren om een reporter aan een gen te koppelen. Eigen figuur.*
+
+| | {paars:Translationele fusie} | {groen:Transcriptionele fusie} |
+| :- | :- | :- |
+| Zitten ze in één leesraam? | Ja, één doorlopend leesraam | Nee, elk onderdeel heeft eigen start en stop |
+| Wat komt eruit? | Eén eiwit met twee delen | Twee losse eiwitten |
+| Welke vraag beantwoordt het? | Waar zit het eiwit in de cel? | Waar en wanneer wordt het gen afgelezen? |
+| Valkuil | Het stopcodon van het voorste deel moet weg | Het achterste deel heeft een RBS of IRES nodig |
 
 #### **Translationele fusie (in frame)**
 
-Het gen van interesse of de CDS en de reporter of tag zijn aan elkaar gefuseerd in één leesraam. Er ontstaat één eiwit.
+Gen en reporter zitten aan elkaar in hetzelfde leesraam, dus het ribosoom leest in één keer door. Je kunt twee dingen fuseren:
 
-  - CDS-fusie — \[promotor\]; \[reporter of tag met startcodon\]; \[CDS met of zonder startcodon en mét stopcodon\]. Alleen exons aanwezig, dus de regulatie hangt alleen af van de promotorregulatie
-  - Gen-van-interesse-fusie — \[promotor\]; \[reporter of tag met startcodon\]; \[gen van interesse met of zonder startcodon en mét stopcodon\]. Exons én introns aanwezig, met of zonder een van de UTR's, dus de regulatie hangt af van de promotor én van intronregulatie
+  - **CDS-fusie:** alleen exons. De expressie hangt dan alleen van de promotor af
+  - **Fusie met het hele gen:** exons én introns, eventueel met een UTR. Nu telt ook de regulatie in de introns mee
 
 #### **Transcriptionele fusie**
 
-Het gen van interesse is níét gefuseerd; de reporter of tag wordt aangedreven door dezelfde promotor. Er ontstaan twee aparte eiwitten.
+Beide onderdelen staan achter dezelfde promotor, maar hebben elk hun eigen start- en stopcodon.
 
-  - Promotorfusie — \[promotor\]; \[reporter of tag met start- én stopcodon\]. Hiermee beantwoord je de vraag: waar wordt gen X getranscribeerd?
-  - Multicistronisch transcript — \[promotor\]; \[gen van interesse met start- en stopcodon\]; \[IRES\]; \[reporter of tag met start- en stopcodon\]. Eén transcript, twee vertaalde eiwitten, gescheiden door een IRES in eukaryoten of een RBS in prokaryoten
+  - **Promotorfusie:** alleen de reporter staat achter de promotor van je gen. Zo meet je promotoractiviteit
+  - **Multicistronisch transcript:** gen én reporter op één mRNA, met een IRES (eukaryoot) of een RBS (prokaryoot) ertussen zodat het ribosoom opnieuw kan beginnen
+
+> [!VRAAG] Welke kies je?
+> Je wilt weten of jouw gen alleen in de lever aanstaat. Translationeel of transcriptioneel?
+>
+> [ANTWOORD]
+>
+> **Transcriptioneel**, als promotorfusie. Je vraagt waar het gen wordt afgelezen, niet waar het eiwit terechtkomt. Een translationele fusie zou het eiwit ook nog eens van plaats kunnen veranderen.
 
 ### **RBS, Kozak en IRES**
 
-  - RBS of Shine-Dalgarno (AGGAGG) — sequentie stroomopwaarts van het startcodon van een prokaryoot mRNA, verantwoordelijk voor het aantrekken van ribosomen voor translatie-initiatie. Een vereist element voor translatie
-  - Kozak-sequentie (A/GCCACCAUGG) — eukaryoot mRNA-motief rond het startcodon AUG, dat als ribosoombindingsplaats efficiënte en accurate translatie bevordert
-  - IRES — Internal Ribosome Entry Site, nodig om in eukaryoten een polycistronisch mRNA te maken
+Alle drie helpen ze het ribosoom op het mRNA, maar ze horen bij verschillende cellen en plekken.
 
-Prokaryoten maken polycistronische mRNA's, die voor meerdere eiwitten coderen. Eukaryoten maken monocistronische mRNA's, voor één eiwit. Wil je in een eukaryoot toch twee eiwitten van één transcript, dan plaats je een IRES. In de praktijk is de expressie ná de IRES lager.
+| | Waar | Waar op het mRNA | Sequentie |
+| :- | :- | :- | :- |
+| RBS (Shine-Dalgarno) | Prokaryoot | Vlak vóór het startcodon | AGGAGG |
+| Kozak | Eukaryoot | Rondom het startcodon | A/GCCACCAUGG |
+| IRES | Eukaryoot | Midden in het mRNA | Een gevouwen RNA-structuur |
+
+Een bacterie maakt **polycistronische** mRNA's: één mRNA, meerdere eiwitten, elk met een eigen RBS. Een eukaryoot maakt **monocistronische** mRNA's: één mRNA, één eiwit. Wil je in een eukaryote cel toch twee eiwitten van één transcript, dan zet je er een IRES tussen.
+
+> [!LET OP]
+> De expressie na een IRES ligt in de praktijk lager dan die ervoor. Zet je reporter dus achter de IRES en je gen ervoor, niet andersom, tenzij je juist weinig reporter wilt.
 
 ### **Reportergenen en tags in de praktijk**
 
-  - GFP — groen fluorescerend; onder ultraviolet licht lichten bijvoorbeeld de botten van transgene muizenpups groen op
-  - GUS (bèta-glucuronidase) — veel gebruikt in transgene planten
-  - LacZ — blauw-wit screening
-  - Bioluminescentie (luciferase) — zichtbaar door weefsel en bloed heen, bijvoorbeeld om tumorcellen in muizen te volgen
-  - HIS-tag — voor pull-down assays en immunoprecipitatie; tags kunnen kleinere of grotere peptiden zijn
+| Reporter of tag | Wat je ziet of doet | Typisch gebruik |
+| :- | :- | :- |
+| GFP | Groen licht onder uv | Levende cellen en weefsels volgen |
+| GUS (bèta-glucuronidase) | Blauwe kleuring van substraat | Transgene planten |
+| LacZ | Blauwe of witte kolonies | Blauw-wit screening |
+| Luciferase | Licht, ook door weefsel en bloed heen | Tumorcellen in een muis volgen |
+| HIS-tag | Bindt aan een nikkelkolom | Eiwit zuiveren, pull-down |
 
 #### **TEV-protease**
 
-TEV-protease is een cysteïneprotease uit het Tobacco Etch Virus, dat behoort tot de chymotrypsine-achtige proteasen en een zeer hoge sequentiespecificiteit heeft. Het wordt gebruikt om fusie-eiwitten te knippen en tags van recombinante eiwitten te verwijderen, in vitro of in vivo.
+Een tag is handig bij het zuiveren, maar kan daarna in de weg zitten bij metingen. Daarom bouw je er een knipplek tussen.
 
-Constructie: \[promotor\]; \[CDS met startcodon en zonder stopcodon\]; \[TEV\]; \[HIS-tag met stopcodon\]. Omdat de TEV-site tussen de CDS en de HIS-tag ligt, knip je de HIS-tag er na gebruik weer af.
+TEV-protease komt uit het Tobacco Etch Virus. Het is een cysteïneprotease uit de chymotrypsine-achtige familie en herkent zijn sequentie zeer precies, dus het knipt niet zomaar ergens anders.
+
+**Het construct:** promotor, CDS (met startcodon, zonder stopcodon), TEV-site, HIS-tag (met stopcodon).
+
+De volgorde is de truc: de TEV-site staat **tussen** je eiwit en de tag. Eerst zuiver je met de tag, daarna knip je de tag eraf en houd je je eigen eiwit over.
 
 ### **De bouwopdrachten met blokjes**
 
-Zes opdrachten waarin je zelf een plasmide tekent. De terugkerende vraag is hoeveel ORF's je getekend hebt; een ORF is een pijl met een leesrichting.
+In zes opdrachten teken je zelf een plasmide met blokjes. De vraag die elke keer terugkomt is: **hoeveel ORF's heb je getekend?** Een ORF is een pijl met een leesrichting, dus een stuk met een eigen startcodon dat doorloopt tot een stopcodon.
 
-  - Leptine produceren in E. coli met een constitutieve promotor — gebruik de T7-promotor; de lac-promotor zonder operon kan ook
-  - Leptine isoleren met een HIS-tag, die er daarna af moet — T7 heeft een zeer hoge transcriptie-efficiëntie; je bouwt een translationele fusie met TEV tussen CDS en HIS-tag
-  - Hetzelfde met een induceerbare promotor — arabinose, of het lac-operon. Je wist het operon en houdt alleen het AraC-eiwit over. Waarom induceerbaar liever dan constitutief: eiwitproductie wordt meestal geïnduceerd tijdens de early-log phase, waarin er minder accumulatie van eiwit is
-  - Een Leptine::GFP-eiwitfusie met induceerbare promotor — translationele fusie, dus GFP zonder eigen startcodon
-  - Een GFP-construct dat pas expressie geeft als het gen van interesse erin gekloneerd is — GFP krijgt géén ATG, dus zonder insert is er geen ORF bij GFP
-  - Leptine volgen in een muis — je mist naast de terminatorsequentie de poly-A-staart. Dit gaat in de praktijk vooral viraal of retroviraal, wat buiten de cursus valt
+| Opdracht | Wat je bouwt | Waar het om draait |
+| :- | :- | :- |
+| Leptine maken in E. coli | Constitutieve promotor, bijvoorbeeld T7, met de CDS erachter | De lac-promotor zonder operon kan ook |
+| Leptine isoleren met een HIS-tag | Translationele fusie met een TEV-site tussen CDS en tag | T7 geeft zeer veel transcriptie; de tag kan er na het zuiveren af |
+| Hetzelfde, maar induceerbaar | Arabinose- of lac-systeem; van het operon houd je alleen AraC over | Je induceert tijdens de early-log phase, als er nog weinig eiwit is opgehoopt |
+| Leptine::GFP | Translationele fusie, dus GFP **zonder** eigen startcodon | Eén ORF, dus één eiwit met twee delen |
+| GFP dat pas aangaat met insert | GFP krijgt géén ATG | Zonder insert is er geen ORF bij GFP, dus geen groen licht |
+| Leptine volgen in een muis | Eukaryoot construct | Je mist naast de terminator ook de poly-A-staart. In de praktijk gaat dit viraal, buiten deze cursus om |
 
-Afkortingen in de tekeningen: P is een prokaryote promotor, P+R een prokaryoot resistentiegen, TR de terminatorregio.
+Afkortingen in de tekeningen: **P** is een prokaryote promotor, **P+R** een prokaryoot resistentiegen en **TR** de terminatorregio.
+
+> [!TIP] ORF's tellen
+> Zoek elk startcodon en volg het leesraam tot een stopcodon. Twee onderdelen achter elkaar zonder stopcodon ertussen vormen samen **één** ORF, niet twee.
 
 ### **Restrictie-enzymen**
 
+Restrictie-enzymen zijn de schaar van de moleculaire biologie. Bacteriën gebruiken ze van huis uit om vreemd DNA, zoals dat van een faag, kapot te knippen. Wij gebruiken ze omdat ze **altijd op dezelfde sequentie** knippen: dezelfde digestie geeft steeds dezelfde fragmenten.
+
 #### **Nucleasen**
 
-  - Exonucleasen — breken DNA of RNA af in de 5' naar 3' of 3' naar 5'-richting; ze katalyseren het verwijderen van nucleotiden vanaf de uiteinden
-  - Endonucleasen — katalyseren het knippen van nucleotiden op specifieke interne plaatsen in het DNA
+| Soort | Waar knipt het? | Gevolg |
+| :- | :- | :- |
+| Exonuclease | Vanaf een uiteinde, 5' naar 3' of 3' naar 5' | Knabbelt nucleotiden af |
+| Endonuclease | Binnen in de streng | Knipt het molecuul in stukken |
 
-Restrictie-enzymen zijn endonucleasen: bacteriële enzymen die DNA hydrolyseren tot gedefinieerde, reproduceerbare fragmenten. Ze knippen symmetrisch in beide strengen op korte palindrome sequenties en laten een 5'-fosfaat en een 3'-hydroxyl achter.
+Restrictie-enzymen zijn **endonucleasen**. Ze knippen beide strengen op een korte palindrome sequentie en laten een 5'-fosfaat en een 3'-hydroxyl achter. Die twee groepen heeft ligase straks nodig.
 
 #### **Blunt en sticky ends**
 
-  - {grijs:Blunt (bot)} — HaeIII knipt GGCC midden door: 5'-GG CC-3' tegenover 3'-CC GG-5'
-  - {blauw:Sticky met 5'-overhang} — BamHI knipt GGATCC: 5'-G GATCC-3' tegenover 3'-CCTAG G-5'
-  - {paars:Sticky met 3'-overhang} — PstI knipt CTGCAG: 5'-CTGCA G-3' tegenover 3'-G ACGTC-5'
+Het enzym knipt beide strengen, maar niet altijd op dezelfde hoogte. Daar zit het verschil.
 
-Hoe check je of het 5' of 3' is: kijk waar de knip zit ten opzichte van de 5'- en 3'-uiteinden. Ligt de overhang aan het 5'-eind van de bovenste streng, dan is het een 5'-overhang; ligt hij aan het 3'-eind, dan een 3'-overhang. Voorbeeld uit VB4.2: SalI (GTCGAC) geeft een {blauw:5'-overhang van 4 nucleotiden}, namelijk 5'-TCGA.
+![Drie duplexen met de knipplaats: HaeIII knipt recht door en geeft botte uiteinden, BamHI geeft een 5'-overhang en PstI een 3'-overhang.](img/figuren/dna-les04-uiteinden.svg =960x262)
+*De knipplaats bepaalt het soort uiteinde. Eigen figuur.*
+
+| Enzym | Herkenning | Uiteinde |
+| :- | :- | :- |
+| HaeIII | GG\|CC | {grijs:Bot (blunt)}: beide strengen op dezelfde plek |
+| BamHI | G\|GATCC | {blauw:Sticky, 5'-overhang} van vier basen |
+| PstI | CTGCA\|G | {paars:Sticky, 3'-overhang} van vier basen |
+
+> [!TIP] Is het een 5'- of een 3'-overhang?
+> Kijk welk uiteinde van de **uitstekende** streng vrij is. Steekt de streng uit met zijn 5'-kant, dan is het een 5'-overhang. Je kunt ook tellen: valt de knip op de bovenste streng **links** van die op de onderste, dan krijg je een 5'-overhang.
+
+> [!VRAAG] VB4.2: SalI knipt G\|TCGAC
+> Welk soort uiteinde krijg je, en hoe lang is de overhang?
+>
+> [ANTWOORD]
+>
+> Een {blauw:5'-overhang van 4 nucleotiden}, namelijk 5'-TCGA. De knip op de bovenste streng zit na de eerste base, op de onderste streng na de vijfde.
 
 #### **Hoeveel fragmenten verwacht je?**
 
-De kans dat een specifieke sequentie van n basen voorkomt is 1 op 4 tot de macht n. Voor genomisch DNA van 3,3 miljard bp:
+Een enzym dat n basen herkent, vindt die sequentie gemiddeld eens per 4ⁿ basen. Dat is kansrekening: elke positie heeft vier mogelijke basen.
 
-  - 4-base cutter — kans 1 op 4 tot de macht 4 is 1 op 256; verwacht aantal fragmenten 3,3 miljard gedeeld door 256 is ongeveer 12.890.625
-  - 6-base cutter — kans 1 op 4 tot de macht 6 is 1 op 4096; verwacht aantal fragmenten ongeveer 805.664
+> [!VOORBEELD] Menselijk genoom van 3,3 miljard bp
+> **4-base cutter:** 4⁴ = 256, dus 3,3 × 10⁹ / 256 = {oranje:ongeveer 12,9 miljoen fragmenten}.
+> **6-base cutter:** 4⁶ = 4096, dus 3,3 × 10⁹ / 4096 = {oranje:ongeveer 806.000 fragmenten}.
+>
+> Hoe langer de herkenningssequentie, hoe zeldzamer de knip en hoe groter de stukken. Voor klonering wil je grote stukken, dus kies je een 6-base cutter of langer.
 
 #### **Star activity**
 
-Star activity is wanneer een restrictie-enzym onder bepaalde, niet-standaard reactiecondities sequenties knipt die lijken op, maar niet identiek zijn aan, zijn gedefinieerde herkenningssequentie.
+Onder afwijkende omstandigheden knipt een enzym ook op sequenties die **lijken** op zijn herkenningssequentie, maar er net niet gelijk aan zijn. Dat heet star activity, en het geeft fragmenten die je niet verwacht. Houd je daarom aan de buffer, de temperatuur en de hoeveelheid enzym die de leverancier opgeeft.
 
 #### **Nomenclatuur van herkenningssequenties**
 
-  - Het streepje of pijltje geeft de knipplaats aan, bijvoorbeeld HindIII: A|AGCTT
-  - W is A of T; R is A of G (purine); Y is C of T (pyrimidine); S is C of G; M is A of C; K is T of G
-  - Soms staan die ambigue basen tussen haakjes, bijvoorbeeld AvaII G|G(AT)CC
-  - Nx geeft het aantal interne ambigue basenparen aan; elk van de vier basen wordt herkend, bijvoorbeeld AspI GACN|N2GTC
-  - Nx/y geeft de knipplaats aan voor enzymen die sequenties zonder dyadesymmetrie herkennen en buiten hun herkenningssequentie knippen, bijvoorbeeld BcefI ACGGCN12/13
+  - Een streepje of pijltje geeft de knipplaats aan, bijvoorbeeld HindIII: A\|AGCTT
+  - Letters voor meerdere basen: W is A of T, S is C of G, R is A of G (purine), Y is C of T (pyrimidine), M is A of C, K is T of G
+  - Soms staan die tussen haakjes, zoals AvaII: G\|G(AT)CC
+  - Nx geeft losse basen aan die van alles mogen zijn, zoals AspI: GACN\|N2GTC
+  - Nx/y hoort bij enzymen die buiten hun herkenningssequentie knippen, zoals BcefI: ACGGCN12/13
 
 ### **De klassieke kloneringsstrategie**
 
-Deze les behandelt restrictie-enzym-klonering, sticky of blunt. In Les 5 volgen TOPO TA cloning, Gibson assembly, In-Fusion en Gateway cloning.
+Knippen met restrictie-enzymen en plakken met ligase. In Les 5 komen de nieuwere methoden: TOPO TA, Gibson assembly, In-Fusion en Gateway.
 
 ![Klonering in vier stappen: knippen, ligeren, transformeren en selecteren](img/figuren/klonering.svg =934x297)
 *Klassieke klonering in vier stappen. Eigen figuur.*
 
 #### **Sticky-end versus blunt-end**
 
-Sticky-end cloning. Voordelen: directionele klonering en hoge kloneringsefficiëntie, dus minder insert nodig. Nadelen: je primers moeten ontworpen worden met de gewenste restrictiesites, en je gen van interesse mag die restrictiesequentie zelf niet bevatten.
-
-Blunt-end cloning. Voordelen: snelle techniek, geen ongewenste extra sequenties uit restrictiesites, en geschikt voor het bouwen van genomische of cDNA-bibliotheken. Nadelen: 10 tot 100 keer minder efficiënt, dus meer insert en vector nodig; grote kans op meerdere inserts in één plasmide; zelfligatie van de vector; en niet-directioneel, want slechts 50% van de inserts komt in de juiste oriëntatie terecht.
+|  | {blauw:Sticky-end} | {grijs:Blunt-end} |
+| :- | :- | :- |
+| Efficiëntie | Hoog, dus weinig insert nodig | 10 tot 100 keer lager |
+| Richting | Stuurbaar met twee enzymen | Niet stuurbaar: 50% staat verkeerd om |
+| Voorwaarde | Je primers krijgen restrictiesites, en die sites mogen niet in je insert zitten | Geen eisen aan de sequentie |
+| Extra basen | De restrictiesite blijft in je construct achter | Geen extra basen |
+| Risico | — | Meerdere inserts in één plasmide, en zelfligatie |
+| Goed voor | Gericht één insert inbouwen | Bibliotheken van genomisch DNA of cDNA bouwen |
 
 #### **DNA-ligase**
 
-Ligase katalyseert de vorming van een fosfodiesterbinding tussen een naast elkaar liggend 5'-fosfaat en 3'-hydroxyl. Het werkt op zowel sticky als blunt fragmenten. In twee stappen: eerst wordt een AMP-nucleotide overgedragen op het 5'-fosfaat, daarna sluit ligase het gat met een fosfodiesterbinding tussen 3'-OH en 5'-fosfaat, waarbij AMP vrijkomt.
+Ligase sluit het laatste gaatje: het maakt een fosfodiesterbinding tussen een 3'-OH en een 5'-fosfaat die naast elkaar liggen. Het werkt op sticky én blunt uiteinden. Eerst zet het een AMP-nucleotide op het 5'-fosfaat, daarna sluit het de binding en komt AMP weer vrij.
 
-Maak je je insert met PCR, dan heeft je product géén 5'-fosfaat, want standaardprimers worden zonder geleverd. Je krijgt dat fosfaat door een restrictiedigestie uit te voeren, of door speciale 5'-gefosforyleerde primers te bestellen.
+> [!LET OP] Een PCR-product heeft geen 5'-fosfaat
+> Gewone primers worden zonder fosfaat geleverd, dus je PCR-product ook. Je lost dat op door het product te knippen met een restrictie-enzym (dat laat een 5'-fosfaat achter) of door gefosforyleerde primers te bestellen.
 
-Minimale eis voor ligatie: óf een gefosforyleerde vector met een niet-gefosforyleerd PCR-fragment, óf een ongefosforyleerde vector met een gefosforyleerd PCR-product. Zijn beide gedefosforyleerd, dan vindt er geen ligatie plaats.
+| Vector | Insert | Ligatie? |
+| :- | :- | :- |
+| Met fosfaat | Zonder fosfaat | {groen:Ja} |
+| Zonder fosfaat | Met fosfaat | {groen:Ja} |
+| Zonder fosfaat | Zonder fosfaat | {rood:Nee, er is nergens een fosfaat} |
+
+Eén fosfaat per verbinding is genoeg: de cel repareert het overgebleven gaatje na transformatie zelf.
 
 #### **Primers ontwerpen met restrictiesites**
 
-Zo'n primer bestaat uit drie delen: je doelsequentie, een spacer van als vuistregel 6 nucleotiden, en de herkenningssequentie van het restrictie-enzym.
+Zo'n primer heeft drie delen, van 5' naar 3': de **restrictiesite**, een **spacer** van ongeveer 6 nucleotiden, en je **doelsequentie**.
 
-> [!LET OP]
-> Let op bij het berekenen van de Tm: neem de spacer en de restrictiesite níét mee, want die binden in de eerste PCR-cycli nog niet aan je doel. De spacer is nodig omdat nabijheid van het uiteinde van een DNA-molecuul de digestie beïnvloedt; zorg wel dat de toegevoegde basen niet palindroom zijn en geen primer-dimeren vormen.
+De spacer is nodig omdat een restrictie-enzym slecht knipt vlak bij het uiteinde van een DNA-molecuul. Het heeft houvast nodig aan beide kanten.
+
+> [!LET OP] Tm berekenen
+> Tel de spacer en de restrictiesite **niet** mee. Die hechten in de eerste cycli nog nergens aan, want ze staan niet in je template. Reken de Tm alleen over het deel dat wél past. Let er ook op dat de toegevoegde basen zelf niet palindroom zijn en geen primer-dimeren vormen.
 
 #### **Oriëntatie en zelfligatie**
 
-Problemen met oriëntatie of zelfligatie ontstaan wanneer je één restrictie-enzym gebruikt voor zowel insert als plasmide, wanneer je twee enzymen gebruikt maar de overhangs compatibel zijn, of wanneer je de vector met een blunt-end-enzym knipt en een PCR-insert gebruikt.
+Gebruik je één enzym, dan passen beide uiteinden van de vector ook op elkaar. Dan krijg je drie uitkomsten, waarvan er maar één klopt.
 
-Voorkom zelfligatie door de vector te defosforyleren. Commerciële defosforylasen zijn Calf Intestinal Alkaline Phosphatase (CIP), shrimp alkaline phosphatase, Antarctic phosphatase en alkaline phosphatase.
+![Links een vector die met één enzym is geknipt, met een lege ring en de insert in twee richtingen; rechts een vector met twee enzymen, waarbij de insert maar op één manier past.](img/figuren/dna-les04-enkel-dubbel.svg =642x308)
+*Twee enzymen maken de klonering richtinggevoelig. Eigen figuur.*
 
-Bij voorkeur doe je een double digest met twee restrictie-enzymen zonder compatibele sticky ends. Kan dat niet, dan zijn de alternatieven: één enzym plus defosforylering van de vector; blunt-end cloning; twee enzymen waarvan er één een blunt end en de ander een sticky end maakt; of twee enzymen die beide sticky ends maken, waarna je één van de overhangs van insert en vector blunt maakt.
+Dit speelt bij één enzym voor insert én plasmide, bij twee enzymen die tóch passende overhangs maken, en bij blunt-end klonering.
+
+**De beste oplossing** is een double digest met twee enzymen die niet op elkaar passen. Kan dat niet, dan heb je deze alternatieven:
+
+  - Eén enzym, plus de vector **defosforyleren** zodat hij niet aan zichzelf kan plakken. Dat doe je met CIP, shrimp alkaline phosphatase, Antarctic phosphatase of gewone alkaline phosphatase
+  - Blunt-end klonering, met de nadelen uit de tabel hierboven
+  - Twee enzymen waarvan de een een blunt en de ander een sticky end maakt
+  - Twee enzymen die allebei sticky ends maken, waarna je er aan één kant een blunt van maakt
 
 #### **Sticky ends blunt maken**
 
-  - 5'-overhang aanvullen (fill-in) — met de 5' naar 3' polymerase-activiteit van T4 DNA-polymerase of het Klenow-fragment, een variant van DNA-polymerase I
-  - Overhang wegknippen — met mung bean nuclease, een enkelstrengsspecifiek endonuclease dat zowel 5'- als 3'-overhangs van dubbelstrengs DNA verwijdert. De slides noemen dit een 5' naar 3' exonuclease; dat klopt niet met de enzymclassificatie. Gebruik dit alleen als je de sequentie aan het blunt-uiteinde wilt behouden
-  - 3'-overhang — kan niet aangevuld worden, alleen weggeknipt met de 3' naar 5' exonuclease-activiteit van DNA-polymerase I
+![Links een 5'-overhang die wordt aangevuld tot een bot uiteinde, rechts een 3'-overhang die wordt weggeknipt.](img/figuren/dna-les04-blunt-maken.svg =642x328)
+*Een 5'-overhang vul je aan, een 3'-overhang knip je weg. Eigen figuur.*
 
-Het Klenow-fragment is een aangepaste versie van DNA-polymerase I uit E. coli waarbij de 5' naar 3' exonuclease-activiteit verwijderd is, maar de 5' naar 3' polymerase-activiteit en de 3' naar 5' proofreading behouden zijn.
+Het verschil komt door de richting waarin een polymerase werkt: alleen van 5' naar 3', en alleen als er een mal tegenover ligt.
+
+| Uiteinde | Wat kan | Waarmee |
+| :- | :- | :- |
+| 5'-overhang | Aanvullen (fill-in): de tegenoverliggende streng is de mal | T4 DNA-polymerase of het Klenow-fragment |
+| 5'-overhang | Of wegknippen | Mung bean nuclease |
+| 3'-overhang | Alleen wegknippen; aanvullen kan niet, want er is geen mal | De 3' naar 5' exonuclease-activiteit van DNA-polymerase I |
+
+Het **Klenow-fragment** is DNA-polymerase I uit E. coli zonder zijn 5' naar 3' exonuclease-activiteit. De polymerase-activiteit en de 3' naar 5' proofreading zitten er nog wel in.
+
+> [!LET OP]
+> De slides noemen mung bean nuclease een 5' naar 3' exonuclease. Volgens de enzymindeling is het een **enkelstrengsspecifiek endonuclease**: het ruimt enkelstrengs stukken op, zowel 5'- als 3'-overhangs. Gebruik het alleen als je de sequentie van het blunt gemaakte uiteinde wilt behouden.
 
 ### **Blauw-wit screening**
 
-In aanwezigheid van IPTG wordt het lacZ-gen geïnduceerd, wat functioneel bèta-galactosidase oplevert. Dat zet X-Gal om, waardoor de kolonie {blauw:blauw kleurt} wanneer er géén insert geligeerd is. Zit de insert er wel in, dan is lacZ onderbroken en {grijs:worden de kolonies wit}.
+Na transformatie weet je nog niet welke kolonie je insert heeft. Blauw-wit screening maakt dat zichtbaar met een kleur, zodat je niet elke kolonie hoeft te testen.
+
+De vector draagt het **lacZ**-gen. Midden in dat gen zit de multiple cloning site.
+
+| Situatie | lacZ | Met IPTG en X-Gal | Betekenis |
+| :- | :- | :- | :- |
+| Geen insert | Heel | {blauw:Blauwe kolonie} | De vector plakte leeg weer dicht |
+| Insert erin | Onderbroken | {grijs:Witte kolonie} | Waarschijnlijk jouw construct |
+
+IPTG zet het lacZ-gen aan. Is lacZ heel, dan ontstaat bèta-galactosidase, en dat zet X-Gal om in een blauwe kleurstof. Zit je insert in de MCS, dan is het gen onderbroken, wordt X-Gal niet omgezet, en blijft de kolonie wit.
 
 ![Agarplaat met blauwe en witte bacteriekolonies na blauw-witscreening met X-gal.](img/toets/dna-kraak-de-code/blauw-wit-screening.jpg =400x400)
 *Blauw = lacZ is intact (geen insert), wit = lacZ is onderbroken (waarschijnlijk een insert). Foto: Stefan Walkowski, CC BY-SA 4.0, Wikimedia Commons.*
 
-De uitkomsten van de klassenoefening met pBluescript KS(-): op een plaat met IPTG, X-Gal en ampicilline geeft geknipt plasmide met geknipte PCR-insert blauwe én witte kolonies. Gedefosforyleerd plasmide geeft minder kolonies, eveneens blauw en wit. Niet-geknipt plasmide met PCR-fragment geeft alleen blauw, want er kan niets inligeren. Op platen zonder IPTG en X-Gal zijn alle kolonies wit, want zonder inductie en substraat is er geen kleuring.
+> [!LET OP] Wit is nog geen bewijs
+> Wit betekent alleen dat lacZ kapot is. Dat kan ook door een paar basen die bij het knippen verloren gingen. Controleer een witte kolonie dus altijd met een digestie of met sequencen.
+
+#### **De klassenoefening met pBluescript KS(-)**
+
+| Wat je oplegt | Plaat met IPTG en X-Gal | Verklaring |
+| :- | :- | :- |
+| Geknipt plasmide + geknipte insert | Blauwe én witte kolonies | Beide uitkomsten komen voor |
+| Gedefosforyleerd plasmide + insert | Minder kolonies, blauw en wit | Zelfligatie is geremd, dus minder kolonies |
+| Niet-geknipt plasmide + insert | Alleen blauw | Er kan niets inligeren, lacZ blijft heel |
+| Alle platen zonder IPTG en X-Gal | Alles wit | Zonder inductor en substraat is er geen kleur |
 
 > [!LET OP]
-> Geen enkele reactie is 100% efficiënt, dus er blijft altijd een kleine hoeveelheid ongeknipt of zelfgeligeerd plasmide over.
+> Geen enkele reactie is 100% efficiënt. Er blijft altijd wat ongeknipt of zelfgeligeerd plasmide over, dus je ziet bijna nooit alleen maar wit.
 
 ### **Voorbereidingsvragen VB4.1 tot en met VB4.4**
 
@@ -1433,17 +1560,33 @@ Sinds eind november staat er een nieuwe docentenversie van deze les klaar (perio
 ### **Toets jezelf**
 
 1.  Wanneer kies je een translationele fusie en wanneer een transcriptionele fusie?
-2.  Waarom heb je een RBS of een IRES nodig bij een transcriptionele fusie?
+2.  Waarom heb je een RBS of een IRES nodig bij een multicistronisch transcript?
 3.  Wat is het verschil tussen de Shine-Dalgarno-sequentie en de Kozak-sequentie?
 4.  Wat is de functie van een TEV-site tussen je eiwit en een tag?
 5.  Waarom kan bij leptine een HIS-tag alleen aan de C-terminus?
-6.  Wat is star activity en onder welke condities treedt die op?
+6.  Wat is star activity en wanneer treedt die op?
 7.  Hoeveel fragmenten verwacht je bij digestie van 3,3 miljard bp met een 6-base cutter?
 8.  Noem twee voordelen en twee nadelen van blunt-end cloning.
 9.  Je hebt een gedefosforyleerde vector en een niet-gefosforyleerd PCR-product. Treedt er ligatie op?
 10. Hoe maak je een 3'-overhang blunt, en waarom gaat dat anders dan bij een 5'-overhang?
 11. Waarom tel je de spacer en de restrictiesite niet mee bij het berekenen van de Tm?
 12. Je ziet op een IPTG- en X-Gal-plaat alleen blauwe kolonies. Wat is er waarschijnlijk misgegaan?
+
+> [!VRAAG] Klaar? Kijk jezelf na
+> [ANTWOORD]
+>
+> 1.  Translationeel als je het eiwit zelf wilt zien of vastpakken. Transcriptioneel als je wilt weten waar en wanneer het gen wordt afgelezen.
+> 2.  Het ribosoom laat na een stopcodon los. Zonder een nieuw startsignaal wordt het tweede gen niet vertaald.
+> 3.  De Shine-Dalgarno ligt vóór het startcodon in een bacterie, de Kozak ligt eromheen in een eukaryoot.
+> 4.  Je knipt de tag eraf nadat je het eiwit ermee gezuiverd hebt.
+> 5.  Bij de uitscheiding knipt de cel de N-terminus af, en een tag die daar zit gaat mee.
+> 6.  Knippen op sequenties die lijken op de herkenningssequentie, bij afwijkende buffer, temperatuur of te veel enzym.
+> 7.  4⁶ = 4096, dus 3,3 × 10⁹ / 4096 is ongeveer 806.000 fragmenten.
+> 8.  Voordelen: geen eisen aan de sequentie en geen extra basen. Nadelen: veel minder efficiënt, geen vaste richting, en kans op zelfligatie of meerdere inserts.
+> 9.  Nee. Er is nergens een 5'-fosfaat, dus ligase kan geen binding maken.
+> 10. Alleen wegknippen, met de 3' naar 5' exonuclease-activiteit van DNA-polymerase I. Aanvullen kan niet, want er ligt geen mal tegenover.
+> 11. Die delen zitten niet in je template en hechten in de eerste cycli dus nergens aan.
+> 12. De vector is waarschijnlijk niet (volledig) geknipt, of hij is zonder insert weer dichtgeplakt. Dan blijft lacZ heel.
 
 ### **Bronnen bij Les 4**
 
