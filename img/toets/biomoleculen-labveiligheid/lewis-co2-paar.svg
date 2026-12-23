@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 130" width="460" height="130" font-family="Arial, Helvetica, sans-serif">
+<rect width="460" height="130" fill="#fff"/>
+<line x1="56" y1="47" x2="99" y2="47" stroke="#17212b" stroke-width="2"/>
+<line x1="56" y1="53" x2="99" y2="53" stroke="#17212b" stroke-width="2"/>
+<line x1="121" y1="47" x2="164" y2="47" stroke="#17212b" stroke-width="2"/>
+<line x1="121" y1="53" x2="164" y2="53" stroke="#17212b" stroke-width="2"/>
+<text x="45" y="57" font-size="20" fill="#17212b" text-anchor="middle">O</text>
+<circle cx="35.5" cy="34.1" r="2.2" fill="#17212b"/><circle cx="29.1" cy="40.5" r="2.2" fill="#17212b"/>
+<circle cx="29.1" cy="59.5" r="2.2" fill="#17212b"/><circle cx="35.5" cy="65.9" r="2.2" fill="#17212b"/>
+<text x="110" y="57" font-size="20" fill="#17212b" text-anchor="middle">C</text>
+<text x="175" y="57" font-size="20" fill="#17212b" text-anchor="middle">O</text>
+<circle cx="190.9" cy="40.5" r="2.2" fill="#17212b"/><circle cx="184.5" cy="34.1" r="2.2" fill="#17212b"/>
+<circle cx="184.5" cy="65.9" r="2.2" fill="#17212b"/><circle cx="190.9" cy="59.5" r="2.2" fill="#17212b"/><line x1="296" y1="50" x2="339" y2="50" stroke="#17212b" stroke-width="2"/>
+<line x1="361" y1="50" x2="404" y2="50" stroke="#17212b" stroke-width="2"/>
+<text x="285" y="57" font-size="20" fill="#17212b" text-anchor="middle">O</text>
+<circle cx="289.5" cy="32" r="2.2" fill="#17212b"/><circle cx="280.5" cy="32" r="2.2" fill="#17212b"/>
+<circle cx="267" cy="45.5" r="2.2" fill="#17212b"/><circle cx="267" cy="54.5" r="2.2" fill="#17212b"/>
+<circle cx="280.5" cy="68" r="2.2" fill="#17212b"/><circle cx="289.5" cy="68" r="2.2" fill="#17212b"/>
+<text x="350" y="57" font-size="20" fill="#17212b" text-anchor="middle">C</text>
+<text x="415" y="57" font-size="20" fill="#17212b" text-anchor="middle">O</text>
+<circle cx="419.5" cy="32" r="2.2" fill="#17212b"/><circle cx="410.5" cy="32" r="2.2" fill="#17212b"/>
+<circle cx="433" cy="54.5" r="2.2" fill="#17212b"/><circle cx="433" cy="45.5" r="2.2" fill="#17212b"/>
+<circle cx="410.5" cy="68" r="2.2" fill="#17212b"/><circle cx="419.5" cy="68" r="2.2" fill="#17212b"/><text x="110" y="115" font-size="15" fill="#17212b" text-anchor="middle">links</text><text x="350" y="115" font-size="15" fill="#17212b" text-anchor="middle">rechts</text>
+</svg>

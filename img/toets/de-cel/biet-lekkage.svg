@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 340" width="560" height="340" font-family="Arial, Helvetica, sans-serif">
+<rect width="560" height="340" fill="#fff"/>
+<line x1="78" y1="282" x2="450" y2="282" stroke="#d5dbe1" stroke-width="1"/>
+<text x="70" y="287" font-size="13" fill="#17212b" text-anchor="end">0</text>
+<line x1="78" y1="238.3" x2="450" y2="238.3" stroke="#d5dbe1" stroke-width="1"/>
+<text x="70" y="243.3" font-size="13" fill="#17212b" text-anchor="end">0,2</text>
+<line x1="78" y1="194.7" x2="450" y2="194.7" stroke="#d5dbe1" stroke-width="1"/>
+<text x="70" y="199.7" font-size="13" fill="#17212b" text-anchor="end">0,4</text>
+<line x1="78" y1="151" x2="450" y2="151" stroke="#d5dbe1" stroke-width="1"/>
+<text x="70" y="156" font-size="13" fill="#17212b" text-anchor="end">0,6</text>
+<line x1="78" y1="107.3" x2="450" y2="107.3" stroke="#d5dbe1" stroke-width="1"/>
+<text x="70" y="112.3" font-size="13" fill="#17212b" text-anchor="end">0,8</text>
+<line x1="78" y1="63.7" x2="450" y2="63.7" stroke="#d5dbe1" stroke-width="1"/>
+<text x="70" y="68.7" font-size="13" fill="#17212b" text-anchor="end">1</text>
+<line x1="78" y1="20" x2="450" y2="20" stroke="#d5dbe1" stroke-width="1"/>
+<text x="70" y="25" font-size="13" fill="#17212b" text-anchor="end">1,2</text>
+<text x="78" y="301" font-size="13" fill="#17212b" text-anchor="middle">30</text>
+<text x="171" y="301" font-size="13" fill="#17212b" text-anchor="middle">40</text>
+<text x="264" y="301" font-size="13" fill="#17212b" text-anchor="middle">50</text>
+<text x="357" y="301" font-size="13" fill="#17212b" text-anchor="middle">60</text>
+<text x="450" y="301" font-size="13" fill="#17212b" text-anchor="middle">70</text>
+<line x1="78" y1="20" x2="78" y2="282" stroke="#17212b" stroke-width="2"/>
+<line x1="78" y1="282" x2="450" y2="282" stroke="#17212b" stroke-width="2"/>
+<line x1="78" y1="282" x2="450" y2="282" stroke="#17212b" stroke-width="1"/>
+<text x="264" y="328" font-size="14" fill="#17212b" text-anchor="middle">temperatuur (°C)</text>
+<text x="20" y="151" font-size="14" fill="#17212b" text-anchor="middle" transform="rotate(-90 20 151)">absorbantie bij 530 nm</text>
+<polyline points="78,264.5 171,260.2 264,251.4 357,103 450,46.2" fill="none" stroke="#245a8a" stroke-width="2.5"/>
+<circle cx="78" cy="264.5" r="4" fill="#245a8a"/>
+<circle cx="171" cy="260.2" r="4" fill="#245a8a"/>
+<circle cx="264" cy="251.4" r="4" fill="#245a8a"/>
+<circle cx="357" cy="103" r="4" fill="#245a8a"/>
+<circle cx="450" cy="46.2" r="4" fill="#245a8a"/>
+<text x="460" y="51.2" font-size="14" fill="#245a8a" text-anchor="start" font-weight="700">ras K</text>
+<polyline points="78,262.4 171,238.3 264,96.4 357,63.7 450,63.7" fill="none" stroke="#b45f06" stroke-width="2.5" stroke-dasharray="8 4"/>
+<circle cx="78" cy="262.4" r="4" fill="#b45f06"/>
+<circle cx="171" cy="238.3" r="4" fill="#b45f06"/>
+<circle cx="264" cy="96.4" r="4" fill="#b45f06"/>
+<circle cx="357" cy="63.7" r="4" fill="#b45f06"/>
+<circle cx="450" cy="63.7" r="4" fill="#b45f06"/>
+<text x="460" y="68.7" font-size="14" fill="#b45f06" text-anchor="start" font-weight="700">ras L</text>
+</svg>

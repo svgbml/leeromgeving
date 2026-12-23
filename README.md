@@ -54,8 +54,8 @@ Onderwerpen als "Opzet" of "Toetsing" vallen in de app ook zonder markering af.
   typfouttolerantie, ongedaan maken, alle modules tegelijk herhalen, "leer deze les", filteren op meerdere
   lessen en onderwerpen tegelijk, nieuwe kaarten in slidevolgorde, hulp bij moeilijke kaarten, vegen op de
   telefoon en een focusmodus.
-- **Oefentoets**: meerkeuze, open, casus, koppelen, volgorde, rekenen (getallen elke keer anders) en aanwijzen in
-  een figuur; meerdere lessen en onderwerpen tegelijk selecteren; examensimulatie met navigatie en markeren;
+- **Oefentoets**: meerkeuze, open, casus, koppelen, volgorde, rekenen (getallen elke keer anders), aanwijzen in
+  een figuur, meerdere antwoorden, keuzelijsten in een zin en matrixvragen; een hele toets in de opbouw van de opleiding; meerdere lessen en onderwerpen tegelijk selecteren; examensimulatie met navigatie en markeren;
   toets hervatten na herladen; foutenboek; zelfde vragen opnieuw; gedeelde toets via een link; hulp bij het
   nakijken van open vragen; normering met cesuur en gokcorrectie.
 - **Celverkenner** (alleen bij "De cel"): een dierlijke cel, plantencel en bacterie met aanklikbare structuren,
@@ -182,6 +182,13 @@ Opgezet naar het model van de officiële Remindo-toetsen: punten per vraag, een 
   Onder het tekstvak staat een woord- en tekenteller, zoals in de officiële toets.
   Getypte antwoorden worden bewaard: de laatste drie pogingen per vraag, zichtbaar onder Voortgang › Mijn antwoorden en meegenomen in de export. Bij een herhaling zie je je vorige antwoord boven het invoerveld.
 - **Casus** – deelvragen A, B, C, D bij één situatie, met meerkeuze en open door elkaar. Boven elke deelvraag blijft staan: waar de casus over gaat en bij welke les die hoort, het totaal aantal punten, **Achtergrond uit de lesstof** (twee feiten uit kaarten van dezelfde les die zelf geen deelvraag zijn), een eventuele figuur, en een link naar de slides van die les.
+- **Meerdere antwoorden** – vink alle juiste opties aan. Een fout vinkje gaat van een goed vinkje af. In de toetsbank: `opties` met een lijst als `correct`.
+- **Keuzelijst in een zin** – kies per gat het juiste woord. In de toetsbank: `invul` met `tekst` (`{0}`, `{1}`, …) en `lijsten`.
+- **Matrix** – één tabel met per rij één of meer vinkjes. Een rij mag een afbeelding zijn. In de toetsbank: `matrix` met `kolommen` en `rijen`.
+
+Gedeeltelijk goede antwoorden leveren halve punten op. Een optie bij meerkeuze mag ook een afbeelding zijn (`{ "src", "alt" }`).
+
+Met `toetsmatrijzen` in een toetsbank zet je een hele toets klaar: per onderdeel het aantal vragen, de lessen of onderwerpen en de verdeling, eventueel uit de toetsbank van een andere module. De Cel heeft er zo een, met 56 vragen in de opbouw van de oefentoets in Remindo. De tekeningen bij die vragen maakt `node tools/maak-toetsfiguren.js`.
 
 De verdeling stel je per toets in met drie schuiven. Kan een type niet gevuld worden (te weinig afleiders of te weinig samenhangende vragen), dan verdeelt de toets het over de andere types en meldt dat bij het resultaat. Het cijfer is 1 + 9 × (punten / maximum).
 

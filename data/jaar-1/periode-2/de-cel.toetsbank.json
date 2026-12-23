@@ -5232,6 +5232,1264 @@
    ],
    "correct": 0,
    "waarom": "Kies de kleinste pipet waarvan het bereik het volume bevat; dan is de relatieve fout het kleinst."
+  },
+  {
+   "id": "cel-q222",
+   "les_nr": 1,
+   "onderwerp": "Voedingsbodems",
+   "niveau": "toepassen",
+   "punten": 1.5,
+   "vraag": "Je ent <i>E. coli</i> uit op drie platen: MacConkey-agar (MCC), mannitol-zoutagar (MZA) en bloedagar (BA). Kies per plaat wat je na een nacht bij 37 °C ziet.",
+   "invul": {
+    "tekst": "<i>E. coli</i> op MCC: {0}. Op MZA: {1}. Op BA: {2}.",
+    "lijsten": [
+     {
+      "opties": [
+       "groeit, met roze kolonies",
+       "groeit, met kleurloze kolonies",
+       "groeit niet"
+      ],
+      "correct": 0
+     },
+     {
+      "opties": [
+       "groeit, en de bodem wordt geel",
+       "groeit, en de bodem blijft rood",
+       "groeit niet"
+      ],
+      "correct": 2
+     },
+     {
+      "opties": [
+       "groeit",
+       "groeit niet"
+      ],
+      "correct": 0
+     }
+    ]
+   },
+   "waarom": "<i>E. coli</i> is Gram-negatief en vergist lactose: roze op MCC. Het hoge zoutgehalte van MZA remt de groei. Bloedagar is niet selectief."
+  },
+  {
+   "id": "cel-q223",
+   "les_nr": 1,
+   "onderwerp": "Voedingsbodems",
+   "niveau": "toepassen",
+   "punten": 1.5,
+   "vraag": "Je ent <i>S. epidermidis</i> uit op drie platen: MacConkey-agar (MCC), mannitol-zoutagar (MZA) en bloedagar (BA). Kies per plaat wat je na een nacht bij 37 °C ziet.",
+   "invul": {
+    "tekst": "<i>S. epidermidis</i> op MCC: {0}. Op MZA: {1}. Op BA: {2}.",
+    "lijsten": [
+     {
+      "opties": [
+       "groeit, met roze kolonies",
+       "groeit, met kleurloze kolonies",
+       "groeit niet"
+      ],
+      "correct": 2
+     },
+     {
+      "opties": [
+       "groeit, en de bodem wordt geel",
+       "groeit, en de bodem blijft rood",
+       "groeit niet"
+      ],
+      "correct": 1
+     },
+     {
+      "opties": [
+       "groeit",
+       "groeit niet"
+      ],
+      "correct": 0
+     }
+    ]
+   },
+   "waarom": "Galzouten en kristalviolet in MCC remmen Gram-positieve bacteriën. Stafylokokken verdragen het zout in MZA, maar <i>S. epidermidis</i> vergist geen mannitol, dus de bodem blijft rood."
+  },
+  {
+   "id": "cel-q224",
+   "les_nr": 1,
+   "onderwerp": "Voedingsbodems",
+   "niveau": "toepassen",
+   "punten": 1.5,
+   "vraag": "Je ent <i>Salmonella</i> uit op drie platen: MacConkey-agar (MCC), mannitol-zoutagar (MZA) en bloedagar (BA). Kies per plaat wat je na een nacht bij 37 °C ziet.",
+   "invul": {
+    "tekst": "<i>Salmonella</i> op MCC: {0}. Op MZA: {1}. Op BA: {2}.",
+    "lijsten": [
+     {
+      "opties": [
+       "groeit, met roze kolonies",
+       "groeit, met kleurloze kolonies",
+       "groeit niet"
+      ],
+      "correct": 1
+     },
+     {
+      "opties": [
+       "groeit, en de bodem wordt geel",
+       "groeit, en de bodem blijft rood",
+       "groeit niet"
+      ],
+      "correct": 2
+     },
+     {
+      "opties": [
+       "groeit",
+       "groeit niet"
+      ],
+      "correct": 0
+     }
+    ]
+   },
+   "waarom": "<i>Salmonella</i> is Gram-negatief en groeit op MCC, maar vergist geen lactose: kleurloze kolonies. MZA is te zout."
+  },
+  {
+   "id": "cel-q225",
+   "les_nr": 1,
+   "onderwerp": "Gramkleuring",
+   "niveau": "toepassen",
+   "punten": 1.5,
+   "vraag": "Iemand laat de ethanol bij de Gramkleuring veel te lang inwerken op een preparaat van <i>S. aureus</i>. Maak de zin af.",
+   "invul": {
+    "tekst": "De ethanol spoelt het complex van {0} uit de celwand. Na de tegenkleuring zijn de cellen {1}, waardoor je ze ten onrechte {2} noemt.",
+    "lijsten": [
+     {
+      "opties": [
+       "kristalviolet en lugol",
+       "safranine en lugol",
+       "kristalviolet en safranine"
+      ],
+      "correct": 0
+     },
+     {
+      "opties": [
+       "roze",
+       "paars",
+       "kleurloos"
+      ],
+      "correct": 0
+     },
+     {
+      "opties": [
+       "Gram-negatief",
+       "Gram-positief"
+      ],
+      "correct": 0
+     }
+    ]
+   },
+   "waarom": "Te lang ontkleuren spoelt het complex ook uit een dikke peptidoglycaanlaag. De tegenkleuring maakt de cellen dan roze: een vals Gram-negatief resultaat."
+  },
+  {
+   "id": "cel-q226",
+   "les_nr": 1,
+   "onderwerp": "Groei",
+   "niveau": "toepassen",
+   "punten": 1.5,
+   "vraag": "Een bacterie uit een warme, zure modderpoel groeit het best bij 62 °C en pH 3. Zodra er zuurstof bij komt, gaat hij dood. Kies de juiste termen.",
+   "invul": {
+    "tekst": "Deze bacterie is {0}, {1} en {2}.",
+    "lijsten": [
+     {
+      "opties": [
+       "obligaat aeroob",
+       "obligaat anaeroob",
+       "facultatief anaeroob"
+      ],
+      "correct": 1
+     },
+     {
+      "opties": [
+       "psychrofiel",
+       "mesofiel",
+       "thermofiel"
+      ],
+      "correct": 2
+     },
+     {
+      "opties": [
+       "acidofiel",
+       "neutrofiel",
+       "alkalifiel"
+      ],
+      "correct": 0
+     }
+    ]
+   },
+   "waarom": "Doodgaan door zuurstof hoort bij obligaat anaeroob. Een optimum boven ongeveer 45 °C is thermofiel, een optimum bij lage pH acidofiel."
+  },
+  {
+   "id": "cel-q227",
+   "les_nr": 1,
+   "onderwerp": "Groei",
+   "niveau": "toepassen",
+   "punten": 1.5,
+   "vraag": "Een darmbacterie groeit het best bij 37 °C en pH 7. Hij groeit met zuurstof sneller dan zonder, maar kan het allebei. Kies de juiste termen.",
+   "invul": {
+    "tekst": "Deze bacterie is {0}, {1} en {2}.",
+    "lijsten": [
+     {
+      "opties": [
+       "obligaat aeroob",
+       "obligaat anaeroob",
+       "facultatief anaeroob"
+      ],
+      "correct": 2
+     },
+     {
+      "opties": [
+       "psychrofiel",
+       "mesofiel",
+       "thermofiel"
+      ],
+      "correct": 1
+     },
+     {
+      "opties": [
+       "acidofiel",
+       "neutrofiel",
+       "alkalifiel"
+      ],
+      "correct": 1
+     }
+    ]
+   },
+   "waarom": "Facultatief anaeroob: groeit met en zonder zuurstof, maar haalt met zuurstof meer energie uit zijn voedsel. Een optimum rond 37 °C is mesofiel."
+  },
+  {
+   "id": "cel-q228",
+   "les_nr": 1,
+   "onderwerp": "Voedingsbodems",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Welke termen passen bij bloedagar? Kies alle juiste antwoorden.",
+   "opties": [
+    "Verrijkt",
+    "Differentiërend",
+    "Selectief",
+    "Vloeibaar"
+   ],
+   "correct": [
+    0,
+    1
+   ],
+   "waarom": "Bloed is een extra voedingsbron (verrijkt) en laat verschillen in hemolyse zien (differentiërend). Er zit geen remstof in, dus de bodem is niet selectief."
+  },
+  {
+   "id": "cel-q229",
+   "les_nr": 2,
+   "onderwerp": "Katalase en oxidase",
+   "niveau": "toepassen",
+   "punten": 1.5,
+   "vraag": "Welke bacteriën geven een positieve katalasetest? Kies alle juiste antwoorden.",
+   "opties": [
+    "<i>Staphylococcus aureus</i>",
+    "<i>Staphylococcus epidermidis</i>",
+    "<i>Escherichia coli</i>",
+    "<i>Streptococcus pyogenes</i>",
+    "<i>Enterococcus faecalis</i>"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "waarom": "Stafylokokken en <i>E. coli</i> hebben katalase en geven belletjes met waterstofperoxide. Streptokokken en enterokokken hebben het enzym niet."
+  },
+  {
+   "id": "cel-q230",
+   "les_nr": 1,
+   "onderwerp": "Gramkleuring",
+   "niveau": "begrijpen",
+   "punten": 1.5,
+   "vraag": "Wat hoort bij de celwand van een Gram-negatieve bacterie? Kies alle juiste antwoorden.",
+   "opties": [
+    "Een buitenmembraan",
+    "Lipopolysacchariden (LPS)",
+    "Een dunne laag peptidoglycaan",
+    "Teichoïnezuren",
+    "Een dikke laag peptidoglycaan"
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "waarom": "Een Gram-negatieve wand heeft een dunne peptidoglycaanlaag met daarbuiten een membraan met lipopolysacchariden. Teichoïnezuren en een dikke laag horen bij Gram-positief."
+  },
+  {
+   "id": "cel-q231",
+   "les_nr": 1,
+   "onderwerp": "Kiemgetal",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Je telt vijf platen van een verdunningsreeks. Welke tellingen gebruik je voor het kiemgetal? Kies alle juiste antwoorden.",
+   "opties": [
+    "47 kolonies",
+    "268 kolonies",
+    "9 kolonies",
+    "412 kolonies",
+    "Ontelbaar veel kolonies"
+   ],
+   "correct": [
+    0,
+    1
+   ],
+   "waarom": "Je gebruikt platen met 30 tot 300 kolonies. Met minder kolonies is de toevalsfout te groot, met meer lopen ze in elkaar over."
+  },
+  {
+   "id": "cel-q232",
+   "les_nr": 1,
+   "onderwerp": "Gramkleuring",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Wat is de functie van elke stap in de Gramkleuring?",
+   "matrix": {
+    "kolommen": [
+     "kleurt alle cellen paars",
+     "legt de kleurstof vast",
+     "ontkleurt Gram-negatieve cellen",
+     "kleurt ontkleurde cellen roze"
+    ],
+    "rijen": [
+     [
+      "Kristalviolet",
+      0
+     ],
+     [
+      "Lugol",
+      1
+     ],
+     [
+      "Ethanol",
+      2
+     ],
+     [
+      "Safranine",
+      3
+     ]
+    ]
+   },
+   "waarom": "Kristalviolet kleurt alles, lugol houdt de kleurstof vast als complex, ethanol maakt het verschil en safranine maakt ontkleurde cellen zichtbaar."
+  },
+  {
+   "id": "cel-q233",
+   "les_nr": 1,
+   "onderwerp": "Voedingsbodems",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Welke bacterie groeit op welke voedingsbodem? Zet per rij alle juiste vinkjes.",
+   "matrix": {
+    "kolommen": [
+     "<i>S. aureus</i>",
+     "<i>E. coli</i>"
+    ],
+    "rijen": [
+     [
+      "MacConkey-agar",
+      [
+       1
+      ]
+     ],
+     [
+      "Mannitol-zoutagar",
+      [
+       0
+      ]
+     ],
+     [
+      "Bloedagar",
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      "Nutriëntagar",
+      [
+       0,
+       1
+      ]
+     ]
+    ]
+   },
+   "waarom": "MacConkey remt Gram-positieve bacteriën en mannitol-zoutagar remt <i>E. coli</i>. Bloedagar en nutriëntagar bevatten geen remstof."
+  },
+  {
+   "id": "cel-q234",
+   "les_nr": 1,
+   "onderwerp": "Groei",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Wat gebeurt er in elke groeifase met het aantal levende cellen in een gesloten kweek?",
+   "matrix": {
+    "kolommen": [
+     "neemt toe",
+     "blijft ongeveer gelijk",
+     "neemt af"
+    ],
+    "rijen": [
+     [
+      "Lagfase",
+      1
+     ],
+     [
+      "Logfase (exponentieel)",
+      0
+     ],
+     [
+      "Stationaire fase",
+      1
+     ],
+     [
+      "Afstervingsfase",
+      2
+     ]
+    ]
+   },
+   "waarom": "In de lagfase passen cellen zich aan, in de logfase delen ze met een vaste verdubbelingstijd. In de stationaire fase zijn deling en sterfte in evenwicht, daarna overheerst de sterfte."
+  },
+  {
+   "id": "cel-q235",
+   "les_nr": 1,
+   "onderwerp": "Groei",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Je kweekt vier bacteriën in buizen met een halfvaste bodem. Alleen bovenin zit zuurstof. Waar zie je groei? Zet per rij alle juiste vinkjes.",
+   "matrix": {
+    "kolommen": [
+     "bovenin",
+     "onderin"
+    ],
+    "rijen": [
+     [
+      "Obligaat aeroob",
+      [
+       0
+      ]
+     ],
+     [
+      "Obligaat anaeroob",
+      [
+       1
+      ]
+     ],
+     [
+      "Facultatief anaeroob",
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      "Aerotolerant anaeroob",
+      [
+       0,
+       1
+      ]
+     ]
+    ]
+   },
+   "waarom": "Obligaat aerobe bacteriën hebben zuurstof nodig en obligaat anaerobe gaan eraan dood. Facultatief anaerobe en aerotolerante bacteriën groeien door de hele buis; de facultatieve bovenin het dichtst."
+  },
+  {
+   "id": "cel-q236",
+   "les_nr": 2,
+   "onderwerp": "Determinatie",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Wat toont elke test aan?",
+   "matrix": {
+    "kolommen": [
+     "afbraak van waterstofperoxide",
+     "enzym uit de ademhalingsketen",
+     "stolling van plasma",
+     "patroon van eiwitmassa’s"
+    ],
+    "rijen": [
+     [
+      "Katalasetest",
+      0
+     ],
+     [
+      "Oxidasetest",
+      1
+     ],
+     [
+      "Coagulasetest",
+      2
+     ],
+     [
+      "MALDI-TOF",
+      3
+     ]
+    ]
+   },
+   "waarom": "Katalase splitst waterstofperoxide (belletjes), oxidase wijst op cytochroom-c-oxidase, coagulase laat plasma stollen en MALDI-TOF meet een patroon van eiwitmassa’s."
+  },
+  {
+   "id": "cel-q237",
+   "les_nr": 1,
+   "onderwerp": "Kiemgetal",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Je plaat 0,1 ml uit van de 10<sup>−5</sup>-verdunning van een kweek en telt 68 kolonies. Bereken het aantal KVE/ml in de kweek. Je mag de wetenschappelijke notatie gebruiken, bijvoorbeeld 3,2e6.",
+   "reken": {
+    "antwoord": 68000000.0,
+    "eenheid": "KVE/ml",
+    "marge": 0.02,
+    "uitwerking": "68 / (0,1 × 10<sup>−5</sup>) = 68 / 10<sup>−6</sup> = 6,8 × 10<sup>7</sup> KVE/ml"
+   },
+   "waarom": "Deel het aantal kolonies door het uitgeplate volume én door de verdunning."
+  },
+  {
+   "id": "cel-q238",
+   "les_nr": 1,
+   "onderwerp": "Kiemgetal",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Je plaat in duplo 0,2 ml uit van de 10<sup>−4</sup>-verdunning en telt 142 en 158 kolonies. Bereken het gemiddelde aantal KVE/ml in het monster. Je mag de wetenschappelijke notatie gebruiken, bijvoorbeeld 3,2e6.",
+   "reken": {
+    "antwoord": 7500000.0,
+    "eenheid": "KVE/ml",
+    "marge": 0.02,
+    "uitwerking": "Gemiddeld 150 kolonies. 150 / (0,2 × 10<sup>−4</sup>) = 150 / (2 × 10<sup>−5</sup>) = 7,5 × 10<sup>6</sup> KVE/ml"
+   },
+   "waarom": "Neem eerst het gemiddelde van de duplo en reken dan terug naar 1 ml onverdund monster."
+  },
+  {
+   "id": "cel-q239",
+   "les_nr": 1,
+   "onderwerp": "Voedingsbodems",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Je wilt uit een darmmonster alleen Gram-negatieve bacteriën kweken en meteen zien welke lactose vergisten. Welke voedingsbodem kies je?",
+   "opties": [
+    "MacConkey-agar",
+    "Mannitol-zoutagar",
+    "Bloedagar",
+    "Nutriëntagar"
+   ],
+   "correct": 0,
+   "waarom": "MacConkey-agar remt Gram-positieve bacteriën en kleurt kolonies van lactosevergisters roze."
+  },
+  {
+   "id": "cel-q240",
+   "les_nr": 5,
+   "onderwerp": "Celcyclus",
+   "niveau": "toepassen",
+   "punten": 1,
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/dna-per-cel.svg",
+     "alt": "Lijngrafiek van DNA per cel tegen de tijd. Deel I vlak, deel II stijgend tot het dubbele, deel III vlak op het dubbele, deel IV na een scherpe daling terug op het beginniveau.",
+     "bijschrift": "Eigen figuur."
+    }
+   ],
+   "vraag": "De grafiek toont de hoeveelheid DNA per cel tijdens één celcyclus. Welke fase hoort bij deel II?",
+   "opties": [
+    "S-fase",
+    "G1-fase",
+    "G2-fase",
+    "Mitose"
+   ],
+   "correct": 0,
+   "waarom": "In deel II verdubbelt de hoeveelheid DNA geleidelijk. Dat is de replicatie in de S-fase."
+  },
+  {
+   "id": "cel-q241",
+   "les_nr": 5,
+   "onderwerp": "Celcyclus",
+   "niveau": "toepassen",
+   "punten": 1,
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/dna-per-cel.svg",
+     "alt": "Lijngrafiek van DNA per cel tegen de tijd. Deel I vlak, deel II stijgend tot het dubbele, deel III vlak op het dubbele, deel IV na een scherpe daling terug op het beginniveau.",
+     "bijschrift": "Eigen figuur."
+    }
+   ],
+   "vraag": "De grafiek toont de hoeveelheid DNA per cel tijdens één celcyclus. In welk deel zit een cel in de metafase van de mitose?",
+   "opties": [
+    "Deel III",
+    "Deel I",
+    "Deel II",
+    "Deel IV"
+   ],
+   "correct": 0,
+   "waarom": "In de metafase is het DNA al verdubbeld, maar de cel nog niet gedeeld. Deel III omvat G2 en de mitose tot aan de celdeling.",
+   "valkuil": "De hoeveelheid DNA per cel halveert pas als de cel zich deelt, niet als de chromatiden uit elkaar gaan."
+  },
+  {
+   "id": "cel-q242",
+   "les_nr": 5,
+   "onderwerp": "Mitose",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Een cel met 2n = 12 staat in de metafase van de mitose. Hoeveel chromosomen en chromatiden bevat de cel?",
+   "opties": [
+    "12 chromosomen en 24 chromatiden",
+    "24 chromosomen en 24 chromatiden",
+    "12 chromosomen en 12 chromatiden",
+    "6 chromosomen en 12 chromatiden"
+   ],
+   "correct": 0,
+   "waarom": "Elk chromosoom bestaat na de S-fase uit twee zusterchromatiden. Zolang die aan elkaar vastzitten, tel je één chromosoom."
+  },
+  {
+   "id": "cel-q243",
+   "les_nr": 5,
+   "onderwerp": "Meiose",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Een cel met 2n = 12 doorloopt de meiose. Hoeveel chromosomen heeft elke cel direct na meiose I?",
+   "opties": [
+    "6, elk met twee chromatiden",
+    "6, elk met één chromatide",
+    "12, elk met twee chromatiden",
+    "12, elk met één chromatide"
+   ],
+   "correct": 0,
+   "waarom": "In meiose I gaan de homologe chromosomen uit elkaar. De zusterchromatiden scheiden pas in meiose II."
+  },
+  {
+   "id": "cel-q244",
+   "les_nr": 4,
+   "onderwerp": "Transport",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Glucose gaat via een transporteiwit een cel in, van een hoge naar een lage concentratie. Welke vorm van transport is dit?",
+   "opties": [
+    "Gefaciliteerde diffusie",
+    "Primair actief transport",
+    "Eenvoudige diffusie",
+    "Endocytose"
+   ],
+   "correct": 0,
+   "waarom": "Het gaat met de gradiënt mee, dus er is geen energie nodig. Glucose is te polair om zonder eiwit door de lipidelaag te gaan."
+  },
+  {
+   "id": "cel-q245",
+   "les_nr": 3,
+   "onderwerp": "Endomembraansysteem",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Welke route volgt een eiwit dat de cel uitscheidt?",
+   "opties": [
+    "Ruw ER, golgiapparaat, blaasje, plasmamembraan",
+    "Golgiapparaat, ruw ER, blaasje, plasmamembraan",
+    "Ruw ER, lysosoom, golgiapparaat, plasmamembraan",
+    "Glad ER, kern, golgiapparaat, plasmamembraan"
+   ],
+   "correct": 0,
+   "waarom": "Gebonden ribosomen maken het eiwit in het ruw ER. Het golgiapparaat bewerkt en sorteert het, en een blaasje versmelt met de plasmamembraan."
+  },
+  {
+   "id": "cel-q246",
+   "les_nr": 7,
+   "onderwerp": "Fermentatie",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Waarom schakelt een spiercel bij zuurstofgebrek over op melkzuurfermentatie?",
+   "opties": [
+    "Om NAD⁺ terug te winnen, zodat de glycolyse doorgaat",
+    "Om extra ATP te maken bij de omzetting van pyruvaat in lactaat",
+    "Om CO<sub>2</sub> te maken voor de citroenzuurcyclus",
+    "Om NADH te sparen voor de elektronentransportketen"
+   ],
+   "correct": 0,
+   "waarom": "Bij de omzetting van pyruvaat in lactaat ontstaat geen ATP. De winst zit in de NAD⁺, die de glycolyse nodig heeft."
+  },
+  {
+   "id": "cel-q247",
+   "les_nr": 3,
+   "onderwerp": "Plant en dier",
+   "niveau": "begrijpen",
+   "punten": 2.5,
+   "vraag": "In welke cellen komt elke structuur voor? Zet per rij alle juiste vinkjes.",
+   "matrix": {
+    "kolommen": [
+     "bacterie",
+     "plant",
+     "dier"
+    ],
+    "rijen": [
+     [
+      "Plasmamembraan",
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     [
+      "Celwand met peptidoglycaan",
+      [
+       0
+      ]
+     ],
+     [
+      "Mitochondriën",
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "Grote centrale vacuole",
+      [
+       1
+      ]
+     ],
+     [
+      "Centriolen",
+      [
+       2
+      ]
+     ]
+    ]
+   },
+   "waarom": "Bacteriën hebben geen mitochondriën. Peptidoglycaan zit alleen in de celwand van bacteriën. Hogere planten hebben geen centriolen en dierlijke cellen geen grote centrale vacuole."
+  },
+  {
+   "id": "cel-q248",
+   "les_nr": 3,
+   "onderwerp": "Organellen",
+   "niveau": "begrijpen",
+   "punten": 3,
+   "vraag": "Hoort de eigenschap bij mitochondriën, bij chloroplasten of bij allebei?",
+   "matrix": {
+    "kolommen": [
+     "mitochondriën",
+     "chloroplasten",
+     "allebei"
+    ],
+    "rijen": [
+     [
+      "Eigen circulair DNA",
+      2
+     ],
+     [
+      "Citroenzuurcyclus",
+      0
+     ],
+     [
+      "Vastleggen van CO₂",
+      1
+     ],
+     [
+      "ATP-synthase in een membraan",
+      2
+     ],
+     [
+      "Thylakoïden",
+      1
+     ],
+     [
+      "Zuurstof als laatste elektronenacceptor",
+      0
+     ]
+    ]
+   },
+   "waarom": "Beide organellen hebben eigen DNA en maken ATP met ATP-synthase. De citroenzuurcyclus en zuurstof als laatste elektronenacceptor horen bij het mitochondrium; thylakoïden en CO₂-vastlegging bij de chloroplast."
+  },
+  {
+   "id": "cel-q249",
+   "les_nr": 3,
+   "onderwerp": "Organellen",
+   "niveau": "onthouden",
+   "punten": 2.5,
+   "vraag": "Welk onderdeel van de cel heeft welke functie?",
+   "matrix": {
+    "kolommen": [
+     "ruw ER",
+     "glad ER",
+     "golgiapparaat",
+     "lysosoom",
+     "kern"
+    ],
+    "rijen": [
+     [
+      "Vouwen van eiwitten voor uitscheiding",
+      0
+     ],
+     [
+      "Maken van lipiden",
+      1
+     ],
+     [
+      "Sorteren van eiwitten",
+      2
+     ],
+     [
+      "Afbreken van versleten organellen",
+      3
+     ],
+     [
+      "Maken van mRNA",
+      4
+     ]
+    ]
+   },
+   "waarom": "Ruw ER draagt ribosomen, glad ER maakt lipiden, het golgiapparaat bewerkt en sorteert, lysosomen verteren en in de kern wordt DNA afgelezen."
+  },
+  {
+   "id": "cel-q250",
+   "les_nr": 4,
+   "onderwerp": "Osmose en tonie",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Je legt rode bloedcellen in vier zoutoplossingen (NaCl). Wat gebeurt er met de cellen?",
+   "matrix": {
+    "kolommen": [
+     "zwellen",
+     "blijven gelijk",
+     "krimpen"
+    ],
+    "rijen": [
+     [
+      "Gedemineraliseerd water",
+      0
+     ],
+     [
+      "0,5% NaCl",
+      0
+     ],
+     [
+      "0,9% NaCl",
+      1
+     ],
+     [
+      "3% NaCl",
+      2
+     ]
+    ]
+   },
+   "waarom": "0,9% NaCl is isotoon voor rode bloedcellen. Buiten minder opgeloste stof: water gaat de cel in. Buiten meer: water gaat eruit."
+  },
+  {
+   "id": "cel-q251",
+   "les_nr": 4,
+   "onderwerp": "Osmose en tonie",
+   "niveau": "begrijpen",
+   "punten": 1.5,
+   "vraag": "Hoe ziet een plantencel eruit in elke omgeving?",
+   "matrix": {
+    "kolommen": [
+     "stevig (turgor)",
+     "slap",
+     "membraan laat los van de wand"
+    ],
+    "rijen": [
+     [
+      "Hypotoon",
+      0
+     ],
+     [
+      "Isotoon",
+      1
+     ],
+     [
+      "Hypertoon",
+      2
+     ]
+    ]
+   },
+   "waarom": "De celwand voorkomt dat de cel knapt. In een hypotone omgeving staat er druk op de wand (turgor), in een hypertone laat het membraan los (plasmolyse)."
+  },
+  {
+   "id": "cel-q252",
+   "les_nr": 4,
+   "onderwerp": "Membraaneiwitten",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Welk type membraaneiwit past bij de beschrijving?",
+   "matrix": {
+    "kolommen": [
+     "kanaaleiwit",
+     "carrier",
+     "pomp",
+     "receptor"
+    ],
+    "rijen": [
+     [
+      "Verplaatst ionen tegen de gradiënt in met ATP",
+      2
+     ],
+     [
+      "Vormt een waterige doorgang voor ionen",
+      0
+     ],
+     [
+      "Bindt een hormoon en geeft het signaal door",
+      3
+     ],
+     [
+      "Bindt glucose, verandert van vorm en laat het binnen los",
+      1
+     ]
+    ]
+   },
+   "waarom": "Een kanaal is een open doorgang, een carrier verandert van vorm, een pomp doet dat met ATP tegen de gradiënt in, en een receptor geeft een signaal door zonder stof te vervoeren."
+  },
+  {
+   "id": "cel-q253",
+   "les_nr": 4,
+   "onderwerp": "Transport",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Wat geldt voor elke vorm van transport? Zet per rij alle juiste vinkjes.",
+   "matrix": {
+    "kolommen": [
+     "met de gradiënt mee",
+     "via een membraaneiwit",
+     "verbruikt ATP"
+    ],
+    "rijen": [
+     [
+      "Zuurstof door de lipidelaag",
+      [
+       0
+      ]
+     ],
+     [
+      "Glucose via GLUT",
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      "Water via aquaporines",
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      "Natrium-kaliumpomp",
+      [
+       1,
+       2
+      ]
+     ]
+    ]
+   },
+   "waarom": "Diffusie gaat altijd met de gradiënt mee. Alleen kleine, apolaire moleculen kunnen zonder eiwit door de lipidelaag. De natrium-kaliumpomp werkt tegen de gradiënt in en verbruikt ATP."
+  },
+  {
+   "id": "cel-q254",
+   "les_nr": 5,
+   "onderwerp": "Mitose",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Welke fase van de mitose zie je in elke tekening?",
+   "matrix": {
+    "kolommen": [
+     "profase",
+     "metafase",
+     "anafase",
+     "telofase"
+    ],
+    "rijen": [
+     [
+      "Cel 1",
+      2,
+      {
+       "src": "img/toets/de-cel/mitose-3.svg",
+       "alt": "Cel met twee groepen enkele staafjes, elk aan een kant van het midden"
+      }
+     ],
+     [
+      "Cel 2",
+      0,
+      {
+       "src": "img/toets/de-cel/mitose-1.svg",
+       "alt": "Cel met losse, verdikte staafjes binnen een onderbroken stippellijn"
+      }
+     ],
+     [
+      "Cel 3",
+      3,
+      {
+       "src": "img/toets/de-cel/mitose-4.svg",
+       "alt": "Ingesnoerde cel met links en rechts een ronde, gesloten kern"
+      }
+     ],
+     [
+      "Cel 4",
+      1,
+      {
+       "src": "img/toets/de-cel/mitose-2.svg",
+       "alt": "Cel met dubbele staafjes op één lijn in het midden, met draden naar beide polen"
+      }
+     ]
+    ]
+   },
+   "waarom": "Profase: chromosomen condenseren en de kernenvelop valt uiteen. Metafase: chromosomen op één lijn. Anafase: chromatiden naar de polen. Telofase: twee nieuwe kernen."
+  },
+  {
+   "id": "cel-q255",
+   "les_nr": 5,
+   "onderwerp": "Mitose en meiose",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "Bij welke deling hoort de gebeurtenis? Zet per rij alle juiste vinkjes.",
+   "matrix": {
+    "kolommen": [
+     "mitose",
+     "meiose I",
+     "meiose II"
+    ],
+    "rijen": [
+     [
+      "Zusterchromatiden gaan uit elkaar",
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      "Homologe chromosomen gaan uit elkaar",
+      [
+       1
+      ]
+     ],
+     [
+      "Crossing-over",
+      [
+       1
+      ]
+     ],
+     [
+      "Vorming van een spoelfiguur",
+      [
+       0,
+       1,
+       2
+      ]
+     ]
+    ]
+   },
+   "waarom": "Meiose II lijkt op de mitose: de zusterchromatiden gaan uit elkaar. Crossing-over en het scheiden van homologe chromosomen horen alleen bij meiose I."
+  },
+  {
+   "id": "cel-q256",
+   "les_nr": 5,
+   "onderwerp": "Meiose",
+   "niveau": "toepassen",
+   "punten": 2,
+   "vraag": "Een diersoort heeft 2n = 8. Hoeveel zijn het er per cel?",
+   "matrix": {
+    "kolommen": [
+     "4",
+     "8",
+     "16"
+    ],
+    "rijen": [
+     [
+      "Chromosomen in G1",
+      1
+     ],
+     [
+      "Chromatiden in G2",
+      2
+     ],
+     [
+      "Chromosomen in de anafase van de mitose",
+      2
+     ],
+     [
+      "Chromosomen na meiose II",
+      0
+     ]
+    ]
+   },
+   "waarom": "In G1 zijn er 8 chromosomen met elk één chromatide. In G2 heeft elk er twee. In de anafase tellen losse chromatiden als chromosomen. Na meiose II is het aantal gehalveerd."
+  },
+  {
+   "id": "cel-q257",
+   "les_nr": 7,
+   "onderwerp": "Cytoskelet",
+   "niveau": "onthouden",
+   "punten": 2,
+   "vraag": "Bij welk onderdeel van het cytoskelet hoort de beschrijving?",
+   "matrix": {
+    "kolommen": [
+     "microfilamenten (actine)",
+     "intermediaire filamenten",
+     "microtubuli"
+    ],
+    "rijen": [
+     [
+      "Trekken chromosomen naar de polen",
+      2
+     ],
+     [
+      "Vormen de contractiele ring",
+      0
+     ],
+     [
+      "Vormen de kernlamina",
+      1
+     ],
+     [
+      "Hol buisje van tubuline",
+      2
+     ]
+    ]
+   },
+   "waarom": "Microtubuli zijn holle buisjes en vormen de spoelfiguur, actine vormt de contractiele ring en intermediaire filamenten geven trekvastheid, ook in de kernlamina."
+  },
+  {
+   "id": "cel-q258",
+   "les_nr": 6,
+   "onderwerp": "Fotosynthese",
+   "niveau": "begrijpen",
+   "punten": 2,
+   "vraag": "In welk proces vindt de gebeurtenis plaats?",
+   "matrix": {
+    "kolommen": [
+     "lichtreacties",
+     "calvincyclus",
+     "glycolyse",
+     "citroenzuurcyclus"
+    ],
+    "rijen": [
+     [
+      "Water wordt gesplitst",
+      0
+     ],
+     [
+      "CO₂ wordt vastgelegd",
+      1
+     ],
+     [
+      "Glucose wordt omgezet in pyruvaat",
+      2
+     ],
+     [
+      "CO₂ komt vrij",
+      3
+     ]
+    ]
+   },
+   "waarom": "In de lichtreacties levert water elektronen en ontstaat zuurstof. De Calvincyclus legt CO₂ vast. De glycolyse splitst glucose en in de citroenzuurcyclus komt CO₂ vrij."
+  },
+  {
+   "id": "cel-q259",
+   "les_nr": 4,
+   "onderwerp": "Osmose en tonie",
+   "niveau": "toepassen",
+   "punten": 3,
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/osmose-zakjes.svg",
+     "alt": "Lijngrafiek van massaverandering in procent tegen tijd in minuten. Lijn A stijgt tot 12, lijn B blijft rond 0 en lijn C daalt tot ongeveer min 7.",
+     "bijschrift": "Eigen figuur."
+    }
+   ],
+   "vraag": "Drie dialysezakjes met verschillende sucroseoplossingen liggen elk in een bekerglas met 10% sucrose. Het membraan laat water door, maar geen sucrose. De grafiek toont de massaverandering. Leg voor elke lijn uit of de inhoud van het zakje hypotoon, isotoon of hypertoon was ten opzichte van het bekerglas.",
+   "kern": [
+    "Lijn A: het zakje was hypertoon (meer dan 10% sucrose), want er stroomt netto water in en de massa neemt toe",
+    "Lijn B: het zakje was isotoon (10% sucrose), want er is geen netto waterstroom en de massa blijft gelijk",
+    "Lijn C: het zakje was hypotoon (minder dan 10% sucrose), want er stroomt netto water uit en de massa neemt af"
+   ],
+   "waarom": "Water gaat netto naar de kant met de meeste opgeloste stof die niet door het membraan kan. De lijnen A en C vlakken af doordat het verschil in concentratie steeds kleiner wordt."
+  },
+  {
+   "id": "cel-q260",
+   "les_nr": 5,
+   "onderwerp": "Membraanintegriteit",
+   "niveau": "toepassen",
+   "punten": 3,
+   "afbeeldingen": [
+    {
+     "src": "img/toets/de-cel/biet-lekkage.svg",
+     "alt": "Lijngrafiek van absorbantie bij 530 nm tegen temperatuur. Ras L stijgt sterk tussen 40 en 50 graden, ras K pas tussen 50 en 60 graden.",
+     "bijschrift": "Eigen figuur."
+    }
+   ],
+   "vraag": "Stukjes van twee bietenrassen staan een half uur in water van verschillende temperaturen. Daarna meet je de absorbantie van het water. Welk ras heeft waarschijnlijk meer onverzadigde vetzuren in de membranen? Leg uit met de grafiek.",
+   "kern": [
+    "Een hogere absorbantie betekent dat er meer rood pigment uit de cellen is gelekt, dus dat de membranen meer beschadigd zijn",
+    "Ras L lekt al sterk bij 50 °C en ras K pas bij 60 °C",
+    "Ras L heeft waarschijnlijk meer onverzadigde vetzuren: het membraan is vloeibaarder en verliest bij een lagere temperatuur zijn samenhang"
+   ],
+   "waarom": "Onverzadigde vetzuren maken een membraan vloeibaarder. Dat helpt bij kou, maar bij hitte verliest zo’n membraan eerder zijn samenhang."
+  }
+ ],
+ "toetsmatrijzen": [
+  {
+   "id": "cel-m1",
+   "titel": "Microbiologie en celbiologie in de praktijk",
+   "toelichting": "Opgebouwd als de oefentoets van de opleiding: 56 vragen in drie onderdelen, met per onderdeel een eigen score. Het deel Biomoleculen is stof uit module 1.1.",
+   "delen": [
+    {
+     "naam": "Biomoleculen",
+     "n": 28,
+     "module": "biomoleculen-labveiligheid",
+     "onderwerpen": [
+      "Functionele groepen",
+      "Zure en basische eigenschappen",
+      "Zure eigenschappen",
+      "Atoombouw",
+      "Ionvorming",
+      "Lewisstructuren",
+      "Valentie-elektronen",
+      "Molecuulgeometrie",
+      "Polariteit",
+      "Intermoleculaire krachten",
+      "Formele lading",
+      "Isomerie",
+      "Cis-trans-isomerie",
+      "Eiwitstructuur",
+      "Aminozuren",
+      "Lipiden",
+      "Koolhydraten",
+      "Nucleïnezuren",
+      "Biomoleculen"
+     ],
+     "mix": {
+      "mc": 100
+     },
+     "uitleg": "meerkeuze"
+    },
+    {
+     "naam": "Microbiologie",
+     "n": 9,
+     "lessen": [
+      1,
+      2
+     ],
+     "mix": {
+      "invul": 3,
+      "meer": 2,
+      "matrix": 2,
+      "rekenen": 1,
+      "mc": 1
+     },
+     "uitleg": "keuzelijsten, meerdere antwoorden, matrix en rekenen"
+    },
+    {
+     "naam": "Celbiologie",
+     "n": 19,
+     "lessen": [
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "mix": {
+      "mc": 10,
+      "matrix": 7,
+      "open": 2
+     },
+     "uitleg": "meerkeuze, matrix en open vragen"
+    }
+   ]
   }
  ]
 }

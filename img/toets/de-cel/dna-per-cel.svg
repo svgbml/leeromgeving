@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 340" width="560" height="340" font-family="Arial, Helvetica, sans-serif">
+<rect width="560" height="340" fill="#fff"/>
+<line x1="78" y1="282" x2="450" y2="282" stroke="#d5dbe1" stroke-width="1"/>
+
+<line x1="78" y1="194.7" x2="450" y2="194.7" stroke="#d5dbe1" stroke-width="1"/>
+
+<line x1="78" y1="107.3" x2="450" y2="107.3" stroke="#d5dbe1" stroke-width="1"/>
+
+<line x1="78" y1="20" x2="450" y2="20" stroke="#d5dbe1" stroke-width="1"/>
+
+<line x1="78" y1="20" x2="78" y2="282" stroke="#17212b" stroke-width="2"/>
+<line x1="78" y1="282" x2="450" y2="282" stroke="#17212b" stroke-width="2"/>
+<line x1="78" y1="282" x2="450" y2="282" stroke="#17212b" stroke-width="1"/>
+<text x="264" y="328" font-size="14" fill="#17212b" text-anchor="middle">tijd</text>
+<text x="20" y="151" font-size="14" fill="#17212b" text-anchor="middle" transform="rotate(-90 20 151)">DNA per cel (relatief)</text>
+<polyline points="78,194.7 202,194.7 295,107.3 388,107.3 394.2,194.7 450,194.7" fill="none" stroke="#245a8a" stroke-width="2.5"/><line x1="202" y1="282" x2="202" y2="54.9" stroke="#7b8894" stroke-width="1" stroke-dasharray="4 4"/><line x1="295" y1="282" x2="295" y2="54.9" stroke="#7b8894" stroke-width="1" stroke-dasharray="4 4"/><line x1="388" y1="282" x2="388" y2="54.9" stroke="#7b8894" stroke-width="1" stroke-dasharray="4 4"/><text x="140" y="76.8" font-size="18" fill="#17212b" text-anchor="middle" font-weight="700">I</text><text x="248.5" y="76.8" font-size="18" fill="#17212b" text-anchor="middle" font-weight="700">II</text><text x="341.5" y="76.8" font-size="18" fill="#17212b" text-anchor="middle" font-weight="700">III</text><text x="419" y="76.8" font-size="18" fill="#17212b" text-anchor="middle" font-weight="700">IV</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 150" width="220" height="150" font-family="Arial, Helvetica, sans-serif">
+<rect width="220" height="150" fill="#fff"/>
+<line x1="99" y1="61.8" x2="56" y2="88.2" stroke="#17212b" stroke-width="2"/>
+<line x1="110" y1="69" x2="110" y2="104" stroke="#17212b" stroke-width="2"/>
+<line x1="121" y1="61.8" x2="164" y2="88.2" stroke="#17212b" stroke-width="2"/>
+<text x="110" y="62" font-size="20" fill="#17212b" text-anchor="middle">N</text>
+<circle cx="114.5" cy="37" r="2.2" fill="#17212b"/><circle cx="105.5" cy="37" r="2.2" fill="#17212b"/>
+<text x="45" y="102" font-size="20" fill="#17212b" text-anchor="middle">F</text>
+<circle cx="35.5" cy="79.1" r="2.2" fill="#17212b"/><circle cx="29.1" cy="85.5" r="2.2" fill="#17212b"/>
+<circle cx="29.1" cy="104.5" r="2.2" fill="#17212b"/><circle cx="35.5" cy="110.9" r="2.2" fill="#17212b"/>
+<circle cx="54.5" cy="110.9" r="2.2" fill="#17212b"/><circle cx="60.9" cy="104.5" r="2.2" fill="#17212b"/>
+<text x="110" y="125" font-size="20" fill="#17212b" text-anchor="middle">F</text>
+<circle cx="92" cy="113.5" r="2.2" fill="#17212b"/><circle cx="92" cy="122.5" r="2.2" fill="#17212b"/>
+<circle cx="128" cy="122.5" r="2.2" fill="#17212b"/><circle cx="128" cy="113.5" r="2.2" fill="#17212b"/>
+<circle cx="105.5" cy="136" r="2.2" fill="#17212b"/><circle cx="114.5" cy="136" r="2.2" fill="#17212b"/>
+<text x="175" y="102" font-size="20" fill="#17212b" text-anchor="middle">F</text>
+<circle cx="190.9" cy="85.5" r="2.2" fill="#17212b"/><circle cx="184.5" cy="79.1" r="2.2" fill="#17212b"/>
+<circle cx="159.1" cy="104.5" r="2.2" fill="#17212b"/><circle cx="165.5" cy="110.9" r="2.2" fill="#17212b"/>
+<circle cx="184.5" cy="110.9" r="2.2" fill="#17212b"/><circle cx="190.9" cy="104.5" r="2.2" fill="#17212b"/>
+</svg>
