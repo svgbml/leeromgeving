@@ -877,171 +877,313 @@ Alle inhoud van deze samenvatting komt uit de collegeslides. De literatuurverwij
 
 ### **Waar de les over gaat**
 
-Bij kloneren gebruik je PCR om de insert te verkrijgen. Deze les herhaalt het principe van PCR uit jaar 1 en gaat daarna de diepte in op primer design. De les sluit af met de primer design workshop, die je thuis afmaakt.
+In Les 2 koos je een plasmide. Nu heb je een insert nodig, en die maak je met **PCR**: je vermeerdert precies het stuk DNA dat je wilt hebben. Welk stuk dat is, bepalen je **primers**. Een slechte primer geeft geen product, of het verkeerde.
+
+Na deze les kun je:
+
+1.  uitleggen hoe PCR werkt en wat elke stof in de mix doet
+2.  een forward en reverse primer afleiden uit een sequentie
+3.  een primer beoordelen op lengte, Tm, GC-gehalte en structuren
+4.  een pipetteerschema invullen en controles op een gel lezen
+
+De les sluit af met de primer design workshop, die je thuis afmaakt.
 
 ### **DNA-replicatie in de cel versus PCR**
 
-Deze vergelijking is voorbereidingsvraag VB3.1 en wordt vrijwel zeker getoetst.
+PCR is het kopiëren van DNA zoals de cel dat doet, maar dan in een buisje en met temperatuur in plaats van enzymen. Eén cyclus heeft drie stappen.
 
-  - Wat is nodig om DNA-synthese te starten? In de cel een RNA-primer; bij PCR een synthetische DNA-oligoprimer
-  - Wat veroorzaakt denaturatie? In de cel helicase-activiteit; bij PCR hitte boven 90 °C
-  - Hoe binden de primers? In de cel via primase; bij PCR via de annealingtemperatuur
-  - Wat is het resultaat? In de cel een gedupliceerd genoom voor mitose of meiose; bij PCR duizenden tot miljarden kopieën van één specifieke korte DNA-regio
+![Drie stappen van een PCR-cyclus: bij ongeveer 95 graden gaan de strengen uit elkaar, bij 52 tot 58 graden hechten de primers, bij 72 graden verlengt Taq ze.](img/figuren/dna-les03-pcr-cyclus.svg =984x308)
+*Eén PCR-cyclus. Eigen figuur.*
+
+De tabel zet beide processen naast elkaar. Dit is voorbereidingsvraag VB3.1.
+
+| Vraag | In de cel | Bij PCR |
+| :- | :- | :- |
+| Wat is nodig om te starten? | Een RNA-primer | Een synthetische DNA-primer (oligo) |
+| Wat haalt de strengen uit elkaar? | Helicase | Hitte boven 90 °C |
+| Hoe komt de primer op het DNA? | Primase maakt hem ter plekke | De annealingtemperatuur laat hem hechten |
+| Wat is het resultaat? | Eén verdubbeld genoom, voor mitose of meiose | Duizenden tot miljarden kopieën van één kort stuk |
+
+> [!VOORBEELD] Hoeveel kopieën krijg je?
+> Elke cyclus verdubbelt het aantal kopieën, als alles perfect gaat. Na n cycli heb je dus 2ⁿ kopieën per startmolecuul. Na 30 cycli: 2³⁰ = {oranje:ruim 1 miljard}. In het echt is het minder, omdat de reactie niet elke cyclus volledig verloopt en de primers en dNTP's opraken.
 
 ### **De componenten van een PCR-mix**
 
-Dit is VB3.2. Je kunt per component gevraagd worden wat hij doet.
+Elke stof in de mix lost een probleem op. Weet je welk probleem, dan hoef je de tabel niet te stampen. Dit is VB3.2.
+
+| Component | Wat doet het? |
+| :- | :- |
+| FW-primer | Bindt aan de template-streng en is het startpunt voor de synthese |
+| RV-primer | Bindt aan de coderende streng en is het startpunt voor de synthese |
+| dNTP's | De bouwstenen die Taq tijdens de extensie inbouwt |
+| Taq DNA-polymerase | Het enzym dat de dNTP's inbouwt. Het overleeft de hitte |
+| MgCl₂ (Mg²⁺) | Cofactor van Taq. Schermt ook de negatieve lading van het DNA af |
+| Tris-HCl | Buffer: houdt de pH goed, zodat Taq kan werken |
+| KCl (K⁺) | Schermt de negatieve lading van de DNA-backbone af, zodat de primer beter hecht |
+| Tween | Neutraliseert resten SDS, die Taq zouden remmen |
+
+De temperatuurwisselingen regelt een thermocycler.
 
 ![Thermocycler met geopend deksel en een 96-wells blok.](img/toets/dna-kraak-de-code/thermocycler.jpg =227x400)
 *Een thermocycler wisselt de temperaturen van de PCR automatisch. Foto: GFJ, CC BY-SA 4.0, Wikimedia Commons.*
 
-  - FW-primer — bindt specifiek aan het doel-DNA op de template-streng; startpunt voor DNA-synthese
-  - RV-primer — bindt specifiek aan het doel-DNA op de coderende streng; startpunt voor DNA-synthese
-  - MgCl₂, oftewel Mg²⁺ — cofactor voor Taq-polymerase en neutraliseert de DNA-backbone
-  - dNTPs — trifosfaatnucleotiden die door Taq-polymerase worden ingebouwd tijdens de extensiefase
-  - Tris-HCl (buffer) — nodig om Taq-polymerase zijn werk te laten doen
-  - KCl, specifiek K⁺ — neutraliseert de negatieve lading van de DNA-backbone
-  - Tween — neutraliseert SDS-contaminatie
-  - Taq DNA-polymerase — enzym dat de dNTPs inbouwt in de nieuw gesynthetiseerde streng. De slides spreken hier van de leading strand, maar bij PCR bestaat het onderscheid tussen leading en lagging strand niet: beide strengen worden vanaf hun eigen primer continu gesynthetiseerd
+> [!TIP] Waarom hebben Mg²⁺ en K⁺ met lading te maken?
+> Beide DNA-strengen zijn negatief en stoten elkaar af. Positieve ionen zitten ertussen en dempen dat. Daardoor hecht de primer steviger. Mg²⁺ doet nog iets extra's: zonder Mg²⁺ werkt Taq niet.
+
+> [!LET OP]
+> De slides zeggen dat Taq nucleotiden inbouwt in de leading strand. Bij PCR bestaat het verschil tussen leading en lagging strand niet: elke streng wordt vanaf zijn eigen primer in één keer doorgemaakt.
 
 ### **Wat is een PCR-primer?**
 
-  - Kort synthetisch enkelstrengs DNA (ssDNA)
-  - Sequentie complementair aan het template-DNA
-  - Genereert een dubbelstrengs startpunt voor DNA-replicatie, met een vrije 3'-hydroxylgroep, op een enkelstrengs templatemolecuul
-  - Je hebt altijd een forward- en een reverse-primer
+Een primer is een kort, synthetisch stukje enkelstrengs DNA (ssDNA) dat complementair is aan je template. Waar hij hecht, ontstaat een stukje dubbelstrengs DNA met een **vrije 3'-OH-groep**. Die heeft het polymerase nodig, want het kan geen streng uit het niets beginnen.
+
+Je hebt er altijd twee nodig: een **forward** en een **reverse**. Ze hechten elk op een andere streng en wijzen naar elkaar toe. Het stuk ertussen, met de primers zelf erbij, wordt je product.
 
 #### **Primers afleiden in vier stappen**
 
-In de moleculaire biologie wordt een sequentie altijd in 5' naar 3'-richting opgeschreven. Dat is de hele truc achter deze opgave.
+Een sequentie schrijf je altijd van 5' naar 3'. Houd je daar streng aan, dan gaat deze opgave bijna vanzelf goed.
 
-1.  Schrijf de complementaire streng eronder, of stel je die voor als je het aankunt
-2.  Scheid de strengen in gedachten
-3.  Zet de primersequenties erbij: de FW-primer bindt aan de zojuist toegevoegde complementaire streng en lees je in 5' naar 3'; de RV-primer bindt aan de streng die je ziet, maar in reverse complement en ook in 5' naar 3'
-4.  Schrijf beide primers uit in 5' naar 3'-volgorde
+![Het 38 basen lange voorbeeld in vier stappen: complementaire streng, reverse primer op de bovenste streng, forward primer op de onderste streng, en beide uitgeschreven van 5' naar 3'.](img/figuren/dna-les03-primers-afleiden.svg =960x512)
+*Een forward en reverse primer van 10 basen afleiden. Eigen figuur.*
 
-> [!VOORBEELD] Uitgewerkt voorbeeld
-> Template 5'-AGCTCTGGACCTCGGCAGTTAGCTAATCTGGACCATCT-3' (38-mer). Met een primerlengte van 10 bp wordt de forward-primer 5'-{blauw:AGCTCTGGAC-3'} en de reverse-primer 5'-{paars:AGATGGTCCA-3'}. Let op de valkuil: de laatste tien basen zijn TGGACCATCT; alleen het complement nemen geeft {rood:ACCTGGTAGA}, maar je moet ook omkeren. Het reverse complement is AGATGGTCCA
+1.  **Schrijf de complementaire streng eronder**, of stel je die voor
+2.  **Haal de strengen in gedachten uit elkaar**
+3.  **Zet de primers erbij.** De reverse hecht aan de streng die je ziet, de forward aan de streng die je net toevoegde
+4.  **Schrijf beide primers van 5' naar 3'**
 
-> [!VOORBEELD] Tweede voorbeeld (VB3.4)
-> Begint de sequentie met gtacgtagac… en eindigt op …gacgatcgactcgta, dan is FW 5'-{blauw:gtacgtagac-3'} en RV 5'-{paars:tacgagtcga-3'}: je neemt de laatste tien basen en schrijft die reverse complement.
+> [!KERN] De snelle manier
+> **Forward** = de eerste basen van de gegeven streng, letterlijk overgenomen.
+> **Reverse** = de laatste basen, {oranje:complementair én omgekeerd}.
+
+> [!VOORBEELD] De valkuil stap voor stap
+> De laatste tien basen uit de figuur zijn TGGACCATCT.
+>
+> 1.  Neem het complement: {rood:ACCTGGTAGA}. Dit leest van 3' naar 5', dus je bent er nog niet.
+> 2.  Draai het om: 5'-{paars:AGATGGTCCA}-3'. Dit is je reverse primer.
+>
+> Controle: de eerste base van de reverse primer paart met de **laatste** base van de sequentie. A paart met T, dus dat klopt.
+
+> [!VRAAG] Nu jij (VB3.4)
+> Een sequentie begint met 5'-gtacgtagac… en eindigt op …tcgactcgta-3'. Geef beide primers van 10 basen.
+>
+> [ANTWOORD]
+>
+> FW: 5'-{groen:gtacgtagac}-3', letterlijk het begin.
+> RV: 5'-{paars:tacgagtcga}-3'. Het complement van tcgactcgta is agctgagcat, en omgekeerd wordt dat tacgagtcga.
 
 ### **De eisen aan een goede primer**
 
-Dit is de kerntabel van de les; leer hem uit je hoofd.
+Alle eisen komen neer op twee vragen. Hecht de primer **op de goede plek**? En hecht hij **niet aan iets anders**, zoals zichzelf?
 
-  - Lengte — {oranje:18 tot 22 bp}, maximaal 30 bp
-  - Verschil in annealingtemperatuur tussen FW en RV — {oranje:maximaal 5 °C}. Ta ligt bij voorkeur tussen {oranje:52 en 58 °C} en mag tussen 45 en 65 °C liggen
-  - GC-clamp — vermijd {oranje:meer dan 3 G's of C's} in de laatste 5 basen aan het 3'-uiteinde
-  - T aan het 3'-uiteinde — vermijden, want gevoeliger voor mismatching
-  - Totaal GC-gehalte — {oranje:ongeveer 50%}, met een minimum van 35% en een maximum van 65%
-  - Maximale ΔG aan het 3'-uiteinde — tussen −5 en −8 of −9 kcal/mol. Bij voorkeur een hogere, dus minder negatieve, ΔG aan het 3'-uiteinde dan aan het 5'-uiteinde
-  - Repeats en runs — vermijd repeats zoals ATATAT en runs zoals GGGGG
-  - Hairpin (palindroom) — 3'-uiteinde ΔG van −2 kcal/mol, intern ΔG van −3 kcal/mol
-  - Homodimeer (3'-complementariteit) — 3'-uiteinde ΔG van −5 kcal/mol, intern ΔG van −6 kcal/mol
-  - Heterodimeer (3'-complementariteit) — 3'-uiteinde ΔG van −5 kcal/mol, intern ΔG van −6 kcal/mol
+| Eigenschap | Eis | Waarom |
+| :- | :- | :- |
+| Lengte | {oranje:18 tot 22 basen}, maximaal 30 | Lang genoeg om uniek te zijn, kort genoeg om vlot te hechten |
+| Annealingtemperatuur (Ta) | Liefst {oranje:52 tot 58 °C}, mag 45 tot 65 °C | Te laag wordt aspecifiek |
+| Verschil tussen FW en RV | {oranje:Maximaal 5 °C} | Beide moeten in dezelfde stap hechten |
+| GC-gehalte | {oranje:Ongeveer 50%}, minimaal 35% en maximaal 65% | Houdt de Tm in het goede gebied |
+| GC-clamp | {oranje:Niet meer dan 3} G's of C's in de laatste 5 basen aan het 3'-uiteinde | Wel houvast, geen primer-dimeren |
+| Laatste base (3') | Liever geen T | Een T geeft eerder een mismatch |
+| ΔG van het 3'-uiteinde | Tussen −5 en −8 of −9 kcal/mol | Niet te stevig, anders start Taq op de verkeerde plek |
+| Repeats en runs | Vermijd ATATAT en GGGGG | Polymerase kan verschuiven, en er ontstaan hairpins |
 
-Waarom geen repeats of runs: di-nucleotide-repeats zoals GCGCGCGCGC of ATATATATAT en runs van één base zoals AAAAA of CCCCC veroorzaken slippage van het DNA-polymerase of vorming van hairpinstructuren.
+Voor structuren die de primer met zichzelf of de andere primer vormt, gelden deze grenzen. De ΔG mag **niet negatiever** zijn dan:
+
+| Structuur | Aan het 3'-uiteinde | Intern |
+| :- | :- | :- |
+| Hairpin | −2 kcal/mol | −3 kcal/mol |
+| Homodimeer | −5 kcal/mol | −6 kcal/mol |
+| Heterodimeer | −5 kcal/mol | −6 kcal/mol |
+
+Aan het 3'-uiteinde is de grens steeds strenger. Daar begint Taq te bouwen, dus daar doet een foute binding de meeste schade.
+
+> [!VOORBEELD] Een primer beoordelen
+> Primer: 5'-ATGGCTAGCAAGGAGAAGTC-3'.
+>
+> 1.  **Lengte:** 20 basen. {groen:Goed}
+> 2.  **GC:** 7 G's en 3 C's, samen 10 van de 20 = 50%. {groen:Goed}
+> 3.  **Laatste 5 basen:** AAGTC, met één G en één C. {groen:Goed}
+> 4.  **Laatste base:** C, geen T. {groen:Goed}
+> 5.  **Tm:** 2 × 10 + 4 × 10 = 60 °C, dus Ta = 55 °C. {groen:Goed}
+>
+> Daarna controleer je in software nog op hairpins en dimeren.
 
 ### **Melting temperature versus annealing temperature**
 
-De Tm is de temperatuur waarbij 50% van de primers aan de template gebonden is en 50% vrij. Oftewel: de temperatuur waarbij de helft van het primer-DNA-complex dissocieert tot enkelstrengs.
+De **melting temperature (Tm)** is een eigenschap van je primer: de temperatuur waarbij 50% aan de template gebonden is en 50% los. De **annealing temperature (Ta)** is een instelling die jij kiest in de thermocycler.
 
-Die temperatuur gebruiken voor amplificatie is niet efficiënt, dus neem je een lagere annealingtemperatuur. Standaard begin je 5 °C lager. De annealingtemperatuur moet zo gekozen zijn dat de primers met hoge efficiëntie binden op de plek waarvoor ze ontworpen zijn, maar niet op andere plekken.
+![Curve van het gebonden deel van de primers tegen de temperatuur; bij Tm is de helft gebonden, bij een 5 graden lagere Ta een veel groter deel.](img/figuren/dna-les03-smeltcurve.svg =720x370)
+*Bij Ta zitten veel meer primers vast dan bij Tm. Schematische curve, eigen figuur.*
+
+Zet je de machine op de Tm, dan doet de helft van je primers niet mee. Daarom begin je standaard 5 °C lager.
 
 > [!KERN] Vuistregel
-> Tm = {oranje:2 × (aantal A + T) + 4 × (aantal G + C)}, en {oranje:Ta = Tm − 5 °C}.
+> Tm = {oranje:2 × (aantal A + T) + 4 × (aantal G + C)}
+> Ta = {oranje:Tm − 5 °C}
 
-In de praktijk valt de Tm vaak lager uit dan berekend. Een hogere zoutconcentratie in de PCR-buffer verhoogt de Tm. De zoutgecorrigeerde formule is: Tm = 81,5 + 16,6 × log\[Na⁺\] + 0,41 × (%GC) − 675 / primerlengte.
+G en C tellen dubbel, omdat ze drie waterstofbruggen vormen en steviger binden dan A en T met twee.
+
+| Ta is… | Wat je ziet | Wat je doet |
+| :- | :- | :- |
+| Te laag | De primer hecht ook op plekken die bijna passen: extra banden | Ta verhogen |
+| Te hoog | De primer hecht te weinig: zwakke of geen band | Ta verlagen |
+
+#### **Met zout erbij**
+
+De echte Tm valt vaak lager uit dan de vuistregel zegt. Meer zout in de buffer verhoogt de Tm: de positieve ionen dempen de afstoting tussen de strengen. Deze formule houdt daar rekening mee:
+
+Tm = 81,5 + 16,6 × log\[Na⁺\] + 0,41 × (%GC) − 675 / primerlengte
+
+> [!VOORBEELD] Dezelfde primer, twee formules
+> Een primer van 20 basen met 50% GC, bij 0,05 M Na⁺.
+>
+> **Vuistregel:** 2 × 10 + 4 × 10 = {oranje:60 °C}.
+> **Met zout:** 81,5 + 16,6 × (−1,30) + 0,41 × 50 − 675 / 20 = 81,5 − 21,6 + 20,5 − 33,75 = {oranje:46,7 °C}.
+>
+> Het verschil is ruim 13 °C. Een berekende Tm is dus een startpunt. Test de Ta in het lab, bijvoorbeeld met een temperatuurgradiënt. Vul de Na⁺-concentratie in **mol per liter** in.
 
 #### **Primerlengte en Tm**
 
-  - 18 tot 22-mer — detectie van specifieke genen, de standaard
-  - Zeer korte primers (12-mer) — voor arbitrarily primed PCR
-  - Zeer lange primers (30 tot meer dan 60-mer) — voor klonering of mutagenese
-  - Zowel de lengte als het percentage GC beïnvloeden de Tm
-  - Een te lage Tm maakt de primer minder specifiek: hij bindt aan elke gelijkende sequentie
-  - Een te hoge Tm geeft losse bindingen, waardoor binden tijdens de PCR-cycli juist moeilijk wordt
+Een langere primer en een hoger percentage GC geven allebei een hogere Tm. Welke lengte je kiest, hangt af van je doel:
+
+| Lengte | Gebruik |
+| :- | :- |
+| Ongeveer 12 basen | Arbitrarily primed PCR, waarbij de primer juist op veel plekken mag hechten |
+| 18 tot 22 basen | Specifieke genen aantonen: de standaard |
+| 30 tot meer dan 60 basen | Klonering of mutagenese, met extra basen aan het 5'-uiteinde |
+
+Een primer met een te lage Tm dwingt je tot een lage Ta en wordt daardoor minder specifiek. Een primer met een veel te hoge Tm blijft bij een gewone Ta juist zitten op plekken die maar deels passen, en vormt makkelijker structuren met zichzelf.
 
 ### **De GC-clamp**
 
-G's of C's in de laatste 5 basen van de primer, dus aan het 3'-uiteinde, heten samen de GC-clamp.
+De G's en C's in de **laatste vijf basen** aan het 3'-uiteinde heten samen de GC-clamp. Precies daar begint Taq, dus dat stuk moet goed vastzitten. G en C helpen daarbij: ze vormen drie waterstofbruggen, A en T maar twee.
 
-Een GC-clamp bevordert een sterkere binding van het 3'-uiteinde aan het doel, doordat G en C onderling drie waterstofbruggen vormen in plaats van de twee tussen A en T.
+Te veel is ook niet goed. Bij {oranje:meer dan 3 G's of C's} plakt het 3'-uiteinde ook aan andere primers, en dan krijg je primer-dimeren.
 
-Maar: {oranje:meer dan 3 G's of C's} bevordert juist de vorming van primer-dimeren. Vandaar de bovengrens in de ontwerptabel.
+| Laatste 5 basen (5' naar 3') | G + C | Oordeel |
+| :- | :- | :- |
+| TATAA | 0 | {rood:Te los} |
+| ATGAC | 2 | {groen:Goed} |
+| GAGCA | 3 | {groen:Goed, dit is de grens} |
+| GCGCA | 4 | {rood:Te plakkerig} |
 
 ### **Gibbs vrije energie (ΔG)**
 
-ΔG is een maat voor de spontaniteit van een reactie. De stabiliteit van primerbinding wordt uitgedrukt in de ΔG-waarde: de energie die nodig is om de structuur te verbreken.
+ΔG vertelt hoe stevig een binding is. Hecht een primer aan de template, dan komt er energie vrij: ΔG is negatief. Om de binding weer te verbreken, moet je dezelfde hoeveelheid energie erin stoppen, als warmte.
+
+> [!KERN]
+> Hoe **negatiever** de ΔG, hoe **stabieler** de binding, en hoe hoger de temperatuur die je nodig hebt om hem te verbreken.
+
+> [!TIP] Hoger of lager?
+> De woorden hoger en lager zorgen hier voor verwarring. −2 is **hoger** dan −9, maar bindt **zwakker**. Zeg liever "negatiever" of "minder negatief", dan vergis je je niet.
+
+Voor de binding aan je template is een sterk negatieve ΔG prettig. Maar een stuk primer met een zeer negatieve ΔG vormt ook makkelijker structuren met zichzelf.
+
+#### **Interne stabiliteit van de primer**
+
+Een primer is niet overal even stevig. Je berekent daarom de ΔG voor elk groepje van vijf basen (een **pentameer**) en zet die uit van 5' naar 3'.
 
 ![Twee panelen met elk een lijn van de ΔG per pentameer van 5' naar 3'; links loopt de lijn van sterk negatief naar minder negatief, rechts omgekeerd.](img/toets/dna-kraak-de-code/l23-dg-interne-stabiliteit.svg =640x310)
 *Primer X heeft een stabiel 5'-uiteinde en een instabiel 3'-uiteinde: gunstig. Bij primer Y is het omgekeerd, met risico op false priming. Eigen figuur.*
 
-  - Een grote negatieve ΔG betekent een stabiele binding: de producten hebben minder vrije energie en zijn stabieler, dus er is een hogere temperatuur nodig om de binding te verbreken
-  - Bij binding van vrije primers aan de template komt energie vrij (ΔG); om die binding te verbreken is diezelfde energie nodig
-  - Een meer negatieve ΔG betekent dus een hogere annealingtemperatuur
-  - Let op: regio's van een primer met een zeer lage ΔG, dus sterk negatief, vormen eerder spontane secundaire structuren
+|  | {groen:Goede primer} | {rood:Slechte primer} |
+| :- | :- | :- |
+| 5'-uiteinde | Stabiel: ΔG sterk negatief | Minder stabiel |
+| 3'-uiteinde | Instabiel: ΔG minder negatief | Stabiel: ΔG sterk negatief |
+| Op een verkeerde plek | Het 3'-uiteinde laat los, dus Taq start niet | Het 3'-uiteinde blijft zitten en Taq start: **false priming** |
 
-Hoe sterker negatief de ΔG, hoe meer energie er door basenparing in het molecuul opgesloten raakt en hoe stabieler het hybride.
+Een stevig 3'-uiteinde klinkt gunstig, maar het hecht ook als de rest van de primer niet past. Bij een goede primer houdt het 5'-uiteinde de boel vast. Het 3'-uiteinde blijft alleen zitten als de hele primer klopt.
 
-#### **Interne stabiliteit van de primer**
-
-Je berekent ΔG voor alle pentameren in een primer en zet die uit in een grafiek van 5' naar 3'.
-
-  - Slecht functionerende primers hebben een stabiel 3'-uiteinde: de basenparingen bij en op het 3'-uiteinde met niet-doelsequenties zijn stabiel genoeg om synthese te starten. Dat geeft false priming en een hoog risico op primer-dimeervorming
-  - Goed functionerende primers hebben een enigszins stabiel 5'-uiteinde en een instabiel 3'-uiteinde: basenparingen met niet-doelsequenties zijn dan niet stabiel genoeg om synthese te starten
-
-> [!KERN] Kortom
-> Een hogere, dus minder negatieve, ΔG op het 3'-uiteinde ten opzichte van het 5'-uiteinde is het beste. Stabiel betekent sterk negatief, dus een stabiel 5'-uiteinde heeft de laagste ΔG en een instabiel 3'-uiteinde de hoogste. Sommige slides en websites draaien dit om; de regel van Rychlik, die in deze les als bron wordt genoemd, is stabiel 5' en instabiel 3'
+> [!LET OP] Botst dat niet met de GC-clamp?
+> Het zijn twee kanten van dezelfde afweging. Het 3'-uiteinde moet genoeg houvast hebben om te starten (één tot drie G's of C's), maar niet zoveel dat het overal blijft plakken. Sommige slides en websites draaien de regel om. De bron van de les, Rychlik, zegt: stabiel 5', instabiel 3'.
 
 ### **Secundaire structuren**
 
-  - Hairpin — de primer vouwt zich op zichzelf terug; een palindroom binnen de primer
-  - Homodimeer (self-dimer) — twee identieke primers plakken aan elkaar
-  - Heterodimeer — de FW- en RV-primer plakken aan elkaar
+Een primer die aan zichzelf of aan een andere primer vastzit, kan niet aan je template hechten. Er zijn drie vormen.
 
-Waar de complementariteit zit, bepaalt of het een probleem is. Zit de complementariteit aan het 5'-uiteinde, dan kan de dimeer niet verlengd worden: de primer bindt mogelijk wat minder efficiënt aan de template en de opbrengst daalt, maar je krijgt geen echte primer-dimeerproducten. Zit de complementariteit aan het 3'-uiteinde, dan kan het polymerase wél verlengen en krijg je primer-dimeren in je PCR.
+![Drie panelen: een hairpin waarbij een primer op zichzelf terugvouwt, een homodimeer van twee dezelfde primers en een heterodimeer van forward en reverse.](img/figuren/dna-les03-secundaire-structuren.svg =960x308)
+*Drie structuren die je wilt vermijden. Eigen figuur.*
 
-Stabiliteitsregel: de ΔG van hairpins en dimeren moet hoger (minder negatief) zijn dan de hoogste ΔG van de primers zelf. Voorbeeld: is de ΔG van de primers −20 kcal/mol en die van de dimeer −3 kcal/mol, dan is er minder energie, dus warmte, nodig om de secundaire structuur te verbreken dan om de primer van de template te halen. Andersom bindt de primer makkelijker en stabieler aan zichzelf of aan de andere primer dan aan het template-DNA.
+#### **Waar zit de complementariteit?**
 
-De PCR-opbrengst daalt bij aanwezigheid van 3'-duplexen (hairpins).
+Dat bepaalt hoe erg het is. Taq kan alleen verder bouwen aan een 3'-uiteinde dat vastzit op een matrijs.
+
+![Twee panelen: zijn de 3'-uiteinden gepaard, dan verlengt Taq beide primers tot een primer-dimeer; zijn de 5'-uiteinden gepaard, dan is er geen verlenging mogelijk.](img/figuren/dna-les03-dimeer-verlengen.svg =642x328)
+*Alleen gepaarde 3'-uiteinden geven een primer-dimeer als product. Eigen figuur.*
+
+  - **Aan het 3'-uiteinde:** Taq verlengt de primers. Je krijgt primer-dimeren, en die verbruiken primers en dNTP's
+  - **Aan het 5'-uiteinde of in het midden:** geen verlenging. De primer hecht misschien wat minder goed, dus de opbrengst kan dalen
+
+Ook een hairpin aan het 3'-uiteinde verlaagt de PCR-opbrengst.
+
+> [!KERN] De stabiliteitsregel
+> De ΔG van een hairpin of dimeer moet **minder negatief** zijn dan de ΔG van de primer op zijn template. Dan valt de structuur eerder uit elkaar dan de binding die je wilt.
+
+> [!VOORBEELD] Is dit een probleem?
+> De primer bindt de template met ΔG = −20 kcal/mol. De dimeer heeft ΔG = −3 kcal/mol. Er is veel minder warmte nodig om de dimeer te verbreken dan om de primer van de template te halen. De primer kiest dus voor de template: {groen:geen probleem}. Zijn de getallen omgekeerd, dan plakt de primer liever aan zichzelf.
 
 ### **Primers kiezen: met de hand of met software**
 
-  - Empirische selectie — vraagt ervaring, en een portie geluk helpt
-  - Computerondersteunde software — veel controlemogelijkheden, variabele reactiecondities. Bekende programma's zijn Primer3 en OLIGO
+  - **Empirisch**, dus op ervaring: je kiest zelf, test en past aan. Dat vraagt oefening en een beetje geluk
+  - **Met software**, zoals Primer3 of OLIGO: het programma controleert alle eisen tegelijk en je kunt de reactiecondities instellen
+
+> [!NUT] In het lab
+> Software rekent snel, maar kent je doel niet. Controleer zelf of de primers het goede stuk omsluiten, en zoek met BLAST (Les 12) of ze nergens anders in het genoom passen.
 
 ### **Het pipetteerschema (VB3.3)**
 
-Je vult de ontbrekende concentraties en volumes in met C₁ × V₁ = C₂ × V₂, bij een eindvolume van 25 µl per reactie.
+Alle rijen los je op met één formule: **C₁ × V₁ = C₂ × V₂**. C₁ en V₁ horen bij de stock, C₂ en V₂ bij het eindmengsel. V₂ is hier steeds 25 µl.
 
-  - 10× PCR-buffer, 2,5 µl — eindconcentratie: 10 × 2,5 {groen:/ 25 = 1×}
-  - 10 mM dNTPs, eindconcentratie 0,4 mM — volume: {groen:0,4 × 25 / 10 = 1 µl}
-  - FW 5 µM, 1 µl — eindconcentratie: 5 × 1 / 25 = {groen:0,2 µM = 200.000 pM}
-  - RV 5 µM, 1 µl — eindconcentratie eveneens 200.000 pM
-  - MgCl₂, 2 µl, eindconcentratie 2 mM — stockconcentratie: 2 × 25 / 2 = {groen:25 mM = 25.000.000 nM}
-  - Taq DNA-polymerase \[1 U/µl\], 1 µl — aantal units = V × c = 1 U
-  - H₂O (MQ) — aanvullen tot 25 µl: 25 − (2,5 + 1 + 1 + 1 + 2 + 2,5 + 1) {groen:= 14 µl}
+| Component | Volume | Berekening | Uitkomst |
+| :- | :- | :- | :- |
+| 10× PCR-buffer | 2,5 µl | 10 × 2,5 / 25 | {groen:1×} |
+| dNTP's, 10 mM | gevraagd | 0,4 × 25 / 10 | {groen:1 µl} |
+| FW-primer, 5 µM | 1 µl | 5 × 1 / 25 = 0,2 µM | {groen:200.000 pM} |
+| RV-primer, 5 µM | 1 µl | 5 × 1 / 25 = 0,2 µM | {groen:200.000 pM} |
+| MgCl₂, eind 2 mM | 2 µl | 2 × 25 / 2 = 25 mM | {groen:25.000.000 nM} |
+| Taq, 1 U/µl | 1 µl | 1 × 1 | {groen:1 U} |
+| Template | 2,5 µl | gegeven | 2,5 µl |
+| H₂O (MQ) | gevraagd | 25 − (2,5 + 1 + 1 + 1 + 2 + 1 + 2,5) | {groen:14 µl} |
 
-De vier reacties zijn: 1 met cDNA, 2 met RNA (controle op DNA-contaminatie), 3 de positieve controle met humaan genomisch DNA van 50 ng/µl, en 4 de negatieve controle met MQ.
+> [!TIP] Eenheden omrekenen
+> Elke stap van mM naar µM naar nM naar pM is × 1000. Dus 0,2 µM = 200 nM = 200.000 pM, en 25 mM = 25.000 µM = 25.000.000 nM.
+
+#### **De vier reacties**
+
+| Reactie | Template | Waarvoor |
+| :- | :- | :- |
+| 1 | cDNA | Het monster |
+| 2 | RNA | Controle op DNA-besmetting: Taq kopieert geen RNA, dus een band komt van DNA |
+| 3 | Humaan genomisch DNA, 50 ng/µl | Positieve controle: werkt de PCR? |
+| 4 | MQ | Negatieve controle: is de mix schoon? |
+
+Alleen de template verschilt. Alles wat gelijk is, doe je samen in een **mastermix**. Dat scheelt pipetteerfouten.
+
+> [!VOORBEELD] Mastermix voor vier reacties
+> Reken één reactie extra voor verlies, dus 5 reacties. Per reactie gaat er 25 − 2,5 = 22,5 µl mix in.
+>
+> Buffer 12,5 µl, dNTP's 5 µl, FW 5 µl, RV 5 µl, MgCl₂ 10 µl, Taq 5 µl en MQ 70 µl. Controle: samen 112,5 µl = 5 × 22,5 µl. Verdeel 22,5 µl per buisje en voeg dan pas 2,5 µl template toe.
 
 ### **Een band in de negatieve controle (VB3.5)**
 
-Zie je een bandje in de negative template control (NTC), dan zijn dat waarschijnlijk primer-dimeren: de primers kunnen niet aan de template binden, want die is er niet, en binden dan aan elkaar wanneer ze voldoende complementair zijn.
+In de negatieve controle (NTC, no template control) zit geen DNA. Zie je toch een band, kijk dan eerst **hoe groot** hij is.
+
+| Band in de NTC | Meest waarschijnlijk | Wat nu? |
+| :- | :- | :- |
+| Laag op de gel, rond twee keer de primerlengte | Primer-dimeren: zonder template hechten de primers aan elkaar | Ta verhogen, minder primer, of nieuwe primers ontwerpen |
+| Even groot als je amplicon | Besmetting met DNA | Resultaat niet gebruiken, nieuwe reagentia, opnieuw |
 
 ![Schets van een agarosegel met ladder, twee stalen, een negatieve en een positieve controle; banden op 620 en 340 bp.](img/toets/dna-kraak-de-code/gel-pcr-controles.svg =616x440)
 *De negatieve controle heeft een band van 340 bp. Primer-dimeren lopen rond 40 bp, dus dit wijst op contaminatie; de stalen kun je niet rapporteren. Eigen figuur.*
 
-> [!LET OP]
-> Let op de grootte: primer-dimeren lopen laag op de gel, rond twee keer de primerlengte. Zie je een band ter grootte van je amplicon, dan is er eerder sprake van contaminatie.
+> [!LET OP] VB3.5 vraagt naar primer-dimeren
+> Het antwoord bij de voorbereidingsvraag is: mogelijk primer-dimeren. Dat klopt voor een lage band. Noem in je antwoord dus altijd de grootte erbij.
 
 ### **Veelgemaakte fouten in Les 3**
 
   - De reverseprimer als complement opschrijven zonder hem om te keren. Schrijf elke primer van 5' naar 3'
   - Een Tm-verschil van meer dan ongeveer 5 °C tussen de twee primers laten staan
   - De spacer en de restrictiesite meerekenen in de Tm. Die binden in de eerste cycli nog niet aan het doel
-  - Drie of meer G's en C's aan het 3'-eind zetten: de primer plakt dan ook op bijna-passende plaatsen
+  - Meer dan drie G's en C's in de laatste vijf basen aan het 3'-uiteinde zetten: de primer plakt dan ook op bijna-passende plaatsen en aan andere primers
   - Het template aan de mastermix toevoegen. Dan kun je geen negatieve controle meer meenemen
   - Een band in de negatieve controle wegwuiven en de rest van de gel toch rapporteren
   - Bij de mastermix eerst per reactie rekenen en pas daarna de marge optellen; reken het eindvolume inclusief marge en daarna elk component
@@ -1055,9 +1197,23 @@ Zie je een bandje in de negative template control (NTC), dan zijn dat waarschijn
 5.  Een primer vormt een homodimeer met ΔG van −7 kcal/mol, met de complementariteit aan het 5'-uiteinde. Is dat een probleem? Waarom wel of niet?
 6.  Waarom moet de ΔG van een hairpin hoger zijn dan de ΔG van de primer-templatebinding?
 7.  Je ziet een laag bandje in je negatieve controle. Wat is de meest waarschijnlijke oorzaak?
-8.  Geef de FW- en RV-primer van 10 bp voor 5'-CCTAGGATCCGTTACGATCAGGCTAATCGG-3'.
+8.  Geef de FW- en RV-primer van 10 basen voor 5'-CCTAGGATCCGTTACGATCAGGCTAATCGA-3'.
 9.  Je PCR-buffer bevat meer zout dan normaal. Wat gebeurt er met de Tm en waarom?
 10. Waarom is een instabiel 3'-uiteinde juist gunstig voor een primer?
+
+> [!VRAAG] Klaar? Kijk jezelf na
+> [ANTWOORD]
+>
+> 1.  Bijvoorbeeld: RNA-primer tegenover DNA-primer, helicase tegenover hitte, en het hele genoom één keer tegenover één kort stuk heel vaak.
+> 2.  Mg²⁺ is de cofactor van Taq en schermt lading af. K⁺ schermt de negatieve backbone af. Tween neutraliseert SDS.
+> 3.  A + T = 7 en G + C = 9. Tm = 2 × 7 + 4 × 9 = 50 °C, dus Ta = 45 °C.
+> 4.  G en C geven houvast waar Taq begint. Bij meer dan drie plakt het 3'-uiteinde ook aan andere primers.
+> 5.  Je krijgt geen primer-dimeerproduct, want Taq kan aan een 5'-uiteinde niet verlengen. De waarde is wel negatiever dan de interne grens van −6, dus de opbrengst kan dalen. Is er een betere primer, neem die.
+> 6.  Minder negatief betekent zwakker. De hairpin valt dan eerder uit elkaar dan de primer van de template loslaat.
+> 7.  Primer-dimeren. Een band op de hoogte van je amplicon zou op besmetting wijzen.
+> 8.  FW: 5'-CCTAGGATCC-3'. RV: de laatste tien basen zijn GGCTAATCGA, het complement is CCGATTAGCT, omgekeerd 5'-TCGATTAGCC-3'.
+> 9.  De Tm stijgt. Positieve ionen dempen de afstoting tussen de twee negatieve strengen.
+> 10. Op een verkeerde plek laat het 3'-uiteinde los, zodat Taq daar niet start.
 
 ### **Bronnen bij Les 3**
 
