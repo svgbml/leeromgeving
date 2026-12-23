@@ -2817,7 +2817,9 @@ De rekencontrole op de uitkomst 12,62 tegenover de 12,90 in de docentenversie, e
 
 ### **Waar de les over gaat**
 
-Tweede- en derdegeneratie DNA-sequencing: welke aanpassingen nodig waren om van Sanger naar NGS te komen, hoe de vier platforms detecteren, en waar je welke generatie voor gebruikt.
+Sanger leest één fragment per capillair, hooguit 96 tegelijk. Een menselijk genoom van 3,3 miljard basen zou op die manier jaren kosten. Next generation sequencing lost dat op door miljoenen fragmenten **tegelijk** te lezen.
+
+In deze les zie je welke vier aanpassingen daarvoor nodig waren, hoe de vier platforms hun signaal meten, en waarvoor je welke generatie kiest.
 
 ### **Van eerste naar tweede generatie: vier aanpassingen**
 
@@ -2833,17 +2835,20 @@ Dit is VB9.1 en een kernvraag van de les. Om van eerstegeneratie- naar tweedegen
 
 ### **De indeling: tweede en derde generatie**
 
-Samen heten tweede en derde generatie next generation sequencing.
+Tweede en derde generatie heten samen next generation sequencing. Het verschil zit in wat je meet.
 
-  - {blauw:Tweede generatie} werkt met Sequencing By Synthesis (SBS)
-  - {paars:Derde generatie} werkt met Single Molecule Sequencing (SMS)
+  - {blauw:Tweede generatie} meet de **synthese** van een kopie: Sequencing By Synthesis (SBS). Daarvoor heb je veel identieke kopieën nodig
+  - {paars:Derde generatie} meet **één molecuul** rechtstreeks: Single Molecule Sequencing (SMS). Geen kopieën nodig
 
-De vier platforms uit de les, met hun principe en detectiewijze:
+![Vier panelen: Illumina meet licht, Ion Torrent meet pH, PacBio meet een lichtflits in een ZMW, Nanopore meet een dip in de ionenstroom.](img/figuren/dna-les09-platforms.svg =642x650)
+*De vier platforms en wat elk eigenlijk meet. Eigen figuur.*
 
-  - Illumina — {blauw:SBS} — detectie met fluorescente kleurstof
-  - Ion Torrent — {blauw:SBS} — detectie van ionen (protonen) via een halfgeleider
-  - PacBio — {paars:SMS} — detectie met fluorescente kleurstof
-  - Oxford Nanopore — {paars:SMS} — detectie via elektrische geleidbaarheid
+| Platform | Generatie | Principe | Wat de sensor meet |
+| :- | :- | :- | :- |
+| Illumina | {blauw:Tweede} | SBS | Fluorescentie, per cluster gefotografeerd |
+| Ion Torrent | {blauw:Tweede} | SBS | Een H⁺-ion, dus een pH-sprong, omgezet in spanning |
+| PacBio | {paars:Derde} | SMS | Een lichtflits per ingebouwde base |
+| Oxford Nanopore | {paars:Derde} | SMS | Een verstoring van de elektrische stroom |
 
 ### **Library preparation**
 
@@ -2867,42 +2872,53 @@ Een adapter is een kort, synthetisch, dubbelstrengs DNA- of RNA-molecuul met een
 
 De barcode is een {oranje:unieke sequentie per monster}, die multiplexen mogelijk maakt. Daardoor kun je meerdere monsters in één run stoppen en achteraf de reads weer per monster uitsorteren.
 
-### **Klonale amplificatie in tweedegeneratie-NGS**
+### **Klonale amplificatie: waarom één molecuul niet genoeg is**
 
-Tweedegeneratiemethoden hebben klonale amplificatie nodig, omdat één molecuul te weinig signaal geeft. Twee routes:
+Een enkele base-inbouw geeft te weinig licht om te zien. Daarom maakt de tweede generatie eerst duizenden identieke kopieën op één plek, zodat ze samen één meetbaar signaal geven. Dat heet klonale amplificatie.
 
-  - Emulsie-PCR: de klonale amplificatie vindt plaats op beads, in waterdruppeltjes in olie
-  - Bridge amplification: amplificatie op een lawn of primers op de glasplaat, wat clusters van klonen oplevert
+| Route | Hoe het gaat | Gebruikt door |
+| :- | :- | :- |
+| Emulsie-PCR | Elk fragment krijgt zijn eigen bead in een waterdruppeltje in olie, en wordt daar gekopieerd tot de bead bedekt is | Ion Torrent |
+| Bridge amplification | Het fragment buigt om op een veld van oligo's op de glasplaat en wordt daar gekopieerd tot een cluster | Illumina |
 
-Welke methoden nog in gebruik zijn en welke niet:
+![Drie stappen: het fragment hecht met zijn adapter aan een oligo op de plaat, buigt om tot een brug en wordt gekopieerd tot een cluster.](img/figuren/dna-les09-bridge-amplificatie.svg =984x348)
+*Bridge amplification: van één fragment naar een cluster van duizenden. Eigen figuur.*
 
-  - {groen:Doorontwikkeld}: sequencing by synthesis (Illumina) en proton sequencing (Ion Torrent, Thermo Fisher Scientific)
-  - {rood:Gestopt}: pyrosequencing (Roche 454) en sequencing by ligation (SOLiD)
+De derde generatie slaat deze stap over: die meet het molecuul zoals het is. Dat heet **native sequencing**.
+
+| Methode | Status |
+| :- | :- |
+| Sequencing by synthesis (Illumina) | {groen:Doorontwikkeld} |
+| Proton sequencing (Ion Torrent) | {groen:Doorontwikkeld} |
+| Pyrosequencing (Roche 454) | {rood:Gestopt} |
+| Sequencing by ligation (SOLiD) | {rood:Gestopt} |
 
 ### **Illumina**
 
-#### **Opzet**
+#### **De flowcell**
 
-De flowcell is een platte glasplaat met adaptersequenties die complementair zijn aan de adapters op de te sequencen DNA-fragmenten. Die fragmenten hybridiseren aan de flowcell-adapters en worden via bridge amplification geamplificeerd tot clusters van dezelfde sequentie op de glasplaat, om genoeg signaal te genereren.
+De flowcell is een platte glasplaat met een veld van korte oligo's die passen op de adapters aan je fragmenten. Elk fragment hecht daaraan en groeit via bridge amplification uit tot een cluster van identieke moleculen, zodat er genoeg signaal is om te meten.
 
 ![Illumina MiSeq-sequencer op een labtafel](img/toets/dna-kraak-de-code/ngs-sequencer.jpg =533x400)
 *Een Illumina MiSeq. Foto: Konrad Förstner, CC0, Wikimedia Commons.*
 
-#### **De chemie**
+#### **Eén base per cyclus, dankzij een omkeerbaar blokje**
 
-Alle vier de nucleotiden worden elke cyclus aangeboden, omdat elk nucleotide zijn eigen identificerende fluorescente label draagt. Per sequencingronde wordt er echter maar één nucleotide ingebouwd.
+![Drie stappen: een gelabelde base met een blokje op de 3'-OH wordt ingebouwd, de camera fotografeert de kleur per cluster, en daarna worden kleur en blokje er chemisch af gehaald.](img/figuren/dna-les09-illumina-cyclus.svg =984x328)
+*Eén Illumina-cyclus. Het blokje op de 3'-OH zorgt dat er per ronde precies één base bij komt. Eigen figuur.*
 
-Dat wordt bereikt met een blocking group op de 3'-OH-positie van de ribose, die verdere inbouw door het polymerase verhindert. Na elke cyclus wordt die blokkeergroep verwijderd. Dit is de parallel met Sanger: ook daar stopt de synthese doordat de 3'-positie niet beschikbaar is, maar bij Illumina is dat tijdelijk en omkeerbaar in plaats van definitief.
+Alle vier de nucleotiden worden elke cyclus aangeboden, want elk draagt zijn eigen kleur. Toch wordt er per ronde maar één ingebouwd: op de 3'-OH zit een **blocking group**, en zolang die er zit kan het polymerase niet verder.
 
-#### **Detectie, per cyclus**
+> [!KERN] De parallel met Sanger
+> Ook bij Sanger stopt de synthese doordat de 3'-positie niet beschikbaar is. Het verschil: een ddNTP is **definitief**, het blokje van Illumina is **tijdelijk en omkeerbaar**. Daarom kun je bij Illumina na elke foto weer verder lezen.
 
-Eerst wordt alleen de forward-streng gesequencet, daarna de reverse-streng. Per stap gebeurt steeds hetzelfde:
+Eerst wordt de forward-streng gelezen, daarna de reverse. Elke cyclus bestaat uit vijf stappen:
 
-1.  Het nucleotide wordt ingebouwd door DNA-polymerase
-2.  Niet-ingebouwde nucleotiden worden weggewassen
-3.  De flowcell wordt afgebeeld om per cluster het fluorescente signaal te identificeren
-4.  De fluorescente groepen worden chemisch afgesplitst
-5.  De 3'-OH-groep wordt chemisch gedeblokkeerd
+1.  Het polymerase bouwt één gelabeld, geblokkeerd nucleotide in
+2.  Wat niet is ingebouwd, wordt weggewassen
+3.  De flowcell wordt gefotografeerd: per cluster zie je één kleur
+4.  De fluorescente groep wordt chemisch afgesplitst
+5.  De 3'-OH wordt gedeblokkeerd, en de volgende cyclus begint
 
 ### **Ion Torrent**
 
@@ -2967,16 +2983,19 @@ Twee eigenschappen die Nanopore apart zetten: deze technologie kan ook RNA direc
 
 ### **Tweede tegenover derde generatie**
 
-De vijf verschillen die je moet kennen:
+![Twee panelen: tweede generatie met veel korte fragmenten en een lage error rate, derde generatie met twee lange moleculen en een hogere error rate.](img/figuren/dna-les09-generaties.svg =642x328)
+*Kort en nauwkeurig tegenover lang en ruwer. Eigen figuur.*
 
-  - Fragmentatie tijdens library prep: {blauw:tweede generatie heeft fragmentatie nodig}, {paars:derde generatie niet}
-  - Read length: {blauw:tweede generatie short reads}, {paars:derde generatie long reads}
-  - Afhankelijkheid van klonale PCR-amplificatie: {blauw:tweede generatie ja}, {paars:derde generatie nee}, want native sequencing
-  - Throughput: {blauw:tweede generatie de hoogste}, {paars:derde generatie hoog}
-  - Read quality: {blauw:tweede generatie een lage error rate}, {paars:derde generatie een hogere error rate}
+| | {blauw:Tweede generatie} | {paars:Derde generatie} |
+| :- | :- | :- |
+| Fragmentatie nodig? | Ja | {groen:Nee} |
+| Readlengte | Kort | {groen:Lang} |
+| Klonale PCR nodig? | Ja | {groen:Nee, native sequencing} |
+| Doorzet | De hoogste | Hoog |
+| Leesfouten | {groen:Weinig} | {rood:Meer} |
 
-> [!KERN] Native sequencing
-> Geen klonale amplificatie nodig, je kunt het molecuul sequencen zoals het is.
+> [!NUT] Waarom je soms allebei gebruikt
+> Lange reads overbruggen repeats waar korte reads in verdwalen. Nauwkeurige korte reads corrigeren de leesfouten van die lange reads. De twee zwaktes heffen elkaar op; dat is precies het idee achter een hybrid assembly.
 
 ### **De vier platforms vergeleken**
 
@@ -3136,6 +3155,43 @@ VB9.3 — lees Hu et al., 2021 en geef per platform de maximale fragmentgrootte,
 31. Wat zijn contigs en scaffolds, en waarom blijven er gaten?
 32. Wat is een hybrid assembly, en waarom werkt het beter dan één generatie alleen?
 33. Waarvoor gebruik je ChIP-seq?
+
+> [!VRAAG] Klaar? Kijk jezelf na
+> [ANTWOORD]
+>
+> 1.  Herhaald cycli draaien, massaal parallel sequencen, manieren om de inbouw van elk nucleotide te meten, en het vastzetten van oligo's en fragmenten op een flowcell of bead.
+> 2.  Parallel, omdat je anders niet aan een heel genoom toekomt. Vastzetten, omdat je per plek moet kunnen uitlezen welke base erbij kwam.
+> 3.  Tweede generatie gebruikt SBS, derde generatie SMS.
+> 4.  Illumina: SBS met fluorescentie. Ion Torrent: SBS met protonen via een halfgeleider. PacBio: SMS met fluorescentie. Nanopore: SMS met elektrische geleiding.
+> 5.  Fragmentatie, cDNA-synthese (alleen bij RNA), adaptor- en barcode-PCR, clean-up, kwaliteitscontrole en multiplexen.
+> 6.  De fragmenten binden, een bindplaats leveren voor de oligo's op de flowcell of bead, een bindplaats leveren voor de PCR, en de barcode meebrengen.
+> 7.  Een unieke sequentie per monster, zodat je meerdere monsters in één run kunt stoppen en de reads achteraf per monster kunt uitsorteren.
+> 8.  Emulsie-PCR kopieert op beads in waterdruppeltjes in olie. Bridge amplification kopieert op een veld van oligo's op de glasplaat en levert clusters.
+> 9.  Pyrosequencing (Roche 454) en sequencing by ligation (SOLiD).
+> 10. Eén molecuul geeft te weinig signaal, dus de tweede generatie maakt er duizenden kopieën van. De derde generatie meet gevoelig genoeg om één molecuul te volgen.
+> 11. Omdat elk nucleotide zijn eigen kleur draagt, dus de machine ziet aan de kleur welke er is ingebouwd.
+> 12. De blocking group zorgt dat er per cyclus maar één base bij komt. Anders dan een ddNTP is hij omkeerbaar: je haalt hem eraf en leest verder.
+> 13. Inbouwen, wegwassen, fotograferen, het label afsplitsen en de 3'-OH deblokkeren.
+> 14. Bij elke inbouw komt een H⁺-ion vrij. Dat verandert de pH in het putje, en een sensorlaag op de bodem zet die verandering om in een spanning.
+> 15. Geen inbouw betekent geen spanningsverandering. Twee identieke basen geven een dubbel zo grote verandering.
+> 16. Omdat je de lengte van een rij identieke basen uit de hoogte van het signaal moet afleiden. Bij lange rijen wordt dat onbetrouwbaar.
+> 17. Een hairpin-adapter aan beide uiteinden, waardoor het template een cirkel wordt. Zo kan het polymerase hetzelfde molecuul meerdere keren rondlezen, en dat maakt de uitkomst nauwkeuriger.
+> 18. Een Zero-mode waveguide: een piepklein putje met één polymerase op de bodem.
+> 19. De SMRTbell diffundeert naar binnen en bindt aan het polymerase, gelabelde nucleotiden komen in de actieve plaats, de inbouw geeft een lichtflits in de eigen kleur, de kleurstof spoelt weg, en het polymerase schuift door.
+> 20. Nanopore kan RNA rechtstreeks sequencen, en er komt geen polymerase aan te pas: je meet het molecuul zelf.
+> 21. Het motorproteïne windt het dubbelstrengs molecuul af en duwt het door de porie. Het potentiaalverschil over de membraan trekt de streng erdoorheen en levert de stroom die je meet.
+> 22. 3.000 keer per seconde, over 512 kanalen.
+> 23. Fragmentatie nodig of niet, korte of lange reads, wel of geen klonale PCR, de hoogste of hoge doorzet, en weinig of meer leesfouten.
+> 24. Het molecuul sequencen zoals het is, zonder het eerst te kopiëren.
+> 25. Nanopore (tot 4 Mb), PacBio (300 kb), Ion Torrent (600 bp), Illumina (meestal tot 300 bp).
+> 26. Q30 is één fout per 1.000 basen. Q50 zou één fout per 100.000 basen zijn.
+> 27. Omdat Q50 de piekwaarde is. De meeste Nanopore-reads liggen op Q10 tot Q20, dus één fout per 10 tot 100 basen.
+> 28. Primair: data verzamelen, doel sequenties. Secundair: terugbrengen, doel alignments en varianten. Tertiair: vergelijken en ontdekken, doel visualisatie en statistiek.
+> 29. Totaal-RNA isoleren, mRNA selecteren met beads, omzetten in cDNA, library prep, sequencen, de reads op het genoom mappen, per gen tellen en na normalisatie tussen monsters vergelijken.
+> 30. Bij mappen leg je je reads naast een bestaand genoom. Bij de novo assembly bouw je het genoom zelf op uit de overlap tussen reads, zonder referentie.
+> 31. Contigs zijn stukken die je uit overlappende reads hebt gelegd; scaffolds zijn contigs die je aan elkaar hebt geknoopt. Er blijven gaten waar de sequentie onduidelijk is, bijvoorbeeld in repeats.
+> 32. Een assembly uit reads van beide generaties. De lange reads overbruggen de gaten, de korte reads corrigeren de leesfouten.
+> 33. Om te vinden welke stukken DNA door een DNA-bindend eiwit gebonden worden, wat van belang is voor expressieregulatie.
 
 ### **Bronnen bij Les 9**
 
