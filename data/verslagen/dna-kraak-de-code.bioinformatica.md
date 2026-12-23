@@ -412,6 +412,9 @@ primer  1     {groen:GTCTCT}{oranje:YY}{groen:TAATGT}{oranje:K}{groen:AACAATTGCA
 - **Identiteit van de forward primer:** BLAST toont 22/26 (85%) op AMELX en 23/26 op AMELY, omdat Y en K niet als match tellen. Feitelijk is er met AMELX één echte mismatch (C tegenover T op positie 6) en met AMELY geen.
 - **XX-monster:** één product van 321 bp.
 - **XY-monster:** twee producten, 321 en 327 bp. Op een gewone agarosegel vallen die samen; gebruik capillaire elektroforese.
+![Links een agarosegel waarop XX en XY allebei één band geven, rechts een capillair elektroferogram waarin het XY-monster twee pieken geeft bij 321 en 327 bp.](img/figuren/dna-les11-amelogenine-test.svg =642x328)
+*Waarom de amelogenine-test capillaire elektroforese nodig heeft: 6 bp verschil valt op een gel weg. Eigen figuur.*
+
 - **Beperking:** door een deletie van AMELY kan het Y-product ontbreken bij een man ("AMELY-dropout"). Bevestig daarom met Y-STR's ([STRBase, NIST](https://strbase-archive.nist.gov/Amelogenin.htm)).
 
 > [!TIP] blastn-short kapt af
