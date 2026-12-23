@@ -2567,6 +2567,12 @@ Voor aA + bB ⇌ cC + dD geldt: **Kc = [C]ᶜ · [D]ᵈ / ([A]ᵃ · [B]ᵇ)**.
 
 ### Meetniveaus en variabelen
 
+![Vier panelen: nominaal met bloedgroepen zonder volgorde, ordinaal met licht, matig en ernstig, interval met een temperatuurschaal waarop nul is afgesproken, en ratio met KVE per milliliter waarop nul echt niets is.](img/figuren/cel-data-meetniveaus.svg =654x652)
+*Elk niveau mag alles wat het vorige mag, en één ding extra. Eigen figuur.*
+
+> [!TIP] Twee vragen om het niveau te vinden
+> Zit er volgorde in? Nee: nominaal. Ja, en zijn de stappen even groot? Nee: ordinaal. Ja, en is nul echt niets? Nee: interval. Ja: ratio. Het niveau bepaalt welke toets en welk kengetal je mag gebruiken.
+
 > [!KERN]
 > Het meetniveau van je data bepaalt welke statistiek je mag gebruiken.
 
@@ -2783,6 +2789,12 @@ Voor een geconjugeerd paar geldt Ka × Kb = Kw = 10⁻¹⁴ (bij 25 °C), dus pK
 Datavaardigheden 3 rekent de pH uit van zwakke zuren (met Ka en een molbalansschema), herhaalt de rekenregels voor exponenten en logaritmen (inclusief het getal e en de natuurlijke logaritme) en introduceert gebroken functies met asymptoten. Je start met de casus Bacteriegroei: deel A is een Exceltool die groei weergeeft in tabel en grafiek, in te leveren vóór les 4.
 
 ### Sterke en zwakke zuren
+
+![Links een sterk zuur waarvan alle moleculen uiteenvallen, rechts een zwak zuur waarvan maar één van de vier uiteenvalt en de rest in evenwicht blijft.](img/figuren/cel-data-sterk-of-zwak-zuur.svg =642x348)
+*Een sterk zuur staat alles af, een zwak zuur maar een deel. Eigen figuur.*
+
+> [!LET OP] Sterk is niet hetzelfde als geconcentreerd
+> Sterk zegt iets over hoe graag het zuur zijn proton afstaat, geconcentreerd over hoeveel zuur er in de oplossing zit. Een verdunde oplossing van een sterk zuur kan een hogere pH hebben dan een geconcentreerde oplossing van een zwak zuur.
 
 > [!KERN]
 > Een sterk zuur splitst in water volledig (100% geprotolyseerd); een zwak zuur maar gedeeltelijk. Hoe ver een zwak zuur splitst, zegt de zuurconstante Ka.
@@ -3223,6 +3235,12 @@ Foutbalken met SE zijn korter en ogen dus netter. Vermeld daarom altijd in het b
 
 ### Betrouwbaarheidsinterval
 
+![Twintig horizontale intervallen rond een gestippelde verticale lijn. Negentien intervallen snijden die lijn, één ligt er helemaal links van.](img/figuren/cel-data-betrouwbaarheidsinterval.svg =960x330)
+*Wat 95 procent betekent: herhaal je het onderzoek twintig keer, dan missen gemiddeld één van de twintig intervallen de echte waarde. Eigen figuur.*
+
+> [!LET OP] Wat die 95 procent níet zegt
+> Het is niet de kans dat de echte waarde in jóuw interval ligt. De echte waarde ligt vast; het is je interval dat per steekproef verschuift. De 95 procent slaat op de methode, niet op dit ene interval.
+
 > [!KERN]
 > Een 95%-betrouwbaarheidsinterval (BI) is een gebied rond het steekproefgemiddelde waarvan je, bij herhaald steekproeven nemen, in 95% van de gevallen verwacht dat het het echte populatiegemiddelde bevat.
 
@@ -3343,6 +3361,12 @@ Deze les komt uit module 1.1 (Biomoleculen, week 2.1) en staat hier omdat de toe
 > Je meet de ademhaling van kikkererwten bij 10, 20 en 30 °C. Wat is de onafhankelijke en wat de afhankelijke variabele, en op welk meetniveau liggen ze?
 
 ### Ruimtelijke bouw: het VSEPR-model
+
+![Vijf molecuulvormen: lineair CO2, trigonaal vlak BF3, tetraëder CH4, trigonaal piramidaal NH3 en gebogen H2O, met hun bindingshoeken.](img/figuren/cel-data-vsepr.svg =960x190)
+*De elektronenparen duwen elkaar zo ver mogelijk uit elkaar; vrije paren duwen harder dan bindende. Eigen figuur.*
+
+> [!KERN] Waarom de hoek steeds kleiner wordt
+> CH₄, NH₃ en H₂O hebben alle drie vier elektronenparen rond het centrale atoom. Hoe meer daarvan vrije paren zijn, hoe harder die de bindingen samendrukken: van 109,5° naar 107° naar 104,5°.
 
 > [!KERN]
 > Elektronenparen rond een centraal atoom stoten elkaar af en gaan zo ver mogelijk uit elkaar liggen. Het aantal elektronendomeinen (bindingen + vrije elektronenparen) bepaalt de elektronengeometrie; alleen de atomen bepalen de molecuulvorm.
