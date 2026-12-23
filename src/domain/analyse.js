@@ -8,6 +8,12 @@
 import { experimentenVan, apparatuurVan } from "./lab.js";
 
 const norm = s => String(s ?? "").toLowerCase();
+const regexVrij = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
+// Een herkenningswoord telt alleen als het aan het begin van een woord staat. Anders levert elke
+// zin treffers op: "experiment" bevat "ent", "programma" bevat "gram", "kleuring" bevat "rin".
+// Het einde blijft vrij, want een deel van de woorden is een stam: "centrifug" → centrifugeren.
+const raakt = (hooi, woord) => new RegExp(`(^|[^\\p{L}\\p{N}])${regexVrij(norm(woord))}`, "u").test(hooi);
 
 // Alles waar herkenningswoorden in gezocht worden. De protocoltekst is optioneel: die is er niet
 // voor elke sessie, en zonder die tekst vinden de experimentnamen vaak al de juiste techniek.
@@ -29,7 +35,7 @@ export function sessieTekst(sessie, protocoltekst = "") {
 export function herkenTechnieken(recepten = [], tekst = "", max = 4) {
   const hooi = norm(tekst);
   return (Array.isArray(recepten) ? recepten : [])
-    .map(r => ({ recept: r, treffers: [...new Set((r.herkenning || []).filter(w => w && hooi.includes(norm(w))))] }))
+    .map(r => ({ recept: r, treffers: [...new Set((r.herkenning || []).filter(w => w && raakt(hooi, w)))] }))
     .filter(x => x.treffers.length)
     .sort((a, b) => b.treffers.length - a.treffers.length || a.recept.id.localeCompare(b.recept.id))
     .slice(0, max);

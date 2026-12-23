@@ -297,7 +297,7 @@
   {
    "id": "microscopie",
    "naam": "Microscopie en cellen tellen",
-   "herkenning": ["microscoop", "microscopie", "objectief", "oculair", "preparaat", "kleuring", "gram", "methyleenblauw", "celteller", "hemocytometer", "bürker", "turk", "celconcentratie", "vitaliteit", "trypan", "immersie"],
+   "herkenning": ["microscoop", "microscopie", "objectief", "oculair", "preparaat", "kleuring", "gramkleuring", "grampositief", "gramnegatief", "methyleenblauw", "celteller", "hemocytometer", "bürker", "turk", "celconcentratie", "vitaliteit", "trypan", "immersie"],
    "stappen": [
     "Noteer bij elke afbeelding de totale vergroting en welk objectief je gebruikte, en zet er een maatstreep bij. Een microscopiefoto zonder maatstreep en vergroting is geen resultaat.",
     "Beschrijf wat je ziet in de orde: vorm, grootte, ligging ten opzichte van elkaar, en kleur na de kleuring. Pas daarna wat je denkt dat het is.",
@@ -316,7 +316,7 @@
     {
      "naam": "Cellen per mL in een telkamer",
      "formule": "cellen/mL = (getelde cellen / aantal vakjes) × (1 / volume per vakje in mL) × verdunningsfactor",
-     "uitleg": "Het volume per vakje staat op de telkamer of in de handleiding; voor een groot vakje van een Bürker-kamer is dat 1/250 mm³, dus 4 × 10⁻⁶ mL.",
+     "uitleg": "Het volume per vakje staat op de telkamer of in de handleiding. Een Bürker-kamer is 0,1 mm diep: een groot vakje van 1 × 1 mm houdt dus 0,1 mm³ = 1 × 10⁻⁴ mL, een groepsvakje van 0,2 × 0,2 mm houdt 1/250 mm³ = 4 × 10⁻⁶ mL. Kijk goed welk vakje je telt.",
      "symbolen": ["verdunningsfactor = inclusief de kleurstof die je erbij deed"]
     },
     {
