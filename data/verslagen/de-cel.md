@@ -376,6 +376,12 @@ Vorm/grootte bepaalt o.a. de opname van voedingsstoffen en de beweeglijkheid in 
 
 ### Morfologie & Gram
 
+![Zes bacterievormen naast elkaar: coccen in trosjes, een staaf, een spirillum, een spirocheet, een knopvormende bacterie en een filamenteuze draad.](img/figuren/cel-les01-bacterievormen.svg =960x120)
+*De vormen die je in deze les tegenkomt. Eigen figuur.*
+
+> [!LET OP] Vorm zegt niets over de Gramkleuring
+> Je komt Gram-positieve én Gram-negatieve coccen tegen, en net zo goed staven van beide. De vorm zie je onder de microscoop, de Gramkleuring vertelt je iets over de celwand. Dat zijn twee losse vragen.
+
 #### Coccus
 
 Bolvormige bacterie. Voorbeelden: Streptococcus, Enterococcus, Staphylococcus, Neisseria.
@@ -429,6 +435,22 @@ Uit de vorm van een bacterie kun je niet afleiden of hij Gram-positief of -negat
 *Bron: Biochemie_Microbiologie 1 (2627) - student.pptx, slide 83.*
 
 ### Membraan & celwand
+
+De celwand is het verschil waar in deze les bijna alles om draait: hij bepaalt de Gramkleuring, de gevoeligheid voor antibiotica en of de bacterie endotoxine bij zich draagt.
+
+![Dwarsdoorsnede van twee celwanden. Gram-positief: een dikke peptidoglycaanlaag met lipoteichoïnezuur erin, daaronder het cytoplasmamembraan. Gram-negatief: een buitenmembraan met LPS en een porine, daaronder het periplasma met een dunne peptidoglycaanlaag en dan het cytoplasmamembraan.](img/figuren/cel-les01-celwand.svg =960x360)
+*Van buiten naar binnen. De dikke laag links houdt het kristalviolet vast bij de Gramkleuring; de buitenmembraan rechts laat die bij het ontkleuren los. Eigen figuur.*
+
+| | Gram-positief | Gram-negatief |
+| :- | :- | :- |
+| Peptidoglycaan | Dik, vele lagen | Dun, één of enkele lagen |
+| Buitenmembraan | Geen | Wel, met LPS |
+| Periplasma | Nauwelijks | Duidelijk aanwezig |
+| Endotoxine | Nee | Ja, lipide A |
+| Kleur na Gramkleuring | {paars:Paars} | {rood:Roze} |
+
+> [!KERN] Waarom de kleuren zo uitvallen
+> Het kristalviolet-jodiumcomplex zit gevangen in peptidoglycaan. Is die laag dik, dan spoelt alcohol het er niet uit en blijft de cel {paars:paars}. Is die laag dun, dan lost de alcohol eerst de buitenmembraan op en spoelt de kleur weg; de tegenkleuring maakt de cel dan {rood:roze}.
 
 #### Cytoplasmamembraan
 
@@ -508,6 +530,12 @@ Polysacharidelaag om de celwand; beschermt tegen uitdroging en helpt ontsnappen 
 
 ### Transport
 
+![Vier panelen: passief transport met de gradiënt mee, actief transport tegen de gradiënt in met ATP, een ABC-transporter met een bindingseiwit, en groepstranslocatie waarbij de stof onderweg chemisch verandert.](img/figuren/cel-les01-transport.svg =642x690)
+*De vier manieren waarop een stof het cytoplasmamembraan passeert. Eigen figuur.*
+
+> [!TIP] Twee vragen volstaan
+> Kost het energie? Nee is passief, ja is actief. En komt de stof er onveranderd uit? Nee betekent groepstranslocatie. Met die twee vragen plaats je elk voorbeeld.
+
 #### Passief transport
 
 Transport zonder energie, mee met de concentratiegradiënt (diffusie, osmose). Bijv. gassen en kleine polaire moleculen: N2, O2, CO2, ethanol, H2O, ureum, maar ook antibiotica als penicilline en rifampicine.
@@ -547,6 +575,12 @@ Actief transport waarbij het substraat (bijv. glucose) tijdens de opname chemisc
 *Bron: Biochemie_Microbiologie 1 (2627) - student.pptx, slide 75.*
 
 ### Speciale eigenschappen
+
+![Drie bacteriën: één met fimbriae rondom, één met een enkele flagel (monotrich) en één met flagellen rondom (peritrich).](img/figuren/cel-les01-aanhangsels.svg =960x150)
+*Fimbriae zijn kort en dienen om te hechten; flagellen zijn lang en dienen om te bewegen. Eigen figuur.*
+
+> [!LET OP] Fimbriae, pili en flagellen door elkaar
+> Fimbriae zijn kort en talrijk en hechten de cel aan een oppervlak. Een sekspilus is één lange buis waardoor DNA naar een andere cel gaat. Een flagel is een draaiende zweepstaart om te zwemmen.
 
 #### Endospore / sporulatie
 
@@ -795,6 +829,15 @@ Chemische antimicrobiële middelen voor extern gebruik, om groei van humane path
 *Bron: Biochemie_Microbiologie 1 (2627) - student.pptx, slide 37.*
 
 ### Antibiotica & resistentie
+
+![Vier panelen met aangrijpingspunten: celwandsynthese, eiwitsynthese op het ribosoom, DNA en RNA, en het celmembraan plus de foliumzuursynthese.](img/figuren/cel-les01-antibiotica-doelen.svg =642x670)
+*Waar antibiotica aangrijpen. Steeds op iets dat de bacterie wel heeft en wij niet, of dat bij ons net anders is. Eigen figuur.*
+
+> [!KERN] Selectieve toxiciteit
+> Een antibioticum moet de bacterie raken en ons niet. Daarom richten ze zich op peptidoglycaan (wij hebben geen celwand), op het 70S-ribosoom (het onze is 80S) of op de foliumzuursynthese (wij halen foliumzuur uit ons eten).
+
+![Vier panelen met resistentiemechanismen: het middel afbreken met een enzym, het doelwit veranderen, het middel naar buiten pompen, en minder doorlaten.](img/figuren/cel-les01-resistentie.svg =642x650)
+*Vier manieren om onder een antibioticum uit te komen. Eigen figuur.*
 
 #### Breed- en smalspectrum-antibiotica
 
