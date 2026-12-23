@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 140" width="320" height="140" font-family="Arial, Helvetica, sans-serif">
+<rect width="320" height="140" fill="#fff"/>
+<line x1="67.5" y1="95" x2="109" y2="95" stroke="#17212b" stroke-width="2"/>
+<line x1="117" y1="81" x2="117" y2="44" stroke="#17212b" stroke-width="2"/>
+<line x1="123" y1="81" x2="123" y2="44" stroke="#17212b" stroke-width="2"/>
+<line x1="131" y1="95" x2="174" y2="95" stroke="#17212b" stroke-width="2"/>
+<line x1="196" y1="95" x2="237.5" y2="95" stroke="#17212b" stroke-width="2"/>
+<text x="45" y="102" font-size="20" fill="#17212b" text-anchor="middle">CH<tspan font-size="13" dy="5">3</tspan><tspan dy="-5">&#8203;</tspan></text>
+<text x="120" y="102" font-size="20" fill="#17212b" text-anchor="middle">C</text>
+<text x="120" y="37" font-size="20" fill="#17212b" text-anchor="middle">O</text>
+<text x="185" y="102" font-size="20" fill="#17212b" text-anchor="middle">O</text>
+<text x="260" y="102" font-size="20" fill="#17212b" text-anchor="middle">CH<tspan font-size="13" dy="5">3</tspan><tspan dy="-5">&#8203;</tspan></text>
+</svg>

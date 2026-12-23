@@ -6443,6 +6443,785 @@
     "Glutaminezuur (geladen, polair) wordt vervangen door valine (apolair)",
     "Bij lage zuurstofspanning plakken hemoglobinemoleculen via die hydrofobe plek samen tot vezels die de cel vervormen"
    ]
+  },
+  {
+   "id": "bio-q319",
+   "les_nr": 16,
+   "onderwerp": "Koolhydraten",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Vier glucosemoleculen (C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>) vormen samen één onvertakte keten. Wat is de molecuulformule van die keten?",
+   "opties": [
+    "C<sub>24</sub>H<sub>42</sub>O<sub>21</sub>",
+    "C<sub>24</sub>H<sub>48</sub>O<sub>24</sub>",
+    "C<sub>24</sub>H<sub>40</sub>O<sub>20</sub>",
+    "C<sub>24</sub>H<sub>44</sub>O<sub>22</sub>"
+   ],
+   "correct": 0,
+   "waarom": "Vier keer glucose is C<sub>24</sub>H<sub>48</sub>O<sub>24</sub>. Vier bouwstenen krijgen drie bindingen, en bij elke binding komt één watermolecuul vrij: 6 H en 3 O eraf.",
+   "valkuil": "Tel de bindingen, niet de bouwstenen: n bouwstenen geven n − 1 watermoleculen."
+  },
+  {
+   "id": "bio-q320",
+   "les_nr": 16,
+   "onderwerp": "Biomoleculen",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Een onvertakt peptide van vijf aminozuren wordt volledig gehydrolyseerd. Hoeveel watermoleculen zijn daarvoor nodig?",
+   "opties": [
+    "4",
+    "5",
+    "6",
+    "1"
+   ],
+   "correct": 0,
+   "waarom": "Vijf aminozuren zitten met vier peptidebindingen aan elkaar. Per binding die je verbreekt is één watermolecuul nodig."
+  },
+  {
+   "id": "bio-q321",
+   "les_nr": 16,
+   "onderwerp": "Biomoleculen",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Wat gebeurt er bij de hydrolyse van een peptidebinding?",
+   "opties": [
+    "Water wordt gesplitst: de C-kant krijgt OH en de N-kant krijgt H",
+    "Water komt vrij: de C-kant verliest OH en de N-kant verliest H",
+    "Water wordt gesplitst: de C-kant krijgt H en de N-kant krijgt OH",
+    "Water komt vrij: de C-kant verliest H en de N-kant verliest OH"
+   ],
+   "correct": 0,
+   "waarom": "Hydrolyse is splitsen met water. Zo ontstaan weer een carboxylgroep (COOH) en een aminogroep (NH<sub>2</sub>)."
+  },
+  {
+   "id": "bio-q322",
+   "les_nr": 16,
+   "onderwerp": "Koolhydraten",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Amylase breekt zetmeel af, maar cellulose niet. Waardoor komt dat?",
+   "opties": [
+    "Amylase past op α-bindingen, en cellulose heeft β-bindingen",
+    "Amylase past op β-bindingen, en cellulose heeft α-bindingen",
+    "Amylase past op glucose, en cellulose bestaat uit fructose",
+    "Amylase past op lange ketens, en cellulose bestaat uit korte ketens"
+   ],
+   "correct": 0,
+   "waarom": "Beide bestaan uit glucose. Alleen de stand van de binding verschilt: α-1,4 in zetmeel, β-1,4 in cellulose. Een enzym herkent maar één van die vormen."
+  },
+  {
+   "id": "bio-q323",
+   "les_nr": 2,
+   "onderwerp": "Functionele groepen",
+   "niveau": "toepassen",
+   "punten": 1,
+   "afbeeldingen": [
+    {
+     "src": "img/toets/biomoleculen-labveiligheid/groep-ether.svg",
+     "alt": "Structuurformule: CH3, CH2, O en CH3 op een rij, verbonden met enkele bindingen",
+     "bijschrift": "Eigen figuur."
+    }
+   ],
+   "vraag": "Welke functionele groep zit in dit molecuul?",
+   "opties": [
+    "Ether",
+    "Ester",
+    "Keton",
+    "Alcohol"
+   ],
+   "correct": 0,
+   "waarom": "Een O-atoom tussen twee koolstofketens (C–O–C), zonder C=O ernaast, is een ether."
+  },
+  {
+   "id": "bio-q324",
+   "les_nr": 2,
+   "onderwerp": "Functionele groepen",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Welke structuur bevat een amidegroep?",
+   "opties": [
+    {
+     "src": "img/toets/biomoleculen-labveiligheid/groep-amide.svg",
+     "alt": "Koolstofketen met een dubbel gebonden O en een NH2-groep aan dezelfde C"
+    },
+    {
+     "src": "img/toets/biomoleculen-labveiligheid/groep-ester.svg",
+     "alt": "Koolstofketen met een dubbel gebonden O en een enkel gebonden O aan dezelfde C"
+    },
+    {
+     "src": "img/toets/biomoleculen-labveiligheid/groep-keton.svg",
+     "alt": "Koolstofketen met een dubbel gebonden O aan een C midden in de keten"
+    },
+    {
+     "src": "img/toets/biomoleculen-labveiligheid/groep-aldehyde.svg",
+     "alt": "Koolstofketen met een dubbel gebonden O en een H aan de laatste C"
+    }
+   ],
+   "correct": 0,
+   "waarom": "In een amide zit het N-atoom direct aan de C van een C=O-groep."
+  },
+  {
+   "id": "bio-q325",
+   "les_nr": 2,
+   "onderwerp": "Functionele groepen",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Welke structuur is een keton?",
+   "opties": [
+    {
+     "src": "img/toets/biomoleculen-labveiligheid/groep-keton.svg",
+     "alt": "Koolstofketen met een dubbel gebonden O aan een C midden in de keten"
+    },
+    {
+     "src": "img/toets/biomoleculen-labveiligheid/groep-aldehyde.svg",
+     "alt": "Koolstofketen met een dubbel gebonden O en een H aan de laatste C"
+    },
+    {
+     "src": "img/toets/biomoleculen-labveiligheid/groep-ester.svg",
+     "alt": "Koolstofketen met een dubbel gebonden O en een enkel gebonden O aan dezelfde C"
+    },
+    {
+     "src": "img/toets/biomoleculen-labveiligheid/groep-ether.svg",
+     "alt": "Koolstofketen met een enkel gebonden O tussen twee C-atomen"
+    }
+   ],
+   "correct": 0,
+   "waarom": "Bij een keton zit de C=O midden in de keten, met aan beide kanten een C-atoom. Zit er een H aan die C, dan is het een aldehyde."
+  },
+  {
+   "id": "bio-q326",
+   "les_nr": 2,
+   "onderwerp": "Zure en basische eigenschappen",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Je lost H<sub>2</sub>N–CH<sub>2</sub>–CH<sub>2</sub>–OH op in water. Hoe reageert de oplossing?",
+   "opties": [
+    "Basisch, door de aminogroep",
+    "Zuur, door de hydroxylgroep",
+    "Neutraal, want de groepen heffen elkaar op",
+    "Basisch, door de hydroxylgroep"
+   ],
+   "correct": 0,
+   "waarom": "De aminogroep neemt een H⁺ op en maakt de oplossing basisch. Een alcohol-OH staat in water vrijwel geen H⁺ af en levert ook geen OH⁻.",
+   "valkuil": "De OH van een alcohol is geen hydroxide-ion."
+  },
+  {
+   "id": "bio-q327",
+   "les_nr": 2,
+   "onderwerp": "Zure en basische eigenschappen",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Welke stof verandert de pH van water het minst?",
+   "opties": [
+    "CH<sub>3</sub>–CH<sub>2</sub>–OH",
+    "CH<sub>3</sub>–CH<sub>2</sub>–COOH",
+    "CH<sub>3</sub>–CH<sub>2</sub>–NH<sub>2</sub>",
+    "CH<sub>3</sub>–O–PO<sub>3</sub>H<sub>2</sub>"
+   ],
+   "correct": 0,
+   "waarom": "Een alcohol is in water neutraal. Een carboxylgroep en een fosfaatgroep staan H⁺ af (zuur), een aminogroep neemt H⁺ op (basisch)."
+  },
+  {
+   "id": "bio-q328",
+   "les_nr": 2,
+   "onderwerp": "Zure eigenschappen",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Waarom geeft een carboxylgroep een molecuul zure eigenschappen?",
+   "opties": [
+    "De groep staat in water een H⁺ af en wordt COO⁻",
+    "De groep neemt in water een H⁺ op en wordt COOH<sub>2</sub>⁺",
+    "De groep staat in water een OH⁻ af en wordt CO⁺",
+    "De groep neemt in water een OH⁻ op en wordt CO<sub>3</sub>H<sub>2</sub>⁻"
+   ],
+   "correct": 0,
+   "waarom": "Een zuur is een H⁺-donor. De min-lading van COO⁻ verdeelt zich over twee O-atomen, waardoor het ion stabiel is."
+  },
+  {
+   "id": "bio-q329",
+   "les_nr": 3,
+   "onderwerp": "Lewisstructuren",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Welke Lewisstructuur van water is juist?",
+   "opties": [
+    {
+     "src": "img/toets/biomoleculen-labveiligheid/lewis-water-a.svg",
+     "alt": "O met twee enkele bindingen naar H en twee vrije elektronenparen"
+    },
+    {
+     "src": "img/toets/biomoleculen-labveiligheid/lewis-water-b.svg",
+     "alt": "O met twee enkele bindingen naar H en één vrij elektronenpaar"
+    },
+    {
+     "src": "img/toets/biomoleculen-labveiligheid/lewis-water-c.svg",
+     "alt": "O met twee enkele bindingen naar H en geen vrije elektronenparen"
+    },
+    {
+     "src": "img/toets/biomoleculen-labveiligheid/lewis-water-d.svg",
+     "alt": "O met één dubbele en één enkele binding naar H en één vrij elektronenpaar"
+    }
+   ],
+   "correct": 0,
+   "waarom": "Er zijn 6 + 1 + 1 = 8 valentie-elektronen. Twee bindingen gebruiken er 4; de andere 4 vormen twee vrije paren op O."
+  },
+  {
+   "id": "bio-q330",
+   "les_nr": 3,
+   "onderwerp": "Lewisstructuren",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "In welk molecuul heeft het centrale atoom géén octet?",
+   "opties": [
+    {
+     "src": "img/toets/biomoleculen-labveiligheid/lewis-becl2.svg",
+     "alt": "Be met twee enkele bindingen naar Cl, met drie vrije paren op elk Cl-atoom"
+    },
+    {
+     "src": "img/toets/biomoleculen-labveiligheid/lewis-co2.svg",
+     "alt": "C met twee dubbele bindingen naar O, met twee vrije paren op elk O-atoom"
+    },
+    {
+     "src": "img/toets/biomoleculen-labveiligheid/lewis-nf3.svg",
+     "alt": "N met drie enkele bindingen naar F en één vrij paar op N"
+    },
+    {
+     "src": "img/toets/biomoleculen-labveiligheid/lewis-ch2o.svg",
+     "alt": "C met een dubbele binding naar O en twee enkele bindingen naar H"
+    }
+   ],
+   "correct": 0,
+   "waarom": "Beryllium heeft hier maar twee bindingen, dus vier elektronen om zich heen. Be, B en Al nemen vaak genoegen met minder dan acht."
+  },
+  {
+   "id": "bio-q331",
+   "les_nr": 3,
+   "onderwerp": "Lewisstructuren",
+   "niveau": "toepassen",
+   "punten": 1,
+   "afbeeldingen": [
+    {
+     "src": "img/toets/biomoleculen-labveiligheid/lewis-co2-paar.svg",
+     "alt": "Twee structuren. Links: C met een dubbele binding naar elk O-atoom en twee vrije paren per O. Rechts: C met een enkele binding naar elk O-atoom en drie vrije paren per O.",
+     "bijschrift": "Eigen figuur."
+    }
+   ],
+   "vraag": "Je ziet twee Lewisstructuren van CO<sub>2</sub>. Welke is juist, en waarom?",
+   "opties": [
+    "Links, want daar hebben alle atomen acht elektronen om zich heen",
+    "Rechts, want daar heeft elk O-atoom drie vrije elektronenparen",
+    "Allebei, want ze bevatten evenveel valentie-elektronen",
+    "Geen van beide, want op het C-atoom hoort een vrij paar"
+   ],
+   "correct": 0,
+   "waarom": "Beide structuren bevatten 16 valentie-elektronen, maar rechts heeft C er maar vier om zich heen. Met twee dubbele bindingen klopt het octet voor alle atomen."
+  },
+  {
+   "id": "bio-q332",
+   "les_nr": 3,
+   "onderwerp": "Lewisstructuren",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Hoeveel valentie-elektronen verdeel je in de Lewisstructuur van het nitriet-ion (NO<sub>2</sub><sup>−</sup>)?",
+   "opties": [
+    "18",
+    "17",
+    "16",
+    "12"
+   ],
+   "correct": 0,
+   "waarom": "N levert 5 elektronen, twee O-atomen samen 12 en de min-lading nog 1: 18.",
+   "valkuil": "Een min-lading betekent een elektron erbij, een plus-lading een elektron eraf."
+  },
+  {
+   "id": "bio-q333",
+   "les_nr": 7,
+   "onderwerp": "Formele lading",
+   "niveau": "toepassen",
+   "punten": 1,
+   "afbeeldingen": [
+    {
+     "src": "img/toets/biomoleculen-labveiligheid/lewis-acetaat.svg",
+     "alt": "Lewisstructuur van acetaat, een ion met lading 1−. De C is dubbel gebonden aan een O met twee vrije paren (rode pijl) en enkel aan een O met drie vrije paren.",
+     "bijschrift": "Eigen figuur."
+    }
+   ],
+   "vraag": "Wat is de formele lading van het O-atoom bij de rode pijl?",
+   "opties": [
+    "0",
+    "−1",
+    "+1",
+    "−2"
+   ],
+   "correct": 0,
+   "waarom": "Formele lading = valentie-elektronen − vrije elektronen − bindingen = 6 − 4 − 2 = 0. De min-lading van het ion zit op het andere O-atoom: 6 − 6 − 1 = −1."
+  },
+  {
+   "id": "bio-q334",
+   "les_nr": 7,
+   "onderwerp": "Formele lading",
+   "niveau": "toepassen",
+   "punten": 1,
+   "afbeeldingen": [
+    {
+     "src": "img/toets/biomoleculen-labveiligheid/lewis-ammonium.svg",
+     "alt": "N-atoom met vier enkele bindingen naar H, tussen haken met lading plus",
+     "bijschrift": "Eigen figuur."
+    }
+   ],
+   "vraag": "Wat is de formele lading van het N-atoom in dit ion?",
+   "opties": [
+    "+1",
+    "0",
+    "−1",
+    "+2"
+   ],
+   "correct": 0,
+   "waarom": "N heeft 5 valentie-elektronen, geen vrije elektronen en 4 bindingen: 5 − 0 − 4 = +1."
+  },
+  {
+   "id": "bio-q335",
+   "les_nr": 7,
+   "onderwerp": "Formele lading",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Je kunt voor een molecuul meerdere Lewisstructuren tekenen die aan de octetregel voldoen. Welke is meestal de beste?",
+   "opties": [
+    "De structuur met formele ladingen zo dicht mogelijk bij nul",
+    "De structuur met de meeste enkele bindingen",
+    "De structuur met de min-lading op het minst elektronegatieve atoom",
+    "De structuur met de meeste vrije elektronenparen"
+   ],
+   "correct": 0,
+   "waarom": "Kleine formele ladingen horen bij een stabiele structuur. Moet er toch een min-lading komen, dan hoort die op het meest elektronegatieve atoom."
+  },
+  {
+   "id": "bio-q336",
+   "les_nr": 4,
+   "onderwerp": "Molecuulgeometrie",
+   "niveau": "toepassen",
+   "punten": 1,
+   "afbeeldingen": [
+    {
+     "src": "img/toets/biomoleculen-labveiligheid/lewis-nf3.svg",
+     "alt": "N met drie enkele bindingen naar F en één vrij elektronenpaar",
+     "bijschrift": "Eigen figuur."
+    }
+   ],
+   "vraag": "Welke geometrie heeft NF<sub>3</sub>?",
+   "opties": [
+    "Elektronendomeinen tetraëdrisch, molecuul trigonaal piramidaal",
+    "Elektronendomeinen trigonaal vlak, molecuul trigonaal vlak",
+    "Elektronendomeinen tetraëdrisch, molecuul trigonaal vlak",
+    "Elektronendomeinen trigonaal piramidaal, molecuul tetraëdrisch"
+   ],
+   "correct": 0,
+   "waarom": "Rond N zitten vier domeinen: drie bindingen en één vrij paar. Dat is tetraëdrisch. Voor de molecuulvorm tel je alleen de atomen: een piramide."
+  },
+  {
+   "id": "bio-q337",
+   "les_nr": 4,
+   "onderwerp": "Molecuulgeometrie",
+   "niveau": "toepassen",
+   "punten": 1,
+   "afbeeldingen": [
+    {
+     "src": "img/toets/biomoleculen-labveiligheid/lewis-ch2o.svg",
+     "alt": "C met een dubbele binding naar O en twee enkele bindingen naar H",
+     "bijschrift": "Eigen figuur."
+    }
+   ],
+   "vraag": "Welke vorm heeft CH<sub>2</sub>O rond het C-atoom?",
+   "opties": [
+    "Trigonaal vlak, hoeken van ongeveer 120°",
+    "Tetraëdrisch, hoeken van ongeveer 109,5°",
+    "Trigonaal piramidaal, hoeken van ongeveer 107°",
+    "Lineair, hoeken van 180°"
+   ],
+   "correct": 0,
+   "waarom": "Een dubbele binding telt als één domein. C heeft dus drie domeinen en geen vrij paar: trigonaal vlak.",
+   "valkuil": "Tel domeinen, geen losse elektronenparen: dubbel en drievoudig tellen elk als één."
+  },
+  {
+   "id": "bio-q338",
+   "les_nr": 4,
+   "onderwerp": "Molecuulgeometrie",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Welke geometrie heeft H<sub>2</sub>S?",
+   "opties": [
+    "Elektronendomeinen tetraëdrisch, molecuul gebogen",
+    "Elektronendomeinen lineair, molecuul lineair",
+    "Elektronendomeinen trigonaal vlak, molecuul gebogen",
+    "Elektronendomeinen tetraëdrisch, molecuul lineair"
+   ],
+   "correct": 0,
+   "waarom": "Zwavel heeft zes valentie-elektronen: twee bindingen en twee vrije paren, samen vier domeinen. Met twee atomen eraan is het molecuul gebogen, net als water."
+  },
+  {
+   "id": "bio-q339",
+   "les_nr": 4,
+   "onderwerp": "Molecuulgeometrie",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "BCl<sub>3</sub> is vlak en PCl<sub>3</sub> niet. Waardoor komt dat?",
+   "opties": [
+    "P heeft een vrij elektronenpaar en B niet",
+    "P heeft drie bindingen en B maar twee",
+    "B heeft een vrij elektronenpaar en P niet",
+    "B heeft een grotere elektronegativiteit dan P"
+   ],
+   "correct": 0,
+   "waarom": "Beide hebben drie bindingen. Het vrije paar op P duwt de bindingen naar één kant, zodat er een piramide ontstaat."
+  },
+  {
+   "id": "bio-q340",
+   "les_nr": 4,
+   "onderwerp": "Molecuulgeometrie",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Welke volgorde van bindingshoeken loopt van groot naar klein?",
+   "opties": [
+    "CO<sub>2</sub> > BF<sub>3</sub> > CH<sub>4</sub> > H<sub>2</sub>O",
+    "BF<sub>3</sub> > CO<sub>2</sub> > H<sub>2</sub>O > CH<sub>4</sub>",
+    "H<sub>2</sub>O > CH<sub>4</sub> > BF<sub>3</sub> > CO<sub>2</sub>",
+    "CO<sub>2</sub> > CH<sub>4</sub> > BF<sub>3</sub> > H<sub>2</sub>O"
+   ],
+   "correct": 0,
+   "waarom": "Lineair is 180°, trigonaal vlak 120°, tetraëdrisch 109,5°. In water duwen twee vrije paren de hoek terug naar 104,5°."
+  },
+  {
+   "id": "bio-q341",
+   "les_nr": 8,
+   "onderwerp": "Cis-trans-isomerie",
+   "niveau": "toepassen",
+   "punten": 1,
+   "afbeeldingen": [
+    {
+     "src": "img/toets/biomoleculen-labveiligheid/isomeer-buteen.svg",
+     "alt": "Twee moleculen met een dubbele binding tussen twee C-atomen. In molecuul 1 staan beide CH3-groepen boven, in molecuul 2 staat er één boven en één onder.",
+     "bijschrift": "Eigen figuur."
+    }
+   ],
+   "vraag": "Welke soort isomeren zijn deze twee moleculen?",
+   "opties": [
+    "Cis-trans-isomeren",
+    "Structuurisomeren",
+    "Spiegelbeeldisomeren",
+    "Geen isomeren, het is hetzelfde molecuul"
+   ],
+   "correct": 0,
+   "waarom": "De atomen zitten in dezelfde volgorde aan elkaar. Alleen de stand rond de dubbele binding verschilt, en die binding kan niet vrij draaien."
+  },
+  {
+   "id": "bio-q342",
+   "les_nr": 8,
+   "onderwerp": "Isomerie",
+   "niveau": "toepassen",
+   "punten": 1,
+   "afbeeldingen": [
+    {
+     "src": "img/toets/biomoleculen-labveiligheid/isomeer-butaan.svg",
+     "alt": "Molecuul 1: vier C-atomen op een rij. Molecuul 2: drie C-atomen op een rij met een CH3-groep aan de middelste.",
+     "bijschrift": "Eigen figuur."
+    }
+   ],
+   "vraag": "Welke soort isomeren zijn deze twee moleculen?",
+   "opties": [
+    "Structuurisomeren",
+    "Cis-trans-isomeren",
+    "Spiegelbeeldisomeren",
+    "Geen isomeren, de molecuulformules verschillen"
+   ],
+   "correct": 0,
+   "waarom": "Beide zijn C<sub>4</sub>H<sub>10</sub>, maar de C-atomen zijn anders met elkaar verbonden: een rechte en een vertakte keten."
+  },
+  {
+   "id": "bio-q343",
+   "les_nr": 11,
+   "onderwerp": "Polariteit",
+   "niveau": "toepassen",
+   "punten": 1,
+   "afbeeldingen": [
+    {
+     "src": "img/toets/biomoleculen-labveiligheid/polariteit-paar.svg",
+     "alt": "Links: CH3, CH2 en OH op een rij. Rechts: CH3, CH2 en CH3 op een rij.",
+     "bijschrift": "Eigen figuur."
+    }
+   ],
+   "vraag": "Welk van deze twee moleculen is het meest polair, en waarom?",
+   "opties": [
+    "Links, door de polaire O–H-binding",
+    "Rechts, door het grotere aantal C–H-bindingen",
+    "Links, doordat het molecuul korter is",
+    "Geen van beide, want ze hebben even lange ketens"
+   ],
+   "correct": 0,
+   "waarom": "O trekt veel sterker aan elektronen dan H en C. C–H-bindingen zijn vrijwel apolair, dus het rechter molecuul is dat ook."
+  },
+  {
+   "id": "bio-q344",
+   "les_nr": 6,
+   "onderwerp": "Polariteit",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Welk molecuul heeft polaire bindingen, maar is als geheel apolair?",
+   "opties": [
+    "CCl<sub>4</sub>",
+    "CHCl<sub>3</sub>",
+    "NH<sub>3</sub>",
+    "H<sub>2</sub>O"
+   ],
+   "correct": 0,
+   "waarom": "De vier C–Cl-dipolen wijzen naar de hoeken van een regelmatig viervlak en heffen elkaar op. Bij de andere drie is de verdeling niet symmetrisch."
+  },
+  {
+   "id": "bio-q345",
+   "les_nr": 11,
+   "onderwerp": "Intermoleculaire krachten",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Ethanol (CH<sub>3</sub>CH<sub>2</sub>OH) kookt bij 78 °C, dimethylether (CH<sub>3</sub>OCH<sub>3</sub>) bij −24 °C. Hun molecuulmassa is gelijk. Wat verklaart het verschil?",
+   "opties": [
+    "Ethanolmoleculen vormen onderling waterstofbruggen",
+    "Ethanolmoleculen hebben sterkere covalente bindingen",
+    "Ethanolmoleculen hebben meer elektronen",
+    "Ethanolmoleculen vormen onderling ionbindingen"
+   ],
+   "correct": 0,
+   "waarom": "Alleen ethanol heeft een H aan een O. Bij koken verbreek je de krachten tússen moleculen, niet de covalente bindingen erin."
+  },
+  {
+   "id": "bio-q346",
+   "les_nr": 3,
+   "onderwerp": "Valentie-elektronen",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "afbeeldingen": [
+    {
+     "src": "img/toets/biomoleculen-labveiligheid/atoom-natrium.svg",
+     "alt": "Schillenmodel met kernlading 11+ en schillen met 2, 8 en 1 elektronen. P wijst een elektron in de binnenste schil aan, Q het elektron in de buitenste schil.",
+     "bijschrift": "Eigen figuur."
+    }
+   ],
+   "vraag": "In dit schillenmodel zijn twee elektronen aangewezen. Welk elektron is betrokken bij het vormen van een binding?",
+   "opties": [
+    "Q, want dat zit in de buitenste schil",
+    "P, want dat zit het dichtst bij de kern",
+    "P en Q, want alle elektronen doen mee",
+    "Geen van beide, want de schillen zijn vol"
+   ],
+   "correct": 0,
+   "waarom": "Alleen valentie-elektronen, in de buitenste schil, doen mee aan bindingen. Ze worden het zwakst door de kern vastgehouden."
+  },
+  {
+   "id": "bio-q347",
+   "les_nr": 3,
+   "onderwerp": "Atoombouw",
+   "niveau": "onthouden",
+   "punten": 1,
+   "vraag": "Wat geldt voor alle elementen in groep 17, de halogenen?",
+   "opties": [
+    "Ze hebben zeven valentie-elektronen en nemen er graag één op",
+    "Ze hebben één valentie-elektron en staan dat graag af",
+    "Ze hebben acht valentie-elektronen en reageren bijna niet",
+    "Ze hebben zes valentie-elektronen en nemen er graag twee op"
+   ],
+   "correct": 0,
+   "waarom": "Met één elektron erbij is de buitenste schil vol. Daarom vormen halogenen ionen met lading 1−."
+  },
+  {
+   "id": "bio-q348",
+   "les_nr": 3,
+   "onderwerp": "Ionvorming",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Welk ion vormt zwavel (groep 16) meestal?",
+   "opties": [
+    "S<sup>2−</sup>",
+    "S<sup>−</sup>",
+    "S<sup>2+</sup>",
+    "S<sup>6−</sup>"
+   ],
+   "correct": 0,
+   "waarom": "Zwavel heeft zes valentie-elektronen en neemt er twee op om aan acht te komen."
+  },
+  {
+   "id": "bio-q349",
+   "les_nr": 3,
+   "onderwerp": "Ionvorming",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Hoe wordt een calciumatoom (groep 2) een ion?",
+   "opties": [
+    "Het staat twee elektronen af en wordt Ca<sup>2+</sup>",
+    "Het neemt twee elektronen op en wordt Ca<sup>2−</sup>",
+    "Het staat twee protonen af en wordt Ca<sup>2−</sup>",
+    "Het neemt twee protonen op en wordt Ca<sup>2+</sup>"
+   ],
+   "correct": 0,
+   "waarom": "Bij ionvorming verandert alleen het aantal elektronen. Twee elektronen minder dan protonen geeft lading 2+."
+  },
+  {
+   "id": "bio-q350",
+   "les_nr": 16,
+   "onderwerp": "Aminozuren",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Welke volgorde loopt van de meest apolaire naar de meest polaire zijketen (bij pH 7)?",
+   "opties": [
+    "Leucine, serine, lysine",
+    "Lysine, serine, leucine",
+    "Serine, leucine, lysine",
+    "Leucine, lysine, serine"
+   ],
+   "correct": 0,
+   "waarom": "Leucine heeft alleen C en H in de zijketen (apolair), serine een OH-groep (polair, ongeladen) en lysine een NH<sub>3</sub>⁺-groep (geladen)."
+  },
+  {
+   "id": "bio-q351",
+   "les_nr": 13,
+   "onderwerp": "Aminozuren",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Welk aminozuur verwacht je vooral binnen in een opgevouwen eiwit dat in water is opgelost?",
+   "opties": [
+    "Valine",
+    "Asparaginezuur",
+    "Lysine",
+    "Serine"
+   ],
+   "correct": 0,
+   "waarom": "Valine heeft een apolaire zijketen. Die ligt gunstiger bij andere apolaire zijketens in de kern dan in het water."
+  },
+  {
+   "id": "bio-q352",
+   "les_nr": 13,
+   "onderwerp": "Eiwitstructuur",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Zuur en hitte laten een eiwit denatureren. Welke structuur blijft daarbij intact?",
+   "opties": [
+    "Primaire structuur",
+    "Secundaire structuur",
+    "Tertiaire structuur",
+    "Quaternaire structuur"
+   ],
+   "correct": 0,
+   "waarom": "De primaire structuur is de volgorde van aminozuren, vastgezet met covalente peptidebindingen. Denaturatie verbreekt alleen de zwakkere krachten."
+  },
+  {
+   "id": "bio-q353",
+   "les_nr": 16,
+   "onderwerp": "Eiwitstructuur",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "In een eiwit liggen de zijketens van asparaginezuur en lysine naast elkaar (pH 7). Welke interactie ontstaat er vooral?",
+   "opties": [
+    "Ionbinding",
+    "Disulfidebrug",
+    "Hydrofobe interactie",
+    "Peptidebinding"
+   ],
+   "correct": 0,
+   "waarom": "Asparaginezuur is bij pH 7 negatief geladen en lysine positief. Tegengestelde ladingen trekken elkaar aan."
+  },
+  {
+   "id": "bio-q354",
+   "les_nr": 16,
+   "onderwerp": "Eiwitstructuur",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Welke bindingen houden een α-helix bij elkaar?",
+   "opties": [
+    "Waterstofbruggen tussen C=O- en N–H-groepen van de hoofdketen",
+    "Waterstofbruggen tussen de zijketens van de aminozuren",
+    "Disulfidebruggen tussen de zijketens van cysteïne",
+    "Hydrofobe interacties tussen apolaire zijketens"
+   ],
+   "correct": 0,
+   "waarom": "De secundaire structuur ontstaat door de hoofdketen zelf. Interacties tussen zijketens horen bij de tertiaire structuur."
+  },
+  {
+   "id": "bio-q355",
+   "les_nr": 16,
+   "onderwerp": "Lipiden",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Waarom vormen fosfolipiden in water een dubbellaag en triglyceriden niet?",
+   "opties": [
+    "Fosfolipiden hebben een polaire kop en apolaire staarten",
+    "Fosfolipiden hebben drie vetzuurstaarten in plaats van twee",
+    "Triglyceriden hebben een geladen kop die water aantrekt",
+    "Triglyceriden hebben geen vetzuurstaarten"
+   ],
+   "correct": 0,
+   "waarom": "Een fosfolipide is amfipathisch: de koppen keren naar het water en de staarten naar elkaar. Een triglyceride is vrijwel geheel apolair en vormt druppels."
+  },
+  {
+   "id": "bio-q356",
+   "les_nr": 16,
+   "onderwerp": "Lipiden",
+   "niveau": "begrijpen",
+   "punten": 1,
+   "vraag": "Welk verschil in vetzuurstaarten maakt een membraan vloeibaarder?",
+   "opties": [
+    "Meer dubbele bindingen in cis-stand",
+    "Meer verzadigde vetzuren",
+    "Langere vetzuurstaarten",
+    "Meer dubbele bindingen in trans-stand"
+   ],
+   "correct": 0,
+   "waarom": "Een cis-dubbele binding geeft een knik, zodat de staarten minder dicht op elkaar liggen. Lange en rechte staarten pakken juist dichter."
+  },
+  {
+   "id": "bio-q357",
+   "les_nr": 16,
+   "onderwerp": "Nucleïnezuren",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Wat is de complementaire DNA-streng van 5′-ATGCCT-3′, geschreven van 5′ naar 3′?",
+   "opties": [
+    "5′-AGGCAT-3′",
+    "5′-TACGGA-3′",
+    "5′-TCCGTA-3′",
+    "5′-ATGCCT-3′"
+   ],
+   "correct": 0,
+   "waarom": "De streng ertegenover is 3′-TACGGA-5′. Van 5′ naar 3′ lees je die andersom: AGGCAT.",
+   "valkuil": "De strengen lopen antiparallel. Let op de uiteinden, niet alleen op de basen."
+  },
+  {
+   "id": "bio-q358",
+   "les_nr": 16,
+   "onderwerp": "Nucleïnezuren",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Welk RNA is complementair aan het DNA 5′-GATTCA-3′? Lees van 5′ naar 3′.",
+   "opties": [
+    "5′-UGAAUC-3′",
+    "5′-CUAAGU-3′",
+    "5′-TGAATC-3′",
+    "5′-GAUUCA-3′"
+   ],
+   "correct": 0,
+   "waarom": "Tegenover het DNA ligt 3′-CUAAGU-5′. Omgekeerd gelezen is dat 5′-UGAAUC-3′. RNA heeft U in plaats van T."
+  },
+  {
+   "id": "bio-q359",
+   "les_nr": 13,
+   "onderwerp": "Nucleïnezuren",
+   "niveau": "toepassen",
+   "punten": 1,
+   "vraag": "Hoeveel waterstofbruggen houden het dubbelstrengs DNA met de sequentie 5′-GGCAT-3′ bij elkaar?",
+   "opties": [
+    "13",
+    "10",
+    "12",
+    "15"
+   ],
+   "correct": 0,
+   "waarom": "Drie G–C-paren met elk drie bruggen (9) plus twee A–T-paren met elk twee (4): samen 13."
   }
  ]
 }
