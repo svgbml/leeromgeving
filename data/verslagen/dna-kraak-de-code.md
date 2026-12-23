@@ -3229,13 +3229,20 @@ Bij deze les hoort een aparte presentatie over ethiek en wetenschappelijke integ
 
 ### **Hoe je de twee vragen scheidt in je eigen onderwerp**
 
-Bij elk van de acht onderwerpen kun je twee soorten bezwaren onderscheiden, en dat onderscheid maakt een presentatie sterk:
+Bij elk van de acht onderwerpen kun je twee soorten bezwaren onderscheiden. Dat onderscheid maken is wat een presentatie sterk maakt.
 
-  - {blauw:**Een bezwaar tegen de techniek zelf.**} Dat verdwijnt niet als de techniek beter wordt; het vraagt een principiële afweging. Voorbeeld bij pre-implantatiediagnostiek: er worden embryo's geselecteerd en niet-gekozen embryo's gaan verloren
-  - {paars:**Een bezwaar tegen de gevolgen van brede toepassing.**} Dat hangt af van hoe en waarvoor je de techniek inzet; het vraagt regulering en toezicht. Voorbeeld: een glijdende schaal naar selectie op niet-medische kenmerken, of maatschappelijke druk op ouders om te testen
+![Twee panelen: links een bezwaar tegen de handeling zelf, dat blijft staan als de techniek beter wordt; rechts een bezwaar tegen de gevolgen van brede toepassing, met de vragen wie het risico draagt en wie beslist.](img/figuren/dna-les10-twee-bezwaren.svg =642x328)
+*Twee soorten bezwaar, met elk een ander soort antwoord. Eigen figuur.*
 
-> [!KERN]
-> Wie die twee door elkaar haalt, praat langs de ander heen: de een wil een principe bespreken, de ander een regel.
+| | {blauw:Tegen de techniek zelf} | {paars:Tegen de gevolgen} |
+| :- | :- | :- |
+| Waar het over gaat | De handeling zelf | Hoe en waarvoor je hem inzet |
+| Verdwijnt het als de techniek beter wordt? | {rood:Nee} | {groen:Deels} |
+| Wat vraagt het | Een principiële afweging | Regulering en toezicht |
+| Voorbeeld bij PGD | Er worden embryo's geselecteerd en niet-gekozen embryo's gaan verloren | Een glijdende schaal naar selectie op niet-medische kenmerken, of druk op ouders om te testen |
+
+> [!KERN] Waarom dit onderscheid ertoe doet
+> Wie die twee door elkaar haalt, praat langs de ander heen: de een wil een principe bespreken, de ander een regel. Zeg in je presentatie dus telkens welk van de twee je op tafel legt.
 
 ### **Veelgemaakte fouten in Les 10**
 
@@ -3253,6 +3260,16 @@ Bij elk van de acht onderwerpen kun je twee soorten bezwaren onderscheiden, en d
 4.  Wie draagt bij jouw onderwerp het risico, en wie beslist?
 5.  Een groepsgenoot laat een meetpunt weg omdat de reeks dan mooier wordt. Wat is hier precies fout, en wat doe je?
 6.  Wanneer mag je een meting wél uitsluiten, en wat rapporteer je dan?
+
+> [!VRAAG] Klaar? Kijk jezelf na
+> [ANTWOORD]
+>
+> 1.  Moraal is wat mensen feitelijk goed of fout vinden; ethiek is het systematisch nadenken daarover. "Toegepast" betekent dat je dat nadenken op een concreet veld richt, zoals de biotechnologie.
+> 2.  Bijvoorbeeld: je neemt een standpunt in, je benoemt de waarde die eronder zit, en je zegt wat je standpunt zou doen kantelen. De volledige eisen staan bij Les 1.
+> 3.  Een wenselijkheidsvraag gaat over of iets zou móéten, niet of het kán. Bijvoorbeeld: willen we dat embryo's op niet-medische kenmerken geselecteerd kunnen worden?
+> 4.  Benoem die twee apart. Vaak draagt de een het risico (het kind, de patiënt, de omgeving) terwijl een ander beslist (de ouders, de arts, een bedrijf, de overheid).
+> 5.  Niet het weglaten zelf, maar het **selectief** weglaten: er was geen vooraf vastgelegd criterium. Spreek de persoon er zelf op aan en meld het bij je docent als het niet wordt opgelost.
+> 6.  Wanneer je een criterium vooraf hebt vastgelegd, bijvoorbeeld een mislukte controle. Je rapporteert dan dat criterium én hoeveel metingen je hebt uitgesloten.
 
 ### **Bronnen bij Les 10**
 
@@ -3307,7 +3324,18 @@ De drie primaire databases vormen samen de International Nucleotide Sequence Dat
   - Weten hoe je een primer of primerset in een gensequentie localiseert
   - Weten hoe je de grootte van je verwachte PCR-product berekent
 
-De laatste vier leerdoelen zijn praktisch: je moet in een opgehaalde sequentie de primers kunnen terugvinden en daaruit de amplicongrootte berekenen. Dat doe je door de positie van de forward-primer en van de reverse-primer in de sequentie te zoeken; de productlengte is dan de afstand van het begin van de forward-primer tot en met het eind van de reverse-primerbindplaats, dus {groen:eindpositie min beginpositie plus één}.
+De laatste vier leerdoelen zijn praktisch: je moet in een opgehaalde sequentie de primers kunnen terugvinden en daaruit de amplicongrootte berekenen.
+
+![Liniaal langs een sequentie met posities 1000 tot 2000; de forward-primer begint op 1240, de reverse-bindplaats eindigt op 1735, en daaronder staat de som 1735 min 1240 plus 1 is 496 bp.](img/figuren/dna-les11-amplicon-rekenen.svg =960x300)
+*De grootte van je PCR-product afleiden uit de primerposities. Eigen figuur.*
+
+Zoek de forward-primer op in de sequentie en noteer de positie van zijn **eerste** base. Zoek daarna waar de reverse-primer bindt en noteer de positie van de **laatste** base van die bindplaats. De lengte is dan {groen:eindpositie − beginpositie + 1}.
+
+> [!LET OP] De plus één wordt het vaakst vergeten
+> Reken na met een klein voorbeeld: van positie 10 tot en met 12 zijn dat de basen 10, 11 en 12, dus drie. 12 − 10 = 2, en dat klopt niet. Je telt de eerste base mee, dus komt er altijd 1 bij.
+
+> [!LET OP] De reverse-primer lees je andersom
+> De reverse-primer staat in de database als het reverse complement van wat je in de sequentie ziet staan. Zoek dus het reverse complement van je reverse-primer op in de gegeven streng.
 
 ### **Het centrale dogma en biologische data**
 
@@ -3333,46 +3361,41 @@ Het National Center for Biotechnology Information is in 1988 opgericht als onder
 
 ### **GenBank tegenover RefSeq**
 
-> [!KERN]
-> Dit is het belangrijkste onderscheid van de les. Het verschil zit in drie dingen: redundantie, curatie en eigendom van de data.
+Dit is het belangrijkste onderscheid van de les. Beide zitten bij NCBI, maar ze doen iets heel anders.
 
-#### **GenBank**
+![Links GenBank, waar veel mensen elk hun eigen record aanleveren; rechts RefSeq, waar NCBI daar met curatie één record van maakt.](img/figuren/dna-les11-genbank-refseq.svg =642x348)
+*GenBank is een archief, RefSeq een gecureerde selectie. Eigen figuur.*
 
-  - {blauw:Iedereen mag data aanleveren}
-  - Bevat talloze sequenties voor veel verschillende organismen; voor hetzelfde gen kunnen honderden of duizenden sequenties bestaan
-  - De records blijven eigendom van de oorspronkelijke aanleveraars, en worden dus alleen door de aanleveraars bijgewerkt
-  - Alle inzendingen ondergaan verplichte automatische validaties plus een handmatige controle door NCBI-medewerkers
-  - NCBI wijzigt de archiefinzending zelf nooit
-  - Geen restricties op gebruik of verspreiding; wetenschappers kunnen data aanleveren vóór publicatie
-  - Alle data is gecureerd, maar niet in grote mate
-  - Vooral nuttig voor het studeren van populatievariatie en van niet-modelorganismen
+| | {blauw:GenBank} | {paars:RefSeq} |
+| :- | :- | :- |
+| Wie levert aan | Iedereen | NCBI stelt samen uit computatie, curatie en INSDC-data |
+| Wie is eigenaar | De aanleveraar; alleen die werkt het bij | NCBI, die het continu bijwerkt |
+| Hoeveel records per gen | {rood:Veel}, soms honderden | {groen:Eén} per molecuul |
+| Controle | Verplichte automatische validatie plus een handmatige check | Expertcuratie |
+| Waar het sterk in is | Populatievariatie en niet-modelorganismen | Een stabiele referentie voor annotatie, genidentificatie en expressieanalyse |
 
-#### **RefSeq**
+> [!KERN] NCBI verandert nooit een inzending
+> Een GenBank-record blijft precies zoals de inzender het heeft aangeleverd. Wil NCBI een betere versie, dan maakt het die apart, in RefSeq. De route is dus {blauw:GenBank} → biocuratie → {paars:RefSeq}.
 
-  - Een collectie die een fundament vormt voor medische, functionele en diversiteitsstudies
-  - De sequenties worden gegenereerd door een combinatie van computatie, handmatige curatie en input uit het INSDC
-  - Wordt continu bijgewerkt door NCBI zelf
-  - {paars:Niet-redundant}: één gecureerde referentiesequentie in plaats van honderden inzendingen
-  - Biedt gecureerde, betrouwbare sequentiedata over modelorganismen zoals mens, muis en rat
-  - Wetenschappers vertrouwen RefSeq als de beste huidige standaard om exacte coderende genregio's te identificeren
-  - Een stabiele referentie voor genoomannotatie, genidentificatie en -karakterisering, en expressieanalyse
+#### **Waarom RefSeq handig is**
 
-#### **De voordelen van RefSeq, puntsgewijs**
-
-  - Niet-redundante gecureerde records
+  - Niet-redundante, gecureerde records
   - Actuele annotaties
   - Gevalideerde sequentiedata
-  - Gestandaardiseerd formaat
-  - Unieke RefSeq-accessienummers
-  - Expertcuratie door NCBI-medewerkers en samenwerkingspartners
+  - Een vast formaat
+  - Eigen RefSeq-accessienummers
+  - Curatie door NCBI-medewerkers en partners
 
-De omvang: de RefSeq-dataset bevat 28.000 benoemde soorten met geannoteerde genomen, waaronder meer dan 6.600 virussen, 20.000 prokaryote en 1.900 eukaryote soorten.
+RefSeq bevat 28.000 benoemde soorten met geannoteerde genomen: ruim 6.600 virussen, 20.000 prokaryoten en 1.900 eukaryoten.
+
+> [!TIP] Welke van de twee kies je?
+> Wil je **de** sequentie van een humaan gen, neem RefSeq. Wil je zien hoevéél variatie er in een gen zit tussen individuen of stammen, dan heb je juist alle losse inzendingen uit GenBank nodig.
 
 #### **Het voorbeeld uit de les: APOE**
 
-Het humane APOE-gen, apolipoproteïne E, geeft de instructies voor het ApoE-proteïne, dat een sleutelrol speelt in het transport en metabolisme van lipiden en vooral van cholesterol in het lichaam.
+Het humane APOE-gen codeert voor apolipoproteïne E, dat een sleutelrol speelt in het transport en de stofwisseling van vetten, en vooral van cholesterol.
 
-Zoek je APOE in {blauw:GenBank}, dan krijg je veel APOE-sequenties. Zoek je in {paars:RefSeq}, dan krijg je één gecureerde pagina. Op die RefSeq-pagina klik je op de blauwe code naast MANE Select om bij de sequentiedata, exon- en introndata te komen.
+Zoek je APOE in {blauw:GenBank}, dan krijg je een hele lijst sequenties. Zoek je in {paars:RefSeq}, dan krijg je één gecureerde pagina. Klik daar op de blauwe code naast **MANE Select** om bij de sequentie, de exonen en de intronen te komen.
 
 ### **Ensembl**
 
@@ -3481,10 +3504,19 @@ Er zijn twee andere redenen waarom sequenties op elkaar kunnen lijken, en die mo
 
 #### **Orthologen en paralogen**
 
-  - Orthologe sequenties komen voort uit een speciatie-gebeurtenis; bijvoorbeeld het Adh-gen in mensen en chimpansees
-  - Paraloge genen komen voort uit genduplicatie; bijvoorbeeld de verschillende geurreceptoren in dezelfde soort
+Twee genen kunnen om twee verschillende redenen op elkaar lijken, en het verschil zit in wát er gesplitst is: de soort of het gen.
 
-De vuistregel om ze te scheiden: zit het verschil tussen twee soorten, dan zijn het orthologen; zit het verschil binnen één soort, dan zijn het paralogen.
+![Links paralogen: binnen één soort dupliceert gen A tot A1 en A2. Rechts orthologen: de soort splitst en elke tak houdt hetzelfde gen.](img/figuren/dna-les11-ortholoog-paraloog.svg =642x348)
+*Paralogen ontstaan bij genduplicatie, orthologen bij soortvorming. Eigen figuur.*
+
+| | Orthologen | Paralogen |
+| :- | :- | :- |
+| Ontstaan bij | Soortvorming | Genduplicatie |
+| Waar vind je ze | In {groen:verschillende} soorten | In {oranje:dezelfde} soort |
+| Voorbeeld | Het Adh-gen bij mens en chimpansee | De verschillende geurreceptoren binnen één soort |
+
+> [!TIP] De vuistregel
+> Zit het verschil **tussen** soorten, dan zijn het orthologen. Zit het **binnen** één soort, dan zijn het paralogen.
 
 #### **Genduplicatie in de evolutie**
 
@@ -3565,6 +3597,45 @@ Waarom alignment noodzakelijk is: er zijn gewoonlijk gaps, veroorzaakt door muta
 33. Wat is een sequence alignment, en wat is het verschil tussen een gap en een mismatch?
 34. Waarom kun je sequenties niet vergelijken zonder ze eerst te aligneren?
 35. Hoe bereken je de grootte van een verwacht PCR-product als je de posities van beide primers in de sequentie hebt?
+
+> [!VRAAG] Klaar? Kijk jezelf na
+> [ANTWOORD]
+>
+> 1.  Een vakgebied dat methoden en software ontwikkelt om biologische data te begrijpen. Het is nodig omdat omics-experimenten datasets opleveren die je met de hand niet meer kunt doorzoeken.
+> 2.  DDBJ in Azië, EMBL-EBI in Europa en NCBI in Noord-Amerika.
+> 3.  In 1988, als onderdeel van de National Library of Medicine bij het NIH, in Bethesda, Maryland.
+> 4.  Publieke databases opzetten, onderzoek doen in computational biology, softwaretools ontwikkelen en biomedische informatie verspreiden.
+> 5.  Iedereen mag aanleveren, en de aanleveraar blijft eigenaar van het record.
+> 6.  Verplichte automatische validaties plus een handmatige controle door NCBI-medewerkers.
+> 7.  Nee. NCBI laat de inzending staan en maakt waar nodig een gecureerde versie in RefSeq.
+> 8.  Redundantie (veel records tegenover één), curatie (nauwelijks tegenover expertcuratie) en eigendom (de aanleveraar tegenover NCBI).
+> 9.  Voor populatievariatie en voor niet-modelorganismen, want daar wil je juist alle losse inzendingen zien.
+> 10. Niet-redundante gecureerde records, actuele annotaties, gevalideerde data, een vast formaat, eigen accessienummers en expertcuratie.
+> 11. 28.000 soorten: ruim 6.600 virussen, 20.000 prokaryoten en 1.900 eukaryoten.
+> 12. Het codeert voor apolipoproteïne E, dat vetten en vooral cholesterol helpt transporteren.
+> 13. In 1999, door EMBL-EBI en het Wellcome Trust Sanger Institute, om het bijna afgeronde Human Genome Project automatisch te annoteren en te beheren.
+> 14. Op de Wellcome Genome Campus in Hinxton, ten zuiden van Cambridge.
+> 15. De oude infrastructuur, die als archief blijft bestaan voor reproduceerbaar onderzoek. BioMart en delen van de Variant Effect Predictor zitten alleen daar.
+> 16. De locatie van genen, de eiwitten waarvoor ze coderen, alternative splicing, varianten en SNPs, en expressie.
+> 17. Omdat NCBI en Ensembl elk hun eigen curatie- en annotatiealgoritmes gebruiken.
+> 18. Eén mutatie kon op verschillende coördinaten of op een heel ander standaardtranscript gerapporteerd worden, afhankelijk van welke database een lab gebruikte.
+> 19. Matched Annotation from NCBI and EMBL-EBI. Een MANE Select-transcript is één representatief transcript per eiwitcoderend gen, door beide partijen gecureerd en in beide databases identiek.
+> 20. MANE Select vind je in beide hetzelfde terug. Het aantal transcripten, de transcriptnamen en de namen van de curatiestatussen verschillen juist wel.
+> 21. Modelorganisme: TAIR of PomBase. Eiwit: UniProt. Specifiek doel: STRBase of miRBase.
+> 22. Basic Local Alignment Search Tool.
+> 23. Voor welk gen je sequentie is, hetzelfde gen in andere soorten, hoeveel variatie er in het gen zit, en welke andere genen eraan verwant zijn.
+> 24. BLASTn vergelijkt nucleotiden met een nucleotidedatabase, BLASTp eiwitten met een eiwitdatabase.
+> 25. De query is de sequentie waarmee je begint. De hit list is de lijst sequenties uit de database die erop lijken.
+> 26. BLAST levert kandidaten en statistiek; de conclusie dat twee sequenties homoloog zijn, trek jij.
+> 27. Dat ze een gemeenschappelijke evolutionaire oorsprong delen.
+> 28. Toeval, wat vooral bij heel korte sequenties kan, en convergente evolutie.
+> 29. Orthologen ontstaan bij soortvorming en zitten in verschillende soorten (het Adh-gen bij mens en chimpansee). Paralogen ontstaan bij genduplicatie en zitten in dezelfde soort (de geurreceptoren).
+> 30. Beide kopieën houden dezelfde functie, één kopie wordt inactief, of één kopie krijgt een nieuwe maar verwante functie.
+> 31. Eiwitten vanaf 25 procent identiteit, DNA vanaf 70 procent. Bij DNA geldt bovendien dat het stuk niet te kort mag zijn, dus meer dan ongeveer 100 bp.
+> 32. Door de redundantie van de genetische code. Een stille mutatie verandert het DNA wel maar het eiwit niet, dus op aminozuurniveau blijft de verwantschap langer zichtbaar.
+> 33. Een opstelling van twee of meer sequenties die hun overeenkomst zichtbaar maakt. Bij een mismatch staan twee verschillende basen tegenover elkaar; bij een gap staat er in één van de twee een streepje.
+> 34. Omdat inserties en deleties alles erachter verschuiven. Zonder aligneren vergelijk je de verkeerde posities en lijkt bijna alles een mismatch.
+> 35. Eindpositie van de reverse-bindplaats min de beginpositie van de forward-primer, plus één.
 
 ### **Bronnen bij Les 11**
 
