@@ -21,7 +21,6 @@ const meer = (n, een, veel) => `${n} ${n === 1 ? een : veel}`;
 const basis = k => k.split("~")[0];
 
 const IC = {
-  plaat: `<path d="M1 2h12v10H1zM1 10l4-4 3 3 2-2 3 3" fill="none" stroke="currentColor" stroke-width="1.5"></path>`,
   herhaal: `<path d="M11 4A5 5 0 1 0 12 8M11 1v3H8" fill="none" stroke="currentColor" stroke-width="1.5"></path>`,
   nieuw: `<path d="M7 2v10M2 7h10" fill="none" stroke="currentColor" stroke-width="1.5"></path>`,
   toets: `<path d="M3 1h8v12H3zM5 5h4M5 8h4" fill="none" stroke="currentColor" stroke-width="1.5"></path>`,
@@ -107,7 +106,7 @@ export default {
 
     let lab = null; // stappen voor lab en project, zodra die geladen zijn
     let stappenBasis = null;
-    let plaatjes = []; // stap voor de plaatjeskaarten, als er iets klaarstaat
+    let plaatjes = 0; // hoeveel plaatjeskaarten er klaarstaan
 
     // De gekozen module: samenvatting, wachtrij per les en dossier.
     samenvattingKaarten(m).then(kaarten => {
@@ -224,7 +223,13 @@ export default {
     function tekenStappen() {
       const el = $("#td-stappen", main);
       if (!el || signal.aborted || !stappenBasis) return;
-      const stappen = [...stappenBasis.slice(0, 1), ...plaatjes, ...stappenBasis.slice(1), ...(lab || [])];
+      const stappen = [...stappenBasis, ...(lab || [])];
+      if (plaatjes) {
+        const n = stappen[0].n + plaatjes, naar = link("flashcards", { soort: "beide" });
+        stappen[0] = { ...stappen[0], n, inhoud: stappen[0].n ? `${stappen[0].inhoud}, en ${meer(plaatjes, "naam", "namen")} in plaatjes` : `${meer(plaatjes, "naam", "namen")} in plaatjes ${plaatjes === 1 ? "komt" : "komen"} vandaag terug`,
+          status: `<span class="td-pill td-a">Klaar om te starten</span>`, actie: `<a class="td-btn td-btn-s td-btn-p" href="${naar}">Herhalen (${n})</a>` };
+        const kop = $("#td-kopknoppen a", main); kop.href = naar; kop.textContent = `Herhalen (${n})`;
+      }
       el.innerHTML = stappen.map((st, i) => `
         <tr class="${st.go ? "td-go" : ""}">
           <td class="td-id">${st.sub ? `<button class="td-btn td-btn-q td-stap" type="button" data-actie="klap" aria-expanded="true" aria-controls="td-sub-${i}">${pijl}<span class="visually-hidden">Wachtrij per les inklappen, stap </span>${i + 1}</button>` : `<span class="td-stapnr">${i + 1}</span>`}</td>
@@ -237,12 +242,10 @@ export default {
         ${st.sub ? `<tr class="td-subrij" id="td-sub-${i}"><td colspan="6">${st.sub}</td></tr>` : ""}`).join("");
     }
 
-    // Plaatjeskaarten: pas laden als er zulke kaarten zijn, want het eerste scherm moet klein blijven.
-    if (Object.keys(prog(m.id).cards).some(k => k.startsWith("plaat:"))) import("../core/plaatjes.js").then(x => x.aantalKlaar(m.id)).then(n => {
-      if (!n) return;
-      plaatjes = [{ ic: "plaat", taak: "Plaatjes", inhoud: "Afgedekte namen die vandaag terugkomen", n, status: `<span class="td-pill td-a">Klaar om te starten</span>`,
-        actie: `<a class="td-btn td-btn-s" href="${link("plaatjes", { oefen: "alles" })}">Plaatjes herhalen (${n})</a>` }];
-      tekenStappen();
+    // Plaatjeskaarten tellen mee bij Herhalen, tenzij je alleen tekst oefent. Pas laden als er zulke kaarten
+    // zijn, want het eerste scherm moet klein blijven.
+    if (inst.kaartsoort !== "tekst" && Object.keys(prog(m.id).cards).some(k => k.startsWith("plaat:"))) import("../core/plaatjes.js").then(x => x.aantalKlaar(m.id)).then(n => {
+      plaatjes = n; tekenStappen();
     }).catch(e => console.error(e));
 
     // Lab, project en PPO (B5, 5.1). Dit laadt los; de werklijst wacht er niet op.

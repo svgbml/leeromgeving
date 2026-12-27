@@ -5,10 +5,11 @@
 import { esc, rich, plain, shuffle, besteGelijkenis, gelijkenis } from "../domain/text.js";
 import { grade as srsGrade, preview, ivText, isLeech, localDay } from "../domain/srs.js";
 import { mask, createQuizGenerator } from "../domain/quiz.js";
-import { isPlaatSleutel } from "../domain/plaatjes.js";
+import { isPlaatSleutel, kaartenVan, meng, verborgen, beoordeelGetypt, figuurHtml } from "../domain/plaatjes.js";
+import { laadPlaatjes } from "../core/plaatjes.js";
 import { sessieSleutels, richCloze, basisId, soortVan, clozeNr, clozes, slideVolgorde } from "../domain/kaarten.js";
 import { STD_LIMIET } from "../domain/stats.js";
-import { app, prog, bewaar, instellingen, noteerDag, fetchData, weightOf, gekozenModule } from "../core/store.js";
+import { app, prog, bewaar, instellingen, zetInstelling, noteerDag, fetchData, weightOf, gekozenModule } from "../core/store.js";
 import { $, $$, acties, say } from "../core/dom.js";
 import { zetParams, link } from "../core/router.js";
 import { confetti } from "../ui/motion.js";
@@ -20,7 +21,10 @@ import { lesKiezer, toonLesKeuze, nieuweLesKeuze, lesNamenZin } from "../ui/flas
 const KNOPPEN = ["Opnieuw", "Moeilijk", "Goed", "Makkelijk"];
 const LIMIETEN = [5, 10, 15, 25, 40, 60];
 const MODI = [["", "Normaal", "Klaarstaande en nieuwe kaarten"], ["les", "Les", "Alle nieuwe kaarten van de gekozen lessen"], ["moeilijk", "Moeilijk", "Alleen moeilijke kaarten"], ["alle", "Alle", "Klaarstaande kaarten uit alle modules"]];
+const SOORTEN = [["tekst", "Tekst"], ["plaatjes", "Plaatjes"], ["beide", "Beide"]];
 const lesLabel = l => `Les ${l.nr} – ${l.titel}`;
+const smalMq = matchMedia("(max-width: 640px)");
+let plaatEen = false; // andere namen in een plaatje tonen; blijft staan tot je de pagina herlaadt
 const lesKort = les => String(les || "").split(/\s+[–-]\s+/)[0];
 
 const ICOON = {
@@ -40,41 +44,61 @@ async function modCtx(id) {
   return ctxCache.get(id);
 }
 
+// Plaatjeskaarten per module: sleutel -> { plaatje, vlak }. Bij elk bezoek opnieuw, want eigen plaatjes veranderen.
+const platen = new Map();
+const laadPlaten = async id => platen.set(id, new Map((await laadPlaatjes(id).catch(e => { console.error(e); return []; })).flatMap(p => kaartenVan([p])).map(k => [k.key, k])));
+const plaatVan = item => platen.get(item.mod)?.get(item.key);
+// Welke plaatjeskaarten bij de filters horen. Een plaatje heeft wel een les, maar geen onderwerp.
+function gekozenPlaten(f, p = prog()) {
+  if (f.soort === "tekst" || f.soort === "beide" && lijst(f.topic).length) return [];
+  const les = lijst(f.les).map(l => +(l.match(/^Les (\d+)/)?.[1] || 0));
+  return [...(platen.get(app.mod.id)?.values() || [])].filter(k => (!f.plaat || k.plaatje.id === f.plaat) && (!les.length || les.includes(k.plaatje.les)) &&
+    (!f.ster || p.sterren[k.key]) && (f.modus !== "moeilijk" || isLeech(p.cards[k.key]))).map(k => k.key);
+}
+
 function bouwSessie(f) {
   const inst = instellingen(), now = Date.now();
   if (f.modus === "alle") return f; // wordt asynchroon gevuld
   const p = prog();
   const topics = lijst(f.topic), les = lijst(f.les);
-  const kaarten = app.gen.toetsbareKaarten.filter(b =>
+  const kaarten = f.soort === "plaatjes" ? [] : app.gen.toetsbareKaarten.filter(b =>
     (!topics.length || topics.includes(b.onderwerp)) && (!les.length || les.includes(b.les)) && (!f.ster || p.sterren[b.id]) &&
     (f.modus !== "moeilijk" || isLeech(p.cards[b.id])));
   const opties = { richting: inst.richting, cloze: inst.cloze, kaarttype: app.data.kaarttype };
   if (p.newDay.day !== localDay()) p.newDay = { day: localDay(), n: 0 };
-  const ruimte = f.modus === "les" ? Infinity : f.modus === "moeilijk" ? 0 : Math.max(0, (p.limiet ?? STD_LIMIET) - p.newDay.n);
+  const ruimte = f.modus === "les" || f.plaat ? Infinity : f.modus === "moeilijk" ? 0 : Math.max(0, (p.limiet ?? STD_LIMIET) - p.newDay.n);
   const volgorde = inst.volgorde === "slides" ? slideVolgorde(kaarten) : shuffle(kaarten);
   const { due, nieuw } = sessieSleutels(volgorde, p.cards, opties, { now, ruimte, alles: f.modus === "moeilijk" });
-  return Object.assign(f, { queue: [...shuffle(due), ...nieuw].map(key => ({ key, mod: app.mod.id })), done: 0, shown: false, undo: [], cram: f.modus === "moeilijk", dag: localDay() });
+  const plaat = gekozenPlaten(f, p), alles = f.modus === "moeilijk";
+  due.push(...plaat.filter(k => p.cards[k] && (alles || p.cards[k].due <= now)));
+  const allesNieuw = meng(nieuw, plaat.filter(k => !p.cards[k])).slice(0, ruimte);
+  return Object.assign(f, { queue: [...shuffle(due), ...allesNieuw].map(key => ({ key, mod: app.mod.id })), done: 0, shown: false, undo: [], cram: f.modus === "moeilijk", dag: localDay() });
 }
 
 async function bouwAlle(f) {
   const now = Date.now(), items = [];
   for (const m of app.modules) {
     const c = await modCtx(m.id), p = prog(m.id), ids = new Set(c.gen.toetsbareKaarten.map(b => b.id));
-    for (const [k, s] of Object.entries(p.cards)) if (ids.has(basisId(k)) && s.due <= now) items.push({ key: k, mod: m.id });
+    for (const [k, s] of Object.entries(p.cards)) if (f.soort !== "plaatjes" && ids.has(basisId(k)) && s.due <= now) items.push({ key: k, mod: m.id });
+    if (f.soort === "tekst") continue;
+    await laadPlaten(m.id);
+    for (const k of platen.get(m.id).keys()) if (p.cards[k]?.due <= now) items.push({ key: k, mod: m.id });
   }
   return Object.assign(f, { queue: shuffle(items), done: 0, shown: false, undo: [], cram: false, dag: localDay() });
 }
 
 export default {
   async mount({ main, params, signal }) {
-    await laadExtra();
+    await Promise.all([laadExtra(), laadPlaten(app.mod.id)]);
+    if (signal.aborted) return;
     // In "alle modules" wisselt app.mod per kaart; zet bij het verlaten de gekozen module terug.
     const origineel = { mod: app.mod, data: app.data, gen: app.gen };
     // Koos je intussen een andere module, dan is die al geladen en mag de oude niet terugkomen.
     signal.addEventListener("abort", () => { if (params.modus === "alle" && gekozenModule() === origineel.mod) Object.assign(app, origineel); document.body.classList.remove("focus"); });
-    const f0 = { topic: lijst(params.t), les: lijst(params.les), ster: !!params.ster, modus: params.modus || "" };
+    const f0 = { topic: lijst(params.t), les: lijst(params.les), ster: !!params.ster, modus: params.modus || "",
+      plaat: params.plaat || "", soort: params.plaat ? "plaatjes" : SOORTEN.some(([s]) => s === params.soort) ? params.soort : instellingen().kaartsoort };
     const gelijk = (a, b) => Array.isArray(a) || Array.isArray(b) ? lijst(a).join(SEP) === lijst(b).join(SEP) : a === b;
-    const zelfde = app.flash && ["topic", "les", "ster", "modus"].every(k => gelijk(app.flash[k], f0[k])) && (f0.modus !== "alle" || app.flash.modus === "alle");
+    const zelfde = app.flash && ["topic", "les", "ster", "modus", "soort", "plaat"].every(k => gelijk(app.flash[k], f0[k])) && (f0.modus !== "alle" || app.flash.modus === "alle");
     // Een afgeronde sessie, een sessie van gisteren of een restje "nog een keer" oefenen niet hergebruiken.
     const bruikbaar = zelfde && app.flash.queue?.length && app.flash.dag === localDay() && app.flash.cram === (f0.modus === "moeilijk");
     if (!bruikbaar) app.flash = f0.modus === "alle" ? await bouwAlle(f0) : bouwSessie(f0);
@@ -111,6 +135,7 @@ export default {
           <p class="fc-mute fc-sub" id="fc-sub">${subTekst()}</p>
         </div>
         <div class="fc-tools">
+          <div class="fc-seg fc-soort" role="group" aria-label="Soort kaarten">${SOORTEN.map(([s, t]) => `<button type="button" data-actie="soort" data-soort="${s}" aria-pressed="${s === f.soort}">${t}</button>`).join("")}</div>
           <div class="fc-seg fc-modus" role="group" aria-label="Modus">${MODI.map(([m, t, uitleg]) => `<button type="button" data-actie="modus" data-modus="${m}" aria-pressed="${m === modusNu}" title="${esc(uitleg)}">${t}</button>`).join("")}</div>
           <button type="button" class="fc-btn" data-actie="focus" aria-pressed="false" aria-keyshortcuts="f" title="Focusmodus (f)">${ICOON.focus}Focus <kbd class="fc-kbd">f</kbd></button>
         </div>
@@ -120,7 +145,7 @@ export default {
         <summary>${ICOON.chev}<h2>Filters</h2><span class="fc-sum" id="fc-sum"></span></summary>
         ${lesItems.length ? lesKiezer({ id: "fl", items: lesItems, gekozen: gekozenLes, eenheid: n => `${n} ${woord}` }) : ""}
         <div class="fc-frow">
-          <div class="fc-fld"><span id="ft-lab">Onderwerpen</span>
+          <div class="fc-fld" id="ft-vak"><span id="ft-lab">Onderwerpen</span>
             <details class="fc-menu keuzemenu" data-veld="ft" data-alles="Alle onderwerpen" data-meer="onderwerpen">
               <summary class="fc-btn fc-btn-s" aria-describedby="ft-lab"><span id="ft-uit">${esc(keuzeLabel(lijst(f.topic), "Alle onderwerpen", "onderwerpen"))}</span> ${ICOON.neer}</summary>
               <div class="fc-pop" role="group" aria-label="Onderwerpen, meerdere tegelijk">
@@ -133,6 +158,7 @@ export default {
             <div class="fc-seg fc-num" role="group" aria-labelledby="fc-npd">${LIMIETEN.map(v => `<button type="button" data-actie="limiet" data-v="${v}" aria-pressed="${v === (p0.limiet ?? STD_LIMIET)}">${v}</button>`).join("")}</div>
           </div>
           <label class="fc-chk"><input type="checkbox" id="fs" data-wijzig="filter"> Alleen gemarkeerd</label>
+          <a class="fc-btn fc-btn-s" href="#/plaatjes">Plaatjes bekijken of maken</a>
         </div>
         <div class="fc-fmeta" role="status" id="fc-fmeta"></div>
       </details>`}
@@ -176,7 +202,9 @@ export default {
       $("#fc-sum", main).innerHTML = `${gekozenLes.length ? `<b>${gekozenLes.length}</b> ${gekozenLes.length === 1 ? "les" : "lessen"}` : "alle lessen"}, ${topics.length ? `<b>${topics.length}</b> onderwerp${topics.length === 1 ? "" : "en"}` : "alle onderwerpen"}, <b>${lim}</b> nieuw per dag${f.ster ? ", alleen gemarkeerd" : ""}`;
       const p = prog();
       const n = kaarten.filter(b => (!gekozenLes.length || gekozenLes.includes(b.les)) && (!topics.length || topics.includes(b.onderwerp)) && (!f.ster || p.sterren[b.id])).length;
-      $("#fc-fmeta", main).innerHTML = `<span><b>${n}</b> ${woord} in ${gekozenLes.length ? `${gekozenLes.length} ${gekozenLes.length === 1 ? "les" : "lessen"} <span class="fc-mute">(${esc(lesNamenZin(gekozenLes, lesItems))})</span>` : "alle lessen"}</span>`;
+      $("#ft-vak", main).hidden = f.soort === "plaatjes";
+      const np = gekozenPlaten(f).length, aantal = [f.soort === "plaatjes" ? "" : `<b>${n}</b> ${woord}`, f.soort === "tekst" ? "" : `<b>${np}</b> ${np === 1 ? "naam" : "namen"} in plaatjes`].filter(Boolean).join(" en ");
+      $("#fc-fmeta", main).innerHTML = `<span>${aantal} in ${gekozenLes.length ? `${gekozenLes.length} ${gekozenLes.length === 1 ? "les" : "lessen"} <span class="fc-mute">(${esc(lesNamenZin(gekozenLes, lesItems))})</span>` : "alle lessen"}${f.soort === "beide" && topics.length ? `. Plaatjes hebben geen onderwerp en doen nu niet mee.` : ""}</span>`;
       $("#fc-sub", main).innerHTML = subTekst();
     }
 
@@ -186,6 +214,7 @@ export default {
       return !c ? ["nieuw", "fc-b"] : isLeech(c) ? ["moeilijk", "fc-r"] : ["herhalen", "fc-a"];
     }
     function vraagTekst(item) {
+      if (isPlaatSleutel(item.key)) return `Plaatje · ${plaatVan(item)?.plaatje.titel || ""}`;
       const b = genVan(item).byId(basisId(item.key)); if (!b) return "";
       // Bij een omgekeerde kaart is het begrip het antwoord: dat hoort niet in de wachtrij te staan.
       return soortVan(item.key) === "omgekeerd" ? `Omgekeerde kaart · ${plain(b.onderwerp || "")}` : plain(b.begrip);
@@ -209,7 +238,7 @@ export default {
       $("#fc-qbereik", main).textContent = toon.length ? `${f.done + 1}–${f.done + toon.length}` : "leeg";
       $("#fc-wachtrij", main).innerHTML = toon.map((it, i) => {
         const b = genVan(it).byId(basisId(it.key)), [st, kl] = status(it);
-        return `<li${i ? "" : ` class="fc-now"`}><span class="fc-ln">${esc(lesKort(b?.les) || (f.modus === "alle" ? "" : "–"))}</span><span class="fc-qt">${i ? "" : "<b>Nu:</b> "}${esc(vraagTekst(it))}</span><span class="fc-st"><span class="fc-pill ${kl}">${st}</span></span></li>`;
+        return `<li${i ? "" : ` class="fc-now"`}><span class="fc-ln">${esc((isPlaatSleutel(it.key) ? plaatVan(it)?.plaatje.les && `Les ${plaatVan(it).plaatje.les}` : lesKort(b?.les)) || (f.modus === "alle" ? "" : "–"))}</span><span class="fc-qt">${i ? "" : "<b>Nu:</b> "}${esc(vraagTekst(it))}</span><span class="fc-st"><span class="fc-pill ${kl}">${st}</span></span></li>`;
       }).join("") || `<li><span class="fc-ln"></span><span class="fc-qt fc-mute">Geen kaarten meer in de wachtrij.</span></li>`;
       const rest = f.queue.length - toon.length, meer = $("#fc-qmeer", main);
       meer.hidden = rest <= 0;
@@ -223,6 +252,7 @@ export default {
       if (!f.queue.length) return klaar();
       const item = f.queue[0];
       if (f.modus === "alle") { const c = await modCtx(item.mod); if (signal.aborted) return; Object.assign(app, { mod: c.mod, data: c.data, gen: c.gen }); }
+      if (isPlaatSleutel(item.key)) { if (plaatVan(item)) return tekenPlaat(item); f.queue.shift(); return teken(); }
       const b = app.gen.byId(basisId(item.key));
       if (!b) { f.queue.shift(); return teken(); }
       const soort = soortVan(item.key), p = prog(item.mod), c = p.cards[item.key];
@@ -274,9 +304,68 @@ export default {
       f.shown = false;
     }
 
+    // ---------- plaatjeskaart ----------
+    const figuur = item => {
+      const { plaatje, vlak } = plaatVan(item), dicht = verborgen(plaatje.vlakken, vlak, plaatEen ? "een" : "alles");
+      return figuurHtml(plaatje, { smal: smalMq.matches, alt: `${plaatje.titel}, met afgedekte namen`,
+        klasse: v => v.id === vlak.id ? (f.shown ? "pf-goed" : "pf-vraag") : dicht.has(v.id) ? "pf-dicht" : "",
+        inhoud: v => v.id === vlak.id && !f.shown ? "?" : "" });
+    };
+    const tekenFiguur = () => { const el = $("#pf-figuur", vak); if (el && f.queue.length) el.innerHTML = figuur(f.queue[0]); };
+    function tekenPlaat(item) {
+      const { plaatje } = plaatVan(item), c = prog(item.mod).cards[item.key], typen = instellingen().typen;
+      f.shown = false;
+      vak.innerHTML = `<section class="fc-card pf-oefen" aria-label="Plaatjeskaart">
+        <div class="fc-card-h"><div class="fc-tagrow">${plaatje.les ? `<span class="fc-tag">Les ${+plaatje.les}</span>` : ""}<span class="fc-tag">${esc(plaatje.titel)}</span>
+          ${f.modus === "alle" ? `<span class="fc-tag">${esc(app.mod.titel)}</span>` : ""}${isLeech(c) ? `<span class="fc-pill fc-r">moeilijke kaart</span>` : ""}</div>
+          <div class="fc-ctools">${plaatje.vlakken.length > 1 ? `<button type="button" class="fc-btn fc-btn-q fc-btn-s" data-actie="andere" aria-pressed="${plaatEen}">Andere namen tonen</button>` : ""}${sterKnop(item.key)}${terugKnop()}</div></div>
+        <div class="pf-body">
+          <h2 class="pf-q">Wat staat er onder het vraagteken?</h2>
+          <div id="pf-figuur"></div>
+          ${typen ? `<label class="fc-typ"><span class="visually-hidden">Jouw antwoord</span><input id="typ" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Typ de naam en druk op Enter"></label>` : ""}
+        </div>
+        <div class="pf-onder"><div id="pf-antwoord" aria-live="polite"></div>
+          <div id="knoppen" class="fc-rate fc-rate-1"><button type="button" class="fc-rb fc-rb-p" id="show" data-actie="omdraaien">${typen ? "Controleer" : "Toon antwoord"} <kbd class="fc-kbd" aria-hidden="true">spatie</kbd></button></div></div>
+      </section>`;
+      tekenFiguur();
+      const typ = $("#typ", vak);
+      typ?.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); omdraaien(); } });
+      (typ || $("#show", vak)).focus({ preventScroll: true });
+      if (f.done || f.undo.length || f.plaat) requestAnimationFrame(() => { if (vak.contains($(".pf-vraag", vak))) naarVlak(); });
+    }
+    // Zorgen dat de hele figuur in beeld is. Past die niet boven de vaste knoppenbalk, dan in elk geval het vlak.
+    function naarVlak() {
+      const v = $(".pf-vraag", vak), zicht = el => { const r = el.getBoundingClientRect(); return r.top > 60 && r.bottom < innerHeight - 160; };
+      if (zicht($("#pf-figuur", vak))) return;
+      vak.scrollIntoView({ block: "start" });
+      if (!zicht(v)) v.scrollIntoView({ block: "center" });
+    }
+    function toonNaam(item) {
+      const { plaatje, vlak } = plaatVan(item), typ = $("#typ", vak);
+      f.shown = true; tekenFiguur();
+      let voorstel = 2, uitslag = "";
+      if (typ) {
+        const g = beoordeelGetypt(typ.value, vlak, plaatje.vlakken);
+        voorstel = g >= 0.85 ? 2 : g >= 0.6 ? 1 : 0;
+        uitslag = `<span class="fc-pill ${["fc-r", "fc-a", "fc-g"][voorstel]}">${["Niet goed", "Bijna", "Goed"][voorstel]}</span> Jij: <em>${esc(typ.value.trim() || "–")}</em> · `;
+        typ.closest("label").hidden = true;
+      }
+      $("#pf-antwoord", vak).innerHTML = `<p class="pf-ant">${uitslag}Antwoord: <strong>${esc(vlak.label)}</strong></p>`;
+      knoppen(item, voorstel);
+    }
+    // De vier beoordelingsknoppen, voor beide soorten kaarten.
+    function knoppen(item, voorstel) {
+      const r = instellingen().retentie, c = prog(item.mod).cards[item.key], k = $("#knoppen", vak);
+      k.className = "fc-rate";
+      k.setAttribute("role", "group"); k.setAttribute("aria-label", "Hoe goed wist je het?");
+      k.innerHTML = KNOPPEN.map((l, g) => `<button type="button" class="fc-rb fc-r${g + 1}${g === voorstel ? " fc-voorstel" : ""}" data-actie="beoordeel" data-g="${g}" aria-keyshortcuts="${g + 1}"><span class="fc-lb">${l}</span>${f.cram ? "" : `<span class="fc-iv">${ivText(preview(c, g, Date.now(), r))}</span>`}<kbd class="fc-kbd" aria-hidden="true">${g + 1}</kbd><span class="visually-hidden"> (toets ${g + 1})</span></button>`).join("");
+      $(`[data-g="${voorstel}"]`, vak)?.focus({ preventScroll: isPlaatSleutel(item.key) });
+    }
+
     function omdraaien() {
       if (f.shown || !f.queue.length) return;
-      const item = f.queue[0], b = app.gen.byId(basisId(item.key)), c = prog(item.mod).cards[item.key];
+      if (isPlaatSleutel(f.queue[0].key)) return toonNaam(f.queue[0]);
+      const item = f.queue[0], b = app.gen.byId(basisId(item.key));
       f.shown = true;
       const kaart = $(".flip-kaart", vak);
       $(".flip-achter", vak).hidden = false;
@@ -299,14 +388,9 @@ export default {
         <button type="button" class="fc-btn fc-btn-q fc-btn-s" data-actie="notitie" aria-keyshortcuts="n">Notitie <kbd class="fc-kbd">n</kbd></button>
         ${videoAan ? `<button type="button" class="fc-btn fc-btn-q fc-btn-s btn-video" data-actie="videos" data-id="${esc(b.id)}" aria-haspopup="dialog">${ICOON.video}Video${nv ? ` (${nv})` : ""}</button>` : ""}
         ${terugKnop()}`;
-      const r = instellingen().retentie;
-      const k = $("#knoppen", vak);
-      k.className = "fc-rate";
-      k.setAttribute("role", "group"); k.setAttribute("aria-label", "Hoe goed wist je het?");
-      k.innerHTML = KNOPPEN.map((l, g) => `<button type="button" class="fc-rb fc-r${g + 1}${g === voorstel ? " fc-voorstel" : ""}" data-actie="beoordeel" data-g="${g}" aria-keyshortcuts="${g + 1}"><span class="fc-lb">${l}</span>${f.cram ? "" : `<span class="fc-iv">${ivText(preview(c, g, Date.now(), r))}</span>`}<kbd class="fc-kbd" aria-hidden="true">${g + 1}</kbd><span class="visually-hidden"> (toets ${g + 1})</span></button>`).join("");
+      knoppen(item, voorstel);
       $(".fc-hint", vak).hidden = false;
       linkTermen($(".flip-achter", vak), b.id);
-      $(`[data-g="${voorstel}"]`, vak)?.focus();
       say(`Antwoord: ${plain(b.uitleg).slice(0, 160)}`);
       veegbaar(kaart, g => beoordeel(g), signal);
     }
@@ -319,7 +403,8 @@ export default {
       f.undo.push({ item, oud: oud ? { ...oud } : undefined, newDay: { ...p.newDay }, was0: g === 0, cram: f.cram });
       if (f.undo.length > 20) f.undo.shift();
       if (!f.cram) {
-        if (!oud) p.newDay.n++;
+        // Eén gekozen plaatje oefenen gaat niet van de nieuwe kaarten van vandaag af.
+        if (!oud && !f.plaat) p.newDay.n++;
         p.cards[item.key] = srsGrade(oud, g, Date.now(), instellingen().retentie);
         bewaar(item.mod);
         noteerDag({ n: 1, nieuw: oud ? 0 : 1 });
@@ -346,7 +431,7 @@ export default {
 
     function klaar() {
       const p = prog();
-      const next = Object.entries(p.cards).filter(([k]) => !isPlaatSleutel(k)).map(([, c]) => c.due).filter(d => d > Date.now()).sort((a, b) => a - b)[0];
+      const next = Object.entries(p.cards).filter(([k]) => isPlaatSleutel(k) ? f.soort !== "tekst" : f.soort !== "plaatjes").map(([, c]) => c.due).filter(d => d > Date.now()).sort((a, b) => a - b)[0];
       const hard = f.modus === "alle" ? 0 : app.gen.toetsbareKaarten.filter(b => isLeech(p.cards[b.id])).length;
       vak.innerHTML = `<section class="fc-card fc-klaar" aria-labelledby="fc-klaar-h">
         <div class="fc-card-b">
@@ -364,16 +449,17 @@ export default {
 
     const filters = () => {
       const modus = f.modus === "les" || f.modus === "moeilijk" ? f.modus : "";
-      const nf = { topic: leesKeuze("ft", main), les: gekozenLes.slice(), ster: $("#fs", main)?.checked || false, modus };
+      const nf = { topic: leesKeuze("ft", main), les: gekozenLes.slice(), ster: $("#fs", main)?.checked || false, modus, soort: f.soort, plaat: f.plaat };
       // Hetzelfde object houden: anders telt app.flash niet mee met done/cram en begint de teller opnieuw.
       Object.assign(f, bouwSessie(nf), { gehad: [] }); app.flash = f;
-      zetParams({ t: nf.topic.join(SEP), les: nf.les.join(SEP), ster: nf.ster ? 1 : "", modus });
+      zetParams({ t: nf.topic.join(SEP), les: nf.les.join(SEP), ster: nf.ster ? 1 : "", modus, plaat: nf.plaat, soort: urlSoort() });
       filterInfo();
       teken();
       say(`${f.queue.length} kaart${f.queue.length === 1 ? "" : "en"} in deze sessie`);
     };
+    const urlSoort = () => f.soort === instellingen().kaartsoort ? "" : f.soort;
     const notitie = () => {
-      const item = f.queue[0]; if (!item || !f.shown) return;
+      const item = f.queue[0]; if (!item || !f.shown || isPlaatSleutel(item.key)) return;
       const id = basisId(item.key), nv = $("#notitievak", vak);
       if (nv.innerHTML) { nv.querySelector("textarea")?.focus(); return; }
       nv.innerHTML = notitieBewerker(id);
@@ -401,9 +487,19 @@ export default {
       },
       modus: el => {
         const m = el.dataset.modus;
-        location.hash = m === "alle" ? link("flashcards", { modus: "alle" })
-          : link("flashcards", { modus: m, les: gekozenLes.join(SEP), t: lijst(f.topic).join(SEP), ster: f.ster ? 1 : "" });
+        location.hash = m === "alle" ? link("flashcards", { modus: "alle", soort: urlSoort() })
+          : link("flashcards", { modus: m, soort: urlSoort(), les: gekozenLes.join(SEP), t: lijst(f.topic).join(SEP), ster: f.ster ? 1 : "" });
       },
+      soort: async el => {
+        f.soort = el.dataset.soort; f.plaat = "";
+        zetInstelling("kaartsoort", f.soort);
+        for (const k of $$("[data-actie=soort]", main)) k.setAttribute("aria-pressed", String(k === el));
+        if (f.modus !== "alle") return filters();
+        await bouwAlle(f); f.gehad = [];
+        if (signal.aborted) return;
+        zetParams({ modus: "alle" }); teken();
+      },
+      andere: el => { plaatEen = !plaatEen; el.setAttribute("aria-pressed", String(plaatEen)); tekenFiguur(); },
       omdraaien, beoordeel: el => beoordeel(+el.dataset.g), undo, notitie,
       ster: el => wisselSter(el.dataset.id, el),
       videos: el => toonVideos(app.gen.byId(el.dataset.id)),
@@ -411,12 +507,13 @@ export default {
       // Wat je deze sessie afrondde; was dat niets, dan de hele selectie (met ster- en moeilijk-filter).
       nogmaals: () => {
         const p = prog(), t = lijst(f.topic), l = lijst(f.les);
-        f.queue = shuffle(f.gehad?.length ? f.gehad : app.gen.toetsbareKaarten.filter(b => (!t.length || t.includes(b.onderwerp)) && (!l.length || l.includes(b.les)) &&
-          (!f.ster || p.sterren[b.id]) && (f.modus !== "moeilijk" || isLeech(p.cards[b.id]))).map(b => ({ key: b.id, mod: app.mod.id })));
+        f.queue = shuffle(f.gehad?.length ? f.gehad : [...gekozenPlaten(f).map(key => ({ key, mod: app.mod.id })), ...(f.soort === "plaatjes" ? [] : app.gen.toetsbareKaarten).filter(b => (!t.length || t.includes(b.onderwerp)) && (!l.length || l.includes(b.les)) &&
+          (!f.ster || p.sterren[b.id]) && (f.modus !== "moeilijk" || isLeech(p.cards[b.id]))).map(b => ({ key: b.id, mod: app.mod.id }))]);
         f.gehad = []; f.undo = []; f.done = 0; f.cram = true; f.gevierd = false; teken();
       }
     }, signal);
     main.addEventListener("change", e => { const v = e.target.dataset?.keuze; if (v) { toonKeuze(v, main); filters(); } }, { signal });
+    smalMq.addEventListener("change", tekenFiguur, { signal });
     document.addEventListener("keydown", e => {
       if (e.target.closest?.("input,select,textarea") || e.ctrlKey || e.metaKey || e.altKey) return;
       // Spatie/Enter op een knop, link of samenvatting doet wat dat element doet, niet omdraaien.
@@ -426,7 +523,7 @@ export default {
       }
       else if (f.shown && ["1", "2", "3", "4"].includes(e.key)) { e.preventDefault(); beoordeel(+e.key - 1); }
       else if (e.key === "z") undo();
-      else if (e.key === "s" && f.queue[0]) wisselSter(basisId(f.queue[0].key), $(".fc-ctools .ster", vak));
+      else if (e.key === "s" && f.queue[0]) wisselSter(isPlaatSleutel(f.queue[0].key) ? f.queue[0].key : basisId(f.queue[0].key), $(".fc-ctools .ster", vak));
       else if (e.key === "n") { e.preventDefault(); notitie(); }
       else if (e.key === "f") focus();
       else if (e.key === "Escape" && document.body.classList.contains("focus")) focus();

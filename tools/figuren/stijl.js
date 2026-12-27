@@ -92,7 +92,7 @@ export const grafiek = (x, y, b, h, krommen, { xas = "", yas = "", drempel, m = 
 const FONT = `font-family="'Source Sans 3','Segoe UI',Roboto,Arial,sans-serif"`;
 const breek = (s, n) => String(s).split(" ").reduce((r, w) => { const l = r[r.length - 1]; if ((l + " " + w).trim().length > n) r.push(w); else r[r.length - 1] = (l + " " + w).trim(); return r; }, [""]);
 const kort = s => s.replace(/\n\s*/g, "").replace(/-?\d+\.\d+/g, m => String(+(+m).toFixed(1)));
-const blad = (b, h, i) => ({ b: Math.round(b), h: Math.round(h), svg: kort(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${Math.round(b)} ${Math.round(h)}" width="${Math.round(b)}" height="${Math.round(h)}" ${FONT} fill="${K.inkt}">${DEFS}<rect width="${Math.round(b)}" height="${Math.round(h)}" fill="#fff"/>${i}</svg>`) });
+export const blad = (b, h, i) => ({ b: Math.round(b), h: Math.round(h), svg: kort(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${Math.round(b)} ${Math.round(h)}" width="${Math.round(b)}" height="${Math.round(h)}" ${FONT} fill="${K.inkt}">${DEFS}<rect width="${Math.round(b)}" height="${Math.round(h)}" fill="#fff"/>${i}</svg>`) });
 const KAART = { blauw: "#245a8a", groen: "#22693a", rood: "#9a2f2a", paars: "#4b3388", teal: "#176266", geel: "#7a5600", oranje: "#8f3d1e", roze: "#8e2d57", grijs: "#4a5a69" };
 
 /** Panelen van 300 × 190. panelen: [{ kop, tekst, kleur, beeld }]. stap: nummers en pijlen ertussen. */

@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, existsSync } from "node:fs";
-import { sleutel, isPlaatSleutel, kaartenVan, bouwRij, telling, verborgen, beoordeelGetypt, klemVak, vakUitPunten, nieuwId,
+import { sleutel, isPlaatSleutel, kaartenVan, meng, telling, verborgen, beoordeelGetypt, klemVak, vakUitPunten, nieuwId,
   watOntbreekt, normaliseerPlaatje, naarBestand, uitBestand, figuurHtml } from "../src/domain/plaatjes.js";
 import { deEnt } from "../src/domain/text.js";
 import { normaliseProg } from "../src/domain/progress.js";
@@ -20,13 +20,13 @@ test("data/plaatjes.json: elke module heeft plaatjes en alles verwijst naar iets
     const keys = kaartenVan(DATA[m.id]).map(k => k.key);
     assert.equal(new Set(keys).size, keys.length, `${m.id}: dubbele sleutel`);
   }
-  for (const { p } of alle) for (const f of [p.src, p.smal.src]) assert.ok(existsSync(f), f);
+  for (const { p } of alle) for (const f of [p.src, p.smal?.src].filter(Boolean)) assert.ok(existsSync(f), f);
 });
 
 // Wie een figuur wijzigt zonder tools/plaatjes.js te draaien, laat de vlakken op de oude plek staan.
 test("data/plaatjes.json: de figuur heeft nog dezelfde maat, de vlakken vallen erbinnen en elke naam staat er nog in", () => {
   const norm = s => deEnt(s).toLowerCase().replace(/[^\p{L}\p{N}+]/gu, "");
-  for (const { mod, p } of alle) for (const [f, veld] of [[p, "vak"], [p.smal, "smal"]]) {
+  for (const { mod, p } of alle) for (const [f, veld] of [[p, "vak"], [p.smal, "smal"]].filter(([f]) => f)) {
     const svg = readFileSync(f.src, "utf8"), [, b, h] = svg.match(/viewBox="0 0 ([\d.]+) ([\d.]+)"/);
     assert.deepEqual([f.b, f.h], [+b, +h], `${mod}/${f.src}: draai node tools/plaatjes.js`);
     const tekst = norm([...svg.matchAll(/<text[\s\S]*?<\/text>/g)].map(t => t[0].replace(/<[^>]+>/g, "")).join(""));
@@ -45,11 +45,11 @@ test("sleutels blijven buiten de gewone kaarten en overleven de opslag", () => {
   assert.ok(normaliseProg({ cards: { [k]: { due: 1, s: 1, d: 5, last: 0 } } }).cards[k]);
 });
 
-test("een sessie: eerst wat klaarstaat, dan nieuwe namen tot het maximum", () => {
+test("telling, en tekst en plaatjes door elkaar", () => {
   const cards = { [sleutel("p", "b")]: { due: 5, iv: 1 }, [sleutel("p", "c")]: { due: 500, iv: 9 } };
-  assert.deepEqual(bouwRij([plaat], cards, { now: 10 }).map(k => k.vlak.id), ["b", "a"]);
-  assert.deepEqual(bouwRij([plaat], {}, { now: 10, nieuw: 2 }).map(k => k.vlak.id), ["a", "b"]);
   assert.deepEqual(telling([plaat], cards, 10), { n: 3, due: 1, nieuw: 1, beheerst: 1, volgende: 500 });
+  assert.deepEqual(meng(["t1", "t2", "t3"], ["p1", "p2", "p3"]), ["t1", "t2", "p1", "t3", "p2", "p3"]);
+  assert.deepEqual(meng([], ["p1"]), ["p1"]);
 });
 
 test("alleen de vraag afdekken: namen die het antwoord verklappen blijven ook dicht", () => {

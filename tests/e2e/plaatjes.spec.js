@@ -18,55 +18,100 @@ const kaarten = page => page.evaluate(async () => {
 });
 const axe = async page => (await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21aa"]).analyze()).violations.map(v => `${v.id}: ${v.nodes[0]?.target}`);
 
-test("oefenen: afdekken, antwoord tonen, beoordelen en ongedaan maken", async ({ page }) => {
+const zet = (page, sleutel, waarde) => page.addInitScript(([k, w]) => localStorage.getItem(k) ?? localStorage.setItem(k, JSON.stringify(w)), [`leeromgeving:${sleutel}`, waarde]);
+const kaart = dagen => ({ s: 3, d: 5, reps: 1, lapses: 0, last: Date.now() - 4 * 864e5, due: Date.now() - dagen * 864e5, iv: 3 });
+
+test("één plaatje oefenen: afdekken, antwoord tonen, beoordelen en ongedaan maken", async ({ page }) => {
   await kies(page, "de-cel");
   await page.goto("/#/plaatjes");
   await expect(page.locator(".pf-kaart").first()).toBeVisible();
-  await page.goto("/#/plaatjes?oefen=cel-les01-celwand");
-  await expect(page.locator("#pf-telling")).toHaveText("0 van 15 gedaan");
+  await page.locator(".pf-kaart[data-plaat=t-dierlijke-cel]").getByRole("link", { name: /Oefenen/ }).click();
   await expect(page.locator(".pf-vraag")).toHaveText("?");
-  await expect(page.locator(".pf-vraag")).toBeInViewport();
-  await expect(page.locator(".pf-dicht")).toHaveCount(14);
+  await expect(page.locator(".pf-dicht")).toHaveCount(13);
   expect(await axe(page)).toEqual([]);
-  // Het gevraagde vlak ligt over de naam heen, ook in de telefoonversie.
-  await page.keyboard.press("Tab"); await page.locator("[data-actie=toon]").click();
+  await page.locator("#show").click();
   await expect(page.locator(".pf-ant")).toHaveText(/Antwoord: \S/);
   await expect(page.locator(".pf-goed")).toHaveCount(1);
-  await expect(page.getByRole("button", { name: /^Goed/ })).toBeInViewport();
+  await page.locator("[data-g='2']").scrollIntoViewIfNeeded();
   expect(await axe(page)).toEqual([]);
   await page.keyboard.press("3");
-  await expect(page.locator("#pf-telling")).toHaveText("1 van 15 gedaan");
-  expect(await kaarten(page)).toEqual([expect.stringMatching(/^plaat:cel-les01-celwand~v/)]);
+  await expect(page.locator(".pf-vraag")).toBeInViewport();
+  expect(await kaarten(page)).toEqual([expect.stringMatching(/^plaat:t-dierlijke-cel~v/)]);
   await page.keyboard.press("z");
-  await expect(page.locator("#pf-telling")).toHaveText("0 van 15 gedaan");
+  await expect(page.locator(".pf-vraag")).toBeVisible();
   expect(await kaarten(page)).toEqual([]);
-  await page.getByRole("button", { name: "Alleen de vraag" }).click();
-  await expect(page.locator(".pf-dicht")).not.toHaveCount(14);
+  await page.getByRole("button", { name: "Andere namen tonen" }).click();
+  await expect(page.locator(".pf-dicht")).toHaveCount(0);
+  await page.keyboard.press("n"); // geen notitie bij een plaatje, en geen fout
 });
 
-test("Vandaag toont wat er van de plaatjes klaarstaat, de flashcards niet", async ({ page }) => {
-  await page.addInitScript(() => {
-    localStorage.setItem("leeromgeving:module", '"de-cel"');
-    const c = { s: 3, d: 5, reps: 1, lapses: 0, last: Date.now() - 4 * 864e5, due: Date.now() - 864e5, iv: 3 };
-    localStorage.setItem("leeromgeving:de-cel", JSON.stringify({ t: 1, cards: { "plaat:gramkleuring~vlugol": c, "plaat:eigen-elders~vv1": c } }));
-  });
+test("de schakelaar: alleen tekst, alleen plaatjes of beide, en hij blijft staan", async ({ page }) => {
+  await kies(page, "de-cel");
+  await page.goto("/#/flashcards");
+  const knop = s => page.locator(`[data-soort=${s}]`);
+  await expect(knop("beide")).toHaveAttribute("aria-pressed", "true");
+  expect(await axe(page)).toEqual([]);
+  // Bij "beide" komt na twee tekstkaarten een plaatje.
+  for (let i = 0; i < 2; i++) { await expect(page.locator(".pf-oefen")).toHaveCount(0); await page.locator("#show").click(); await page.keyboard.press("3"); }
+  await expect(page.locator(".pf-oefen")).toHaveCount(1);
+  await knop("tekst").click();
+  await expect(page.locator(".fc-card")).toBeVisible();
+  await expect(page.locator(".pf-oefen")).toHaveCount(0);
+  await knop("plaatjes").click();
+  await expect(page.locator(".pf-oefen")).toHaveCount(1);
+  await page.reload();
+  await expect(knop("plaatjes")).toHaveAttribute("aria-pressed", "true");
+  await expect(page.locator(".pf-oefen")).toHaveCount(1);
+  // Een link kan de keuze tijdelijk anders zetten.
+  await page.goto("/#/flashcards?soort=tekst");
+  await expect(knop("tekst")).toHaveAttribute("aria-pressed", "true");
+  await page.goto("/#/flashcards");
+  await expect(knop("plaatjes")).toHaveAttribute("aria-pressed", "true");
+});
+
+test("tekst en plaatjes delen de nieuwe kaarten van vandaag", async ({ page }) => {
+  await kies(page, "de-cel");
+  await zet(page, "de-cel", { t: 1, limiet: 5, cards: {} });
+  await page.goto("/#/flashcards?soort=plaatjes");
+  for (let i = 0; i < 5; i++) { await page.locator(".pf-oefen #show").click(); await page.keyboard.press("4"); }
+  await expect(page.locator("#show")).toHaveCount(0);
+  expect(await kaarten(page)).toHaveLength(5);
+  await page.locator("[data-soort=tekst]").click();
+  await expect(page.locator("#show")).toHaveCount(0);
+});
+
+test("Vandaag telt plaatjes mee bij Herhalen, tenzij je alleen tekst oefent", async ({ page }) => {
+  await kies(page, "de-cel");
+  await zet(page, "de-cel", { t: 1, cards: { "plaat:gramkleuring~vlugol": kaart(1), "plaat:eigen-elders~vv1": kaart(1) } });
   await page.goto("/#/vandaag");
-  const rij = page.locator("#td-stappen tr", { hasText: "Plaatjes" });
-  await expect(rij).toContainText("Plaatjes herhalen (1)");
-  await rij.getByRole("link").click();
-  // Eén herhaling plus tien nieuwe namen.
-  await expect(page.locator("#pf-telling")).toHaveText("0 van 11 gedaan");
+  const rij = page.locator("#td-stappen tr").first();
+  await expect(rij).toContainText("1 naam in plaatjes");
+  await rij.getByRole("link", { name: "Herhalen (1)" }).click();
+  await expect(page.locator(".pf-oefen")).toHaveCount(1);
+  await page.locator("[data-soort=tekst]").click();
+  await page.goto("/#/vandaag");
+  await expect(rij).toBeVisible();
+  await expect(page.locator("#td-stappen")).not.toContainText("in plaatjes");
+});
+
+test("alle modules: herhalingen met plaatjes van andere modules", async ({ page }) => {
+  await kies(page, "de-cel");
+  await zet(page, "dna-ontrafeld", { t: 1, cards: { "plaat:t-trna~vanticodon": kaart(1) } });
+  await page.goto("/#/flashcards?modus=alle");
+  await expect(page.locator(".pf-oefen")).toContainText("tRNA");
+  await page.locator("#show").click();
+  await expect(page.locator(".pf-ant")).toContainText("anticodon");
 });
 
 test("typen: het getypte antwoord wordt nagekeken", async ({ page }) => {
   await kies(page, "biomoleculen-labveiligheid");
-  await page.addInitScript(() => localStorage.setItem("leeromgeving:instellingen", '{"typen":true}'));
-  await page.goto("/#/plaatjes?oefen=biomoleculen");
-  await page.locator("#pf-typ").fill("koolhydratn"); await page.keyboard.press("Enter");
+  await zet(page, "instellingen", { typen: true });
+  await page.goto("/#/flashcards?plaat=t-glaswerk");
+  await page.locator("#typ").fill("bekergls"); await page.keyboard.press("Enter");
   await expect(page.locator(".pf-ant")).toContainText("Goed");
-  await expect(page.locator(".pf-ant")).toContainText("Koolhydraten");
+  await expect(page.locator(".pf-ant")).toContainText("bekerglas");
   await page.keyboard.press("3");
-  await page.locator("#pf-typ").fill("eiwitten"); await page.keyboard.press("Enter");
+  await page.locator("#typ").fill("trechter"); await page.keyboard.press("Enter");
   await expect(page.locator(".pf-ant")).toContainText("Niet goed");
 });
 
@@ -100,27 +145,27 @@ test("eigen plaatje: tekenen, bewaren, oefenen, overzetten en verwijderen", asyn
   await page.locator("#pm-titel").fill("Mijn <b>celwand");
   await page.locator("#pm-les").selectOption("1");
   await page.locator("[data-actie=bewaar]").click();
-  const kaart = page.locator(".pf-kaart", { hasText: "Mijn <b>celwand" });
-  await expect(kaart).toContainText("2 namen");
+  const eigen = page.locator(".pf-kaart", { hasText: "Mijn <b>celwand" });
+  await expect(eigen).toContainText("2 namen");
 
-  await kaart.getByRole("link", { name: /Oefenen/ }).click();
-  await page.keyboard.press("Tab"); await page.locator("[data-actie=toon]").click();
+  await eigen.getByRole("link", { name: /Oefenen/ }).click();
+  await page.locator("#show").click();
   await expect(page.locator(".pf-ant")).toContainText("eerste naam");
   await page.keyboard.press("4");
-  await expect(page.locator("#pf-telling")).toHaveText("1 van 2 gedaan");
+  await expect(page.locator(".pf-vraag")).toBeVisible();
   expect(await kaarten(page)).toHaveLength(1);
 
   await page.goto("/#/plaatjes");
   const [d] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name: "Opslaan als bestand" }).click()]);
   const bestand = await d.path();
   expect(JSON.parse(readFileSync(bestand, "utf8")).plaatjes[0].src).toMatch(/^data:image\/(png|jpeg);base64,/);
-  await kaart.getByRole("link", { name: /Bewerken/ }).click();
+  await eigen.getByRole("link", { name: /Bewerken/ }).click();
   await page.getByRole("button", { name: "Plaatje verwijderen" }).click();
   await expect(page.locator("#pf-b-h")).toBeVisible();
-  await expect(kaart).toHaveCount(0);
+  await expect(eigen).toHaveCount(0);
   expect(await kaarten(page)).toHaveLength(0);
   await page.locator("#pf-import").setInputFiles({ name: "p.json", mimeType: "application/json", buffer: readFileSync(bestand) });
-  await expect(kaart).toHaveCount(1);
+  await expect(eigen).toHaveCount(1);
   await page.locator("#pf-import").setInputFiles({ name: "p.json", mimeType: "application/json", buffer: Buffer.from("{}") });
   await expect(page.locator("#pf-melding")).toContainText("geen bestand met plaatjes");
 });

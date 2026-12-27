@@ -4,7 +4,7 @@
 // Een plaatje is { id, titel, les, src, b, h, vlakken: [{ id, label, vak }] }; `vak` is [links, boven, breedte,
 // hoogte] in procenten van de figuur. Figuren van de site zelf hebben daarnaast een telefoonversie: `smal`
 // op het plaatje { src, b, h } en op elk vlak. Zie tools/plaatjes.js.
-import { esc, normaliseer, besteGelijkenis, shuffle } from "./text.js";
+import { esc, normaliseer, besteGelijkenis } from "./text.js";
 import { isDue, isKnown } from "./srs.js";
 
 // De sleutel van een kaart in de voortgang. De "~" houdt hem buiten de tellingen van gewone kaarten
@@ -27,12 +27,11 @@ export function telling(plaatjes, cards, now = Date.now()) {
   return t;
 }
 
-// Nieuwe kaarten per sessie over de hele module; van één gekozen plaatje komen ze allemaal.
-export const NIEUW_PER_SESSIE = 10;
-// Wat klaarstaat door elkaar, daarna nieuwe kaarten per plaatje bij elkaar.
-export function bouwRij(plaatjes, cards, { now = Date.now(), nieuw = Infinity, random = Math.random } = {}) {
-  const alle = kaartenVan(plaatjes);
-  return [...shuffle(alle.filter(k => isDue(cards[k.key], now)), random), ...alle.filter(k => !cards[k.key]).slice(0, nieuw)];
+// Nieuwe tekst- en plaatjeskaarten door elkaar: na twee tekstkaarten een plaatje, zolang beide er zijn.
+export function meng(tekst, plaat) {
+  const uit = [], t = tekst.slice(), p = plaat.slice();
+  while (t.length || p.length) uit.push(...t.splice(0, 2), ...p.splice(0, 1));
+  return uit;
 }
 
 // Welke vlakken dicht blijven. "alles": alle namen. "een": alleen de gevraagde, plus namen die hem

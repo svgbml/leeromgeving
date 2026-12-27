@@ -1,9 +1,10 @@
-// Maakt data/plaatjes.json: per module de eigen figuren uit de verslagen, met de plek van de namen die
-// de plaatjeskaarten afdekken. De plek wordt in een browser gemeten aan de <text> in de SVG zelf, voor de
+// Maakt data/plaatjes.json: per module de tekeningen voor de plaatjeskaarten, met de plek van de namen die de
+// kaarten afdekken. Twee bronnen: tekeningen die er speciaal voor gemaakt zijn (tools/plaatfiguren, dit script
+// schrijft ze naar img/plaatjes) en figuren uit de verslagen (PLAATJES hieronder). De plek wordt in een browser gemeten aan de <text> in de SVG zelf, voor de
 // brede versie en voor de telefoonversie (-smal). Draaien na het wijzigen van een figuur of van PLAATJES:
 //   node tools/plaatjes.js
-// Module, les en titel komen uit het verslag waar de figuur in staat.
-import { readFileSync, writeFileSync, existsSync } from "node:fs";
+// Van een verslagfiguur komen module en les uit het verslag waar hij in staat.
+import { readFileSync, writeFileSync, existsSync, readdirSync, mkdirSync, rmSync } from "node:fs";
 import { chromium } from "@playwright/test";
 import { modules, metOverrides } from "./lib.js";
 
@@ -133,7 +134,7 @@ function vlakken({ b, h, t }, namen, lek, waar, smalle) {
   return uit;
 }
 
-const uit = {}, fouten = [];
+const uit = Object.fromEntries(modules().map(m => [m.id, []])), fouten = [];
 let n = 0, k = 0;
 for (const [naam, [titel, namen, lek = []]] of Object.entries(PLAATJES)) {
   if (!plek[naam]) throw new Error(`${naam}: staat in geen enkel verslag`);
@@ -149,6 +150,25 @@ for (const [naam, [titel, namen, lek = []]] of Object.entries(PLAATJES)) {
     n++; k += vl.length;
   }
 }
+// Tekeningen speciaal voor de kaarten: één versie voor elk scherm.
+const EIGEN = { "de-cel": "de-cel", biomoleculen: "biomoleculen-labveiligheid", "dna-ontrafeld": "dna-ontrafeld", "dna-kraak-de-code": "dna-kraak-de-code", "eiwitten-in-de-praktijk": "eiwitten-in-de-praktijk", "eiwitten-in-interactie": "eiwitten-in-interactie" };
+const MAP = "img/plaatjes"; mkdirSync(MAP, { recursive: true });
+const gemaakt = new Set();
+for (const [bestand, mod] of Object.entries(EIGEN)) {
+  const lessen = new Set((metOverrides(modules().find(m => m.id === mod).bestand).data.lessen || []).map(l => l.nr));
+  for (const [naam, f] of Object.entries((await import(`./plaatfiguren/${bestand}.js`)).default)) {
+    const src = `${MAP}/${naam}.svg`, id = `t-${naam}`;
+    if (!lessen.has(f.les)) fouten.push(`${naam}: les ${f.les} bestaat niet in ${mod}`);
+    writeFileSync(src, f.svg + "\n"); gemaakt.add(`${naam}.svg`);
+    const vl = vlakken(await teksten(src), f.namen, f.lek || [], naam).map(v => ({ id: slug(v.label), label: v.label, vak: v.vak }));
+    if (vl.length !== f.namen.length || new Set(vl.map(v => v.id)).size !== vl.length) fouten.push(`${naam}: een naam komt twee keer voor`);
+    // Namen mogen elkaar niet raken: anders dekt het ene vlak een stuk van de andere naam af.
+    vl.forEach((a, i) => vl.slice(i + 1).forEach(c => { const [x, y, w, d] = a.vak, [p, q, r, s] = c.vak; if (x < p + r && p < x + w && y < q + s && q < y + d) fouten.push(`${naam}: "${a.label}" en "${c.label}" overlappen`); }));
+    (uit[mod] ||= []).unshift({ id, titel: f.titel, les: f.les, src, b: f.b, h: f.h, vlakken: vl });
+    n++; k += vl.length;
+  }
+}
+for (const oud of readdirSync(MAP)) if (!gemaakt.has(oud)) rmSync(`${MAP}/${oud}`);
 await browser.close();
 if (fouten.length) { console.error(fouten.join("\n")); process.exit(1); }
 for (const l of Object.values(uit)) l.sort((a, b) => a.les - b.les);

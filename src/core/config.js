@@ -40,6 +40,7 @@ export const STANDAARD = {
   richting: "voor",          // voor | achter | beide (#2)
   cloze: true,               // invulkaarten (#4)
   typen: false,              // antwoord typen bij omgekeerde en invulkaarten (#3)
+  kaartsoort: "beide",       // tekst | plaatjes | beide: welke kaarten de flashcards tonen
   volgorde: "slides",        // slides | willekeurig (#10)
   norm: "lineair",           // lineair | cesuur (#22)
   cesuur: 55,
