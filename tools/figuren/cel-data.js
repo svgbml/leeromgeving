@@ -42,7 +42,7 @@ function interval(smal) {
 const deeltje = (x, y, heel) => heel ? vak(x - 17, y - 11, 34, 22, "grijs", 5) + t(x, y + 5, "HA", { m: 13, vet: true }) : bol(x - 11, y, 9, "rood") + bol(x + 11, y, 9, "blauw") + t(x - 11, y + 4, "H", { m: 11, vet: true }) + t(x + 11, y + 4, "A", { m: 11, vet: true });
 
 export default {
-  "vsepr": { soort: "scene", breed: [960, 190, vormen(false)], smal: [420, 360, vormen(true)] },
+  "vsepr": { soort: "scene", breed: [960, 190, vormen(false)], smal: [420, 430, vormen(true)] },
   "betrouwbaarheidsinterval": { soort: "scene", breed: [960, 330, interval(false)], smal: [420, 320, interval(true)] },
   "meetniveaus": { soort: "stappen", kolommen: 2, panelen: [
     { kop: "Nominaal", tekst: "Namen zonder volgorde. Je kunt alleen tellen hoe vaak iets voorkomt.", beeld: [["bloedgroep A", "blauw"], ["bloedgroep B", "groen"], ["bloedgroep O", "oranje"]].map(([L, k], i) => vak(60, 56 + i * 40, 180, 32, k, 6) + t(150, 78 + i * 40, L, { m: 15, vet: true })).join("") + t(150, 184, "alleen verschillend", { m: 14, vet: true }) },

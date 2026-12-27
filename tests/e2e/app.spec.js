@@ -213,7 +213,7 @@ test("plasmidebouwer: controleert de constructie en hoort bij één module", asy
 
 test("telefoon: geen horizontaal scrollen", async ({ page }) => {
   await page.goto("/#/vandaag");
-  for (const r of ["vandaag", "begrippen", "flashcards", "toets", "plasmide", "cel", "videos", "verslag", "voortgang", "instellingen"]) {
+  for (const r of ["vandaag", "begrippen", "flashcards", "plaatjes", "toets", "plasmide", "cel", "videos", "verslag", "voortgang", "instellingen"]) {
     await ga(page, r);
     // De plasmidebouwer met de langste constructie erin: die moet binnen zijn eigen schuifbalk blijven.
     if (r === "plasmide") {
@@ -228,7 +228,7 @@ test("telefoon: geen horizontaal scrollen", async ({ page }) => {
 });
 
 // Toegankelijkheid (#81): geen ernstige of kritieke overtredingen van WCAG 2.1 AA.
-for (const r of ["vandaag", "begrippen", "flashcards", "toets", "plasmide", "cel", "videos", "verslag", "voortgang", "instellingen"]) {
+for (const r of ["vandaag", "begrippen", "flashcards", "plaatjes", "toets", "plasmide", "cel", "videos", "verslag", "voortgang", "instellingen"]) {
   test(`toegankelijkheid: ${r}`, async ({ page }) => {
     await ga(page, r);
     await page.waitForTimeout(500);

@@ -38,3 +38,4 @@ Eén bestand per les in deze map, met `export default { "naam": { … } }`. Teke
 - `soort: "scene"`: `breed: [b, h, svg]` en `smal: [b, h, svg]`. Breed is ongeveer 960, smal 420 met letters van minstens 15.
 - Tekst raakt nooit een vorm of een rand. Kleur is nooit de enige drager.
 - `node tools/maak-figuren.js dna-les02` schrijft de svg's en geeft de regel voor in het verslag.
+- Namen die je in de tab Plaatjes wilt oefenen, zet je per figuur in `PLAATJES` in `tools/plaatjes.js`. Draai `node tools/plaatjes.js` na elke wijziging van een figuur die daar staat.

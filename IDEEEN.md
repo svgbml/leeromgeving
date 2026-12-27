@@ -132,7 +132,7 @@ Ook gekozen, zonder nummer: toetsvragen op een herhaalschema, "Hoe zeker ben je?
 ### Flashcards
 
 83. Read cards aloud, with English terms pronounced properly (S)
-84. Image cards: cover a label in a figure and name it (M) **[gekozen]**
+84. Image cards: cover a label in a figure and name it (M) **[gebouwd: tab Plaatjes]**
 85. Listen mode: question, pause, answer, for on the bike (M) **[gekozen]**
 86. Bury a card until tomorrow (S) **[gekozen]**
 87. Suspend cards you never want to see again (S) **[gekozen]**
@@ -285,7 +285,7 @@ Ook gekozen, zonder nummer: toetsvragen op een herhaalschema, "Hoe zeker ben je?
 187. Icon library in one style, usable in every verslag (M) **[gekozen]**
 188. Protocol to picture: turn protocol steps into a flow diagram (M) **[gekozen]**
 189. Download a graphic as PNG or SVG for your own report (S)
-190. Label quiz made automatically from every graphic (M) **[gekozen]**
+190. Label quiz made automatically from every graphic (M) **[gebouwd: tab Plaatjes]**
 
 ### Games and scenarios
 

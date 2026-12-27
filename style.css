@@ -3392,3 +3392,59 @@ td.vg-pc{width:170px}
 /* Eigen figuren in het verslag (tools/maak-figuren.js) */
 .vs-txt picture{display:block}
 .vs-txt img[src^="img/figuren/"]{width:100%;background:#fff}
+
+/* ================= Pagina: plaatjes ================= */
+/* Afgedekte namen in een figuur (src/views/plaatjes.js) en de maker (plaatjes-maker.js). Knoppen, kaart en
+   pillen zijn die van de flashcards (fc-*); hier alleen de figuur (pf-*) en de maker (pm-*). */
+main#main[data-scherm="plaatjes"]{max-width:none}
+.pf-fig{position:relative;width:100%;max-width:min(calc(66vh*var(--pf-r,1)),calc(var(--pf-b)*2));aspect-ratio:var(--pf-r,1);margin:0 auto;background:#fff}
+.pf-fig img{display:block;width:100%;height:100%}
+.pf-vlak{position:absolute;display:grid;place-items:center;border-radius:2px;font-weight:700;line-height:1;overflow:hidden}
+.pf-dicht{background:#c3ced8;border:1px solid #6b7c8c}
+.pf-vraag{background:#ffd58a;border:2px solid #8a5800;color:#17212b;outline:3px solid #fff;box-shadow:0 0 0 5px #8a5800;overflow:visible;z-index:1}
+.pf-goed{border:2px solid #1e7346;outline:2px solid #fff;box-shadow:0 0 0 4px #1e7346;overflow:visible;z-index:1}
+.pf-groep{margin-bottom:22px}
+.fc .pf-groep h2{margin:0 0 8px}
+.pf-lijst{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(270px,100%),1fr));gap:12px}
+.pf-kaart{margin:0;display:flex;flex-direction:column}
+.pf-mini{height:150px;display:grid;place-items:center;background:#fff;border-bottom:1px solid var(--line);padding:8px;overflow:hidden}
+.pf-mini .pf-fig{width:min(100%,calc(134px*var(--pf-r,1)));max-width:none}
+.pf-info{padding:10px 12px;display:flex;flex-direction:column;gap:6px;flex:1}
+.pf-info .pf-knoppen{margin-top:auto}
+.pf-knoppen{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.pf-kies{position:relative;cursor:pointer}
+.pf-kies:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+.pf-bestand,.pm-kies,.pm-gegevens{padding:12px}
+.fc .pf-bestand p,.fc .pm-kies p{margin:4px 0 10px;max-width:80ch;font-size:.92rem}
+.fc #pf-melding{margin:8px 0 0}
+.fc #pf-melding:empty,.fc #pm-fout:empty{display:none}
+.pf-stand{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center;margin-bottom:10px}
+.pf-stand .fc-bar{margin:0}
+.pf-body{padding:14px}
+.fc .pf-q{margin:0 0 12px;font-size:1.1rem}
+/* De knoppen blijven in beeld bij een hoge figuur. */
+.pf-onder{position:sticky;bottom:0;z-index:3;background:var(--kop)}
+.fc .pf-ant{padding:10px 14px;border-top:1px solid var(--line);font-size:1.1rem;background:var(--card);overflow-wrap:anywhere}
+@media(max-width:640px){
+  .pf-body{padding:10px 8px}
+  .pf-fig{max-width:calc(var(--pf-b)*2)}
+  .pf-onder .fc-rate:not(.fc-rate-1){grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:8px}
+  .pf-onder .fc-rb{min-height:52px;padding:4px 2px}
+  .pf-onder .fc-lb{font-size:.84rem}
+}
+.fc .pm-uitleg{padding:10px 12px;font-size:.92rem;max-width:90ch}
+.pm-raam{padding:0 12px 12px}
+/* Eén vinger tekent, twee vingers zoomen. */
+.pm-fig{touch-action:pinch-zoom;cursor:crosshair;user-select:none;-webkit-user-select:none;outline:1px solid var(--line)}
+.pm-vlak,.pm-schets{position:absolute;background:rgba(255,213,138,.72);border:2px solid #8a5800;border-radius:2px;padding:0;color:#17212b;font:700 13px/1 var(--mono)}
+.pm-vlak{display:grid;place-items:center;cursor:move}
+.pm-vlak span{background:#fff;padding:1px 4px;border-radius:2px}
+.pm-greep{position:absolute;right:-9px;bottom:-9px;width:18px;height:18px;border:2px solid #8a5800;background:#fff;border-radius:50%;cursor:nwse-resize}
+.pm-namen{list-style:none;margin:0;padding:0}
+.pm-namen li{display:flex;gap:8px;align-items:center;padding:6px 12px;border-top:1px solid var(--line-zacht)}
+.pm-namen label{flex:1;display:flex;gap:10px;align-items:center;min-width:0}
+.pm input[type=text],.pm select{width:100%;min-width:0;min-height:44px;font:inherit;padding:0 10px;border:1px solid var(--fc-rand);border-radius:3px;background:var(--card);color:var(--ink)}
+.pm-gegevens{display:grid;gap:10px}
+.pm-gegevens label{display:grid;gap:3px;font-size:.88rem;font-weight:600;color:var(--muted);max-width:480px}
+.fc #pm-fout{margin:0 0 12px;padding:8px 12px;border-left:3px solid var(--bad);background:var(--bad-soft)}
+.fc-btn.pm-weg{margin-left:auto;color:var(--bad)}
