@@ -190,7 +190,7 @@ async function init() {
       document.querySelectorAll(`.tabs [data-route="${naam}"]`).forEach(a => (a.hidden = !aan));
       if (!aan && route === naam) { ga("vandaag"); return; }
     }
-    document.querySelectorAll("[data-route]").forEach(a => a.dataset.route === route ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+    document.querySelectorAll("[data-route]").forEach(a => a.dataset.route === (route === "plaatjes" ? "flashcards" : route) ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
     const lijst = app.data?.kaarttype === "vraag" ? "Vragen" : "Begrippen";
     document.querySelectorAll("[data-route=begrippen] .tab-t").forEach(s => (s.textContent = lijst));
     document.title = titelVoor(route, vleugel, lijst);

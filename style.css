@@ -3418,8 +3418,6 @@ main#main[data-scherm="plaatjes"]{max-width:none}
 .fc .pf-bestand p,.fc .pm-kies p{margin:4px 0 10px;max-width:80ch;font-size:.92rem}
 .fc #pf-melding{margin:8px 0 0}
 .fc #pf-melding:empty,.fc #pm-fout:empty{display:none}
-.pf-stand{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center;margin-bottom:10px}
-.pf-stand .fc-bar{margin:0}
 .pf-body{padding:14px}
 .fc .pf-q{margin:0 0 12px;font-size:1.1rem}
 /* De knoppen blijven in beeld bij een hoge figuur. */

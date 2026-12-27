@@ -59,6 +59,8 @@ const LAGEN = {
   ]
 };
 
+/** De losse tekeningen van een cel, voor de plaatjeskaarten (tools/plaatfiguren). */
+export const lagenVan = cel => LAGEN[cel];
 /** De cel als SVG. `namen`: labels met aanwijslijnen; `sel`: gekozen; `goed`/`fout`: kleur na een antwoord. */
 export function celSvg(cel, { sel = "", namen = true, goed = "", fout = "" } = {}) {
   const lagen = LAGEN[cel], dicht = !namen;
