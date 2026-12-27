@@ -54,6 +54,10 @@ Onderwerpen als "Opzet" of "Toetsing" vallen in de app ook zonder markering af.
   typfouttolerantie, ongedaan maken, alle modules tegelijk herhalen, "leer deze les", filteren op meerdere
   lessen en onderwerpen tegelijk, nieuwe kaarten in slidevolgorde, hulp bij moeilijke kaarten, vegen op de
   telefoon en een focusmodus.
+- **Plaatjes**: figuren uit de verslagen met afgedekte namen; elke naam is een kaart op hetzelfde herhaalschema.
+  Alles afdekken of alleen de gevraagde naam, een heel plaatje of alles wat klaarstaat, met of zonder typen. Je maakt
+  ook eigen plaatjes: afbeelding kiezen, plakken of slepen en een vlak over elke naam tekenen. Die blijven in de
+  browser (IndexedDB) en gaan met een bestand naar een ander apparaat; de voortgang synchroniseert mee.
 - **Oefentoets**: meerkeuze, open, casus, koppelen, volgorde, rekenen (getallen elke keer anders), aanwijzen in
   een figuur, meerdere antwoorden, keuzelijsten in een zin en matrixvragen; een hele toets in de opbouw van de opleiding; meerdere lessen en onderwerpen tegelijk selecteren; examensimulatie met navigatie en markeren;
   toets hervatten na herladen; foutenboek; zelfde vragen opnieuw; gedeelde toets via een link; hulp bij het
@@ -61,6 +65,7 @@ Onderwerpen als "Opzet" of "Toetsing" vallen in de app ook zonder markering af.
 - **Celverkenner** (alleen bij "De cel"): een dierlijke cel, plantencel en bacterie met aanklikbare structuren,
   zoomtekeningen, zes missies en een vergelijking van de drie cellen.
 - **Eigen figuren in de verslagen**: getekend met `node tools/maak-figuren.js`, met een aparte versie voor de telefoon.
+  Draai daarna `node tools/plaatjes.js`: dat meet opnieuw waar de namen staan voor de tab Plaatjes (`data/plaatjes.json`).
 - **Plasmidebouwer** (alleen bij "DNA kraak de code"): zelf een plasmide in elkaar zetten uit ORI, marker, MCS,
   promotors, terminator/polyA, RBS, Kozak, IRES, start- en stopcodon, gen, reporters en tags. Zeven opdrachten
   (van een minimaal kloneerplasmide tot een shuttle vector); de app controleert de volgorde en de gastheer en legt

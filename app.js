@@ -21,6 +21,7 @@ import { startAutoSync } from "./src/core/sync.js";
 registreer("vandaag", () => import("./src/views/vandaag.js").then(m => m.default));
 registreer("begrippen", () => import("./src/views/begrippen.js").then(m => m.default));
 registreer("flashcards", () => import("./src/views/flashcards.js").then(m => m.default));
+registreer("plaatjes", () => import("./src/views/plaatjes.js").then(m => m.default));
 registreer("toets", () => import("./src/views/toets.js").then(m => m.default));
 registreer("voortgang", () => import("./src/views/voortgang.js").then(m => m.default));
 registreer("instellingen", () => import("./src/views/instellingen.js").then(m => m.default));
@@ -52,7 +53,7 @@ const INGERICHT = {
 };
 for (const route of vleugelRoutes()) registreer(route, INGERICHT[route] || (() => import("./src/views/binnenkort.js").then(m => m.default)));
 
-const TITELS = { vandaag: "Vandaag", flashcards: "Flashcards", toets: "Oefentoets", voortgang: "Voortgang", instellingen: "Instellingen", verslag: "Verslag", videos: "Video's", plasmide: "Plasmidebouwer", cel: "Celverkenner", bioinformatica: "Bioinformatica" };
+const TITELS = { vandaag: "Vandaag", flashcards: "Flashcards", plaatjes: "Plaatjes", toets: "Oefentoets", voortgang: "Voortgang", instellingen: "Instellingen", verslag: "Verslag", videos: "Video's", plasmide: "Plasmidebouwer", cel: "Celverkenner", bioinformatica: "Bioinformatica" };
 
 // Schermen die maar bij één module horen; de tab verschijnt alleen als die module gekozen is.
 const PER_MODULE = { cel: new Set(["de-cel"]), plasmide: new Set(["dna-kraak-de-code"]), bioinformatica: new Set(["dna-kraak-de-code"]) };
@@ -120,7 +121,7 @@ function sneltoetsen() {
     if (e.key === "?") { klaar(); toonSneltoetsen(); return; }
     if (e.key === "/") { klaar(); if (app.route !== "begrippen") ga("begrippen"); setTimeout(() => $("#q")?.focus(), 250); return; }
     if (Date.now() - g < 1200) {
-      const naar = { v: "vandaag", b: "begrippen", f: "flashcards", t: "toets", p: "voortgang", i: "instellingen", m: "videos", s: "verslag" }[e.key];
+      const naar = { v: "vandaag", b: "begrippen", f: "flashcards", l: "plaatjes", t: "toets", p: "voortgang", i: "instellingen", m: "videos", s: "verslag" }[e.key];
       g = 0;
       if (naar) { klaar(); ga(naar); return; }
     }

@@ -5,6 +5,7 @@
 import { esc, rich, plain, shuffle, besteGelijkenis, gelijkenis } from "../domain/text.js";
 import { grade as srsGrade, preview, ivText, isLeech, localDay } from "../domain/srs.js";
 import { mask, createQuizGenerator } from "../domain/quiz.js";
+import { isPlaatSleutel } from "../domain/plaatjes.js";
 import { sessieSleutels, richCloze, basisId, soortVan, clozeNr, clozes, slideVolgorde } from "../domain/kaarten.js";
 import { STD_LIMIET } from "../domain/stats.js";
 import { app, prog, bewaar, instellingen, noteerDag, fetchData, weightOf, gekozenModule } from "../core/store.js";
@@ -345,7 +346,7 @@ export default {
 
     function klaar() {
       const p = prog();
-      const next = Object.values(p.cards).map(c => c.due).filter(d => d > Date.now()).sort((a, b) => a - b)[0];
+      const next = Object.entries(p.cards).filter(([k]) => !isPlaatSleutel(k)).map(([, c]) => c.due).filter(d => d > Date.now()).sort((a, b) => a - b)[0];
       const hard = f.modus === "alle" ? 0 : app.gen.toetsbareKaarten.filter(b => isLeech(p.cards[b.id])).length;
       vak.innerHTML = `<section class="fc-card fc-klaar" aria-labelledby="fc-klaar-h">
         <div class="fc-card-b">
