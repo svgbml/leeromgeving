@@ -51,7 +51,7 @@ export const VLEUGELS = {
       { id: "oefenen", t: "Oefenen" }
     ]
   },
-  // Oefentrainers (#94 t/m #98). Horen bij geen module: de stof komt in elk blok terug.
+  // Oefentrainers (#94 t/m #98, #171, #172, #174). Horen bij geen module: de stof komt in elk blok terug.
   trainers: {
     naam: "Trainers", lu: "oefenen", modulevrij: true,
     tabs: [
@@ -59,6 +59,9 @@ export const VLEUGELS = {
       { id: "rekenen", t: "Rekenen" },
       { id: "microscopie", t: "Microscopie", kort: "Microscoop" },
       { id: "statistiek", t: "Statistiek", kort: "Statistiek" },
+      { id: "pcr", t: "PCR-fouten", kort: "PCR" },
+      { id: "pipet", t: "Pipetteerspel", kort: "Pipet" },
+      { id: "immunologie", t: "Immunologie", kort: "Immuun" },
       { id: "termen", t: "Engels en Nederlands", kort: "Termen" }
     ]
   },
