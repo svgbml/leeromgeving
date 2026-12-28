@@ -2,6 +2,8 @@
 // normaliseProg vult ontbrekende velden aan en gooit onbruikbare weg, zodat een oud
 // of geïmporteerd bestand de app niet kan laten vastlopen.
 
+import { voegTrainersSamen } from "./trainers/kern.js";
+
 const isObj = x => x !== null && typeof x === "object" && !Array.isArray(x);
 const num = (x, d = 0) => (typeof x === "number" && Number.isFinite(x) ? x : d);
 
@@ -120,8 +122,10 @@ export function samenvoegen(lokaal, extern) {
   const tl = num(lokaal.toetsdataT), te = num(extern.toetsdataT);
   if (tl || te) { uit.toetsdata = { ...((te > tl ? extern : lokaal).toetsdata || {}) }; uit.toetsdataT = Math.max(tl, te); }
   else uit.toetsdata = num(extern.t) > num(lokaal.t) ? { ...(lokaal.toetsdata || {}), ...(extern.toetsdata || {}) } : { ...(extern.toetsdata || {}), ...(lokaal.toetsdata || {}) };
+  // Alleen als er ergens een stand is: een oudere momentopname kent dit veld niet.
+  if (lokaal.trainers || extern.trainers) uit.trainers = voegTrainersSamen(lokaal.trainers, extern.trainers);
   uit.t = Math.max(num(lokaal.t), num(extern.t));
-  const algemeen = ["dagboek", "mijlpalen", "toetsdata"].some(k => vorm(uit[k]) !== vorm(lokaal[k] || {}));
+  const algemeen = ["dagboek", "mijlpalen", "toetsdata", "trainers"].some(k => vorm(uit[k] || {}) !== vorm(lokaal[k] || {}));
   return { resultaat: uit, gewijzigd, algemeen };
 }
 

@@ -8,6 +8,7 @@ import { mask, createQuizGenerator } from "../domain/quiz.js";
 import { isPlaatSleutel, kaartenVan, meng, verborgen, beoordeelGetypt, figuurHtml } from "../domain/plaatjes.js";
 import { laadPlaatjes } from "../core/plaatjes.js";
 import { sessieSleutels, richCloze, basisId, soortVan, clozeNr, clozes, slideVolgorde } from "../domain/kaarten.js";
+import { foutSleutels } from "../domain/fouten.js";
 import { STD_LIMIET } from "../domain/stats.js";
 import { app, prog, bewaar, instellingen, zetInstelling, noteerDag, fetchData, weightOf, gekozenModule } from "../core/store.js";
 import { $, $$, acties, say } from "../core/dom.js";
@@ -20,7 +21,7 @@ import { lesKiezer, toonLesKeuze, nieuweLesKeuze, lesNamenZin } from "../ui/flas
 
 const KNOPPEN = ["Opnieuw", "Moeilijk", "Goed", "Makkelijk"];
 const LIMIETEN = [5, 10, 15, 25, 40, 60];
-const MODI = [["", "Normaal", "Klaarstaande en nieuwe kaarten"], ["les", "Les", "Alle nieuwe kaarten van de gekozen lessen"], ["moeilijk", "Moeilijk", "Alleen moeilijke kaarten"], ["alle", "Alle", "Klaarstaande kaarten uit alle modules"]];
+const MODI = [["", "Normaal", "Klaarstaande en nieuwe kaarten"], ["les", "Les", "Alle nieuwe kaarten van de gekozen lessen"], ["moeilijk", "Moeilijk", "Alleen moeilijke kaarten"], ["fouten", "Fouten", "Alleen kaarten die fout gingen, in de flashcards of in een toets"], ["alle", "Alle", "Klaarstaande kaarten uit alle modules"]];
 const SOORTEN = [["tekst", "Tekst"], ["plaatjes", "Plaatjes"], ["beide", "Beide"]];
 const lesLabel = l => `Les ${l.nr} – ${l.titel}`;
 const smalMq = matchMedia("(max-width: 640px)");
@@ -29,6 +30,7 @@ const lesKort = les => String(les || "").split(/\s+[–-]\s+/)[0];
 
 const ICOON = {
   focus: `<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M1 5V1h4M11 1h4v4M15 11v4h-4M5 15H1v-4" fill="none" stroke="currentColor" stroke-width="1.6"></path></svg>`,
+  luister: `<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 11V8a6 6 0 0 1 12 0v3M2 9.5h2.5v5H2zM11.5 9.5H14v5h-2.5z" fill="none" stroke="currentColor" stroke-width="1.6"></path></svg>`,
   chev: `<svg class="fc-chev" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"></path></svg>`,
   neer: `<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"></path></svg>`,
   video: `<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="3" width="9" height="8" fill="none" stroke="currentColor" stroke-width="1.4"></rect><path d="M10 6l3-2v6l-3-2" fill="none" stroke="currentColor" stroke-width="1.4"></path></svg>`
@@ -66,6 +68,11 @@ function bouwSessie(f) {
     (f.modus !== "moeilijk" || isLeech(p.cards[b.id])));
   const opties = { richting: inst.richting, cloze: inst.cloze, kaarttype: app.data.kaarttype };
   if (p.newDay.day !== localDay()) p.newDay = { day: localDay(), n: 0 };
+  if (f.modus === "fouten") {
+    const ids = new Set(kaarten.map(b => b.id)), plaatjes = new Set(gekozenPlaten(f, p));
+    const keys = foutSleutels(p.fouten, k => isPlaatSleutel(k) ? plaatjes.has(k) : ids.has(basisId(k)));
+    return Object.assign(f, { queue: shuffle(keys).map(key => ({ key, mod: app.mod.id })), done: 0, shown: false, undo: [], cram: true, dag: localDay() });
+  }
   const ruimte = f.modus === "les" || f.plaat ? Infinity : f.modus === "moeilijk" ? 0 : Math.max(0, (p.limiet ?? STD_LIMIET) - p.newDay.n);
   const volgorde = inst.volgorde === "slides" ? slideVolgorde(kaarten) : shuffle(kaarten);
   const { due, nieuw } = sessieSleutels(volgorde, p.cards, opties, { now, ruimte, alles: f.modus === "moeilijk" });
@@ -100,7 +107,7 @@ export default {
     const gelijk = (a, b) => Array.isArray(a) || Array.isArray(b) ? lijst(a).join(SEP) === lijst(b).join(SEP) : a === b;
     const zelfde = app.flash && ["topic", "les", "ster", "modus", "soort", "plaat"].every(k => gelijk(app.flash[k], f0[k])) && (f0.modus !== "alle" || app.flash.modus === "alle");
     // Een afgeronde sessie, een sessie van gisteren of een restje "nog een keer" oefenen niet hergebruiken.
-    const bruikbaar = zelfde && app.flash.queue?.length && app.flash.dag === localDay() && app.flash.cram === (f0.modus === "moeilijk");
+    const bruikbaar = zelfde && app.flash.queue?.length && app.flash.dag === localDay() && f0.modus !== "fouten" && app.flash.cram === (f0.modus === "moeilijk");
     if (!bruikbaar) app.flash = f0.modus === "alle" ? await bouwAlle(f0) : bouwSessie(f0);
     const f = app.flash;
     const p0 = prog();
@@ -125,7 +132,7 @@ export default {
     const modusNu = f.modus || "";
     const subTekst = () => f.modus === "alle" ? "Alle modules · alleen kaarten die klaarstaan"
       : `<span style="view-transition-name:mod-${esc(app.mod.id)}">${esc(app.mod.titel)}</span>, ${esc(app.mod.periode || "")}.${
-        f.modus === "les" ? ` Alle nieuwe kaarten van ${esc(keuzeZin(f.les, "lessen"))}.` : f.modus === "moeilijk" ? " Alleen moeilijke kaarten." :
+        f.modus === "les" ? ` Alle nieuwe kaarten van ${esc(keuzeZin(f.les, "lessen"))}.` : f.modus === "moeilijk" ? " Alleen moeilijke kaarten." : f.modus === "fouten" ? " Alleen kaarten die fout gingen. Weet je er een, dan gaat hij uit het foutenboek; het herhaalschema verandert niet." :
         gekozenLes.length ? ` ${isVraag ? "Vragen" : "Kaarten"} uit ${esc(lesNamenZin(gekozenLes, lesItems).replace(/(les \d+) [^,]+/g, "$1"))}.` : ""}`;
 
     main.innerHTML = `<div class="fc">
@@ -137,6 +144,7 @@ export default {
         <div class="fc-tools">
           <div class="fc-seg fc-soort" role="group" aria-label="Soort kaarten">${SOORTEN.map(([s, t]) => `<button type="button" data-actie="soort" data-soort="${s}" aria-pressed="${s === f.soort}">${t}</button>`).join("")}</div>
           <div class="fc-seg fc-modus" role="group" aria-label="Modus">${MODI.map(([m, t, uitleg]) => `<button type="button" data-actie="modus" data-modus="${m}" aria-pressed="${m === modusNu}" title="${esc(uitleg)}">${t}</button>`).join("")}</div>
+          <a class="fc-btn" href="${esc(link("luisteren", { bron: modusNu === "fouten" ? "fouten" : "", les: gekozenLes.length === 1 ? gekozenLes[0] : "" }))}">${ICOON.luister}Luisteren</a>
           <button type="button" class="fc-btn" data-actie="focus" aria-pressed="false" aria-keyshortcuts="f" title="Focusmodus (f)">${ICOON.focus}Focus <kbd class="fc-kbd">f</kbd></button>
         </div>
       </div>
@@ -400,7 +408,7 @@ export default {
       const item = f.queue.shift(), p = prog(item.mod), oud = p.cards[item.key];
       const dag = localDay();
       if (p.newDay.day !== dag) p.newDay = { day: dag, n: 0 };
-      f.undo.push({ item, oud: oud ? { ...oud } : undefined, newDay: { ...p.newDay }, was0: g === 0, cram: f.cram });
+      f.undo.push({ item, oud: oud ? { ...oud } : undefined, newDay: { ...p.newDay }, was0: g === 0, cram: f.cram, fout: p.fouten[item.key] });
       if (f.undo.length > 20) f.undo.shift();
       if (!f.cram) {
         // Eén gekozen plaatje oefenen gaat niet van de nieuwe kaarten van vandaag af.
@@ -409,6 +417,10 @@ export default {
         bewaar(item.mod);
         noteerDag({ n: 1, nieuw: oud ? 0 : 1 });
       }
+      // Foutenboek: "Opnieuw" zet de kaart erin; alleen een foutenronde (of een goede toetsvraag) haalt hem eruit.
+      // Direct na de fout goed antwoorden zegt nog niet dat je hem kent.
+      if (g === 0) { p.fouten[item.key] = new Date().toISOString(); bewaar(item.mod); }
+      else if (g >= 2 && f.modus === "fouten") { delete p.fouten[item.key]; bewaar(item.mod); }
       // Afgeronde kaarten onthouden: "nog een keer" oefent precies deze selectie opnieuw.
       if (g === 0) f.queue.splice(Math.min(f.queue.length, 3), 0, item); else { f.done++; (f.gehad ||= []).push(item); }
       teken();
@@ -423,6 +435,8 @@ export default {
         p.newDay = u.newDay; bewaar(u.item.mod);
         noteerDag({ n: -1, nieuw: u.oud ? 0 : -1 });
       }
+      if (u.fout) p.fouten[u.item.key] = u.fout; else delete p.fouten[u.item.key];
+      bewaar(u.item.mod);
       if (u.was0) { const i = f.queue.findIndex(x => x.key === u.item.key && x.mod === u.item.mod); if (i >= 0) f.queue.splice(i, 1); }
       else { f.done--; f.gehad?.pop(); }
       f.queue.unshift(u.item);
@@ -433,14 +447,16 @@ export default {
       const p = prog();
       const next = Object.entries(p.cards).filter(([k]) => isPlaatSleutel(k) ? f.soort !== "tekst" : f.soort !== "plaatjes").map(([, c]) => c.due).filter(d => d > Date.now()).sort((a, b) => a - b)[0];
       const hard = f.modus === "alle" ? 0 : app.gen.toetsbareKaarten.filter(b => isLeech(p.cards[b.id])).length;
+      const nFout = f.modus === "alle" ? 0 : foutSleutels(p.fouten, k => isPlaatSleutel(k) ? platen.get(app.mod.id)?.has(k) : app.gen.toetsbareKaarten.some(b => b.id === basisId(k))).length;
       vak.innerHTML = `<section class="fc-card fc-klaar" aria-labelledby="fc-klaar-h">
         <div class="fc-card-b">
-          <h2 class="fc-qtext" id="fc-klaar-h">Klaar voor nu</h2>
-          <p class="fc-atext fc-klaar-p">Er staan geen kaarten meer klaar.${next && f.modus !== "alle" ? ` Volgende herhaling: ${new Date(next).toLocaleString("nl-NL", { weekday: "long", hour: "2-digit", minute: "2-digit" })}.` : ""}</p>
+          <h2 class="fc-qtext" id="fc-klaar-h">${f.modus === "fouten" && !f.done ? "Geen fouten" : "Klaar voor nu"}</h2>
+          <p class="fc-atext fc-klaar-p">${f.modus === "fouten" ? (nFout ? `Er ${nFout === 1 ? "staat nog 1 kaart" : `staan nog ${nFout} kaarten`} in het foutenboek van deze module.` : "Je foutenboek voor deze module is leeg. Een kaart komt erin als je Opnieuw kiest of een toetsvraag fout hebt.") : "Er staan geen kaarten meer klaar."}${next && f.modus !== "alle" && f.modus !== "fouten" ? ` Volgende herhaling: ${new Date(next).toLocaleString("nl-NL", { weekday: "long", hour: "2-digit", minute: "2-digit" })}.` : ""}</p>
         </div>
         <div class="fc-rate fc-rate-knoppen">
-          ${f.modus !== "alle" ? `<button type="button" class="fc-btn fc-btn-p" data-actie="nogmaals">Oefen deze selectie nog een keer</button>` : ""}
+          ${f.modus !== "alle" && (f.modus !== "fouten" || f.done) ? `<button type="button" class="fc-btn fc-btn-p" data-actie="nogmaals">Oefen deze selectie nog een keer</button>` : ""}
           ${hard ? `<a class="fc-btn" href="${link("flashcards", { modus: "moeilijk" })}">Alleen moeilijke kaarten (${hard})</a>` : ""}
+          ${nFout ? (f.modus === "fouten" ? `<button type="button" class="fc-btn" data-actie="foutenOpnieuw">Nieuwe foutenronde (${nFout})</button>` : `<a class="fc-btn" href="${link("flashcards", { modus: "fouten" })}">Alleen fouten (${nFout})</a>`) : ""}
           ${f.undo.length ? `<button type="button" class="fc-btn" data-actie="undo">↶ Laatste terug</button>` : ""}
           <a class="fc-btn" href="#/vandaag">Naar Vandaag</a>
         </div></section>`;
@@ -448,7 +464,7 @@ export default {
     }
 
     const filters = () => {
-      const modus = f.modus === "les" || f.modus === "moeilijk" ? f.modus : "";
+      const modus = ["les", "moeilijk", "fouten"].includes(f.modus) ? f.modus : "";
       const nf = { topic: leesKeuze("ft", main), les: gekozenLes.slice(), ster: $("#fs", main)?.checked || false, modus, soort: f.soort, plaat: f.plaat };
       // Hetzelfde object houden: anders telt app.flash niet mee met done/cram en begint de teller opnieuw.
       Object.assign(f, bouwSessie(nf), { gehad: [] }); app.flash = f;
@@ -500,6 +516,7 @@ export default {
         zetParams({ modus: "alle" }); teken();
       },
       andere: el => { plaatEen = !plaatEen; el.setAttribute("aria-pressed", String(plaatEen)); tekenFiguur(); },
+      foutenOpnieuw: () => filters(),
       omdraaien, beoordeel: el => beoordeel(+el.dataset.g), undo, notitie,
       ster: el => wisselSter(el.dataset.id, el),
       videos: el => toonVideos(app.gen.byId(el.dataset.id)),

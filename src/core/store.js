@@ -8,6 +8,7 @@ import { haalJson } from "./kluis.js";
 import { emptyProg, normaliseProg, SYNC_VERSIE, verhuisProg, voegProgSamen } from "../domain/progress.js";
 import { noteer } from "../domain/planner.js";
 import { createQuizGenerator } from "../domain/quiz.js";
+import { leegStand, noteerAntwoord, normaliseTrainers } from "../domain/trainers/kern.js";
 import { VLEUGELS, STANDAARD_VLEUGEL, vleugelBestand } from "../domain/vleugels.js";
 
 const lees = (k, d) => { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch { return d; } };
@@ -345,13 +346,24 @@ export function zetPpoBewijs(pijlerId, sleutel, aan) {
   return aan;
 }
 
+// ---------- trainers (94 t/m 98): stand per opgave ----------
+// Vorm en samenvoegen staan in src/domain/trainers/kern.js. Modulevrij, en gaat mee in de synchronisatie.
+let trainers = null;
+export const trainerStanden = () => (trainers ||= normaliseTrainers(lees(SLEUTEL.trainers, {})));
+export const trainerStand = id => (trainerStanden()[id] ||= leegStand());
+const bewaarTrainers = () => { schrijf(SLEUTEL.trainers, trainerStanden()); meld({ soort: "trainers" }); };
+export function noteerTrainer(id, key, goed) { noteerAntwoord(trainerStand(id), key, goed); bewaarTrainers(); }
+export function wisTrainer(id) { trainerStanden()[id] = { ...leegStand(), gewist: Date.now() }; bewaarTrainers(); }
+addEventListener("storage", e => { if (e.key === SLEUTEL.trainers) trainers = null; });
+
 // ---------- momentopname voor synchronisatie (#45, #46) ----------
 export function momentopname() {
   flush();
   const modules = {};
   for (const m of app.modules) { const p = prog(m.id); if (p.t || Object.keys(p.cards).length) modules[m.id] = p; }
   return { versie: SYNC_VERSIE, t: Math.max(0, ...Object.values(modules).map(p => p.t || 0)), modules,
-    dagboek: dagboek(), mijlpalen: mijlpalen(), toetsdata: toetsdata(), toetsdataT: lees(SLEUTEL.toetsdataT, 0) };
+    dagboek: dagboek(), mijlpalen: mijlpalen(), toetsdata: toetsdata(), toetsdataT: lees(SLEUTEL.toetsdataT, 0),
+    trainers: trainerStanden() };
 }
 export function toepassen(s) {
   for (const [id, p] of Object.entries(s.modules || {})) { progs.set(id, normaliseProg(p)); schrijf(SLEUTEL.prog(id), progs.get(id)); }
@@ -361,5 +373,6 @@ export function toepassen(s) {
   schrijf(SLEUTEL.dagboek, boek);
   schrijf(SLEUTEL.mijlpalen, s.mijlpalen || {});
   schrijf(SLEUTEL.toetsdata, s.toetsdata || {});
+  if (s.trainers) { trainers = normaliseTrainers(s.trainers); schrijf(SLEUTEL.trainers, trainers); }
   if (Number.isFinite(s.toetsdataT)) schrijf(SLEUTEL.toetsdataT, s.toetsdataT);
 }

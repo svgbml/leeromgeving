@@ -26,6 +26,7 @@ export const SLEUTEL = {
   opdrachtstatus: "leeromgeving:opdrachtstatus",
   projectdoel: "leeromgeving:projectdoel",
   ppobewijs: "leeromgeving:ppobewijs",
+  trainers: "leeromgeving:trainers",
   prog: id => `leeromgeving:${id}`,
   toets: id => `leeromgeving:toets:${id}`
 };

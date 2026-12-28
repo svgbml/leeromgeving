@@ -133,7 +133,7 @@ Ook gekozen, zonder nummer: toetsvragen op een herhaalschema, "Hoe zeker ben je?
 
 83. Read cards aloud, with English terms pronounced properly (S)
 84. Image cards: cover a label in a figure and name it (M) **[gebouwd: plaatjes in de flashcards]**
-85. Listen mode: question, pause, answer, for on the bike (M) **[gekozen]**
+85. Listen mode: question, pause, answer, for on the bike (M) **[gebouwd]**
 86. Bury a card until tomorrow (S) **[gekozen]**
 87. Suspend cards you never want to see again (S) **[gekozen]**
 88. Explain a term in your own words, then compare with the card (S) **[gekozen]**
@@ -154,7 +154,7 @@ Ook gekozen, zonder nummer: toetsvragen op een herhaalschema, "Hoe zeker ben je?
 100. Time per question afterwards: where were you slow? (S) **[gekozen]**
 101. Compare two attempts at the same toets (S) **[gekozen]**
 102. Print a toets with a separate answer sheet (S) **[gekozen]**
-103. Calculation drills, one type at a time (S) **[gekozen]**
+103. Calculation drills, one type at a time (S) **[gebouwd]**
 104. Mark a question as "bad question" from the result page (S) **[gekozen]**
 
 ### Lab
@@ -193,7 +193,7 @@ Ook gekozen, zonder nummer: toetsvragen op een herhaalschema, "Hoe zeker ben je?
 130. Clickable cell with links to the right cards (M) **[gebouwd: celverkenner]**
 131. Metabolic pathways you fill in yourself (L) **[gekozen]**
 132. Interactive enzyme kinetics: move Km and Vmax (M) **[gekozen]**
-133. Amino acid trainer: structure, letter and property (M) **[gekozen]**
+133. Amino acid trainer: structure, letter and property (M) **[gebouwd]**
 134. Technique picker: which method answers this question? (M) **[gekozen]**
 135. One-page summary sheet per lesson, printable (M) **[gekozen]**
 

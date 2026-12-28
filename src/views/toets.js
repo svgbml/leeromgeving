@@ -260,10 +260,11 @@ async function startScherm(main, signal, params) {
   main.innerHTML = `<div class="tt">${kop}
     ${gedeeld ? `<div class="tt-notice tt-notice-info" role="region" aria-label="Gedeelde toets"><p><b>Gedeelde toets.</b> <span class="tt-mute">Iedereen met deze link krijgt dezelfde vragen in dezelfde volgorde.</span></p></div>` : ""}
     ${nFout ? `<div class="tt-notice" role="region" aria-label="Foutenboek">
-      <p><b>Foutenboek: ${[foutVragen.length && telW(foutVragen.length, "vraag", "vragen"), foutKaarten.length && telW(foutKaarten.length, "kaart", "kaarten")].filter(Boolean).join(" en ")}.</b> <span class="tt-mute">Wat je in een toets fout had en nog niet goed hebt beantwoord.</span></p>
+      <p><b>Foutenboek: ${[foutVragen.length && telW(foutVragen.length, "vraag", "vragen"), foutKaarten.length && telW(foutKaarten.length, "kaart", "kaarten")].filter(Boolean).join(" en ")}.</b> <span class="tt-mute">Wat je in een toets of bij de flashcards fout had en nog niet goed hebt beantwoord.</span></p>
       <div class="tt-acts0">
         ${foutVragen.length ? `<button type="button" class="btn btn-klein" data-actie="toetsFouten">Toets alleen het foutenboek</button>` : ""}
-        ${foutKaarten.length ? `<button type="button" class="btn btn-klein tt-btn-q" data-actie="foutenNaarFlash">Zet de ${foutKaarten.length === 1 ? "kaart" : "kaarten"} in de flashcards van vandaag</button>` : ""}
+        ${foutKaarten.length ? `<a class="btn btn-klein" href="${link("flashcards", { modus: "fouten" })}">Oefen alleen de ${foutKaarten.length === 1 ? "foute kaart" : "foute kaarten"}</a>
+        <button type="button" class="btn btn-klein tt-btn-q" data-actie="foutenNaarFlash">Zet de ${foutKaarten.length === 1 ? "kaart" : "kaarten"} in de flashcards van vandaag</button>` : ""}
         <details class="tt-menu"><summary class="btn btn-klein tt-btn-q">Bekijk ${IC.chev}</summary>
           <div class="tt-pop tt-pop-r"><ul class="tt-poplijst">${foutVragen.slice(0, 40).map(id => `<li>${esc(kort(plain(alleVragen.get(id).vraag || id), 70))}</li>`).join("")}${foutKaarten.slice(0, 40).map(id => `<li><a href="${link("begrippen", { id })}">${esc(kort(plain(app.gen.byId(id).begrip), 70))}</a></li>`).join("")}</ul></div></details>
       </div></div>` : ""}

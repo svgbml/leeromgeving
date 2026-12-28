@@ -96,7 +96,7 @@ export function startAutoSync(bijImport) {
   };
   if (s.map || s.gistToken) run();
   bijWijziging(w => {
-    if (!["prog", "dagboek", "toetsdata"].includes(w.soort)) return;
+    if (!["prog", "dagboek", "toetsdata", "trainers"].includes(w.soort)) return;
     const st = lees(); if (!st.map && !st.gistToken) return;
     clearTimeout(wachtrij); wachtrij = setTimeout(run, st.gistToken ? 30000 : 4000);
   });
