@@ -54,6 +54,13 @@ Onderwerpen als "Opzet" of "Toetsing" vallen in de app ook zonder markering af.
   typfouttolerantie, ongedaan maken, alle modules tegelijk herhalen, "leer deze les", filteren op meerdere
   lessen en onderwerpen tegelijk, nieuwe kaarten in slidevolgorde, hulp bij moeilijke kaarten, vegen op de
   telefoon en een focusmodus.
+- **Trainers** (eigen kopje, bij elke module): vijf oefenpagina's met verzonnen opgaven die elke keer anders zijn. Structuren
+  (aminozuren, functionele groepen, basen, suikers, vetten), labrekenen met een uitwerking in stappen, microscopie, statistiek
+  (keuzehulp voor een toets plus oefendata) en labtermen Engels en Nederlands. Wat fout ging komt vaker terug en is apart te
+  oefenen; de stand gaat mee in de synchronisatie.
+- **Foutenronde**: modus Fouten bij de flashcards oefent alleen kaarten die fout gingen, in de flashcards of in een toets.
+  Weet je er een, dan gaat hij uit het foutenboek; het herhaalschema verandert niet.
+- **Luisteren** (`#/luisteren`, knop bij de flashcards): de browser leest vraag en antwoord voor met een pauze ertussen.
 - **Plaatjes in de flashcards**: een tekening met afgedekte namen; elke naam is een kaart op hetzelfde
   herhaalschema. Bovenaan de flashcards kies je Tekst, Plaatjes of Beide, en die keuze blijft staan. Nieuwe kaarten
   van beide soorten vallen samen onder de limiet per dag. Op `#/plaatjes` (via Filters) bekijk je alle plaatjes,
@@ -67,6 +74,10 @@ Onderwerpen als "Opzet" of "Toetsing" vallen in de app ook zonder markering af.
 - **Celverkenner** (alleen bij "De cel"): een dierlijke cel, plantencel en bacterie met aanklikbare structuren,
   zoomtekeningen, zes missies en een vergelijking van de drie cellen.
 - **Eigen figuren in de verslagen**: getekend met `node tools/maak-figuren.js`, met een aparte versie voor de telefoon.
+- **Trainers**: de inhoud staat in `src/domain/trainers`, het gedeelde scherm in `src/ui/trainer.js`. Een trainer levert een
+  `pool()` van `{ key, maak(rng) }`; de sleutel bewaart de stand, dus hernoem hem niet zomaar. `moleculen-data.js` wordt gemaakt
+  door `python3 tools/moleculen.py` (RDKit nodig); met `--controle` vergelijkt het de structuren met ChEBI. De microscoopbeelden
+  in `preparaten.js` zijn eigen, schematische tekeningen. De toetsen in `toetsen.js` zijn vergeleken met SciPy.
 - **Tekeningen voor de plaatjeskaarten**: in `tools/plaatfiguren`, per module. `node tools/plaatjes.js` maakt er SVG's van
   (`img/plaatjes`), meet daarin en in de verslagfiguren waar de namen staan en schrijft `data/plaatjes.json`. Draai het
   na elke wijziging aan een van beide.

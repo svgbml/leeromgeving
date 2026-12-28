@@ -5,7 +5,7 @@ import { moduleSummary } from "../domain/stats.js";
 import { projectenVan } from "../domain/project.js";
 import { labStand } from "../domain/samenhang.js";
 import { pijlersVan, pijlerStand } from "../domain/ppo.js";
-import { app, prog, samenvattingKaarten, laadVleugelData, laadDeadlines, projectKeuze, opdrachtStatus, laadPPO, labVinkjes } from "../core/store.js";
+import { app, prog, samenvattingKaarten, laadVleugelData, laadDeadlines, projectKeuze, opdrachtStatus, laadPPO, labVinkjes, trainerStanden } from "../core/store.js";
 import { $ } from "../core/dom.js";
 import { telling, luGroep } from "./projectdossier.js";
 import { laadPijlerBewijs } from "./ppo-bord.js";
@@ -54,7 +54,13 @@ async function ppo() {
     [st.leeg.length ? `Nog zonder bewijs: ${st.leeg.map(b).join(", ")}` : ""]);
 }
 
-const PER = { theorie, lab, project, ppo };
+async function trainers() {
+  const s = Object.values(trainerStanden()).flatMap(t => Object.values(t.items));
+  const n = s.reduce((x, i) => x + i.ok + i.no, 0), goed = s.reduce((x, i) => x + i.ok, 0), fout = s.filter(i => i.f).length;
+  return n ? blok("Goed", goed, n, `${goed} van de ${n} opgaven goed`, [`Nog fout: ${b(fout)}`]) : "";
+}
+
+const PER = { theorie, lab, project, ppo, trainers };
 let beurt = 0;
 
 // Tekent het blok voor de vleugel die nu open is; een latere aanroep wint van een tragere eerdere.

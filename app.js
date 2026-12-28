@@ -22,6 +22,7 @@ registreer("vandaag", () => import("./src/views/vandaag.js").then(m => m.default
 registreer("begrippen", () => import("./src/views/begrippen.js").then(m => m.default));
 registreer("flashcards", () => import("./src/views/flashcards.js").then(m => m.default));
 registreer("plaatjes", () => import("./src/views/plaatjes.js").then(m => m.default));
+registreer("luisteren", () => import("./src/views/luisteren.js").then(m => m.default));
 registreer("toets", () => import("./src/views/toets.js").then(m => m.default));
 registreer("voortgang", () => import("./src/views/voortgang.js").then(m => m.default));
 registreer("instellingen", () => import("./src/views/instellingen.js").then(m => m.default));
@@ -47,13 +48,18 @@ const INGERICHT = {
   "bio/lessen": () => import("./src/views/bio-lessen.js").then(m => m.default),
   "bio/opdrachten": () => import("./src/views/bio-opdrachten.js").then(m => m.default),
   "bio/oefenen": () => import("./src/views/bio-oefenen.js").then(m => m.default),
+  "trainers/structuren": () => import("./src/views/trainer-structuren.js").then(m => m.default),
+  "trainers/rekenen": () => import("./src/views/trainer-rekenen.js").then(m => m.default),
+  "trainers/microscopie": () => import("./src/views/trainer-microscopie.js").then(m => m.default),
+  "trainers/statistiek": () => import("./src/views/trainer-statistiek.js").then(m => m.default),
+  "trainers/termen": () => import("./src/views/trainer-termen.js").then(m => m.default),
   "ppo/eisen": () => import("./src/views/ppo-eisen.js").then(m => m.default),
   "ppo/bewijs": () => import("./src/views/ppo-bewijs.js").then(m => m.default),
   "ppo/deadlines": () => import("./src/views/ppo-deadlines.js").then(m => m.default)
 };
 for (const route of vleugelRoutes()) registreer(route, INGERICHT[route] || (() => import("./src/views/binnenkort.js").then(m => m.default)));
 
-const TITELS = { vandaag: "Vandaag", flashcards: "Flashcards", plaatjes: "Plaatjes", toets: "Oefentoets", voortgang: "Voortgang", instellingen: "Instellingen", verslag: "Verslag", videos: "Video's", plasmide: "Plasmidebouwer", cel: "Celverkenner", bioinformatica: "Bioinformatica" };
+const TITELS = { vandaag: "Vandaag", flashcards: "Flashcards", plaatjes: "Plaatjes", luisteren: "Luisteren", toets: "Oefentoets", voortgang: "Voortgang", instellingen: "Instellingen", verslag: "Verslag", videos: "Video's", plasmide: "Plasmidebouwer", cel: "Celverkenner", bioinformatica: "Bioinformatica" };
 
 // Schermen die maar bij één module horen; de tab verschijnt alleen als die module gekozen is.
 const PER_MODULE = { cel: new Set(["de-cel"]), plasmide: new Set(["dna-kraak-de-code"]), bioinformatica: new Set(["dna-kraak-de-code"]) };
@@ -190,7 +196,7 @@ async function init() {
       document.querySelectorAll(`.tabs [data-route="${naam}"]`).forEach(a => (a.hidden = !aan));
       if (!aan && route === naam) { ga("vandaag"); return; }
     }
-    document.querySelectorAll("[data-route]").forEach(a => a.dataset.route === (route === "plaatjes" ? "flashcards" : route) ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+    document.querySelectorAll("[data-route]").forEach(a => a.dataset.route === (route === "plaatjes" || route === "luisteren" ? "flashcards" : route) ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
     const lijst = app.data?.kaarttype === "vraag" ? "Vragen" : "Begrippen";
     document.querySelectorAll("[data-route=begrippen] .tab-t").forEach(s => (s.textContent = lijst));
     document.title = titelVoor(route, vleugel, lijst);
@@ -199,7 +205,8 @@ async function init() {
   // Gedeelde tekst (#62, share target): ?q=… opent de begrippenlijst met die zoekterm.
   const gedeeld = new URLSearchParams(location.search).get("q");
   if (gedeeld) { history.replaceState(null, "", location.pathname + `#/begrippen?q=${encodeURIComponent(gedeeld.slice(0, 80))}`); }
-  bijWijziging(w => { if (w.soort === "dagboek" || w.soort === "prog") controleerMijlpalen();
+  bijWijziging(w => { if (w.soort === "trainers" && vleugelVan(app.route) === "trainers") tekenZijstand("trainers");
+    if (w.soort === "dagboek" || w.soort === "prog") controleerMijlpalen();
     if (w.soort === "modulefout") toast("Deze module kon niet laden. Controleer je verbinding; je blijft in de vorige module."); });
   await start();
   startAutoSync(kaarten => {

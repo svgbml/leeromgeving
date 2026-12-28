@@ -187,7 +187,7 @@ function render(main) {
   const hard = kaarten.filter(b => isLeech(p.cards[b.id])).sort((a, b) => (p.cards[b.id].lapses || 0) - (p.cards[a.id].lapses || 0));
   const hist = p.history.slice(-10).reverse();
   const laatste = p.history.at(-1);
-  const antw = antwoorden(), fouten = Object.keys(p.fouten).filter(id => ids.has(id));
+  const antw = antwoorden(), fouten = [...new Set(Object.keys(p.fouten).map(id => id.split("~")[0]))].filter(id => ids.has(id));
   const sterren = Object.keys(p.sterren).filter(id => ids.has(id)).length, notities = Object.keys(p.notities).length;
   const kp = pct(tot.known, tot.n);
   const typeTot = typeRows.reduce((a, r) => ({ n: a.n + r.n, p: a.p + r.p, m: a.m + r.m }), { n: 0, p: 0, m: 0 });
@@ -286,9 +286,9 @@ function render(main) {
       </section>` : ""}
       ${fouten.length ? `<section class="vg-box" aria-labelledby="vg-fh">
         <div class="vg-box-h"><h2 id="vg-fh">Foutenboek</h2><span class="vg-pill vg-a">${fouten.length}</span></div>
-        <p class="vg-msg">Foutenboek: <b>${fouten.length}</b> ${fouten.length === 1 ? "kaart" : "kaarten"} die in een toets fout gingen.</p>
+        <p class="vg-msg">Foutenboek: <b>${fouten.length}</b> ${fouten.length === 1 ? "kaart" : "kaarten"} die in een toets of bij de flashcards fout gingen.</p>
         <ul class="vg-vl vg-vl-twee">${[...foutPerLes].map(([g, n]) => `<li><span class="vg-tx">${esc(g)}</span><span class="vg-mono">${n}</span></li>`).join("")}</ul>
-        <div class="vg-acts"><a class="vg-btn vg-btn-p" href="#/toets">Naar de oefentoets</a><button type="button" class="vg-btn vg-btn-d" data-actie="wisfouten">Foutenboek leegmaken</button></div>
+        <div class="vg-acts"><a class="vg-btn vg-btn-p" href="#/flashcards?modus=fouten">Oefen alleen je fouten</a><a class="vg-btn" href="#/toets">Naar de oefentoets</a><button type="button" class="vg-btn vg-btn-d" data-actie="wisfouten">Foutenboek leegmaken</button></div>
       </section>` : ""}
     </div>` : ""}
 

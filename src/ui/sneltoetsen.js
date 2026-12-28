@@ -12,6 +12,7 @@ export const SNELTOETSEN = [
   ["s", "Kaart markeren met een ster"],
   ["n", "Notitie bij de kaart"],
   ["f", "Focusmodus aan of uit (Esc stopt)"],
+  ["1 2 3 4, Enter", "In de trainers: antwoord kiezen, volgende opgave"],
   ["Esc", "Dialoog of focusmodus sluiten"]
 ];
 
