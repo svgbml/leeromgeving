@@ -7,6 +7,9 @@ import * as reken from "../src/domain/trainers/rekentrainer.js";
 import * as micro from "../src/domain/trainers/microscopie.js";
 import * as stat from "../src/domain/trainers/statistiek.js";
 import * as term from "../src/domain/trainers/termen.js";
+import * as pcr from "../src/domain/trainers/pcr.js";
+import * as pipet from "../src/domain/trainers/pipet.js";
+import * as immuun from "../src/domain/trainers/immunologie.js";
 import * as T from "../src/domain/trainers/toetsen.js";
 import { goedGerekend, SJABLONEN } from "../src/domain/rekenen.js";
 import { samenvoegen, SYNC_VERSIE } from "../src/domain/progress.js";
@@ -16,7 +19,7 @@ import { spreekTekst, stukken, kiesStem } from "../src/domain/spraak.js";
 const maakRng = z => () => { z = (z + 0x6d2b79f5) | 0; let t = Math.imul(z ^ (z >>> 15), 1 | z); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
 const bijna = (a, b, m = 1e-6) => assert.ok(Math.abs(a - b) <= m, `${a} is geen ${b}`);
 
-const TRAINERS = { structuren: mol, rekenen: reken, microscopie: micro, statistiek: stat, termen: term };
+const TRAINERS = { structuren: mol, rekenen: reken, microscopie: micro, statistiek: stat, termen: term, pcr, pipet, immunologie: immuun };
 for (const [naam, m] of Object.entries(TRAINERS)) test(`trainer ${naam}: elke opgave is compleet en heeft precies één juist antwoord`, () => {
   const pool = m.pool(), rng = maakRng(7), keys = new Set();
   for (const p of pool) {
@@ -29,6 +32,9 @@ for (const [naam, m] of Object.entries(TRAINERS)) test(`trainer ${naam}: elke op
         assert.ok(v.opties.length >= 3, `${p.key}: te weinig opties`);
         assert.equal(new Set(v.opties).size, v.opties.length, `${p.key}: dubbele optie`);
         assert.ok(v.juist >= 0 && v.juist < v.opties.length, p.key);
+      } else if (v.wijs) {
+        const putjes = [...v.beeld.matchAll(/data-w="([^"]+)"/g)].map(m => m[1]);
+        assert.ok(v.wijs.goed.length && v.wijs.goed.every(w => putjes.includes(w)), p.key);
       } else if (v.invoer.soort === "getal") {
         assert.ok(Number.isFinite(v.invoer.getal), p.key);
         // Het antwoord dat de app zelf toont, moet ook goed gerekend worden.
@@ -118,4 +124,25 @@ test("spraak: tekst wordt voorleesbaar en in stukken gehakt", () => {
   assert.equal(s.join(" ").replace(/\s+/g, " ").trim(), lang.trim());
   assert.equal(kiesStem([{ lang: "en-US", name: "a" }, { lang: "nl-NL", name: "b" }], "nl").name, "b");
   assert.ok(!kiesStem([{ lang: "en-US", name: "a" }], "nl"));
+});
+
+test("pipet: de aangewezen putjes wijken echt af en het venster klopt", () => {
+  for (const x of pipet.fouten.filter(y => y.zoek)) for (let z = 0; z < 20; z++) {
+    const p = pipet.maakPlaat(x.id, maakRng(z));
+    assert.equal(new Set(p.goed).size, p.goed.length, x.id);
+    assert.ok(p.goed.length < 96, x.id);
+    if (["leeg", "dubbel", "schuif", "kanaal", "verzet", "rand"].includes(x.id)) p.putjes.forEach((w, i) => {
+      const naam = pipet.putje(Math.floor(i / 12), i % 12);
+      assert.equal(Math.abs(w.v - 1) > .1, p.goed.includes(naam), `${x.id} ${naam}`);
+    });
+  }
+  const P = n => pipet.PIPETTEN.find(p => p.naam === n);
+  assert.equal(pipet.venster(P("P20"), 12.5), "125"); assert.equal(pipet.venster(P("P200"), 75), "075"); assert.equal(pipet.venster(P("P1000"), 850), "085");
+});
+
+test("pcr en immunologie: elk geval verwijst naar bestaande, andere gevallen", () => {
+  for (const lijst of [pcr.gevallen, pipet.fouten, immuun.cellen, immuun.cytokinen, immuun.testen]) {
+    const ids = new Set(lijst.map(x => x.id));
+    for (const x of lijst) { assert.ok(x.lijkt.length >= 3, x.id); for (const l of x.lijkt) assert.ok(ids.has(l) && l !== x.id, `${x.id} > ${l}`); }
+  }
 });

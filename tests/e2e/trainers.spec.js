@@ -9,7 +9,7 @@ const axe = async page => (await new AxeBuilder({ page }).withTags(["wcag2a", "w
 const breed = page => page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
 const stand = page => page.evaluate(() => JSON.parse(localStorage.getItem("leeromgeving:trainers") || "{}"));
 
-for (const r of ["structuren", "rekenen", "microscopie", "statistiek", "termen"]) for (const thema of ["light", "dark"]) test(`trainer ${r} (${thema}): vraag, antwoord en naslag zijn toegankelijk en passen`, async ({ page }) => {
+for (const r of ["structuren", "rekenen", "microscopie", "statistiek", "pcr", "pipet", "immunologie", "termen"]) for (const thema of ["light", "dark"]) test(`trainer ${r} (${thema}): vraag, antwoord en naslag zijn toegankelijk en passen`, async ({ page }) => {
   await page.addInitScript(t => localStorage.setItem("leeromgeving:thema", t), thema);
   await page.goto(`/#/trainers/${r}`);
   await expect(page.locator(".tr-oef .tr-vraag")).toBeVisible();
@@ -137,4 +137,31 @@ test("luisteren: vraag, pauze, antwoord, volgende kaart; Wist ik niet gaat naar 
   await expect(page.locator("#lu-zwart")).toBeHidden();
   await page.locator("[data-wijzig=bron]").selectOption("fouten");
   await expect(page.locator("#lu-nr")).toContainText("Kaart 1 van 1");
+});
+
+test("pipetteerspel: een putje aanwijzen met de muis en met de pijltjes", async ({ page }) => {
+  await page.goto("/#/trainers/pipet?soort=zoek");
+  await expect(page.locator(".pp-g button")).toHaveCount(96);
+  await page.locator('[data-w="A1"]').focus();
+  await page.keyboard.press("ArrowRight");
+  await page.keyboard.press("ArrowDown");
+  await expect(page.locator('[data-w="B2"]')).toBeFocused();
+  await page.keyboard.press("Enter");
+  await expect(page.locator(".tr-res")).toBeVisible();
+  expect(await page.locator(".pp-g .ok").count()).toBeGreaterThan(0);
+  await page.locator("[data-actie=trvolgende]").click();
+  await page.locator("[data-actie=trweet]").click();
+  await expect(page.locator(".tr-res")).toHaveClass(/no/);
+  expect(await page.locator(".pp-g .ok").count()).toBeGreaterThan(0);
+});
+
+for (const [r, soort] of [["pcr", "gel"], ["pcr", "oorzaak"], ["immunologie", "uitslag"], ["immunologie", "test"], ["pipet", "aflezen"]]) test(`trainer ${r} (${soort}): tien opgaven achter elkaar passen op het scherm`, async ({ page }) => {
+  await page.goto(`/#/trainers/${r}?soort=${soort}`);
+  await expect(page.locator(".tr-vraag")).toBeVisible();
+  for (let i = 0; i < 10; i++) {
+    const optie = page.locator(".tr-oef .tr-opt").first();
+    if (await optie.count()) await optie.click(); else await page.locator("[data-actie=trweet]").click();
+    expect(await breed(page)).toBeLessThanOrEqual(0);
+    await page.locator("[data-actie=trvolgende]").click();
+  }
 });
